@@ -80,7 +80,8 @@ p29_mob_monthly = {
 	add_to_variable = { p29_mob_conscription = p29_delta }
 	set_temp_variable = { p29_cmax = p29_mob_ceiling_k }
 	divide_temp_variable = { p29_cmax = p29_pop_k }
-	if = { limit = { check_variable = { p29_mob_conscription < 0 } } set_variable = { p29_mob_conscription = 0 } }
+	# negative values shrink the law-based pool toward the target (peacetime demobilisation), floor -5 % recruitable
+	if = { limit = { check_variable = { p29_mob_conscription < -0.05 } } set_variable = { p29_mob_conscription = -0.05 } }
 	if = { limit = { check_variable = { p29_mob_conscription > p29_cmax } } set_variable = { p29_mob_conscription = p29_cmax } }
 	# ---- 5. register (engine-derived, thousands)
 	set_variable = { p29_reg_deployed_k = deployed_total_manpower_k }

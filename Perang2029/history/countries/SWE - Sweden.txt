@@ -22,6 +22,7 @@ add_dynamic_modifier = { modifier = p29_energy_mix }
 if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_SWE_2026_naval" }
 if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_SWE_2026_air" }
 
+recruit_character = SWE_ulf_kristersson
 set_politics = {
 	ruling_party = democratic
 	last_election = "2024.11.5"

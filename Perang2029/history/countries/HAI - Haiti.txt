@@ -17,6 +17,7 @@ add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 1 producer
 set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix
 add_dynamic_modifier = { modifier = p29_energy_mix }
 
+recruit_character = HAI_transitional_presidential_council
 set_politics = {
 	ruling_party = neutrality
 	last_election = "2024.11.5"

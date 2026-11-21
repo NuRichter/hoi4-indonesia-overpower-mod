@@ -31,6 +31,7 @@ add_dynamic_modifier = { modifier = p29_energy_mix }
 if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_USA_2026_naval" }
 if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_USA_2026_air" }
 
+recruit_character = USA_donald_trump
 set_politics = {
 	ruling_party = democratic
 	last_election = "2024.11.5"
@@ -86,6 +87,7 @@ set_grand_doctrine = new_operational_integrity
 
 # ---- 1 January 2029: projection layer (data/scenarios/projection_2029.yaml) ----
 2029.1.1 = {
+	retire_character = USA_donald_trump
 	oob = "P29_USA_2029"
 	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_USA_2029_naval" }
 	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_USA_2029_air" }

@@ -14,6 +14,7 @@ p29_create_modern_designs = yes
 set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix
 add_dynamic_modifier = { modifier = p29_energy_mix }
 
+recruit_character = SOL_jeremiah_manele
 set_politics = {
 	ruling_party = democratic
 	last_election = "2024.11.5"

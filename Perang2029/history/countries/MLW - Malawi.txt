@@ -20,6 +20,7 @@ if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type 
 set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix
 add_dynamic_modifier = { modifier = p29_energy_mix }
 
+recruit_character = MLW_lazarus_chakwera
 set_politics = {
 	ruling_party = democratic
 	last_election = "2024.11.5"

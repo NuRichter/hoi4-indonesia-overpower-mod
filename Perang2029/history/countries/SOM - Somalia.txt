@@ -19,6 +19,7 @@ set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix
 add_dynamic_modifier = { modifier = p29_energy_mix }
 if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_SOM_2026_naval" }
 
+recruit_character = SOM_hamza_abdi_barre
 set_politics = {
 	ruling_party = neutrality
 	last_election = "2024.11.5"

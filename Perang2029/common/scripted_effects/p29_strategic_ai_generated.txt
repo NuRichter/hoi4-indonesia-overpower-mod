@@ -58,7 +58,7 @@ p29_sai_expand = {
 		}
 	}
 	else_if = {
-		limit = { num_ships > 500 fuel_ratio > 0.3 any_country = { p29_sai_valid_target = yes any_owned_state = { is_coastal = yes } } }
+		limit = { has_navy_size = { size > 500 } fuel_ratio > 0.3 any_country = { p29_sai_valid_target = yes any_owned_state = { is_coastal = yes } } }
 		random_country = {
 			limit = { p29_sai_valid_target = yes any_owned_state = { is_coastal = yes } }
 			p29_sai_attack_this = yes

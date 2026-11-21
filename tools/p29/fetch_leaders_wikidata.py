@@ -111,7 +111,13 @@ def main():
             dst = os.path.join(OUT, f"{tag}.jpg")
             if not os.path.exists(dst):
                 try:
-                    open(dst, "wb").write(get(m["thumb"]))
+                    blob = get(m["thumb"])
+                    if blob[:3] == b"ÿØÿ" or blob[:8] == b"PNG
+
+":
+                        open(dst, "wb").write(blob)
+                    else:
+                        rec["verification_status"] = "download_failed"
                 except RuntimeError:
                     rec["verification_status"] = "download_failed"
                 time.sleep(1.5)

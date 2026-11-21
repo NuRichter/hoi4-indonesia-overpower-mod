@@ -94,7 +94,7 @@ set_country_flag = p29_ptri_era
 		p29_INS_pemerintahan_transisi p29_INS_kekacauan_nasional p29_INS_armada_drone_presiden p29_INS_arsenal_100_tahun
 	}
 	add_ideas = {
-		extensive_conscription
+		limited_conscription
 		war_economy
 		p29_INS_monarki_teknokrat
 		p29_INS_doktrin_ketahanan_atrisi

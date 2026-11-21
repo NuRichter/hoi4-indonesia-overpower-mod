@@ -50,7 +50,11 @@ def main():
         if tag not in files:
             continue
         cid = f"{tag}_{slug(m['name'])}"
-        img = Image.open(os.path.join(ASSETS, m["asset"])).convert("RGB")
+        try:
+            img = Image.open(os.path.join(ASSETS, m["asset"])).convert("RGB")
+        except Exception as e:   # truncated / rate-limited download: skip, keep generic portrait
+            print("skip unreadable portrait", tag, e.__class__.__name__)
+            continue
         save_dds(ImageOps.fit(img, (156, 210), Image.LANCZOS, centering=(0.5, 0.3)), os.path.join(out, f"{cid}.dds"))
         save_dds(ImageOps.fit(img, (65, 67), Image.LANCZOS, centering=(0.5, 0.3)), os.path.join(out, f"{cid}_small.dds"))
         gfx.append(f'\tspriteType = {{ name = "GFX_portrait_{cid}" texturefile = "gfx/leaders/P29/{cid}.dds" }}')
