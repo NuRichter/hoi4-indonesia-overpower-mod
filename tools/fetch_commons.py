@@ -1,6 +1,6 @@
-"""Search Wikimedia Commons for Public-Domain / CC0 media and download it into downloads/<kind>/.
+"""Search Wikimedia Commons for Public-Domain / CC0 media and download it into assets/source/<kind>/.
 Usage: python fetch_commons.py images|audio
-Writes downloads/<kind>/manifest.json with title, url, license, artist for attribution."""
+Writes assets/source/<kind>/manifest.json with title, url, license, artist for attribution."""
 import json, os, sys, time, urllib.parse, urllib.request, re
 
 API = "https://commons.wikimedia.org/w/api.php"
@@ -87,7 +87,7 @@ def download(url, path):
 
 def main(kind):
     queries = IMAGE_QUERIES if kind == "images" else AUDIO_QUERIES
-    outdir = os.path.join(ROOT, "downloads", kind)
+    outdir = os.path.join(ROOT, "assets", "source", {"images": "event-pictures"}.get(kind, kind))
     os.makedirs(outdir, exist_ok=True)
     mp = os.path.join(outdir, "manifest.json")
     manifest = json.load(open(mp, encoding="utf-8")) if os.path.exists(mp) else {}

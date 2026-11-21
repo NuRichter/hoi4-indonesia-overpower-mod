@@ -42,6 +42,6 @@ for fn in os.listdir(os.path.join(G, "history", "states")):
     cx = sum(xs)/len(xs) if xs else 0; cy = sum(ys)/len(ys) if ys else 0
     rows.append([sid, name, owner, late_owner, " ".join(sorted(set(cores))), pdx.get(st, "state_category"), pdx.get(st, "manpower"), len(provs), int(cx), int(cy), fn])
 rows.sort()
-with open(os.path.join(os.path.dirname(__file__), "..", "reference", "states_vanilla.csv"), "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(__file__), "..", "data", "engine", "states_vanilla.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["id","name","owner1936","owner1939","cores","category","manpower","nprov","x","y","file"]); w.writerows(rows)
 print(len(rows), W, H)

@@ -6,7 +6,7 @@ import pdx
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-DOCS = json.load(open(os.path.join(ROOT, "reference", "script_docs.json")))
+DOCS = json.load(open(os.path.join(ROOT, "data", "engine", "script_docs.json")))
 MODIFIERS = set(DOCS["modifiers"])
 problems = collections.defaultdict(list)
 

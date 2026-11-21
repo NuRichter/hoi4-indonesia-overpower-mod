@@ -11,7 +11,7 @@ LOGS = os.path.join(os.path.expanduser("~"), "Documents", "Paradox Interactive",
 CRASHES = os.path.join(os.path.dirname(LOGS), "crashes")
 BOOK = os.path.join(MOD, "common", "bookmarks", "p29_bookmarks.txt")
 HOOK = os.path.join(MOD, "common", "on_actions", "zz_p29_test_hook.txt")
-REPORTS = os.path.join(ROOT, "reference", "test_reports")
+REPORTS = os.path.join(ROOT, "reports", "legacy_harness")
 
 SCENARIOS = {
     "s1_revolusi_2026": dict(bookmark="REVOLUSI", hook="", days=60, timeout=900),

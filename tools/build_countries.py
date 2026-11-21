@@ -8,8 +8,9 @@ import designs
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-REF = os.path.join(ROOT, "reference")
-W = json.load(open(os.path.join(REF, "world_2026.json")))
+REF = os.path.join(ROOT, "data", "engine")
+LEG = os.path.join(ROOT, "data", "legacy")
+W = json.load(open(os.path.join(LEG, "world_2026.json")))
 TECH = json.load(open(os.path.join(REF, "tech_index.json")))["techs"]
 
 D, N, C, F = "democratic", "neutrality", "communism", "fascism"
@@ -378,7 +379,7 @@ DEFAULT_GROWTH = 1.06   # +2%/thn untuk negara di luar tabel (pesawat & kapal)
 def apply_gfp():
     """Override active personnel / navy / air sizes with Global Firepower 2026 figures (reference/gfp_2026.csv)."""
     import csv
-    p = os.path.join(REF, "gfp_2026.csv")
+    p = os.path.join(LEG, "gfp_2026.csv")
     if not os.path.exists(p):
         return {}
     gfp = {}
@@ -504,13 +505,13 @@ def main():
                 open(os.path.join(unit_dir, f"P29_{tag}_2026_air.txt"), "w", encoding="utf-8").write(air)
                 airbase_needs[tag] = states_used
         count += 1
-    with open(os.path.join(REF, "projections_2029.csv"), "w", encoding="utf-8") as f:
+    with open(os.path.join(LEG, "projections_2029.csv"), "w", encoding="utf-8") as f:
         keys = ["tag", "active_k_2026", "active_k_2029", "cv", "lha", "ddg", "ff", "fs", "ss", "fighter", "cas", "tanks", "nukes"]
         f.write(",".join(keys) + "\n")
         for r in PROJ_ROWS:
             f.write(",".join(str(r.get(k, "")) for k in keys) + "\n")
     print("dead-tag files:", dead_tag_files(hist_dir))
-    json.dump(airbase_needs, open(os.path.join(REF, "airbase_needs.json"), "w"))
+    json.dump(airbase_needs, open(os.path.join(LEG, "airbase_needs.json"), "w"))
     print("countries written:", count)
     print("navy without base:", [t for t in NAVY_AIR if t in W and not naval_base_for(t)])
 

@@ -1,9 +1,9 @@
-"""Build the 'Nusantara 2029' music station from downloads/music/*.ogg (public-domain recordings)."""
+"""Build the 'Nusantara 2029' music station from assets/source/music/*.ogg (public-domain recordings)."""
 import os, json, shutil
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-DL = os.path.join(ROOT, "downloads", "music")
+DL = os.path.join(ROOT, "assets", "source", "music")
 
 
 def main():
@@ -28,7 +28,7 @@ def main():
     open(os.path.join(out, "p29_soundtrack.txt"), "w", encoding="utf-8").write("\n".join(station) + "\n")
     open(os.path.join(out, "p29_soundtrack.asset"), "w", encoding="utf-8").write("\n".join(asset) + "\n")
     open(os.path.join(MOD, "localisation", "english", "p29_music_l_english.yml"), "w", encoding="utf-8-sig").write("\n".join(loc) + "\n")
-    open(os.path.join(ROOT, "CREDITS_MUSIC.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
+    open(os.path.join(ROOT, "docs", "credits", "CREDITS_MUSIC.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
     print("tracks:", len(oggs))
 
 

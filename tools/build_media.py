@@ -7,7 +7,7 @@ from ddsutil import save_dds
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-DL = os.path.join(ROOT, "downloads", "images")
+DL = os.path.join(ROOT, "assets", "source", "event-pictures")
 KEYS = ["carrier", "destroyer", "submarine", "stealth_fighter", "missile_launch", "rocket_launch", "space_station",
         "un_council", "protest", "naval_exercise", "parliament_id", "satellite", "ruins", "parade", "drone",
         "indonesia_navy", "jungle_soldiers", "server_room", "artillery", "jakarta"]
@@ -54,7 +54,7 @@ def main():
         lines.append(f'\tspriteType = {{ name = "GFX_news_event_p29_{k}" texturefile = "{news}" }}')
     lines.append("}")
     open(os.path.join(MOD, "interface", "p29_eventpictures.gfx"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    with open(os.path.join(ROOT, "CREDITS_MEDIA.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "docs", "credits", "CREDITS_MEDIA.md"), "w", encoding="utf-8") as f:
         f.write("# Kredit media (Wikimedia Commons, Public Domain / CC0)\n\n| key | file | license | author | page |\n|---|---|---|---|---|\n")
         f.write("\n".join(credits) + "\n")
     print("pictures from photos:", len(credits), "of", len(KEYS))

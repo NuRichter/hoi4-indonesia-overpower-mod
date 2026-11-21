@@ -1,7 +1,7 @@
 """Equipment-variant (designer) helper: builds valid module layouts from vanilla slot data."""
 import os, json
 
-REF = os.path.join(os.path.dirname(__file__), "..", "reference")
+REF = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 EQ = json.load(open(os.path.join(REF, "equipment_index.json")))
 MB = json.load(open(os.path.join(REF, "modules_best.json")))
 MODS = MB["modules"]

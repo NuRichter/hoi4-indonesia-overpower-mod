@@ -5,8 +5,9 @@ import designs, geo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-REF = os.path.join(ROOT, "reference")
-W = json.load(open(os.path.join(REF, "world_2026.json")))
+REF = os.path.join(ROOT, "data", "engine")
+LEG = os.path.join(ROOT, "data", "legacy")
+W = json.load(open(os.path.join(LEG, "world_2026.json")))
 INS = W["INS"]
 CENT = geo.centroids()
 USE_SEA_LOCATIONS = True

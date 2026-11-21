@@ -8,7 +8,7 @@ from fetch_leaders import LEADERS
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-DL = os.path.join(ROOT, "downloads", "leaders")
+DL = os.path.join(ROOT, "assets", "source", "leaders")
 RETIRE_2029 = {"USA", "FRA"}   # masa jabatan berakhir sebelum 2029 (pemilu AS 2028, Prancis 2027)
 
 
@@ -53,7 +53,7 @@ def main():
     open(os.path.join(MOD, "interface", "p29_leaders.gfx"), "w", encoding="utf-8").write("\n".join(gfx) + "\n")
     open(os.path.join(MOD, "common", "characters", "p29_world_leaders.txt"), "w", encoding="utf-8").write("\n".join(chars) + "\n")
     open(os.path.join(MOD, "localisation", "english", "p29_leaders_l_english.yml"), "w", encoding="utf-8-sig").write("\n".join(loc) + "\n")
-    open(os.path.join(ROOT, "CREDITS_LEADERS.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
+    open(os.path.join(ROOT, "docs", "credits", "CREDITS_LEADERS.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
     print("leaders:", len(man), "history patched:", done)
 
 

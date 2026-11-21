@@ -2,7 +2,7 @@
 import re, json, os, sys
 
 D = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV\documentation"
-REF = os.path.join(os.path.dirname(__file__), "..", "reference")
+REF = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 out = {}
 for kind, f in [("modifiers", "modifiers_documentation.md"), ("effects", "effects_documentation.md"),
                 ("triggers", "triggers_documentation.md")]:

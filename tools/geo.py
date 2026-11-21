@@ -4,7 +4,7 @@ import os, json, csv, bisect
 from PIL import Image
 
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
-REF = os.path.join(os.path.dirname(__file__), "..", "reference")
+REF = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 CACHE = os.path.join(REF, "province_centroids.json")
 
 

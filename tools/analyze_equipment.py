@@ -1,11 +1,11 @@
 """Analyze vanilla HOI4 technologies + equipment modules.
-Outputs reference/tech_index.json and reference/modules_best.json used by generators."""
+Outputs data/engine/tech_index.json and data/engine/modules_best.json used by generators."""
 import os, sys, json, re
 sys.path.insert(0, os.path.dirname(__file__))
 import pdx
 
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
-OUT = os.path.join(os.path.dirname(__file__), "..", "reference")
+OUT = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 
 # ---- technologies ----
 techs = {}

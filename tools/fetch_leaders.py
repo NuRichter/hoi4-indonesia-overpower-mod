@@ -4,7 +4,7 @@ import json, os, sys, time, urllib.parse, urllib.request, re
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "Perang2029ModBuilder/1.0 (offline HOI4 fan mod; portrait license check)"
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUT = os.path.join(ROOT, "downloads", "leaders")
+OUT = os.path.join(ROOT, "assets", "source", "leaders")
 OK = ("public domain", "cc0", "cc by", "cc-by", "pd")
 
 LEADERS = {  # tag: (character id, display name, ideology sub-type, search query)

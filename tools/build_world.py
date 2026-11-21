@@ -8,7 +8,8 @@ from world_data import OWN, EXTRA_CORES, COUNTRIES, DEAD_TAGS, CAPITALS
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
-REF = os.path.join(ROOT, "reference")
+REF = os.path.join(ROOT, "data", "engine")
+LEG = os.path.join(ROOT, "data", "legacy")
 
 # ---------------- province info ----------------
 coastal_prov = set(); land_prov = set(); sea_prov = set()
@@ -253,7 +254,7 @@ def fmt_state(s):
 
 def apply_military_infrastructure():
     # air bases needed by generated air OOBs
-    p = os.path.join(REF, "airbase_needs.json")
+    p = os.path.join(LEG, "airbase_needs.json")
     if os.path.exists(p):
         for tag, sids in json.load(open(p)).items():
             for s in sids:
@@ -353,7 +354,7 @@ def main():
             "airbase_states": [i for i in sids if states[i]["state_buildings"].get("air_base") or i == CAPITALS.get(tag)],
             "president_naval_province": states[1055].get("president_naval_province") if tag == "INS" else None,
         }
-    json.dump(summary, open(os.path.join(REF, "world_2026.json"), "w"), indent=0)
+    json.dump(summary, open(os.path.join(LEG, "world_2026.json"), "w"), indent=0)
     print("states written:", len(states), "countries:", len(owned))
     for t in ("INS", "USA", "PRC", "SOV", "RAJ", "JAP"):
         d = summary[t]

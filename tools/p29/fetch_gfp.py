@@ -1,11 +1,11 @@
-"""Download & parse Global Firepower 2026 country pages (145 negara) -> reference/real_world/gfp_2026_full.csv
-Raw HTML di-cache di downloads/gfp_2026/<id>.html (dibaca sebagai data saja).
+"""Download & parse Global Firepower 2026 country pages (145 negara) -> data/extracted/gfp_2026.csv
+Raw HTML di-cache di data/raw/gfp_2026/<id>.html (dibaca sebagai data saja).
 Usage: python fetch_gfp.py [--offline]"""
 import csv, html, json, os, re, sys, time, urllib.request
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-CACHE = os.path.join(ROOT, "downloads", "gfp_2026")
-OUT = os.path.join(ROOT, "reference", "real_world")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CACHE = os.path.join(ROOT, "data", "raw", "gfp_2026")
+OUT = os.path.join(ROOT, "data", "extracted")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) HOI4-fan-mod-research"
 BASE = "https://www.globalfirepower.com/country-military-strength-detail.php?country_id="
 
@@ -139,7 +139,7 @@ def main():
         rows.append(r)
         print(tag, r.get("gfp_rank"), r.get("population"), r.get("active_personnel"), r.get("tanks"))
     cols = ["gfp_id", "tag", "gfp_rank", "pwrindx"] + [c for c, _, _ in FIELDS]
-    with open(os.path.join(OUT, "gfp_2026_full.csv"), "w", newline="", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "gfp_2026.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         for r in sorted(rows, key=lambda r: (r["gfp_rank"] or 999)):
