@@ -258,9 +258,9 @@ ideas = {
 			picture = generic_reserve_divisions
 			allowed = { always = no }
 			removal_cost = -1
+			# "80 million potential per year" is a capacity, not an instant pool: manpower growth is handled by the
+			# National Mobilisation Engine (p29_mobilisation_generated.txt). Removed: conscription = 0.22, weekly_manpower = 50000
 			modifier = {
-				conscription = 0.22
-				weekly_manpower = 50000
 				mobilization_speed = 1.0
 				training_time_factor = -0.40
 			}

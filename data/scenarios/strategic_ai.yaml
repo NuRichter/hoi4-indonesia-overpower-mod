@@ -1,0 +1,37 @@
+# Strategic AI configuration (Addendum 02 §4-6). Native HOI4 AI + scripted scoring; no external model.
+meta: {evaluation_interval_months: 1, personality_inertia_chance: 0.25}
+
+personalities:      # id: [name, retaliation_policy_id]
+  1: ["Teknokrat Pragmatis", 2]
+  2: ["Nasionalis Defensif", 3]
+  3: ["Hegemon Asertif", 4]
+  4: ["Pemimpin Perang Eksistensial", 5]
+  5: ["Strategis Diplomatik", 1]
+  6: ["Ekspansionis Oportunis", 3]
+
+retaliation_policies:   # id: [name, weights for response options a..e]
+  1: ["Pertahanan Hati-hati",       {mobilise: 30, escalate: 5,  ultimatum: 25, coalition: 25, negotiate: 40}]
+  2: ["Retaliasi Proporsional",     {mobilise: 40, escalate: 20, ultimatum: 20, coalition: 20, negotiate: 20}]
+  3: ["Retaliasi Kuat",             {mobilise: 40, escalate: 45, ultimatum: 10, coalition: 15, negotiate: 5}]
+  4: ["Komitmen Perang Menyeluruh", {mobilise: 30, escalate: 70, ultimatum: 5,  coalition: 10, negotiate: 2}]
+  5: ["Respons Perang Eksistensial", {mobilise: 60, escalate: 90, ultimatum: 0, coalition: 20, negotiate: 0}]
+
+personality_weights_peace:   # base weight + conditional bonuses (monthly re-evaluation in peace)
+  1: {base: 50, bonus: [["has_stability > 0.7", 30]]}
+  5: {base: 15, bonus: [["is_in_faction = yes", 20]]}
+  3: {base: 10, bonus: [["num_divisions > 150", 20], ["has_war_support > 0.6", 10]]}
+  6: {base: 5, bonus: [["num_divisions > 150", 15], ["has_war_support > 0.7", 10]]}
+  2: {base: 10, bonus: [["any_neighbor_country = { has_war = yes }", 30]]}
+
+expansion:
+  cooldown_days: 180
+  pp_cost: 50
+  min_strength_ratio: 2.0          # INS must be at least 2x the target (native strength_ratio)
+  overseas_min_ships: 500          # global reach: overseas targets need a large navy and fuel
+  overseas_min_fuel_ratio: 0.3
+
+world_balance:
+  interval_months: 3
+  threshold_states_gained: 8       # INS gaining more than 8 states triggers coalition evaluation by majors
+  join_chance_base: 8              # percent per evaluation, scaled by threat
+  majors: [USA, PRC, SOV, RAJ, ENG, FRA, JAP, GER, TUR, KOR, AST, BRA]

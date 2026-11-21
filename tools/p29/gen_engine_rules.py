@@ -119,6 +119,37 @@ def group_of(eq, n):
     return None
 
 
+def crew(name, group):
+    """Real-scale crew complement per hull/airframe (rule P3) so deployed navy/air manpower matches real personnel.
+    Vanilla values are ~2x real (cruiser hull 1,200 vs ~300 for a modern destroyer)."""
+    suf = re.search(r"_(\d+)$", name)
+    n = int(suf.group(1)) if suf else 0
+    if group == "naval":
+        if "submarine" in name:
+            return 80
+        if "super_heavy" in name:
+            return 15000
+        if "carrier" in name:
+            return {1: 1500, 2: 1200, 3: 3000}.get(n, 2500)
+        if "cruiser" in name:
+            return 300
+        if "light" in name:
+            return 150 if n >= 3 else 50
+        if "heavy" in name:
+            return 1500
+    if group == "air":
+        if "large" in name or "intercontinental" in name:
+            return 30
+        if "medium" in name:
+            return 20
+        if "transport" in name:
+            return 20
+        if "mothership" in name:
+            return 50
+        return 12
+    return None
+
+
 def gen_equipment():
     eq = parse_equipment()
     targets = PRICES["archetype_targets"]
@@ -145,15 +176,19 @@ def gen_equipment():
         for name, a, b in blocks(text, m.end() - 1):
             r = root(eq, name)
             f = factor.get(r)
+            g = group_of(eq, name)
             if f is None:
-                g = group_of(eq, name)
                 f = gf.get(g) if g else None
-            if f is not None and "build_cost_ic" in text[a:b]:
-                edits.append((a, b, f))
+            crew_v = crew(name, g)
+            if (f is not None and "build_cost_ic" in text[a:b]) or (crew_v and "manpower" in text[a:b]):
+                edits.append((a, b, f, crew_v))
         if not edits:
             continue
-        for a, b, f in sorted(edits, reverse=True):
-            text = text[:a] + scale_costs(text[a:b], f) + text[b:]
+        for a, b, f, crew_v in sorted(edits, reverse=True):
+            seg = scale_costs(text[a:b], f) if f is not None else text[a:b]
+            if crew_v:
+                seg = re.sub(r"(\n\s*manpower\s*=\s*)\d+", lambda mm: mm.group(1) + str(crew_v), seg)
+            text = text[:a] + seg + text[b:]
         open(os.path.join(out_dir, fn), "w", encoding="utf-8").write(HDR + text)
         changed_files += 1
     # modules
@@ -229,7 +264,8 @@ def gen_resources():
 # ------------------------------------------------------------------------------ buildings
 def gen_buildings():
     v = open(os.path.join(GAME, "common", "buildings", "00_buildings.txt"), encoding="utf-8-sig").read()
-    for b, cap in (("arms_factory", 150), ("industrial_complex", 150), ("dockyard", 60)):
+    for b, cap in (("arms_factory", 150), ("industrial_complex", 150), ("dockyard", 60), ("synthetic_refinery", 40),
+                   ("commercial_nuclear_reactor", 12)):
         m = re.search(rf"\n\t{b}\s*=\s*\{{", v)
         seg_end = v.find("level_cap", m.end())
         cap_block = re.search(r"state_max\s*=\s*\d+", v[seg_end:seg_end + 200])

@@ -29,20 +29,6 @@ p29_INS_monthly = {
 		set_country_flag = p29_natuna_done
 		country_event = { id = p29_crisis.8 days = 5 }
 	}
-	if = { limit = { NOT = { has_global_flag = p29_ending_1 } num_of_controlled_states > 650 } country_event = { id = p29_end.1 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_2 } controls_state = 285 controls_state = 327 controls_state = 336 controls_state = 1021 } country_event = { id = p29_end.2 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_4 } OR = { NOT = { country_exists = USA } USA = { has_capitulated = yes } } has_global_flag = p29_total_war } country_event = { id = p29_end.4 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_5 } OR = { has_capitulated = yes surrender_progress > 0.85 } } country_event = { id = p29_end.5 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_6 } date > 2032.1.1 NOT = { has_global_flag = p29_total_war } has_war = no } country_event = { id = p29_end.6 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_7 } date > 2034.1.1 NOT = { has_global_flag = p29_total_war } has_war = no has_global_flag = p29_blockade } country_event = { id = p29_end.7 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_8 } is_faction_leader = yes num_faction_members > 7 } country_event = { id = p29_end.8 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_9 } has_country_flag = p29_counter_coup has_civil_war = no NOT = { has_government = neutrality } } country_event = { id = p29_end.9 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_10 } controls_state = 1021 controls_state = 446 controls_state = 685 controls_state = 118 controls_state = 797 } country_event = { id = p29_end.10 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_11 } OR = { NOT = { country_exists = USA } USA = { has_capitulated = yes } } is_in_faction_with = PRC } country_event = { id = p29_end.11 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_12 } check_variable = { p29_months_war_usa > 59 } } country_event = { id = p29_end.12 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_13 } has_completed_focus = P29_INS_misi_mars date > 2033.1.1 has_war = no } country_event = { id = p29_end.13 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_14 } date > 2040.1.1 has_country_flag = p29_president_in_office has_government = neutrality has_stability > 0.8 } country_event = { id = p29_end.14 } }
-	if = { limit = { NOT = { has_global_flag = p29_ending_15 } check_variable = { global.p29_nukes_on_ins > 0 } } country_event = { id = p29_end.15 } }
 	if = { limit = { NOT = { has_global_flag = p29_capture_16 } controls_state = 361 } country_event = { id = p29_end.16 } }
 	if = { limit = { NOT = { has_global_flag = p29_capture_17 } controls_state = 219 } country_event = { id = p29_end.17 } }
 	if = { limit = { NOT = { has_global_flag = p29_capture_18 } controls_state = 608 } country_event = { id = p29_end.18 } }

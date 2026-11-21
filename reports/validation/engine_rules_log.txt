@@ -31,3 +31,5 @@ R3 coal: 1 unit = 1000000 t/yr coal; value US$110.0 M/yr -> cic 0.0603; convoys 
 B1 arms_factory: state_max -> 150 (real factory counts per state)
 B1 industrial_complex: state_max -> 150 (real factory counts per state)
 B1 dockyard: state_max -> 60 (real factory counts per state)
+B1 synthetic_refinery: state_max -> 40 (real factory counts per state)
+B1 commercial_nuclear_reactor: state_max -> 12 (real factory counts per state)

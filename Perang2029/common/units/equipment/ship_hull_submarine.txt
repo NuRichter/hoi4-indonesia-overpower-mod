@@ -98,7 +98,7 @@ equipments = {
 			steel = 1
 		}
 		
-		manpower = 200
+		manpower = 80
 
 		naval_dominance_factor = 9
 		naval_weather_penalty_factor = 1 #this value gets -1 before its used so 1.5 will increase the effects of weather penalties by 0.5. this is base value is required for MIO stat modifiers
@@ -402,7 +402,7 @@ equipments = {
 		
 		max_strength = 5
 
-		manpower = 100
+		manpower = 80
 		naval_dominance_factor = 7
 		
 		build_cost_ic = 88.05
@@ -471,7 +471,7 @@ equipments = {
 		
 		naval_range = 10000
 		naval_dominance_factor = 14
-		manpower = 400
+		manpower = 80
 		max_strength = 50
 
 
@@ -523,7 +523,7 @@ equipments = {
 		naval_range = 6500
 		
 		max_strength = 50
-		manpower = 350
+		manpower = 80
 
 		naval_dominance_factor = 14
 		build_cost_ic = 498.95
@@ -575,7 +575,7 @@ equipments = {
 			steel = 1
 		}
 		
-		manpower = 200
+		manpower = 80
 	}
 	
 	submarine_2 = {
@@ -950,7 +950,7 @@ equipments = {
 		
 		max_strength = 5
 
-		manpower = 100
+		manpower = 80
 
 		
 		build_cost_ic = 88.05
@@ -1052,7 +1052,7 @@ equipments = {
 		
 		max_strength = 50
 
-		manpower = 400
+		manpower = 80
 		
 		build_cost_ic = 675.05
 		resources = {
@@ -1256,7 +1256,7 @@ equipments = {
 		
 		max_strength = 50
 
-		manpower = 400
+		manpower = 80
 		
 		build_cost_ic = 851.15
 		resources = {

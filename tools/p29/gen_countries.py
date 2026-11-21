@@ -41,9 +41,9 @@ def v(t, k):
 def subunit_table():
     tab = {}
     udir = os.path.join(MOD, "common", "units")
-    for fn in os.listdir(os.path.join(GAME, "common", "units")):
+    for fn in sorted(set(os.listdir(os.path.join(GAME, "common", "units"))) | set(os.listdir(udir))):
         p = os.path.join(udir, fn) if os.path.exists(os.path.join(udir, fn)) else os.path.join(GAME, "common", "units", fn)
-        if not fn.endswith(".txt"):
+        if not fn.endswith(".txt") or not os.path.isfile(p):
             continue
         s = open(p, encoding="utf-8-sig", errors="replace").read()
         for m in re.finditer(r"\n\t([a-z_]+)\s*=\s*\{", s):

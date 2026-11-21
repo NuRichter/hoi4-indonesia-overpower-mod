@@ -1,0 +1,3 @@
+﻿l_english:
+ p29_INS_tanpa_senjata_nuklir: "Tanpa Senjata Nuklir"
+ p29_INS_tanpa_senjata_nuklir_desc: "Skenario tidak menetapkan hulu ledak nuklir Indonesia (parameter P29_INS_NUCLEAR_WARHEADS = 0). Reaktor tidak memproduksi bom. 131.000 ICBM adalah konvensional."

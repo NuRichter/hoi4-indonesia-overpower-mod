@@ -17,6 +17,17 @@ CASES = {
     "D_real_2029_war_120d": Case("D_real_2029_war_120d", bookmark="PERANG", days=120, timeout=1800,
                                  hook=WAR_ON_INS.replace("{{", "{").replace("}}", "}")),
     "D_real_2029_1y": Case("D_real_2029_1y", bookmark="PERANG", days=365, timeout=3600),
+    # Addendum 02 matrix (subset runnable now)
+    "M02_coalition_war_1y": Case("M02_coalition_war_1y", bookmark="PERANG", days=365, timeout=4000,
+                                 hook=WAR_ON_INS.replace("{{", "{").replace("}}", "}")),
+    "G05_peace_2029_1y": Case("G05_peace_2029_1y", bookmark="PERANG", days=365, timeout=4000),
+    "G01_single_attacker_180d": Case("G01_single_attacker_180d", bookmark="PERANG", days=180, timeout=2400,
+                                     hook="""
+				AST = { declare_war_on = { target = INS type = topple_government } }
+				log = "P29_TEST hook: AST declared war on INS"
+"""),
+    "M02_coalition_war_180d": Case("M02_coalition_war_180d", bookmark="PERANG", days=180, timeout=2400,
+                                   hook=WAR_ON_INS.replace("{{", "{").replace("}}", "}")),
 }
 
 if __name__ == "__main__":

@@ -88,7 +88,7 @@ set_country_flag = p29_ptri_era
 	set_research_slots = 8
 	set_stability = 0.90
 	set_war_support = 0.80
-	set_convoys = 3000
+	set_convoys = 3167
 	remove_ideas = {
 		limited_conscription partial_economic_mobilisation
 		p29_INS_pemerintahan_transisi p29_INS_kekacauan_nasional p29_INS_armada_drone_presiden p29_INS_arsenal_100_tahun
@@ -108,6 +108,10 @@ set_country_flag = p29_ptri_era
 	}
 	set_popularities = { neutrality = 88 democratic = 10 fascism = 1 communism = 1 }
 	p29_INS_stockpile_2029 = yes
+	p29_INS_logistics_init_2029 = yes
+	add_to_variable = { p29_logistics_vessels = 167 }
+	if = { limit = { num_of_nukes > 0 } add_nuclear_bombs = -1 }   # ADR-007: INS nuclear warheads = parameter (default 0)
+	add_ideas = p29_INS_tanpa_senjata_nuklir   # reactors must not breed warheads while the parameter is 0 (measured: 44 bombs/yr)
 	add_political_power = 600
 	add_command_power = 400
 	add_fuel = 20000000

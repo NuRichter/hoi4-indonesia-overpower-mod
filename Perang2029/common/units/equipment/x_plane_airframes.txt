@@ -211,7 +211,7 @@ equipments = {
 			rubber = 1
 		}
 
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 
 	}
@@ -244,7 +244,7 @@ equipments = {
 		air_superiority = 1
 		reliability = 0.8
 		lend_lease_cost = 8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -276,7 +276,7 @@ equipments = {
 		air_superiority = 1
 		reliability = 0.8
 		lend_lease_cost = 8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -308,7 +308,7 @@ equipments = {
 		air_superiority = 1
 		reliability = 0.8
 		lend_lease_cost = 8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -350,7 +350,7 @@ equipments = {
 			rubber = 1
 		}
 
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.42
 		air_superiority = 1
 		reliability = 0.8
@@ -380,7 +380,7 @@ equipments = {
 			tungsten = 3
 			rubber = 1
 		}
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.42
 		air_superiority = 1
 		reliability = 0.8
@@ -410,7 +410,7 @@ equipments = {
 			chromium = 4
 			rubber = 1
 		}
-		manpower = 60
+		manpower = 12
 		fuel_consumption = 0.52
 		air_superiority = 1
 		reliability = 0.8
@@ -467,7 +467,7 @@ equipments = {
 		lend_lease_cost = 8
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -500,7 +500,7 @@ equipments = {
 		lend_lease_cost = 8
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -532,7 +532,7 @@ equipments = {
 		lend_lease_cost = 8
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -565,7 +565,7 @@ equipments = {
 		lend_lease_cost = 8
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.21
 	}
 
@@ -616,7 +616,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -648,7 +648,7 @@ equipments = {
 		sub_detection = 5.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -680,7 +680,7 @@ equipments = {
 		sub_detection = 6.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -731,7 +731,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 
 		surface_detection = 10 # For airwing of 100 planes (Destroyer I: 20 surface detection)
@@ -767,7 +767,7 @@ equipments = {
 		sub_detection = 10 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -800,7 +800,7 @@ equipments = {
 		sub_detection = 15 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -852,7 +852,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -883,7 +883,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -914,7 +914,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -969,7 +969,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -999,7 +999,7 @@ equipments = {
 		}
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -1029,7 +1029,7 @@ equipments = {
 		}
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 20
+		manpower = 12
 		fuel_consumption = 0.28
 	}
 
@@ -1161,7 +1161,7 @@ equipments = {
 		}
 
 		build_cost_ic = 28
-		manpower = 15
+		manpower = 12
 		resources = {
 			aluminium = 2
 			tungsten = 2
@@ -1220,7 +1220,7 @@ equipments = {
 		naval_strike_attack = 4
 		naval_strike_targetting = 6
 
-		manpower = 40
+		manpower = 12
 		lend_lease_cost = 10
 		air_superiority = 1
 		reliability = 0.8
@@ -1253,7 +1253,7 @@ equipments = {
 		naval_strike_targetting = 6
 		surface_detection = 30 # For airwing of 100 planes (Destroyer I: 20 surface detection)
 		sub_detection = 7.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
-		manpower = 40
+		manpower = 12
 		lend_lease_cost = 10
 		air_superiority = 1
 		reliability = 0.8
@@ -1286,7 +1286,7 @@ equipments = {
 		naval_strike_targetting = 6
 		surface_detection = 40 # For airwing of 100 planes (Destroyer I: 20 surface detection)
 		sub_detection = 10 # For airwing of 100 planes (Destroyer I: 5 sub detection )
-		manpower = 40
+		manpower = 12
 		lend_lease_cost = 10
 		air_superiority = 1
 		reliability = 0.8
@@ -1319,7 +1319,7 @@ equipments = {
 		naval_strike_targetting = 6
 		surface_detection = 50 # For airwing of 100 planes (Destroyer I: 20 surface detection)
 		sub_detection = 12.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
-		manpower = 40
+		manpower = 12
 		lend_lease_cost = 10
 		air_superiority = 1
 		reliability = 0.8
@@ -1373,7 +1373,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 80
+		manpower = 12
 		fuel_consumption = 0.72
 	}
 
@@ -1406,7 +1406,7 @@ equipments = {
 
 		air_superiority = 1
 		reliability = 0.8
-		manpower = 80
+		manpower = 12
 		fuel_consumption = 0.72
 	}
 
@@ -1454,7 +1454,7 @@ equipments = {
 
 		air_superiority = 1.25
 		reliability = 0.8
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -1483,7 +1483,7 @@ equipments = {
 		sub_detection = 3.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1.25
 		reliability = 0.8
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -1512,7 +1512,7 @@ equipments = {
 		sub_detection = 4 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 1.25
 		reliability = 0.8
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -1551,7 +1551,7 @@ equipments = {
 		}
 		air_superiority = 0
 		reliability = 0.8
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -1579,7 +1579,7 @@ equipments = {
 		sub_detection = 15 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 0
 		reliability = 0.8
-		manpower = 40
+		manpower = 12
 		fuel_consumption = 0.26
 	}
 
@@ -1630,7 +1630,7 @@ equipments = {
 
 		air_superiority = 0.01
 		reliability = 0.8
-		manpower = 80
+		manpower = 12
 		fuel_consumption = 0.8
 	}
 
@@ -1661,7 +1661,7 @@ equipments = {
 		sub_detection = 2.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 0.01
 		reliability = 0.8
-		manpower = 80
+		manpower = 12
 		fuel_consumption = 0.8
 	}
 
@@ -1692,7 +1692,7 @@ equipments = {
 		sub_detection = 2.5 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 		air_superiority = 0.01
 		reliability = 0.8
-		manpower = 80
+		manpower = 12
 		fuel_consumption = 0.8
 	}
 
@@ -1738,7 +1738,7 @@ equipments = {
 			rubber = 1
 		}
 
-		manpower = 160
+		manpower = 12
 		fuel_consumption = 1.6
 	}
 }

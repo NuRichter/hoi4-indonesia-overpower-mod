@@ -1,0 +1,166 @@
+# Alternate Ending Engine (Addendum 02 §7). ONE final ending per game, chosen by the first matching rule in
+# priority order when the world reaches a terminal state. Conditions use engine state + variables maintained by
+# the evaluation effect (see tools/p29/gen_endings.py for the variable definitions):
+#   E_STATES  INS controlled states          E_SHARE   E_STATES / 1081 (x100, percent)
+#   E_MAJORS  majors defeated (USA PRC SOV RAJ ENG FRA JAP GER capitulated, gone or INS subjects)
+#   E_LOST    INS core states not controlled (percent of cores)
+#   E_GAIN    states gained since the bookmark          E_PEACE   months since INS last at war
+#   E_WARM    months of the last/ongoing war            E_SUBJ    INS subjects      E_FAC  faction members
+# Effects are real game outcomes (annex, puppets, releases, government, cosmetic tag, ideas), not only text.
+meta: {source: "Addendum 02 §7 (36 archetypes)", evaluation_interval_months: 6, earliest_date: "2030.1.1"}
+
+terminal_state: >-
+  OR = { has_capitulated = yes has_civil_war = yes check_variable = { p29_end_share > 44 } check_variable = { p29_end_majors > 3 }
+  AND = { has_country_flag = p29_war_happened check_variable = { p29_end_peace > 11 } } check_variable = { p29_end_warm > 59 }
+  date > 2036.1.1 NOT = { has_government = neutrality } }
+
+endings:
+  # ---------------- E. dissolution / political transformation (checked first: they override everything)
+  - {id: 33, family: E, title: "Pembubaran Indonesia", pic: ruins,
+     when: "has_capitulated = yes check_variable = { p29_end_lost > 49 }",
+     effect: "p29_end_release_successors = yes add_ideas = p29_end_negara_runtuh",
+     desc: "Republik runtuh. Aceh, Papua, Bali, dan wilayah lain menyatakan diri sebagai negara penerus."}
+  - {id: 34, family: E, title: "Fragmentasi Federal", pic: protest,
+     when: "OR = { has_civil_war = yes AND = { has_stability < 0.20 check_variable = { p29_end_lost > 24 } } }",
+     effect: "p29_end_release_autonomous = yes add_ideas = p29_end_federasi_longgar",
+     desc: "Indonesia bertahan sebagai federasi longgar: provinsi-provinsi besar memperoleh otonomi penuh di bawah Jakarta."}
+  - {id: 35, family: E, title: "Revolusi Pemerintahan", pic: protest,
+     when: "OR = { NOT = { has_government = neutrality } has_country_flag = p29_counter_coup }",
+     effect: "set_politics = { ruling_party = democratic elections_allowed = yes } add_ideas = p29_end_republik_baru",
+     desc: "Pemerintahan Transisi digantikan struktur politik baru. Era Arya berakhir di kotak suara, bukan di medan perang."}
+  - {id: 36, family: E, title: "Rekonstruksi Nasional", pic: parliament,
+     when: "has_capitulated = yes check_variable = { p29_end_lost < 25 }",
+     effect: "add_ideas = p29_end_rekonstruksi p29_end_demobilize = yes",
+     desc: "Kalah namun utuh. Indonesia memulai rekonstruksi politik dan ekonomi besar-besaran."}
+  # ---------------- D. defeat
+  - {id: 30, family: D, title: "Indonesia Diduduki", pic: ruins,
+     when: "NOT = { controls_state = 1058 } check_variable = { p29_end_lost > 49 }",
+     effect: "add_ideas = p29_end_pendudukan",
+     desc: "Pasukan asing menduduki Jakarta dan separuh Nusantara. Pemerintahan pendudukan dibentuk."}
+  - {id: 27, family: D, title: "Kekalahan Total oleh Koalisi", pic: ruins,
+     when: "has_capitulated = yes check_variable = { p29_end_enemy_majors > 2 }",
+     effect: "add_ideas = p29_end_demiliterisasi p29_end_demobilize = yes",
+     desc: "Koalisi besar mengalahkan Indonesia secara mutlak."}
+  - {id: 28, family: D, title: "Kapitulasi Pemerintah", pic: un,
+     when: "has_capitulated = yes",
+     effect: "add_ideas = p29_end_syarat_menyerah",
+     desc: "Pemerintah menerima syarat penyerahan menyeluruh."}
+  - {id: 26, family: D, title: "Keruntuhan Militer", pic: ruins,
+     when: "surrender_progress > 0.85 num_divisions < 40",
+     effect: "add_ideas = p29_end_demiliterisasi",
+     desc: "Perlawanan militer utama runtuh; sisa pasukan menyerah wilayah demi wilayah."}
+  - {id: 31, family: D, title: "Indonesia Terbelah", pic: protest,
+     when: "check_variable = { p29_end_lost > 29 } has_war = no",
+     effect: "add_ideas = p29_end_terbelah",
+     desc: "Perdamaian mengakhiri perang, tetapi sepertiga Nusantara berada di bawah kekuasaan lain."}
+  - {id: 32, family: D, title: "Pelucutan Militer", pic: un,
+     when: "has_country_flag = p29_war_happened has_war = no casualties_k > 1500 check_variable = { p29_end_lost > 9 }",
+     effect: "add_ideas = p29_end_demiliterisasi p29_end_demobilize = yes",
+     desc: "Perjanjian damai memaksa Indonesia melepas sebagian besar kekuatan militernya."}
+  - {id: 25, family: D, title: "Kekalahan Strategis", pic: un,
+     when: "has_country_flag = p29_war_happened has_war = no check_variable = { p29_end_lost > 4 }",
+     effect: "add_ideas = p29_end_kalah_strategis",
+     desc: "Indonesia menerima perjanjian yang merugikan dan kehilangan wilayah."}
+  - {id: 29, family: D, title: "Hilangnya Pengaruh Global", pic: parliament,
+     when: "has_country_flag = p29_war_happened has_war = no casualties_k > 2500 has_stability < 0.5",
+     effect: "add_ideas = p29_end_pengaruh_hilang",
+     desc: "Indonesia bertahan, tetapi kehilangan posisi internasionalnya."}
+  # ---------------- A. global victory (strict)
+  - {id: 1, family: A, title: "Federasi Bumi", pic: space,
+     when: "check_variable = { p29_end_share > 59 } check_variable = { p29_end_majors > 5 } has_war = no has_stability > 0.5",
+     effect: "country_event = { id = p29_end.201 }",
+     desc: "Umat manusia berada di bawah satu konstitusi federal yang berpusat di Nusantara."}
+  - {id: 3, family: A, title: "Supremasi Militer Global", pic: carrier,
+     when: "check_variable = { p29_end_majors > 4 }",
+     effect: "add_ideas = p29_end_supremasi_global",
+     desc: "Tidak ada kekuatan militer di bumi yang mampu menandingi Indonesia."}
+  - {id: 4, family: A, title: "Dunia Bersatu di Bawah Konstitusi Baru", pic: un,
+     when: "check_variable = { p29_end_share > 49 } num_subjects > 9 has_war = no",
+     effect: "add_ideas = p29_end_konstitusi_dunia every_subject_country = { add_ideas = p29_end_anggota_federasi }",
+     desc: "Pemerintahan lama digantikan penyelesaian federatif dengan Jakarta sebagai pusat."}
+  - {id: 2, family: A, title: "Hegemoni Global Indonesia", pic: fleet,
+     when: "check_variable = { p29_end_majors > 3 } check_variable = { p29_end_share > 29 }",
+     effect: "add_ideas = p29_end_hegemoni_global",
+     desc: "Indonesia menjadi kekuatan geopolitik dominan dunia."}
+  - {id: 5, family: A, title: "Konfederasi Global", pic: un,
+     when: "is_faction_leader = yes num_faction_members > 24",
+     effect: "add_ideas = p29_end_konfederasi every_country = { limit = { is_in_faction_with = ROOT } add_ideas = p29_end_anggota_federasi }",
+     desc: "Negara-negara besar tetap otonom di bawah kerangka politik global yang dipimpin Indonesia."}
+  - {id: 6, family: A, title: "Dominasi Indo-Pasifik", pic: fleet,
+     when: "controls_state = 285 controls_state = 327 controls_state = 336 controls_state = 1021",
+     effect: "add_ideas = p29_end_indo_pasifik",
+     desc: "Canberra, Manila, Kuala Lumpur, dan Singapura berada dalam orbit Jakarta."}
+  - {id: 7, family: A, title: "Integrasi Kontinental", pic: un,
+     when: "num_subjects > 4 is_faction_leader = yes num_faction_members > 9",
+     effect: "add_ideas = p29_end_integrasi",
+     desc: "Aliansi dan penyelesaian wilayah menyatukan sebagian besar Asia di sekitar Indonesia."}
+  - {id: 8, family: A, title: "Damai Melalui Daya Tangkal", pic: submarine,
+     when: "has_country_flag = p29_war_major_happened has_war = no check_variable = { p29_end_peace > 23 } check_variable = { p29_end_lost < 1 }",
+     effect: "add_ideas = p29_end_daya_tangkal",
+     desc: "Lawan-lawan global menerima keseimbangan strategis baru tanpa penaklukan dunia."}
+  # ---------------- B. strategic victory
+  - {id: 11, family: B, title: "Kemenangan Koalisi", pic: un,
+     when: "is_faction_leader = yes num_faction_members > 4 has_country_flag = p29_war_happened has_war = no check_variable = { p29_end_gain > 4 }",
+     effect: "add_ideas = p29_end_kemenangan_koalisi",
+     desc: "Indonesia dan sekutunya mengalahkan koalisi lawan."}
+  - {id: 9, family: B, title: "Pertahanan Menentukan", pic: jets,
+     when: "has_country_flag = p29_war_major_happened has_war = no check_variable = { p29_end_lost < 1 }",
+     effect: "add_ideas = p29_end_pertahanan_menentukan",
+     desc: "Invasi eksistensial dipatahkan tanpa kehilangan sejengkal pun tanah air."}
+  - {id: 12, family: B, title: "Hegemoni Regional", pic: fleet,
+     when: "check_variable = { p29_end_gain > 9 }",
+     effect: "add_ideas = p29_end_hegemoni_regional",
+     desc: "Indonesia menjadi kekuatan dominan di kawasannya."}
+  - {id: 13, family: B, title: "Kemenangan Negosiasi", pic: un,
+     when: "has_country_flag = p29_war_happened has_war = no check_variable = { p29_end_gain > 2 }",
+     effect: "add_ideas = p29_end_kemenangan_negosiasi",
+     desc: "Perjanjian damai yang menguntungkan mengakhiri perang."}
+  - {id: 10, family: B, title: "Kemenangan Wilayah Terbatas", pic: jets,
+     when: "has_country_flag = p29_war_happened has_war = no check_variable = { p29_end_gain > 0 }",
+     effect: "add_ideas = p29_end_konsesi_terbatas",
+     desc: "Indonesia memperoleh konsesi strategis terbatas."}
+  - {id: 14, family: B, title: "Kemandirian Strategis", pic: rocket,
+     when: "is_in_faction = no has_war = no has_country_flag = p29_war_major_happened date > 2033.1.1",
+     effect: "add_ideas = p29_end_kemandirian",
+     desc: "Indonesia bertahan dari isolasi internasional besar tanpa sekutu."}
+  - {id: 15, family: B, title: "Kemenangan Ekonomi", pic: parliament,
+     when: "has_war = no check_variable = { p29_end_peace > 35 } num_of_factories > 2500",
+     effect: "add_ideas = p29_end_kemenangan_ekonomi",
+     desc: "Tujuan strategis tercapai lewat ketahanan ekonomi, bukan perang."}
+  - {id: 16, family: B, title: "Daya Tangkal Jangka Panjang", pic: submarine,
+     when: "date > 2036.1.1 has_war = no check_variable = { p29_end_peace > 59 }",
+     effect: "add_ideas = p29_end_daya_tangkal",
+     desc: "Koalisi lawan menerima pengaturan damai permanen."}
+  # ---------------- C. negotiated peace / ceasefire
+  - {id: 17, family: C, title: "Gencatan Senjata Permanen", pic: un,
+     when: "has_country_flag = p29_ceasefire_offered has_war = no",
+     effect: "add_ideas = p29_end_gencatan",
+     desc: "Permusuhan berhenti tanpa pemenang yang jelas."}
+  - {id: 22, family: C, title: "Kongres Perdamaian Internasional", pic: un,
+     when: "has_global_flag = p29_geneva has_war = no",
+     effect: "add_ideas = p29_end_kongres_damai every_country = { limit = { is_major = yes } add_opinion_modifier = { target = ROOT modifier = p29_end_damai } }",
+     desc: "Kerangka multilateral baru menata ulang hubungan internasional."}
+  - {id: 23, family: C, title: "Damai dengan Konsesi Wilayah", pic: un,
+     when: "has_country_flag = p29_war_happened has_war = no check_variable = { p29_end_lost > 0 }",
+     effect: "add_ideas = p29_end_konsesi",
+     desc: "Indonesia memberikan konsesi terbatas demi perdamaian."}
+  - {id: 20, family: C, title: "Penarikan Bersama", pic: un,
+     when: "has_country_flag = p29_war_happened has_war = no",
+     effect: "add_ideas = p29_end_penarikan",
+     desc: "Para pihak mundur ke garis yang disepakati; peta kembali seperti sebelum perang."}
+  - {id: 18, family: C, title: "Gencatan Beku", pic: submarine,
+     when: "has_war = yes check_variable = { p29_end_warm > 35 }",
+     effect: "add_ideas = p29_end_konflik_beku",
+     desc: "Perang membeku di garis kontak; pertanyaan wilayah tidak terselesaikan."}
+  - {id: 24, family: C, title: "Perdamaian Total", pic: parliament,
+     when: "has_war = no date > 2032.1.1 NOT = { any_country = { has_war = yes } }",
+     effect: "add_ideas = p29_end_damai_total",
+     desc: "Semua konflik besar berakhir; dunia memasuki masa damai panjang."}
+  - {id: 21, family: C, title: "Penyelesaian Netralitas", pic: parliament,
+     when: "is_in_faction = no has_war = no has_stability > 0.59 date > 2032.1.1",
+     effect: "add_ideas = p29_end_netral",
+     desc: "Indonesia kembali ke posisi geopolitik netral yang dinyatakan."}
+  - {id: 19, family: C, title: "Perdamaian Komprehensif", pic: un,
+     when: "has_war = no date > 2033.1.1",
+     effect: "add_ideas = p29_end_damai_komprehensif",
+     desc: "Kekuatan-kekuatan utama menandatangani penyelesaian damai menyeluruh."}

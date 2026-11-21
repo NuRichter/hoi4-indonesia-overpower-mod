@@ -42,6 +42,7 @@ class Case:
     mods: tuple = (MAIN_MOD,)            # () = vanilla
     start_tag: str = "INS"
     out_dir: str = os.path.join(REPORTS, "simulation")
+    extra_files: dict = dataclasses.field(default_factory=dict)   # overlay-only file overrides {relative path: content}
 
 
 # ----------------------------------------------------------------------------------------------
@@ -90,6 +91,10 @@ def write_overlay(case: Case):
             + ("\t\t\tset_global_flag = p29_probe_on\n" if case.monthly_probe else "")
             + case.hook + "\n\t\t}\n\t}\n" + (PROBE if case.monthly_probe else "") + "}\n")
     open(os.path.join(OVERLAY, "common", "on_actions", "zz_p29_test_overlay.txt"), "w", encoding="utf-8").write(hook)
+    for rel, content in (case.extra_files or {}).items():
+        dst = os.path.join(OVERLAY, rel)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, "w", encoding="utf-8").write(content)
 
 
 def kill():

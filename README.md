@@ -1,50 +1,55 @@
-# Perang 2029: Bangkitnya Nusantara (mod HOI4 v1.20 "Operation Postern")
+# PERANG2029 — Operation Garuda (mod HOI4 v1.20 "Operation Postern")
 
-Skenario modern alternatif. Indonesia di bawah Presiden Transisional **Arya Wiratama** bangkit dari Revolusi 2026 menjadi kekuatan militer peringkat 3 dunia, lalu menghadapi **Krisis 2029**.
+Simulasi dunia modern skala nyata. Indonesia di bawah Presiden Transisional **Arya Wiratama** (skenario fiksi
+sejarah alternatif) bangkit dari Revolusi 2026 menjadi kekuatan militer raksasa pada 2029. Semua negara dikendalikan
+AI; Anda menonton. Hasil akhir tidak ditentukan — ditentukan oleh keputusan AI (36 kemungkinan akhir).
 
-## Cara main / menonton
+> Skenario Indonesia 2029 adalah asumsi fiksi pengguna, bukan klaim tentang kemampuan Indonesia yang sebenarnya.
 
-| Cara | Langkah |
+## Menonton
+
+| Peluncur | Isi |
 |---|---|
-| **Tonton AI (Perang 2029)** | Klik dua kali `Tonton AI - Perang 2029.bat`. Game terbuka, AI memainkan Indonesia dan seluruh dunia. Anda hanya menonton. |
-| Tonton AI (Revolusi 2026) | `Tonton AI - Revolusi 2026.bat` |
-| Main sendiri | Jalankan HOI4 biasa. Mod aktif via `Documents/Paradox Interactive/Hearts of Iron IV/dlc_load.json`. Pilih bookmark **Revolusi Nusantara** (12 Des 2026) atau **Perang 2029** (1 Jan 2029). |
+| `Tonton AI - Revolusi 2026.bat` | mulai 12 Des 2026 (Pemerintahan Transisi) |
+| `Tonton AI - Perang 2029.bat` | mulai 1 Jan 2029 (Indonesia kekuatan kanon) |
+| `Tonton AI - Perang Total 2029.bat` | 2029 + AS menyatakan perang pada hari pertama |
+| `Rekam Timelapse - Perang 2029.bat` | seperti Perang 2029 + rekaman MP4 (ffmpeg) ke `reports/timelapse/` |
 
-## Isi mod
+Peluncur membuat mod overlay sementara (bookmark + intel penuh), membuka HOI4 dalam mode *hands-off*, lalu
+mematikan kabut perang (`fow`). Panel **Komando Nusantara — Statistik Nyata** (kiri atas) menampilkan angka hidup:
+personel termobilisasi, tier mobilisasi, amunisi, ICBM konvensional, ketahanan logistik, kepribadian strategis AI,
+dan pembanding AS/Tiongkok/Rusia/India. `dlc_load.json` dikembalikan otomatis saat game ditutup.
 
-- **Dunia modern 2026**: 1.081 state dipetakan ulang ke perbatasan modern; 171 negara dengan ideologi, hukum, teknologi, special project, desain kapal/pesawat/tank modern; populasi PBB 2025; militer berdasarkan **Global Firepower 2026** (40 negara riil) dan proyeksi **2029** (`reference/projections_2029.md`). Perang Rusia-Ukraina masih berjalan di awal 2026, NATO = faksi pimpinan AS.
-- **Pemimpin dunia nyata** (13 negara, potret resmi berlisensi bebas): Trump, Xi Jinping, Putin, Takaichi, Lee Jae-myung, Kim Jong Un, Albanese, Anwar Ibrahim, Lawrence Wong, Marcos Jr., Anutin, Macron, Zelenskyy. Kredit: `CREDITS_LEADERS.md`.
-- **Indonesia**: 67 fokus nasional (Revolusi → Reformasi Militer → 4 Tahap Pembangunan → Ekonomi & Teknologi → Politik & Informasi → Geopolitik), 20+ national spirit, tokoh fiksi + potret Arya, unit Kompi Drone kustom, keputusan EMP DIA / Operasi Siber / Salvo ICBM / Mobilisasi Total / 5 Megaproyek Mothership.
-- **Bookmark 2029**: armada 2.166 kapal (5 Mothership di Titik Nemo, Atlantik Selatan, Pasifik & Atlantik dekat Antartika, Samudera Hindia; 440 kapal selam Operasi Senyap di Atlantik, pesisir barat AS, Arktik), 166 divisi, ~16.000 pesawat + cadangan.
-- **Kilas balik cepat 2027-2028** di awal bookmark 2029: montase berita Indonesia & dunia, Laporan Pertahanan 2029, dan perbandingan Global Firepower dengan angka riil AS/Rusia/Tiongkok/India.
-- **Krisis 2029**: penumpukan pasukan NATO → latihan Nusantara Raya → utusan Beijing-Moskow → ultimatum Washington → blokade / perang total / KTT Jenewa; krisis acak: Selat Malaka, kudeta balasan, Papua, Natuna-Taiwan; negara besar memilih pihak; tawaran gencatan senjata setelah 12 bulan.
-- **24 ending card**: Federasi Bumi, Hegemoni Indo-Pasifik, Gencatan Senjata Terhormat, Jatuhnya Hegemoni Amerika, Indonesia Kalah, Perdamaian Nusantara, Perang Dingin Abadi, Pakta Nusantara Raya, Revolusi Gagal, Penguasa Tujuh Samudra, Kemenangan Poros Timur, Perang Atrisi Abadi, Republik Mars, Monarki Teknokrat Abadi, Kehancuran Bersama + 9 kartu penaklukan ibu kota.
-- **Ekonomi Perang Adaptif**: tiap bulan perang, tier produksi 0-10 naik sesuai lama perang, cakupan musuh, dan sumber daya strategis yang dikuasai. Hasilnya: bonus output pabrik, pengiriman alutsista bulanan (darat, udara, rudal, kapal per 3 bulan, Mothership per 12 bulan di tier puncak), mobilisasi manpower, dan industrialisasi wilayah taklukan (pabrik + SDM + SDA lokal). Enam doktrin produksi: Seimbang, Laut, Udara & Antariksa, Darat, Atrisi 100 Tahun, Mobilisasi Total.
-- **AI**: strategi Indonesia (dominasi laut Nusantara, produksi, diplomasi ASEAN, invasi saat perang), respons NATO/AS/Australia/ASEAN/Tiongkok/Rusia. Strategi & keputusan vanilla era 1936 dinonaktifkan; event timeline vanilla diblokir (`p29_modern_world`).
-- **Media**: 17 foto berita domain publik (Wikimedia Commons) dan stasiun musik "Nusantara 2029" (mars domain publik). Kredit: `CREDITS_MEDIA.md`, `CREDITS_MUSIC.md`.
+Prasyarat sekali saja: `python -m venv tools\.venv` lalu `tools\.venv\Scripts\python.exe -m pip install -r tools\requirements.txt`.
 
-## Uji otomatis
+## Apa yang dimodelkan
 
-```
-cd tools
-python test_scenarios.py            # 4 skenario: 2026, 2029, 2029+perang total, 2026+perang regional
-```
-Harness membuka game sendiri (`-start_tag=INS -hands_off`), memantau `game.log`/`error.log`/crash, lalu menulis laporan ke `reference/test_reports/`.
+* **Skala nyata (1:1)**: penduduk = manpower; 1 senjata ringan / tank / kendaraan / meriam / pesawat / kapal / rudal =
+  1 unit; hulu ledak nuklir SIPRI (batas engine 999 + cadangan otomatis); pabrik dari belanja pertahanan & PDB
+  (1 IC = US$1 juta); sumber daya dalam satuan nyata (1 minyak = 1.000 barel/hari, 1 baja = 50.000 t/tahun, 1 batu bara
+  = 1 juta t/tahun, ...); bauran listrik nyata. Lihat `docs/data-dictionary/WORLD_DATA_SCHEMA.md`.
+* **Basis data dunia**: 194 negara berdaulat/parsial dengan sumber, tahun, dan tingkat keyakinan untuk setiap angka
+  (Global Firepower 2026, CIA Factbook, SIPRI, IMF, USGS, worldsteel, Energy Institute, IAEA). `data/normalized/`.
+* **Peta modern**: perbatasan modern di atas mesh provinsi vanilla (97,6 % provinsi sesuai), 1.014 nama provinsi dan
+  472 nama kota modern, Suriname, Sudan Selatan, Sakhalin/Kuril. Keterbatasan engine: `docs/architecture/MAP_ARCHITECTURE.md`.
+* **Indonesia 2029 (kanon pengguna)**: 295,4 jt penduduk; 2,5 jt aktif + 7,2 jt cadangan; 17.300 tank; 550.000 kendaraan
+  lapis baja; 157.200 artileri; 31.797 pesawat; 790.000 drone; 7 kapal induk, 21 LHA, 32 kapal induk drone, 5 mothership,
+  541 perusak, 201 fregat, 239 korvet, 1.120 kapal selam, ~1.700 kapal lain; 131.000 ICBM **konvensional**; 778 pabrik
+  militer, 87 galangan, 432 kilang, 103 PLTN; stok amunisi & ketahanan logistik sebagai variabel. Nuklir Indonesia:
+  parameter, bawaan 0.
+* **Mesin Mobilisasi Nasional**: tekanan perang → tier 0–5 → kontrol wajib militer menuju target (9 jt → 90 jt maks),
+  dibatasi kapasitas latihan, dengan biaya kualitas, barang konsumsi, stabilitas.
+* **AI strategis**: 6 kepribadian, 5 kebijakan retaliasi, respons terhadap deklarasi perang, kewajiban pertahanan
+  bersama (hanya defensif), ekspansi dengan batas jangkauan global, koalisi anti-hegemoni dunia.
+* **Mesin akhir sejarah**: 36 arketipe (kemenangan global, kemenangan strategis, damai/gencatan, kekalahan,
+  pembubaran/transformasi) — hanya satu akhir final, termasuk rangkaian Federasi Bumi.
 
-## Membangun ulang mod
+## Pengembangan
 
-```
-cd tools
-python analyze_equipment.py && python extract_docs.py
-python build_world.py && python build_countries.py && python build_leaders.py
-python build_indonesia.py && python build_world.py
-python build_focus.py && python build_story.py
-python neutralize_vanilla_events.py && python build_media.py && python build_music.py
-python validate_mod.py
-```
-
-## Referensi
-
-- Dokumentasi skrip bawaan game v1.20 (`documentation/*.md`) dan file vanilla v1.20.
-- Global Firepower 2026 (https://www.globalfirepower.com) - data 40 negara di `reference/gfp_2026.csv`.
-- ISW / Al Jazeera (perang Rusia-Ukraina Nov 2026), CFR/ACLED (Selat Taiwan & Laut Cina Selatan 2026), NATO (target 5% PDB), Setkab RI/Dawn (Rafale Indonesia 2026), Kemlu Jepang & Nation Thailand (PM Takaichi, PM Anutin, Nov 2026).
+* Arsitektur: `docs/architecture/SYSTEM_ARCHITECTURE.md`, alur data `DATA_FLOW.md`, AI `AI_ARCHITECTURE.md`
+* Build: `tools\.venv\Scripts\python.exe tools\p29\build_all.py` (urutan resmi; `--data` membangun ulang basis data)
+* Tes: `tools\.venv\Scripts\python.exe tools\p29\run_tests.py <kasus>`; laporan dari log game:
+  `tools\p29\final_report.py reports\simulation\<kasus>.json`
+* Keputusan desain: `docs/design-decisions/ADR_INDEX.md`; perubahan: `docs/development/CHANGELOG.md`;
+  masalah terbuka: `docs/architecture/ISSUE_INVENTORY.md`
+* Kredit media: `docs/credits/`

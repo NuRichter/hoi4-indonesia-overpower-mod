@@ -140,7 +140,7 @@ equipments = {
 			steel = 3
 		}
 
-		manpower = 4000
+		manpower = 1500
 
 		naval_dominance_factor = 300
 		naval_weather_penalty_factor = 1 #this value gets -1 before its used so 1.5 will increase the effects of weather penalties by 0.5. this is base value is required for MIO stat modifiers
@@ -366,7 +366,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 4300
+		manpower = 1500
 	}
 
 	ship_hull_heavy_3 = {
@@ -432,7 +432,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 4650
+		manpower = 1500
 	}
 
 	ship_hull_heavy_4 = {
@@ -499,7 +499,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 5000
+		manpower = 1500
 	}
 	ship_hull_heavy_modern = {
 		abbreviation = "hcf"
@@ -571,7 +571,7 @@ equipments = {
 			chromium = 2
 		}
 
-		manpower = 5000
+		manpower = 1500
 	}
 
 	ship_hull_super_heavy_1 = {
@@ -669,7 +669,7 @@ equipments = {
 			steel = 5
 			chromium = 2
 		}
-		manpower = 7000
+		manpower = 15000
 	}
 
 	battleship_1 = { 
@@ -1241,7 +1241,7 @@ equipments = {
 			chromium = 1
 		}
 		
-		manpower = 3500
+		manpower = 300
 	}
 	
 	battle_cruiser_2 = {
@@ -1295,7 +1295,7 @@ equipments = {
 			steel = 4
 			chromium = 1
 		}
-		manpower = 4000
+		manpower = 300
 	}
 
 	modern_battleship = {

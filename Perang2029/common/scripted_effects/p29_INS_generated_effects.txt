@@ -507,26 +507,57 @@ p29_INS_designs_2029 = {
 }
 
 p29_INS_stockpile_2029 = {
-	# 55.640.000 senjata (1 unit HOI4 ~ 10 senjata), 550.000 kendaraan lapis baja, 157.200 artileri
-	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1800000 producer = INS }
-	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1800000 producer = INS }
-	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1800000 producer = INS }
-	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 164000 producer = INS }
-	add_equipment_to_stockpile = { type = support_equipment_1 amount = 400000 producer = INS }
-	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 260000 producer = INS }
-	add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 240000 producer = INS }
-	add_equipment_to_stockpile = { type = amphibious_mechanized_equipment_2 amount = 50000 producer = INS }
-	add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 140000 producer = INS }
-	add_equipment_to_stockpile = { type = motorized_rocket_equipment_1 amount = 8000 producer = INS }
-	add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 4000 producer = INS }
-	add_equipment_to_stockpile = { type = anti_air_equipment_3 amount = 60000 producer = INS }
-	add_equipment_to_stockpile = { type = anti_tank_equipment_3 amount = 60000 producer = INS }
-	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 18890 producer = INS }
-	add_equipment_to_stockpile = { type = p29_drone_equipment_1 amount = 790000 producer = INS }
+	# canon totals minus equipment already deployed in P29_INS_2029 (1 unit = 1 item)
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = INS }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 624600 producer = INS }
+	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 518400 producer = INS }
+	add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 152496 producer = INS }
+	add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 12340 producer = INS }
+	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 17030 producer = INS }
 	add_equipment_to_stockpile = { type = ballistic_missile_equipment_3 amount = 131000 producer = INS }
 	add_equipment_to_stockpile = { type = guided_missile_equipment_3 amount = 400000 producer = INS }
-	add_equipment_to_stockpile = { type = sam_missile_equipment_1 amount = 669000 producer = INS }
+	add_equipment_to_stockpile = { type = sam_missile_equipment_1 amount = 800000 producer = INS }
 	if = { limit = { has_dlc = "No Step Back" }
 		add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 9300 producer = INS variant_name = "Harimau MBT-29" }
 	}
+	add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 570860 producer = INS }
+	add_equipment_to_stockpile = { type = support_equipment_1 amount = 386520 producer = INS }
+	add_equipment_to_stockpile = { type = anti_air_equipment_3 amount = 57120 producer = INS }
+	add_equipment_to_stockpile = { type = anti_tank_equipment_3 amount = 60000 producer = INS }
+	add_equipment_to_stockpile = { type = p29_drone_equipment_1 amount = 780125 producer = INS }
 }

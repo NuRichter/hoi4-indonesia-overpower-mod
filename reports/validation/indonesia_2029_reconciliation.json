@@ -1,0 +1,210 @@
+{
+ "divisions_2029": {
+  "Divisi Lapis Baja Nusantara": 40,
+  "Divisi Infanteri Mekanis": 80,
+  "Divisi Marinir": 20,
+  "Divisi Lintas Udara": 10,
+  "Divisi Kostrad Pegunungan": 16
+ },
+ "deployed_need": {
+  "modern_tank_chassis": 8000,
+  "mechanized_equipment": 25600,
+  "infantry_equipment": 1015400,
+  "rocket_artillery_equipment": 960,
+  "motorized_equipment": 11140,
+  "support_equipment": 13480,
+  "anti_air_equipment": 2880,
+  "artillery_equipment": 4704,
+  "helicopter_equipment": 1860,
+  "amphibious_mechanized_equipment": 6000
+ },
+ "stockpile": {
+  "infantry_equipment_3": {
+   "canon_total": 55640000,
+   "deployed": 1015400,
+   "stockpile": 54624600,
+   "over_deployed": 0
+  },
+  "mechanized_equipment_3": {
+   "canon_total": 550000,
+   "deployed": 31600,
+   "stockpile": 518400,
+   "over_deployed": 0
+  },
+  "artillery_equipment_3": {
+   "canon_total": 157200,
+   "deployed": 4704,
+   "stockpile": 152496,
+   "over_deployed": 0
+  },
+  "rocket_artillery_equipment_2": {
+   "canon_total": 13300,
+   "deployed": 960,
+   "stockpile": 12340,
+   "over_deployed": 0
+  },
+  "helicopter_equipment_1": {
+   "canon_total": 18890,
+   "deployed": 1860,
+   "stockpile": 17030,
+   "over_deployed": 0
+  },
+  "ballistic_missile_equipment_3": {
+   "canon_total": 131000,
+   "deployed": 0,
+   "stockpile": 131000,
+   "over_deployed": 0
+  },
+  "guided_missile_equipment_3": {
+   "canon_total": 400000,
+   "deployed": 0,
+   "stockpile": 400000,
+   "over_deployed": 0
+  },
+  "sam_missile_equipment_1": {
+   "canon_total": 800000,
+   "deployed": 0,
+   "stockpile": 800000,
+   "over_deployed": 0
+  },
+  "modern_tank_chassis_1": {
+   "canon_total": 17300,
+   "deployed": 8000,
+   "stockpile": 9300,
+   "over_deployed": 0
+  },
+  "motorized_equipment_1": {
+   "canon_total": 582000,
+   "deployed": 11140,
+   "stockpile": 570860,
+   "over_deployed": 0
+  },
+  "support_equipment_1": {
+   "canon_total": 400000,
+   "deployed": 13480,
+   "stockpile": 386520,
+   "over_deployed": 0
+  },
+  "anti_air_equipment_3": {
+   "canon_total": 60000,
+   "deployed": 2880,
+   "stockpile": 57120,
+   "over_deployed": 0
+  },
+  "anti_tank_equipment_3": {
+   "canon_total": 60000,
+   "deployed": 0,
+   "stockpile": 60000,
+   "over_deployed": 0
+  },
+  "p29_drone_equipment_1": {
+   "canon_total": 780125,
+   "deployed": 0,
+   "stockpile": 780125,
+   "over_deployed": 0
+  }
+ },
+ "uav_as_aircraft": 9875,
+ "air": {
+  "fighters_land": 7350,
+  "carrier_fighters": 840,
+  "attack": 1940,
+  "aew": 590,
+  "transport_and_tanker": 2187,
+  "uav_wings": 9875,
+  "helicopters_land_equipment": 18890,
+  "airbase_states": 21
+ },
+ "naval_extra": {
+  "other_vessels_as_PV": 1700,
+  "logistics_vessels_as_convoys": 167
+ },
+ "buildings": {
+  "civ": 450,
+  "mil": 778,
+  "dock": 87,
+  "refineries": 432,
+  "nuclear_power_plants": 103,
+  "mil_by_state": {
+   "1051": 147,
+   "335": 87,
+   "1058": 55,
+   "673": 51,
+   "1049": 50,
+   "1048": 49,
+   "672": 48,
+   "1055": 34,
+   "1053": 33,
+   "1056": 32,
+   "1050": 29,
+   "1052": 28,
+   "667": 27,
+   "334": 25,
+   "668": 21,
+   "1047": 18,
+   "669": 15,
+   "1054": 13,
+   "1057": 9,
+   "738": 5,
+   "1022": 2
+  },
+  "dock_by_state": {
+   "1051": 17,
+   "335": 10,
+   "1058": 7,
+   "673": 6,
+   "1049": 6,
+   "1048": 6,
+   "672": 6,
+   "1055": 4,
+   "1053": 4,
+   "1056": 3,
+   "1050": 3,
+   "1052": 3,
+   "667": 3,
+   "334": 2,
+   "668": 2,
+   "1047": 2,
+   "669": 1,
+   "1054": 1,
+   "1057": 1,
+   "738": 0
+  }
+ },
+ "variables": {
+  "p29_ammo_small_m": 55000.0,
+  "p29_ammo_art_k": 7000.0,
+  "p29_missiles_k": 1200.0,
+  "p29_icbm_conv_k": 131.0,
+  "p29_food_years": 200,
+  "p29_water_years": 500,
+  "p29_oil_years": 120,
+  "p29_oil_reserve_mbbl": 1000.0,
+  "p29_materials_years": 600,
+  "p29_coal_years": 90,
+  "p29_war_endurance_years": 95.0,
+  "p29_spacecraft": 2920,
+  "p29_satellites_civil": 1190,
+  "p29_satellites_military": 454,
+  "p29_moon_personnel_k": 105.0,
+  "p29_mars_personnel_k": 12.25,
+  "p29_icbm_mobile_launchers": 10000,
+  "p29_icbm_silo_tubes_k": 79.03,
+  "p29_icbm_silo_sites": 3400,
+  "p29_data_centers": 2120,
+  "p29_semiconductor_fabs": 19,
+  "p29_food_factories": 3200,
+  "p29_water_factories": 489,
+  "p29_supply_chain_k": 10.2,
+  "p29_power_plants": 435,
+  "p29_water_refineries": 543,
+  "p29_ports_airports": 1293,
+  "p29_roads_kkm": 7200.0,
+  "p29_rail_kkm": 122.0,
+  "p29_waterways_kkm": 30.0,
+  "p29_drones_k": 790.0,
+  "p29_personnel_active_k": 2500.0,
+  "p29_personnel_reserve_k": 7200.0,
+  "p29_pop_k": 295400.0
+ }
+}

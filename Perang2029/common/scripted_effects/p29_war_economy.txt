@@ -55,8 +55,9 @@ p29_INS_war_economy_tick = {
 	multiply_variable = { p29_dm_output = p29_resource_factor }
 	set_variable = { p29_dm_build = p29_prod_tier }
 	multiply_variable = { p29_dm_build = 0.10 }
-	set_variable = { p29_dm_conscription = p29_prod_tier }
-	multiply_variable = { p29_dm_conscription = 0.01 }
+	# manpower is owned by the National Mobilisation Engine (p29_mobilisation_generated.txt, Addendum 02);
+	# the war economy no longer touches conscription (no duplicate mobilisation systems)
+	set_variable = { p29_dm_conscription = 0 }
 	set_variable = { p29_dm_research = p29_prod_tier }
 	multiply_variable = { p29_dm_research = 0.03 }
 	set_variable = { p29_dm_stability = 0 }

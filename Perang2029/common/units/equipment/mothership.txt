@@ -77,7 +77,7 @@ equipments = {
 			rubber = 3
 		}
 		build_cost_ic = 400 #
-		manpower = 100
+		manpower = 50
 		fuel_consumption = 1.32
 
 	}

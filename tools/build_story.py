@@ -186,7 +186,7 @@ event(f"{C}.11", "Perang Indonesia vs NATO: Pilih Pihak",
 event(f"{C}.12", "Tawaran Gencatan Senjata",
       "Setelah satu tahun perang atrisi, kedua pihak menderita. Perantara Swiss dan Turki menawarkan gencatan senjata di garis kontak saat ini.",
       "un", [
-          ("Terima gencatan senjata.", "set_global_flag = p29_ceasefire\nevery_enemy_country = { white_peace = INS }\ncountry_event = { id = p29_end.3 days = 3 }", 40),
+          ("Terima gencatan senjata.", "set_global_flag = p29_ceasefire\nevery_enemy_country = { white_peace = INS }\n", 40),
           ("Perang atrisi berlanjut. Kami punya 100 tahun.", "add_war_support = 0.10\nset_country_flag = p29_refused_ceasefire", 60)],
       trigger="tag = INS has_war = yes")
 event(f"{C}.20", "Blokade Indo-Pasifik Dimulai",
@@ -229,6 +229,7 @@ CAPTURES = [(16, 361, "Bendera di Washington", "Pasukan Indonesia memasuki Washi
             (22, 282, "Bendera di Tokyo", "Pasukan Indonesia menguasai Tokyo."),
             (23, 439, "Bendera di New Delhi", "Pasukan Indonesia menguasai New Delhi."),
             (24, 629, "Pearl Harbor Jatuh", "Pangkalan Armada Pasifik Amerika di Hawaii jatuh ke tangan Indonesia.")]
+ENDINGS = []   # superseded by tools/p29/gen_endings.py (Alternate Ending Engine, data/scenarios/endings.yaml)
 for n, title, desc, pic in ENDINGS:
     event(f"{E}.{n}", "AKHIR: " + title, desc, pic,
           [("Lanjutkan sejarah.", f"set_global_flag = p29_ending_{n}\n" + news_to_humans(f"{E}.{100 + n}"), None)])
@@ -244,20 +245,7 @@ def fire_once(n, cond):
 
 
 CHECKS = [
-    fire_once(1, "num_of_controlled_states > 650"),
-    fire_once(2, "controls_state = 285 controls_state = 327 controls_state = 336 controls_state = 1021"),
-    fire_once(4, "OR = { NOT = { country_exists = USA } USA = { has_capitulated = yes } } has_global_flag = p29_total_war"),
-    fire_once(5, "OR = { has_capitulated = yes surrender_progress > 0.85 }"),
-    fire_once(6, "date > 2032.1.1 NOT = { has_global_flag = p29_total_war } has_war = no"),
-    fire_once(7, "date > 2034.1.1 NOT = { has_global_flag = p29_total_war } has_war = no has_global_flag = p29_blockade"),
-    fire_once(8, "is_faction_leader = yes num_faction_members > 7"),
-    fire_once(9, "has_country_flag = p29_counter_coup has_civil_war = no NOT = { has_government = neutrality }"),
-    fire_once(10, "controls_state = 1021 controls_state = 446 controls_state = 685 controls_state = 118 controls_state = 797"),
-    fire_once(11, "OR = { NOT = { country_exists = USA } USA = { has_capitulated = yes } } is_in_faction_with = PRC"),
-    fire_once(12, "check_variable = { p29_months_war_usa > 59 }"),
-    fire_once(13, "has_completed_focus = P29_INS_misi_mars date > 2033.1.1 has_war = no"),
-    fire_once(14, "date > 2040.1.1 has_country_flag = p29_president_in_office has_government = neutrality has_stability > 0.8"),
-    fire_once(15, "check_variable = { global.p29_nukes_on_ins > 0 }"),
+    # ending checks moved to the Alternate Ending Engine (p29_endings_evaluate); capture milestones stay here
 ] + [f"if = {{ limit = {{ NOT = {{ has_global_flag = p29_capture_{n} }} controls_state = {sid} }} country_event = {{ id = {E}.{n} }} }}" for n, sid, _, _ in CAPTURES]
 
 MONTHLY = """p29_INS_monthly = {
