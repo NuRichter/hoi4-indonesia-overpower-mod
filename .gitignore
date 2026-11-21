@@ -5,3 +5,7 @@ __pycache__/
 .venv/
 # raw downloaded HTML caches are reproducible from tools/fetch_*.py
 downloads/gfp_2026/
+build/
+tools/.venv/
+data/raw/naturalearth/ne_10m_admin_1_states_provinces.geojson
+reports/**/*_setup.log

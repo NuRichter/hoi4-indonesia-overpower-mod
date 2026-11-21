@@ -1,0 +1,13 @@
+{
+ "anchors": 841,
+ "vps": 921,
+ "loo": {
+  "n": 421,
+  "median_km": 39.7,
+  "p90_km": 118.5,
+  "max_km": 1550.7
+ },
+ "land_provinces": 10154,
+ "unclassified": 134,
+ "extrapolated": 482
+}

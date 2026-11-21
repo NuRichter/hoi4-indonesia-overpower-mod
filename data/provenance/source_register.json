@@ -1,0 +1,52 @@
+{
+ "cia_factbook": {
+  "bytes": 6407,
+  "licence": "Public domain (US Government work)",
+  "local": "raw/factbook/_index.json",
+  "note": "262 country JSON files",
+  "publisher": "CIA World Factbook (mirror by factbook.json project)",
+  "retrieved_utc": "2026-11-21T16:39:41+00:00",
+  "sha256": "7f17d608fdfd9edf6633188f70f1bf2c6e6caca5a80a649ffa5cbe0003847b2f",
+  "url": "https://github.com/factbook/factbook.json"
+ },
+ "geonames_cities15000": {
+  "bytes": 3368987,
+  "licence": "CC BY 4.0",
+  "local": "raw/geonames/cities15000.zip",
+  "note": "Cities with population > 15,000 incl. alternate (historic) names",
+  "publisher": "GeoNames",
+  "retrieved_utc": "2026-11-21T16:36:57+00:00",
+  "sha256": "df53bb7aade75a0fa2160a98405e5e1d014fe4c6f4b0db1d6078b9fd7b50486b",
+  "url": "https://download.geonames.org/export/dump/cities15000.zip"
+ },
+ "naturalearth_admin0": {
+  "bytes": 3083490,
+  "licence": "Public domain (Natural Earth terms of use)",
+  "local": "raw/naturalearth/ne_50m_admin_0_countries.geojson",
+  "note": "Admin-0 country polygons 1:50m, de-facto borders",
+  "publisher": "Natural Earth",
+  "retrieved_utc": "2026-11-21T16:36:47+00:00",
+  "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
+ },
+ "naturalearth_admin1": {
+  "bytes": 40726851,
+  "licence": "Public domain (Natural Earth terms of use)",
+  "local": "raw/naturalearth/ne_10m_admin_1_states_provinces.geojson",
+  "note": "Admin-1 provinces 1:10m (modern state names)",
+  "publisher": "Natural Earth",
+  "retrieved_utc": "2026-11-21T16:36:54+00:00",
+  "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson"
+ },
+ "owid_energy": {
+  "bytes": 9229369,
+  "licence": "CC BY 4.0",
+  "local": "raw/owid/owid-energy-data.csv",
+  "note": "Electricity generation by source per country-year",
+  "publisher": "Our World in Data (Ember, Energy Institute)",
+  "retrieved_utc": "2026-11-21T16:36:59+00:00",
+  "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+  "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv"
+ }
+}
