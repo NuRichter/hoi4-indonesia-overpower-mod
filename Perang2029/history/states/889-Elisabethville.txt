@@ -1,0 +1,23 @@
+state = {
+	id = 889
+	name = "STATE_889"
+	manpower = 10434140
+	state_category = pastoral
+	resources = {
+		tungsten = 2
+		coal = 4
+	}
+	history = {
+		owner = COG
+		add_core_of = COG
+		victory_points = { 191 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		191 1516 1817 1968 4515 12795 12907
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

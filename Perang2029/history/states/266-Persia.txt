@@ -1,0 +1,26 @@
+state = {
+	id = 266
+	name = "STATE_266"
+	manpower = 25046215
+	state_category = metropolis
+	resources = {
+		aluminium = 2
+		tungsten = 2
+	}
+	history = {
+		owner = PER
+		add_core_of = PER
+		victory_points = { 10837 10 }
+		victory_points = { 7602 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+			arms_factory = 4
+			air_base = 10
+		}
+	}
+	provinces = {
+		4580 7602 10385 10768 10837
+	}
+	local_supplies = 5.0
+}

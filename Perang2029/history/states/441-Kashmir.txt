@@ -1,0 +1,22 @@
+state = {
+	id = 441
+	name = "STATE_441"
+	manpower = 13458399
+	state_category = large_town
+	history = {
+		owner = RAJ
+		add_core_of = PAK
+		add_core_of = RAJ
+		victory_points = { 12754 2 }
+		victory_points = { 8005 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		5042 7273 7316 8005 10905 12754 12884
+	}
+	local_supplies = 0.0
+}

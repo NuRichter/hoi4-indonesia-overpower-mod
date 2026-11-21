@@ -1,0 +1,20 @@
+state = {
+	id = 812
+	name = "STATE_812"
+	manpower = 323185
+	state_category = city
+	history = {
+		owner = EST
+		add_core_of = EST
+		victory_points = { 3152 5 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			3152 = { naval_base = 3 coastal_bunker = 1 }
+		}
+	}
+	provinces = {
+		496 567 3152 11426
+	}
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,17 @@
+state = {
+	id = 878
+	name = "STATE_878"
+	manpower = 20193
+	state_category = pastoral
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		2900 4812 9224 11122 12687 13065
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,18 @@
+music = {
+	name = "p29_pawai_father_of_victory"
+	file = "p29_pawai_father_of_victory.ogg"
+	volume = 0.6
+}
+
+music = {
+	name = "p29_pawai_true_to_the_flag"
+	file = "p29_pawai_true_to_the_flag.ogg"
+	volume = 0.6
+}
+
+music = {
+	name = "p29_pawai_washington_post"
+	file = "p29_pawai_washington_post.ogg"
+	volume = 0.6
+}
+

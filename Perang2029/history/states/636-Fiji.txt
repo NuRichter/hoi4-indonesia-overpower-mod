@@ -1,0 +1,21 @@
+state = {
+	id = 636
+	name = "STATE_636"
+	manpower = 1054200
+	state_category = small_island
+	history = {
+		owner = FIJ
+		add_core_of = FIJ
+		victory_points = { 4286 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			4286 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		4286 7302 12159
+	}
+	local_supplies = 0.0
+}

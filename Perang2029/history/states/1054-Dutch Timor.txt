@@ -1,0 +1,25 @@
+state = {
+	id = 1054
+	name = "STATE_1054"
+	manpower = 986816
+	state_category = small_island
+	resources = {
+		steel = 6
+		chromium = 4
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = { 1355 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 3
+			1355 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1339 1355 4358
+	}
+	local_supplies = 0.0
+}

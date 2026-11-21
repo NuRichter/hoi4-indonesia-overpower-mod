@@ -1,0 +1,22 @@
+state = {
+	id = 726
+	name = "STATE_726"
+	manpower = 220000
+	state_category = small_island
+	history = {
+		owner = SAM
+		add_core_of = SAM
+		victory_points = { 7290 2 }
+		victory_points = { 13412 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			7290 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		7290 13412
+	}
+	local_supplies = 0.0
+}

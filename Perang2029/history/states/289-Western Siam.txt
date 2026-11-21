@@ -1,0 +1,26 @@
+state = {
+	id = 289
+	name = "STATE_289"
+	manpower = 6801997
+	state_category = city
+	resources = {
+		rubber = 8
+		tungsten = 2
+	}
+	history = {
+		owner = SIA
+		add_core_of = SIA
+		victory_points = { 7312 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		4319 4348 4566 7312 7338 7367 7544 7559 7587 10193 4392 12122 12220 4388
+	}
+	buildings_max_level_factor = 1.000
+}

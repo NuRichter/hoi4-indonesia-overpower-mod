@@ -1,0 +1,25 @@
+state = {
+	id = 938
+	name = "STATE_938"
+	manpower = 4701079
+	state_category = town
+	resources = {
+		rubber = 10
+	}
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		victory_points = { 12853 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			12853 = { naval_base = 2 }
+		}
+	}
+	provinces = {
+		2035 2214 10874 10956 12853 12999 13274 13354
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

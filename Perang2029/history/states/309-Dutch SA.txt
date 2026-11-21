@@ -1,0 +1,25 @@
+state = {
+	id = 309
+	name = "STATE_309"
+	manpower = 335117
+	state_category = town
+	resources = {
+		aluminium = 60
+	}
+	history = {
+		owner = HOL
+		add_core_of = HOL
+		victory_points = { 10906 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			dockyard = 1
+			air_base = 10
+			12828 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1928 10906 12828
+	}
+	local_supplies = 0.0
+}

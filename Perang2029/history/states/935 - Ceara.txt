@@ -1,0 +1,21 @@
+state = {
+	id = 935
+	name = "STATE_935"
+	manpower = 7868481
+	state_category = town
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		victory_points = { 5107 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			5107 = { naval_base = 3 }
+		}
+	}
+	provinces = {
+		2132 2178 5107 8179
+	}
+	local_supplies = 0.0
+}

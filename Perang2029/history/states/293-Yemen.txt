@@ -1,0 +1,24 @@
+state = {
+	id = 293
+	name = "STATE_293"
+	manpower = 28759392
+	state_category = rural
+	resources = {
+		oil = 1
+	}
+	history = {
+		owner = YEM
+		add_core_of = YEM
+		victory_points = { 10840 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			10840 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1920 1973 4924 10752 10840
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,53 @@
+units = {
+	fleet = {
+		name = "FOR Main Fleet"
+		naval_base = 12068
+		task_force = {
+			name = "FOR Surface Group"
+			location = 12068
+			ship = { name = "FOR DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = FOR version_name = "Modern DDG" } } }
+			ship = { name = "FOR DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = FOR version_name = "Modern DDG" } } }
+			ship = { name = "FOR DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = FOR version_name = "Modern DDG" } } }
+			ship = { name = "FOR DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = FOR version_name = "Modern DDG" } } }
+			ship = { name = "FOR FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-018" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-019" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-020" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-021" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FFG-022" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FFG" } } }
+			ship = { name = "FOR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+			ship = { name = "FOR FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = FOR version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "FOR Submarine Group"
+			location = 12068
+			ship = { name = "FOR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+			ship = { name = "FOR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+			ship = { name = "FOR SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+			ship = { name = "FOR SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+			ship = { name = "FOR SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+			ship = { name = "FOR SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = FOR version_name = "Modern SS" } } }
+		}
+	}
+}

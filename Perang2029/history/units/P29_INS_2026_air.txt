@@ -1,0 +1,16 @@
+air_wings = {
+	1051 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 24 version_name = "F-16 Viper" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 34 version_name = "Super Tucano" }
+	}
+	1049 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 6 version_name = "Rafale F4" }
+	}
+	673 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 11 version_name = "Su-30 Flanker" }
+	}
+	1058 = {
+		transport_plane_equipment_3 = { owner = "INS" amount = 73 }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 10 version_name = "CN-235 Patroli" }
+	}
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 436
+	name = "STATE_436"
+	manpower = 93197341
+	state_category = megalopolis
+	resources = {
+		chromium = 4
+		coal = 7
+	}
+	history = {
+		owner = RAJ
+		add_core_of = RAJ
+		victory_points = { 4950 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 9
+			arms_factory = 3
+		}
+	}
+	provinces = {
+		1510 4883 4950 4953 7430 7497 7574 7619 8120 10030 10401 10801 10872 12375 12480 12781 12799 12854 10171
+	}
+	local_supplies = 0.0
+}

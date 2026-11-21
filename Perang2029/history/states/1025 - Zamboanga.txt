@@ -1,0 +1,23 @@
+state = {
+	id = 1025
+	name = "STATE_1025"
+	manpower = 2580837
+	state_category = pastoral
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = PHI
+		add_core_of = PHI
+		victory_points = { 1421 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			1421 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1421 4399 7360 7389 7417 10184
+	}
+	local_supplies = 0.0
+}

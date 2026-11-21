@@ -1,0 +1,33 @@
+air_wings = {
+	285 = {
+		small_plane_airframe_4 = { owner = "AST" amount = 8 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "AST" amount = 15 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "AST" amount = 6 version_name = "Modern PATROL" }
+		transport_plane_equipment_3 = { owner = "AST" amount = 40 }
+	}
+	517 = {
+		small_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "AST" amount = 15 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "AST" amount = 2 version_name = "Modern PATROL" }
+	}
+	521 = {
+		small_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "AST" amount = 15 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "AST" amount = 2 version_name = "Modern PATROL" }
+	}
+	519 = {
+		small_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "AST" amount = 15 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "AST" amount = 2 version_name = "Modern PATROL" }
+	}
+	522 = {
+		small_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "AST" amount = 15 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "AST" amount = 4 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "AST" amount = 2 version_name = "Modern PATROL" }
+	}
+}

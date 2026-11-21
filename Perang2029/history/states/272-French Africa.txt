@@ -1,0 +1,24 @@
+state = {
+	id = 272
+	name = "STATE_272"
+	manpower = 18900000
+	state_category = town
+	resources = {
+		steel = 3
+	}
+	history = {
+		owner = SEN
+		add_core_of = SEN
+		victory_points = { 4948 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			air_base = 6
+			4948 = { naval_base = 3 }
+		}
+	}
+	provinces = {
+		2100 4948 7972 8015 12710 12834
+	}
+	local_supplies = 1.0
+}

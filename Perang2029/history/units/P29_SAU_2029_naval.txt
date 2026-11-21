@@ -1,0 +1,27 @@
+units = {
+	fleet = {
+		name = "SAU Main Fleet"
+		naval_base = 12702
+		task_force = {
+			name = "SAU Surface Group"
+			location = 12702
+			ship = { name = "SAU FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FFG" } } }
+			ship = { name = "SAU FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+			ship = { name = "SAU FS-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SAU version_name = "Modern FS" } } }
+		}
+	}
+}

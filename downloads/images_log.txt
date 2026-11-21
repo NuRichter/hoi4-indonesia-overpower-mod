@@ -1,0 +1,11 @@
+ok space_station File:STS-135 final flyaround of ISS 1.jpg | Public domain
+no PD result protest
+dl fail parade HTTP Error 429: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851)
+no PD result drone
+ok naval_exercise File:Ships and submarines participating in RIMPAC 2012 sail in formation.jpg | Public domain
+ok indonesia_navy File:US Navy 090722-N-5207L-040 Indonesian Navy 2nd Lt. Lucky Hery Kristianto and Ensign Dennis Rollins discuss a small-arms live-fire exercise aboard the dock landing ship USS Harpers Ferry (LSD 49).jpg | Public domain
+ok jungle_soldiers File:U S Army Soldiers create a terrain model prepping for a Jungle Field Training Exercise (9277580).jpg | Public domain
+ok server_room File:Data center roof.jpg | CC0
+ok artillery File:Flickr - The U.S. Army - Howitzer fire.jpg | Public domain
+dl fail jakarta HTTP Error 429: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851)
+dl fail ruins HTTP Error 429: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851)

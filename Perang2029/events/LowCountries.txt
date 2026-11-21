@@ -1,0 +1,19 @@
+﻿###########################
+# Low Countries Events
+###########################
+
+add_namespace = low
+
+# France Starts Extending Maginot Line
+country_event = {
+	trigger = { NOT = { has_global_flag = p29_modern_world } }
+	id = low.1
+	title = low.1.t
+	desc = low.1.d
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = low.1.a
+	}
+}

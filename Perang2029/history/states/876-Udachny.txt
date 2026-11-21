@@ -1,0 +1,18 @@
+state = {
+	id = 876
+	name = "STATE_876"
+	manpower = 15400
+	state_category = "wasteland"
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		1722 2853 3184 6085 13060
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1
+}

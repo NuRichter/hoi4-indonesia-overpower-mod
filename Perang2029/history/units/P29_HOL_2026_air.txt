@@ -1,0 +1,18 @@
+air_wings = {
+	7 = {
+		small_plane_cas_airframe_4 = { owner = "HOL" amount = 10 version_name = "Modern CAS" }
+		transport_plane_equipment_3 = { owner = "HOL" amount = 10 }
+	}
+	36 = {
+		small_plane_cas_airframe_4 = { owner = "HOL" amount = 7 version_name = "Modern CAS" }
+	}
+	35 = {
+		small_plane_cas_airframe_4 = { owner = "HOL" amount = 7 version_name = "Modern CAS" }
+	}
+	309 = {
+		small_plane_cas_airframe_4 = { owner = "HOL" amount = 7 version_name = "Modern CAS" }
+	}
+	695 = {
+		small_plane_cas_airframe_4 = { owner = "HOL" amount = 7 version_name = "Modern CAS" }
+	}
+}

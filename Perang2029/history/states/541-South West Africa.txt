@@ -1,0 +1,22 @@
+state = {
+	id = 541
+	name = "STATE_541"
+	manpower = 1705000
+	state_category = pastoral
+	history = {
+		owner = NMB
+		add_core_of = NMB
+		victory_points = { 4879 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 6
+			2207 = { naval_base = 5 }
+		}
+	}
+	provinces = {
+		2207 4879 7770
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

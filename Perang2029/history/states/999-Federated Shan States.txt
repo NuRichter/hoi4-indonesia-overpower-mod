@@ -1,0 +1,27 @@
+state = {
+	id = 999
+	name = "STATE_999"
+	manpower = 9983259
+	state_category = rural
+	resources = {
+		tungsten = 70
+		coal = 4
+	}
+	history = {
+		owner = BRM
+		add_core_of = BRM
+		victory_points = { 7603 1 }
+		victory_points = { 4210 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		1170 1566 1607 2061 4210 4654 7603 7647 10920 12317 12363
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

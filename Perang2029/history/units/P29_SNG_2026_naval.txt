@@ -1,0 +1,32 @@
+units = {
+	fleet = {
+		name = "SNG Main Fleet"
+		naval_base = 12299
+		task_force = {
+			name = "SNG Surface Group"
+			location = 12299
+			ship = { name = "SNG FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FFG" } } }
+			ship = { name = "SNG FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+			ship = { name = "SNG FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+			ship = { name = "SNG FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+			ship = { name = "SNG FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+			ship = { name = "SNG FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+			ship = { name = "SNG FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SNG version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "SNG Submarine Group"
+			location = 12299
+			ship = { name = "SNG SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+			ship = { name = "SNG SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+			ship = { name = "SNG SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+			ship = { name = "SNG SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+			ship = { name = "SNG SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+			ship = { name = "SNG SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SNG version_name = "Modern SS" } } }
+		}
+	}
+}

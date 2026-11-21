@@ -1,0 +1,37 @@
+###########################################################
+# Perang 2029 - hidden technologies (no folder: granted by history/focus only)
+###########################################################
+technologies = {
+	p29_drone_warfare = {
+		enable_equipments = { p29_drone_equipment_1 }
+		enable_subunits = { p29_drone_company }
+		research_cost = 1
+		start_year = 2020
+		allow = { always = no }
+		categories = { support_tech }
+		ai_will_do = { factor = 0 }
+	}
+	p29_drone_swarm_doctrine = {
+		research_cost = 1
+		start_year = 2025
+		allow = { always = no }
+		categories = { support_tech }
+		ai_will_do = { factor = 0 }
+	}
+	p29_quantum_computing = {
+		research_speed_factor = 0.10
+		research_cost = 1
+		start_year = 2028
+		allow = { always = no }
+		categories = { electronics }
+		ai_will_do = { factor = 0 }
+	}
+	p29_ai_supremacy = {
+		research_speed_factor = 0.15
+		research_cost = 1
+		start_year = 2028
+		allow = { always = no }
+		categories = { electronics }
+		ai_will_do = { factor = 0 }
+	}
+}

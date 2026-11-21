@@ -1,0 +1,55 @@
+units = {
+	fleet = {
+		name = "TUR Main Fleet"
+		naval_base = 9833
+		task_force = {
+			name = "TUR Surface Group"
+			location = 9833
+			ship = { name = "TUR LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = TUR version_name = "Modern LHA" } } }
+			ship = { name = "TUR FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FFG-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FFG" } } }
+			ship = { name = "TUR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+			ship = { name = "TUR FS-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = TUR version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "TUR Submarine Group"
+			location = 9833
+			ship = { name = "TUR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+			ship = { name = "TUR SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = TUR version_name = "Modern SS" } } }
+		}
+	}
+}

@@ -1,0 +1,7 @@
+air_wings = {
+	1021 = {
+		small_plane_airframe_4 = { owner = "SNG" amount = 100 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "SNG" amount = 5 version_name = "Modern PATROL" }
+		transport_plane_equipment_3 = { owner = "SNG" amount = 10 }
+	}
+}

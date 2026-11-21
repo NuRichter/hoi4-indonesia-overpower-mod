@@ -1,0 +1,20 @@
+units = {
+	fleet = {
+		name = "UAE Main Fleet"
+		naval_base = 7960
+		task_force = {
+			name = "UAE Surface Group"
+			location = 7960
+			ship = { name = "UAE FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FFG" } } }
+			ship = { name = "UAE FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FFG" } } }
+			ship = { name = "UAE FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+			ship = { name = "UAE FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UAE version_name = "Modern FS" } } }
+		}
+	}
+}

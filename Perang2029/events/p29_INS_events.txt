@@ -1,0 +1,268 @@
+###########################################################
+# Perang 2029 - Event Indonesia, berita dunia, diplomasi
+# Kisah fiksi alternatif untuk permainan.
+###########################################################
+add_namespace = p29_ins
+add_namespace = p29_news
+add_namespace = p29_dip
+
+#################### KRONOLOGI REVOLUSI (bookmark 2026) ####################
+country_event = {
+	id = p29_ins.1
+	title = p29_ins.1.t
+	desc = p29_ins.1.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+	option = { name = p29_ins.1.a country_event = { id = p29_ins.2 days = 1 } }
+}
+country_event = {
+	id = p29_ins.2
+	title = p29_ins.2.t
+	desc = p29_ins.2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = p29_ins.2.a country_event = { id = p29_ins.3 days = 1 } }
+}
+country_event = {
+	id = p29_ins.3
+	title = p29_ins.3.t
+	desc = p29_ins.3.d
+	picture = GFX_report_event_worker_protests
+	is_triggered_only = yes
+	option = { name = p29_ins.3.a country_event = { id = p29_ins.4 days = 1 } }
+}
+country_event = {
+	id = p29_ins.4
+	title = p29_ins.4.t
+	desc = p29_ins.4.d
+	picture = GFX_report_event_saf_coup
+	is_triggered_only = yes
+	option = { name = p29_ins.4.a country_event = { id = p29_ins.5 days = 1 } }
+}
+country_event = {
+	id = p29_ins.5
+	title = p29_ins.5.t
+	desc = p29_ins.5.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = { name = p29_ins.5.a country_event = { id = p29_ins.6 days = 1 } }
+}
+country_event = {
+	id = p29_ins.6
+	title = p29_ins.6.t
+	desc = p29_ins.6.d
+	picture = GFX_report_event_soldiers_parade
+	is_triggered_only = yes
+	option = {
+		name = p29_ins.6.a
+		add_political_power = 50
+		add_stability = 0.05
+		every_country = {
+			limit = { is_ai = no NOT = { tag = INS } }
+			news_event = { id = p29_news.3 days = 1 }
+		}
+	}
+}
+
+#################### MILESTONE 2027-2028 ####################
+country_event = {
+	id = p29_ins.10
+	title = p29_ins.10.t
+	desc = p29_ins.10.d
+	picture = GFX_report_event_soldiers_marching
+	is_triggered_only = yes
+	option = { name = p29_ins.10.a }
+}
+country_event = {
+	id = p29_ins.11
+	title = p29_ins.11.t
+	desc = p29_ins.11.d
+	picture = GFX_report_event_tank_factory
+	is_triggered_only = yes
+	option = { name = p29_ins.11.a add_stability = 0.03 }
+}
+country_event = {
+	id = p29_ins.12
+	title = p29_ins.12.t
+	desc = p29_ins.12.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = p29_ins.12.a
+		every_country = {
+			limit = { has_idea = p29_nato_member }
+			add_opinion_modifier = { target = INS modifier = p29_western_distrust }
+		}
+		every_country = {
+			limit = { OR = { tag = PRC tag = SOV } }
+			add_opinion_modifier = { target = INS modifier = p29_eastern_courting }
+		}
+	}
+}
+country_event = {
+	id = p29_ins.13
+	title = p29_ins.13.t
+	desc = p29_ins.13.d
+	picture = GFX_report_event_airplane_factory
+	is_triggered_only = yes
+	option = { name = p29_ins.13.a }
+}
+country_event = {
+	id = p29_ins.14
+	title = p29_ins.14.t
+	desc = p29_ins.14.d
+	picture = GFX_report_event_radar_01
+	is_triggered_only = yes
+	option = { name = p29_ins.14.a }
+}
+country_event = {
+	id = p29_ins.15
+	title = p29_ins.15.t
+	desc = p29_ins.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = p29_ins.15.a }
+}
+country_event = {
+	id = p29_ins.16
+	title = p29_ins.16.t
+	desc = p29_ins.16.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = p29_ins.16.a }
+}
+country_event = {
+	id = p29_ins.17
+	title = p29_ins.17.t
+	desc = p29_ins.17.d
+	picture = GFX_report_event_soldiers_parade
+	is_triggered_only = yes
+	option = { name = p29_ins.17.a add_war_support = 0.05 }
+}
+country_event = {
+	id = p29_ins.18
+	title = p29_ins.18.t
+	desc = p29_ins.18.d
+	picture = GFX_report_event_destroyers
+	is_triggered_only = yes
+	option = { name = p29_ins.18.a }
+}
+country_event = {
+	id = p29_ins.19
+	title = p29_ins.19.t
+	desc = p29_ins.19.d
+	picture = GFX_report_event_destroyers
+	is_triggered_only = yes
+	option = {
+		name = p29_ins.19.a
+		add_ideas = p29_INS_armada_mothership
+	}
+}
+
+#################### PERANG 2029 ####################
+country_event = {
+	id = p29_ins.50
+	title = p29_ins.50.t
+	desc = p29_ins.50.d
+	picture = GFX_report_event_soldiers_parade
+	is_triggered_only = yes
+	option = { name = p29_ins.50.a country_event = { id = p29_ins.52 days = 1 } }
+}
+country_event = {
+	id = p29_ins.52
+	title = p29_ins.52.t
+	desc = p29_ins.52.d
+	picture = GFX_report_event_destroyers
+	is_triggered_only = yes
+	option = { name = p29_ins.52.a }
+}
+
+#################### BERITA DUNIA ####################
+news_event = {
+	id = p29_news.1
+	title = p29_news.1.t
+	desc = p29_news.1.d
+	picture = GFX_news_event_destroyers
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = p29_news.1.a
+		trigger = { tag = INS }
+	}
+	option = {
+		name = p29_news.1.b
+		trigger = { NOT = { tag = INS } }
+	}
+}
+news_event = {
+	id = p29_news.2
+	title = p29_news.2.t
+	desc = p29_news.2.d
+	picture = GFX_news_event_destroyers
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = p29_news.2.a
+		trigger = { tag = INS }
+	}
+	option = {
+		name = p29_news.2.b
+		trigger = { NOT = { tag = INS } }
+	}
+}
+news_event = {
+	id = p29_news.3
+	title = p29_news.3.t
+	desc = p29_news.3.d
+	picture = GFX_news_event_indonesia_handover
+	is_triggered_only = yes
+	option = { name = p29_news.3.a }
+}
+news_event = {
+	id = p29_news.4
+	title = p29_news.4.t
+	desc = p29_news.4.d
+	picture = GFX_news_event_generic_sign_treaty1
+	is_triggered_only = yes
+	major = yes
+	option = { name = p29_news.4.a }
+}
+
+#################### DIPLOMASI ####################
+# FROM = Indonesia mendekat ke Tiongkok / Rusia
+country_event = {
+	id = p29_dip.1
+	title = p29_dip.1.t
+	desc = p29_dip.1.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = p29_dip.1.a
+		ai_chance = { base = 80 }
+		add_opinion_modifier = { target = INS modifier = p29_eastern_courting }
+		INS = { add_opinion_modifier = { target = ROOT modifier = p29_eastern_courting } }
+		if = { limit = { NOT = { has_non_aggression_pact_with = INS } } diplomatic_relation = { country = INS relation = non_aggression_pact active = yes } }
+	}
+	option = {
+		name = p29_dip.1.b
+		ai_chance = { base = 20 }
+	}
+}
+# Undangan Pakta Pertahanan Nusantara
+country_event = {
+	id = p29_dip.2
+	title = p29_dip.2.t
+	desc = p29_dip.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = p29_dip.2.a
+		ai_chance = { base = 70 modifier = { factor = 0 is_in_faction = yes } }
+		INS = { add_to_faction = ROOT }
+		add_opinion_modifier = { target = INS modifier = p29_pakta_member }
+	}
+	option = {
+		name = p29_dip.2.b
+		ai_chance = { base = 30 }
+	}
+}

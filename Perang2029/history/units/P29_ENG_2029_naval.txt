@@ -1,0 +1,41 @@
+units = {
+	fleet = {
+		name = "ENG Main Fleet"
+		naval_base = 11374
+		task_force = {
+			name = "ENG Surface Group"
+			location = 11374
+			ship = { name = "ENG CV-001" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = ENG version_name = "Modern CV" } } }
+			ship = { name = "ENG CV-002" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = ENG version_name = "Modern CV" } } }
+			ship = { name = "ENG DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG DDG-005" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG DDG-006" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ENG version_name = "Modern DDG" } } }
+			ship = { name = "ENG FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+			ship = { name = "ENG FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ENG version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "ENG Submarine Group"
+			location = 11374
+			ship = { name = "ENG SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+			ship = { name = "ENG SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ENG version_name = "Modern SS" } } }
+		}
+	}
+}

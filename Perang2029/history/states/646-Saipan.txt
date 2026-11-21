@@ -1,0 +1,23 @@
+state = {
+	id = 646
+	name = "STATE_646"
+	manpower = 59298
+	state_category = rural
+	history = {
+		owner = USA
+		add_core_of = USA
+		victory_points = { 3995 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			3995 = { naval_base = 1 }
+			13023 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		3995 13023 13024
+	}
+	local_supplies = 0.0
+}

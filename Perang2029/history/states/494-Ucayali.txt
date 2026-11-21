@@ -1,0 +1,21 @@
+state = {
+	id = 494
+	name = "STATE_494"
+	manpower = 4101766
+	state_category = rural
+	history = {
+		owner = PRU
+		add_core_of = PRU
+		victory_points = { 8191 1 }
+		victory_points = { 5166 3 }
+		victory_points = { 2226 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		2212 2226 5166 8160 8191 10940 13316
+	}
+	local_supplies = 0.0
+}

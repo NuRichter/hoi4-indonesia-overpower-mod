@@ -1,0 +1,22 @@
+state = {
+	id = 544
+	name = "STATE_544"
+	manpower = 13442501
+	state_category = rural
+	history = {
+		owner = MZB
+		add_core_of = MZB
+		victory_points = { 8245 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			8245 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		2193 5177 5212 8245
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

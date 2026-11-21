@@ -1,0 +1,20 @@
+state = {
+	id = 831
+	name = "STATE_831"
+	manpower = 1308141
+	state_category = rural
+	history = {
+		owner = UZB
+		add_core_of = UZB
+		victory_points = { 12465 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		10395 10435 12324 12454 12465
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

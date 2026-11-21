@@ -1,0 +1,18 @@
+state = {
+	id = 847
+	name = "STATE_847"
+	manpower = 376126
+	state_category = rural
+	history = {
+		owner = SWI
+		add_core_of = SWI
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+		}
+	}
+	provinces = {
+		636 9587 3612 9618
+	}
+	local_supplies = 0.0
+}

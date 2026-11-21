@@ -1,0 +1,26 @@
+state = {
+	id = 1017
+	name = "STATE_1017"
+	manpower = 18105601
+	state_category = metropolis
+	resources = {
+		chromium = 4
+		tungsten = 7
+	}
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		victory_points = { 4379 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 7
+			arms_factory = 2
+			dockyard = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		1302 4379 4397 7280 9988 10016 11909 11936 12297
+	}
+	local_supplies = 0.0
+}

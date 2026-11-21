@@ -1,0 +1,46 @@
+units = {
+	fleet = {
+		name = "VIN Main Fleet"
+		naval_base = 4401
+		task_force = {
+			name = "VIN Surface Group"
+			location = 4401
+			ship = { name = "VIN FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FFG" } } }
+			ship = { name = "VIN FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+			ship = { name = "VIN FS-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = VIN version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "VIN Submarine Group"
+			location = 4401
+			ship = { name = "VIN SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+			ship = { name = "VIN SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+			ship = { name = "VIN SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+			ship = { name = "VIN SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+			ship = { name = "VIN SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+			ship = { name = "VIN SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = VIN version_name = "Modern SS" } } }
+		}
+	}
+}

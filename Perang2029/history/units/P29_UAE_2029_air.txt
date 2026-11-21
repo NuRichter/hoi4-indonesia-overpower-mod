@@ -1,0 +1,9 @@
+air_wings = {
+	658 = {
+		small_plane_airframe_4 = { owner = "UAE" amount = 100 version_name = "Modern FIGHTER" }
+		small_plane_airframe_4 = { owner = "UAE" amount = 48 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "UAE" amount = 21 version_name = "Modern CAS" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "UAE" amount = 4 version_name = "Modern PATROL" }
+		transport_plane_equipment_3 = { owner = "UAE" amount = 21 }
+	}
+}

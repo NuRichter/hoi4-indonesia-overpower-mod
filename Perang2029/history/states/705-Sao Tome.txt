@@ -1,0 +1,18 @@
+state = {
+	id = 705
+	name = "STATE_705"
+	manpower = 235784
+	state_category = tiny_island
+	history = {
+		owner = EQG
+		add_core_of = EQG
+		buildings = {
+			infrastructure = 3
+			13015 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		13015
+	}
+	local_supplies = 0.0
+}

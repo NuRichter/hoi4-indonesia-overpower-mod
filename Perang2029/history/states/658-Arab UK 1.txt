@@ -1,0 +1,26 @@
+state = {
+	id = 658
+	name = "STATE_658"
+	manpower = 11000000
+	state_category = megalopolis
+	resources = {
+		oil = 5
+	}
+	history = {
+		owner = UAE
+		add_core_of = UAE
+		victory_points = { 7960 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 6
+			arms_factory = 4
+			dockyard = 2
+			air_base = 10
+			7960 = { naval_base = 3 }
+		}
+	}
+	provinces = {
+		2048 7960 8108 10904
+	}
+	local_supplies = 4.0
+}

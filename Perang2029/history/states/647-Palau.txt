@@ -1,0 +1,25 @@
+state = {
+	id = 647
+	name = "STATE_647"
+	manpower = 20000
+	state_category = small_island
+	resources = {
+		aluminium = 5
+	}
+	history = {
+		owner = PLU
+		add_core_of = PLU
+		victory_points = { 4357 1 }
+		victory_points = { 12103 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			4357 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		4357 12103
+	}
+	local_supplies = 0.0
+}

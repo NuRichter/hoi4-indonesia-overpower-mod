@@ -1,0 +1,7 @@
+# user reference videos (large, not part of build)
+Referensi Video/
+__pycache__/
+*.pyc
+.venv/
+# raw downloaded HTML caches are reproducible from tools/fetch_*.py
+downloads/gfp_2026/

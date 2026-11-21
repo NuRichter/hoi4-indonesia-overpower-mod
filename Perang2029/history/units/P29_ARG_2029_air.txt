@@ -1,0 +1,22 @@
+air_wings = {
+	278 = {
+		small_plane_airframe_4 = { owner = "ARG" amount = 8 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ARG" amount = 4 version_name = "Modern CAS" }
+	}
+	956 = {
+		small_plane_airframe_4 = { owner = "ARG" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ARG" amount = 2 version_name = "Modern CAS" }
+	}
+	510 = {
+		small_plane_airframe_4 = { owner = "ARG" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ARG" amount = 2 version_name = "Modern CAS" }
+	}
+	508 = {
+		small_plane_airframe_4 = { owner = "ARG" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ARG" amount = 2 version_name = "Modern CAS" }
+	}
+	511 = {
+		small_plane_airframe_4 = { owner = "ARG" amount = 4 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ARG" amount = 2 version_name = "Modern CAS" }
+	}
+}

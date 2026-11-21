@@ -1,0 +1,26 @@
+state = {
+	id = 507
+	name = "STATE_507"
+	manpower = 134459
+	state_category = pastoral
+	resources = {
+		oil = 2
+		coal = 4
+	}
+	history = {
+		owner = CHL
+		add_core_of = CHL
+		victory_points = { 5215 2 }
+		victory_points = { 5201 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			5201 = { naval_base = 1 }
+			5215 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		5201 5209 5215 8218 8913
+	}
+	local_supplies = 0.0
+}

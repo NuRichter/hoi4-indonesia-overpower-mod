@@ -1,0 +1,26 @@
+state = {
+	id = 413
+	name = "STATE_413"
+	manpower = 5794922
+	state_category = large_town
+	resources = {
+		oil = 28
+	}
+	history = {
+		owner = PER
+		add_core_of = PER
+		victory_points = { 7953 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			5005 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1922 5005 5089 7953
+	}
+	local_supplies = 0.0
+}

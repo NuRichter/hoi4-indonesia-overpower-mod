@@ -1,0 +1,23 @@
+state = {
+	id = 1076
+	name = "STATE_1076"
+	manpower = 11456000
+	state_category = metropolis
+	history = {
+		owner = SIA
+		add_core_of = SIA
+		victory_points = { 7408 20 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			7408 = { naval_base = 3 }
+		}
+	}
+	provinces = {
+		7408 10250 1427
+	}
+	local_supplies = 1
+}

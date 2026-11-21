@@ -1,0 +1,27 @@
+units = {
+	fleet = {
+		name = "ISR Main Fleet"
+		naval_base = 4206
+		task_force = {
+			name = "ISR Surface Group"
+			location = 4206
+			ship = { name = "ISR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+			ship = { name = "ISR FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ISR version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "ISR Submarine Group"
+			location = 4206
+			ship = { name = "ISR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+			ship = { name = "ISR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+			ship = { name = "ISR SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+			ship = { name = "ISR SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+			ship = { name = "ISR SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+			ship = { name = "ISR SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ISR version_name = "Modern SS" } } }
+		}
+	}
+}

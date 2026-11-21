@@ -1,0 +1,90 @@
+units = {
+	fleet = {
+		name = "JAP Main Fleet"
+		naval_base = 1092
+		task_force = {
+			name = "JAP Surface Group"
+			location = 1092
+			ship = { name = "JAP LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Modern LHA" } } }
+			ship = { name = "JAP LHA-002" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Modern LHA" } } }
+			ship = { name = "JAP LHA-003" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Modern LHA" } } }
+			ship = { name = "JAP LHA-004" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = JAP version_name = "Modern LHA" } } }
+			ship = { name = "JAP DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-005" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-006" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-007" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-008" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-009" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-010" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-011" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-012" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-013" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-014" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-015" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-016" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-017" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-018" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-019" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-020" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-021" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-022" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-023" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-024" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-025" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-026" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-027" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-028" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-029" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-030" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-031" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-032" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-033" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-034" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-035" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-036" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-037" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-038" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-039" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-040" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP DDG-041" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = JAP version_name = "Modern DDG" } } }
+			ship = { name = "JAP FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+			ship = { name = "JAP FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = JAP version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "JAP Submarine Group"
+			location = 1092
+			ship = { name = "JAP SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-015" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-016" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-017" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-018" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-019" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-020" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-021" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-022" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+			ship = { name = "JAP SS-023" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = JAP version_name = "Modern SS" } } }
+		}
+	}
+}

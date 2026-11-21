@@ -1,0 +1,6 @@
+# Perang 2029: DNZ does not exist at game start (releasable only)
+capital = 85
+set_research_slots = 3
+set_politics = { ruling_party = fascism last_election = "2024.1.1" election_frequency = 48 elections_allowed = no }
+set_popularities = { neutrality = 65 democratic = 20 fascism = 10 communism = 5 }
+add_ideas = { limited_conscription civilian_economy export_focus }

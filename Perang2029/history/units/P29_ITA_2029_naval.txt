@@ -1,0 +1,44 @@
+units = {
+	fleet = {
+		name = "ITA Main Fleet"
+		naval_base = 6973
+		task_force = {
+			name = "ITA Surface Group"
+			location = 6973
+			ship = { name = "ITA CV-001" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = ITA version_name = "Modern CV" } } }
+			ship = { name = "ITA CV-002" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = ITA version_name = "Modern CV" } } }
+			ship = { name = "ITA DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ITA version_name = "Modern DDG" } } }
+			ship = { name = "ITA DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ITA version_name = "Modern DDG" } } }
+			ship = { name = "ITA DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ITA version_name = "Modern DDG" } } }
+			ship = { name = "ITA DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = ITA version_name = "Modern DDG" } } }
+			ship = { name = "ITA FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+			ship = { name = "ITA FFG-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = ITA version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "ITA Submarine Group"
+			location = 6973
+			ship = { name = "ITA SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+			ship = { name = "ITA SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = ITA version_name = "Modern SS" } } }
+		}
+	}
+}

@@ -1,0 +1,30 @@
+units = {
+	fleet = {
+		name = "CAN Main Fleet"
+		naval_base = 12149
+		task_force = {
+			name = "CAN Surface Group"
+			location = 12149
+			ship = { name = "CAN FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+			ship = { name = "CAN FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = CAN version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "CAN Submarine Group"
+			location = 12149
+			ship = { name = "CAN SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = CAN version_name = "Modern SS" } } }
+			ship = { name = "CAN SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = CAN version_name = "Modern SS" } } }
+			ship = { name = "CAN SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = CAN version_name = "Modern SS" } } }
+			ship = { name = "CAN SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = CAN version_name = "Modern SS" } } }
+		}
+	}
+}

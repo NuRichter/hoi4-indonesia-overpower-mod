@@ -1,0 +1,23 @@
+state = {
+	id = 980
+	name = "STATE_980"
+	manpower = 490827
+	state_category = rural
+	resources = {
+		steel = 9
+		coal = 7
+	}
+	history = {
+		owner = BEL
+		add_core_of = BEL
+		victory_points = { 9418 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		3488 6537 9418 9444 11407
+	}
+	local_supplies = 14.0
+}

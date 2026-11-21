@@ -1,0 +1,296 @@
+air_wings = {
+	1051 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	335 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1058 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	673 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1049 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1048 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	672 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1055 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 93 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1053 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1056 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 76 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1050 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 20 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	1052 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 29 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	667 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	334 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 27 version_name = "Garuda Laut" }
+	}
+	668 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	1047 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	669 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	1054 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	1057 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 72 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	738 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 71 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+	1022 = {
+		small_plane_airframe_4 = { owner = "INS" amount = 19 version_name = "Garuda G-3" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-4" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 75 version_name = "Garuda G-5 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 100 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 17 version_name = "Garuda G-6 Siluman" }
+		small_plane_airframe_4 = { owner = "INS" amount = 39 version_name = "Garuda G-7 Hipersonik" }
+		small_plane_cas_airframe_4 = { owner = "INS" amount = 92 version_name = "Elang Hitam" }
+		medium_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Rajawali Multiperan" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "INS" amount = 28 version_name = "Kalong AEW" }
+		transport_plane_equipment_3 = { owner = "INS" amount = 71 }
+		cv_small_plane_airframe_4 = { owner = "INS" amount = 26 version_name = "Garuda Laut" }
+	}
+}

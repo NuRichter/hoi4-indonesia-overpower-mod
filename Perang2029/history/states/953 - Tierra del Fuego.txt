@@ -1,0 +1,23 @@
+state = {
+	id = 953
+	name = "STATE_953"
+	manpower = 219741
+	state_category = pastoral
+	resources = {
+		oil = 1
+	}
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		victory_points = { 13300 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			13300 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		11009 13299 13300
+	}
+	local_supplies = 0.0
+}

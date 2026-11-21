@@ -1,0 +1,30 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			# ---------------- Perang 2029 (1 Januari 2029) ----------------
+			if = {
+				limit = { has_start_date > 2028.12.31 }
+				INS = { p29_world_buildings = yes p29_setup_2029_world = yes }
+				INS = {
+					clr_country_flag = p29_start_2029
+					p29_schedule_crisis_2029 = yes
+					country_event = { id = p29_ins.50 days = 1 }
+				}
+				every_country = {
+					limit = { is_ai = no NOT = { tag = INS } }
+					news_event = { id = p29_news.1 days = 2 }
+				}
+				INS = { news_event = { id = p29_news.1 days = 2 } }
+			}
+			# ---------------- Revolusi Nusantara (12 Desember 2026) -------
+			else_if = {
+				limit = { has_start_date > 2026.1.1 }
+				INS = { p29_world_buildings = yes p29_setup_2026_world = yes }
+				INS = {
+					country_event = { id = p29_ins.1 days = 1 }
+					p29_schedule_world_timeline_2026 = yes
+				}
+			}
+		}
+	}
+}

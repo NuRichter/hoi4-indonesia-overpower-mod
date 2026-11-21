@@ -1,0 +1,19 @@
+state = {
+	id = 906
+	name = "STATE_906"
+	manpower = 246098
+	state_category = small_island
+	history = {
+		owner = YEM
+		add_core_of = YEM
+		buildings = {
+			infrastructure = 3
+			8000 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		8000
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

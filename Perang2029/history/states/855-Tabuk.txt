@@ -1,0 +1,22 @@
+state = {
+	id = 855
+	name = "STATE_855"
+	manpower = 5737428
+	state_category = metropolis
+	history = {
+		owner = SAU
+		add_core_of = SAU
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 7
+			arms_factory = 2
+			dockyard = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		1033 2027 2095 5027 7970 8092 12101 12455
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

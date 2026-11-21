@@ -1,0 +1,25 @@
+state = {
+	id = 616
+	name = "STATE_616"
+	manpower = 3183528
+	state_category = town
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 8127 3 }
+		victory_points = { 5031 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		3742 5031 7511 8055 8081 8127 10724 12750
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

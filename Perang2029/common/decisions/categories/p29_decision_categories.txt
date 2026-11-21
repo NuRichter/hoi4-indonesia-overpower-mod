@@ -1,0 +1,18 @@
+p29_INS_komando_strategis = {
+	icon = GFX_decision_category_generic_crisis
+	allowed = { original_tag = INS }
+	visible = { has_completed_focus = P29_INS_reformasi_militer }
+	priority = 100
+}
+p29_INS_megaproyek = {
+	icon = GFX_decision_category_generic_industry
+	allowed = { original_tag = INS }
+	visible = { has_completed_focus = P29_INS_proyek_mothership }
+	priority = 90
+}
+p29_INS_ekonomi_perang = {
+	icon = GFX_decision_category_generic_industry
+	allowed = { original_tag = INS }
+	visible = { has_war = yes }
+	priority = 95
+}

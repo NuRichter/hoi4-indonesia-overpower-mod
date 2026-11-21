@@ -1,0 +1,21 @@
+state = {
+	id = 557
+	name = "STATE_557"
+	manpower = 3414948
+	state_category = pastoral
+	history = {
+		owner = MRT
+		add_core_of = MRT
+		victory_points = { 5034 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			5034 = { naval_base = 5 }
+		}
+	}
+	provinces = {
+		5034 5077 7992 8058 10814
+	}
+	local_supplies = 0.0
+}

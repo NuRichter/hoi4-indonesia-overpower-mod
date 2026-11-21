@@ -1,0 +1,23 @@
+state = {
+	id = 664
+	name = "STATE_664"
+	manpower = 1405355
+	state_category = town
+	resources = {
+		steel = 13
+		chromium = 3
+	}
+	history = {
+		owner = SLO
+		add_core_of = SLO
+		victory_points = { 6573 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+		}
+	}
+	provinces = {
+		3565 3716 6561 6573 9537 11679
+	}
+	local_supplies = 3.0
+}

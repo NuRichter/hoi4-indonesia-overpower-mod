@@ -1,0 +1,21 @@
+state = {
+	id = 729
+	name = "STATE_729"
+	manpower = 466199
+	state_category = rural
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 4189 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			dockyard = 1
+			4189 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		4189
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 437
+	name = "STATE_437"
+	manpower = 49876360
+	state_category = metropolis
+	history = {
+		owner = RAJ
+		add_core_of = RAJ
+		victory_points = { 4106 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 8
+			arms_factory = 2
+		}
+	}
+	provinces = {
+		2092 2105 4106 7080 7205 8076 10816 11993 11995 12080
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

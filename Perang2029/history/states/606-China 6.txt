@@ -1,0 +1,26 @@
+state = {
+	id = 606
+	name = "STATE_606"
+	manpower = 53961047
+	state_category = megalopolis
+	resources = {
+		steel = 11
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 7222 1 }
+		victory_points = { 1083 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 7
+			arms_factory = 5
+			air_base = 1
+		}
+	}
+	provinces = {
+		1083 4079 4158 4203 7035 7094 7222 7637 9937 9959 10008 10017 10040 10064 10079 11916 11994 12036 12061
+	}
+	local_supplies = 1.0
+	buildings_max_level_factor = 1.000
+}

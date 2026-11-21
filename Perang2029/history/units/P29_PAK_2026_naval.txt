@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "PAK Main Fleet"
+		naval_base = 3456
+		task_force = {
+			name = "PAK Surface Group"
+			location = 3456
+			ship = { name = "PAK FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FFG" } } }
+			ship = { name = "PAK FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+			ship = { name = "PAK FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+			ship = { name = "PAK FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+			ship = { name = "PAK FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+			ship = { name = "PAK FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+			ship = { name = "PAK FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PAK version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "PAK Submarine Group"
+			location = 3456
+			ship = { name = "PAK SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+			ship = { name = "PAK SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PAK version_name = "Modern SS" } } }
+		}
+	}
+}

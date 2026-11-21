@@ -1,0 +1,10 @@
+p29_INS_war_economy = {
+	icon = GFX_idea_generic_production_bonus
+	industrial_capacity_factory = p29_dm_output
+	industrial_capacity_dockyard = p29_dm_output
+	production_speed_buildings_factor = p29_dm_build
+	conscription = p29_dm_conscription
+	research_speed_factor = p29_dm_research
+	stability_factor = p29_dm_stability
+	non_core_manpower = p29_dm_noncore
+}

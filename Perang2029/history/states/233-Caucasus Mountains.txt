@@ -1,0 +1,25 @@
+state = {
+	id = 233
+	name = "STATE_233"
+	manpower = 490484
+	state_category = town
+	resources = {
+		chromium = 18
+	}
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		victory_points = { 9663 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+		}
+	}
+	provinces = {
+		3698 6692 6721 9649 9663 9674 11664
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

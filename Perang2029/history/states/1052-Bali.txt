@@ -1,0 +1,25 @@
+state = {
+	id = 1052
+	name = "STATE_1052"
+	manpower = 4693161
+	state_category = rural
+	resources = {
+		steel = 6
+		chromium = 4
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = { 13386 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 3
+			13386 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		4273 13386 13385
+	}
+	local_supplies = 0.0
+}

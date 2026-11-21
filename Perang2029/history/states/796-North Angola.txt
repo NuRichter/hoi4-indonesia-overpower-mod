@@ -1,0 +1,21 @@
+state = {
+	id = 796
+	name = "STATE_796"
+	manpower = 302325
+	state_category = rural
+	history = {
+		owner = ANG
+		add_core_of = ANG
+		victory_points = { 2115 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			2115 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		2115
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

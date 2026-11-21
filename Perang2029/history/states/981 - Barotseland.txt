@@ -1,0 +1,24 @@
+state = {
+	id = 981
+	name = "STATE_981"
+	manpower = 10949984
+	state_category = rural
+	resources = {
+		chromium = 16
+		tungsten = 4
+	}
+	history = {
+		owner = ZAM
+		add_core_of = ZAM
+		victory_points = { 697 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		697 7872 10538 12677
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

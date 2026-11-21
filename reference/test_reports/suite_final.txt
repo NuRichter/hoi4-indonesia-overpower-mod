@@ -1,0 +1,8 @@
+=== s1_revolusi_2026
+    result=ok start=(2026, 12, 12) end=(2027, 2, 22) errors=1643 mod_errors=5 p29_log=0
+=== s2_perang_2029
+    result=ok start=(2029, 1, 1) end=(2029, 3, 6) errors=1643 mod_errors=5 p29_log=0
+=== s3_total_war_2029
+    result=ok start=(2029, 1, 1) end=(2029, 5, 8) errors=1678 mod_errors=5 p29_log=7
+=== s4_regional_war_2026
+    result=ok start=(2026, 12, 12) end=(2027, 3, 29) errors=1641 mod_errors=5 p29_log=4

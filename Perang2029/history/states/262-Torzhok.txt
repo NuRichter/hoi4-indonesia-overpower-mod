@@ -1,0 +1,20 @@
+state = {
+	id = 262
+	name = "STATE_262"
+	manpower = 27552
+	state_category = rural
+	resources = {
+		oil = 7
+	}
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		154 6016 6177 6538 9099 9121 9230 10723 11182
+	}
+	local_supplies = 0.0
+}

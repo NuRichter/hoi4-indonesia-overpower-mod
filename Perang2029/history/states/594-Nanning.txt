@@ -1,0 +1,26 @@
+state = {
+	id = 594
+	name = "STATE_594"
+	manpower = 9675256
+	state_category = city
+	resources = {
+		tungsten = 11
+		steel = 8
+		chromium = 3
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 7137 10 }
+		victory_points = { 10459 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+		}
+	}
+	provinces = {
+		1469 1625 4028 4077 4085 4121 4177 4628 4656 7044 7137 7650 10459 10050 11983 12023
+	}
+	local_supplies = 1.0
+}

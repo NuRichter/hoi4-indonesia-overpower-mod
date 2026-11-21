@@ -1,0 +1,51 @@
+capital = 527
+oob = "P29_NKO_2026"
+
+set_research_slots = 3
+set_stability = 0.55
+set_war_support = 0.60
+set_convoys = 50
+
+p29_modern_technology = yes
+p29_special_projects_standard = yes
+p29_special_projects_advanced = yes
+p29_special_projects_nuclear = yes
+set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
+add_nuclear_bombs = 2
+p29_create_modern_designs = yes
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 2000 producer = NKO }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 1500 producer = NKO }
+add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 11948 producer = NKO }
+add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 205 producer = NKO }
+if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 2447 producer = NKO variant_name = "Modern MBT" } }
+
+if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_NKO_2026_naval" }
+if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_NKO_2026_air" }
+
+recruit_character = NKO_kim_jong_un
+set_politics = {
+	ruling_party = communism
+	last_election = "2024.11.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = { communism = 80 neutrality = 12 democratic = 5 fascism = 3 }
+
+add_ideas = { extensive_conscription partial_economic_mobilisation export_focus p29_modern_state }
+add_ideas = p29_sanctions_regime
+
+set_grand_doctrine = mass_assault
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_battlefield_support
+
+#####################################################################
+# 1 JANUARI 2029 - proyeksi (tools/build_countries.py: PROJ_2029)
+#####################################################################
+2029.1.1 = {
+	oob = "P29_NKO_2029"
+	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_NKO_2029_naval" }
+	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_NKO_2029_air" }
+	add_nuclear_bombs = 1
+	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 1225 producer = NKO variant_name = "Modern MBT" } }
+	add_political_power = 150
+}

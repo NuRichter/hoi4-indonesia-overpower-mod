@@ -1,0 +1,86 @@
+units = {
+	fleet = {
+		name = "RAJ Main Fleet"
+		naval_base = 1349
+		task_force = {
+			name = "RAJ Surface Group"
+			location = 1349
+			ship = { name = "RAJ CV-001" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = RAJ version_name = "Modern CV" } } }
+			ship = { name = "RAJ CV-002" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = RAJ version_name = "Modern CV" } } }
+			ship = { name = "RAJ DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-005" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-006" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-007" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-008" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-009" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-010" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-011" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-012" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ DDG-013" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = RAJ version_name = "Modern DDG" } } }
+			ship = { name = "RAJ FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FFG-018" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FFG" } } }
+			ship = { name = "RAJ FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-018" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-019" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-020" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+			ship = { name = "RAJ FS-021" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = RAJ version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "RAJ Submarine Group"
+			location = 1349
+			ship = { name = "RAJ SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-015" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-016" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-017" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+			ship = { name = "RAJ SS-018" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = RAJ version_name = "Modern SS" } } }
+		}
+	}
+}

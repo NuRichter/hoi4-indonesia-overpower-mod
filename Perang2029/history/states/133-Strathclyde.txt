@@ -1,0 +1,29 @@
+state = {
+	id = 133
+	name = "STATE_133"
+	manpower = 3443596
+	state_category = large_city
+	resources = {
+		steel = 21
+		coal = 29
+	}
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		victory_points = { 3273 15 }
+		victory_points = { 11218 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			anti_air_building = 2
+			6395 = { naval_base = 2 }
+		}
+	}
+	provinces = {
+		3273 6320 6350 6385 6395 9237 9350 11218
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 461
+	name = "STATE_461"
+	manpower = 21356934
+	state_category = large_city
+	resources = {
+		chromium = 12
+		coal = 3
+	}
+	history = {
+		owner = MOR
+		add_core_of = MOR
+		victory_points = { 7069 10 }
+		victory_points = { 10070 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+			arms_factory = 1
+			dockyard = 1
+			air_base = 6
+			7069 = { naval_base = 4 }
+		}
+	}
+	provinces = {
+		989 1079 1111 1194 4084 4097 4139 7069 7100 7116 7173 10013 10023 10070 11943 11987 12042
+	}
+	local_supplies = 0.0
+}

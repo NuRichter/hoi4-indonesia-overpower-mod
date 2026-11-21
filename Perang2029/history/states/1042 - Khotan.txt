@@ -1,0 +1,22 @@
+state = {
+	id = 1042
+	name = "STATE_1042"
+	manpower = 1122625
+	state_category = rural
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 4973 3 }
+		victory_points = { 1970 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		1943 1970 4973 8112 10315 10911
+	}
+	local_supplies = 1.0
+	buildings_max_level_factor = 1.000
+}

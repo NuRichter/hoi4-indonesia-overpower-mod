@@ -1,0 +1,73 @@
+units = {
+	fleet = {
+		name = "KOR Main Fleet"
+		naval_base = 4056
+		task_force = {
+			name = "KOR Surface Group"
+			location = 4056
+			ship = { name = "KOR LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = KOR version_name = "Modern LHA" } } }
+			ship = { name = "KOR LHA-002" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = KOR version_name = "Modern LHA" } } }
+			ship = { name = "KOR DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-004" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-005" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-006" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-007" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-008" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-009" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-010" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-011" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-012" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-013" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR DDG-014" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = KOR version_name = "Modern DDG" } } }
+			ship = { name = "KOR FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FFG-018" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FFG" } } }
+			ship = { name = "KOR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FS" } } }
+			ship = { name = "KOR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FS" } } }
+			ship = { name = "KOR FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = KOR version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "KOR Submarine Group"
+			location = 4056
+			ship = { name = "KOR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-015" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-016" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-017" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-018" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-019" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-020" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-021" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+			ship = { name = "KOR SS-022" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = KOR version_name = "Modern SS" } } }
+		}
+	}
+}

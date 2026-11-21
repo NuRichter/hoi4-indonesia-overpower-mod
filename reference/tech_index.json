@@ -1,0 +1,6664 @@
+{
+ "techs": {
+  "early_ship_hull_light": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "light_ship_engine_1",
+    "ship_seaplane_tender_1"
+   ],
+   "equipments": [
+    "ship_hull_light_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_ship_hull_light": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "light_ship_engine_2",
+    "ship_seaplane_tender_2"
+   ],
+   "equipments": [
+    "ship_hull_light_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_ship_hull_light": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "light_ship_engine_3"
+   ],
+   "equipments": [
+    "ship_hull_light_3"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_hull_light": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "light_ship_engine_4"
+   ],
+   "equipments": [
+    "ship_hull_light_4"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "smoke_generator": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_depth_charges": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_depth_charge_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_depth_charges": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "ship_depth_charge_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_depth_charges": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "ship_depth_charge_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_depth_charges": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "ship_depth_charge_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "sonar": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_sonar_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_sonar": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "ship_sonar_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_sonar": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "ship_sonar_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_sonar": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "ship_sonar_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_ship_hull_cruiser": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_airplane_launcher_1",
+    "cruiser_ship_engine_1",
+    "ship_armor_cruiser_1"
+   ],
+   "equipments": [
+    "ship_hull_cruiser_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_ship_hull_cruiser": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "cruiser_ship_engine_2",
+    "ship_airplane_launcher_2"
+   ],
+   "equipments": [
+    "ship_hull_cruiser_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_ship_hull_cruiser": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "cruiser_ship_engine_3"
+   ],
+   "equipments": [
+    "ship_hull_cruiser_3"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_hull_cruiser": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "cruiser_ship_engine_4"
+   ],
+   "equipments": [
+    "ship_hull_cruiser_4"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_cruiser_armor_scheme": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_armor_cruiser_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_ship_hull_heavy": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_armor_bb_1",
+    "heavy_ship_engine_1",
+    "ship_armor_bc_1"
+   ],
+   "equipments": [
+    "ship_hull_heavy_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_ship_hull_heavy": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "heavy_ship_engine_2"
+   ],
+   "equipments": [
+    "ship_hull_heavy_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "ship_hull_super_heavy": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "ship_armor_shbb"
+   ],
+   "equipments": [
+    "ship_hull_super_heavy_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "improved_ship_hull_heavy": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "heavy_ship_engine_3"
+   ],
+   "equipments": [
+    "ship_hull_heavy_3"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_hull_heavy": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "heavy_ship_engine_4"
+   ],
+   "equipments": [
+    "ship_hull_heavy_4"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_armor_scheme": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "ship_armor_bb_2",
+    "ship_armor_bc_2",
+    "ship_armor_cruiser_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_armor_scheme": {
+   "file": "MTG_naval.txt",
+   "year": 0,
+   "modules": [
+    "ship_armor_bb_3",
+    "ship_armor_bc_3",
+    "ship_armor_cruiser_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_ship_hull_carrier": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "ship_armor_carrier_deck",
+    "carrier_ship_engine_1",
+    "ship_deck_space"
+   ],
+   "equipments": [
+    "ship_hull_carrier_conversion_bb",
+    "ship_hull_carrier_conversion_ca"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_ship_hull_carrier": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "carrier_ship_engine_2"
+   ],
+   "equipments": [
+    "ship_hull_carrier_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_ship_hull_carrier": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "carrier_ship_engine_3"
+   ],
+   "equipments": [
+    "ship_hull_carrier_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_hull_carrier": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "carrier_ship_engine_4"
+   ],
+   "equipments": [
+    "ship_hull_carrier_3"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_ship_hull_submarine": {
+   "file": "MTG_naval.txt",
+   "year": 1922,
+   "modules": [
+    "sub_ship_engine_1"
+   ],
+   "equipments": [
+    "ship_hull_submarine_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_ship_hull_submarine": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "sub_ship_engine_2"
+   ],
+   "equipments": [
+    "ship_hull_submarine_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_ship_hull_submarine": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "sub_ship_engine_3"
+   ],
+   "equipments": [
+    "ship_hull_submarine_3"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_hull_submarine": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "sub_ship_engine_4"
+   ],
+   "equipments": [
+    "ship_hull_submarine_4"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_submarine_snorkel": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "ship_sub_snorkel_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_submarine_snorkel": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "ship_sub_snorkel_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "panzerschiffe": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "ship_hull_cruiser_panzerschiff"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "torpedo_cruiser_mtg": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "ship_hull_torpedo_cruiser"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "pre_dreadnoughts": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "ship_hull_pre_dreadnought"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "coastal_defense_ships": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "ship_hull_cruiser_coastal_defense_ship"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "cruiser_submarines": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [
+    "ship_extra_fuel_tank"
+   ],
+   "equipments": [
+    "ship_hull_cruiser_submarine"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "midget_submarines": {
+   "file": "MTG_naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "ship_hull_midget_submarine"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_aip_engine_improved_tech": {
+   "file": "MTG_naval.txt",
+   "year": 1939,
+   "modules": [
+    "ship_engine_sub_aip_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_aip_engine_advanced_tech": {
+   "file": "MTG_naval.txt",
+   "year": 1943,
+   "modules": [
+    "ship_engine_sub_aip_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_refined_pykrete": {
+   "file": "MTG_naval.txt",
+   "year": 1942,
+   "modules": [
+    "ship_armor_ice_carrier_deck_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_ice_composite_runawayas": {
+   "file": "MTG_naval.txt",
+   "year": 1944,
+   "modules": [
+    "ship_armor_ice_carrier_deck_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_proximity_fuze_tech": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_underway_replenishment_pick_a": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_underway_replenishment_pick_b": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_support_ships_pick_a": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_support_ships_pick_b": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_support_ships_pick_c": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_repair_ships_pick_a": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_repair_ships_pick_b": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_naval_repair_ships_pick_c": {
+   "file": "MTG_naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "basic_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1922,
+   "modules": [
+    "ship_light_battery_1",
+    "ship_medium_battery_1",
+    "ship_light_medium_battery_1",
+    "ship_heavy_battery_1",
+    "ship_secondaries_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [
+    "ship_light_battery_2",
+    "ship_light_medium_battery_2",
+    "ship_secondaries_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_shell": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1939,
+   "modules": [
+    "ship_light_battery_3",
+    "ship_light_medium_battery_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_shell": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1944,
+   "modules": [
+    "ship_light_battery_4",
+    "ship_light_medium_battery_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [
+    "ship_heavy_battery_2",
+    "ship_super_heavy_battery_1",
+    "ship_medium_battery_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1939,
+   "modules": [
+    "ship_heavy_battery_3",
+    "ship_medium_battery_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1944,
+   "modules": [
+    "ship_heavy_battery_4",
+    "ship_medium_battery_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_shell": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_shell": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_dp_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1939,
+   "modules": [
+    "dp_light_battery_2",
+    "dp_ship_secondaries_2",
+    "dp_light_battery_1",
+    "dp_ship_secondaries_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_dp_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1940,
+   "modules": [
+    "dp_light_battery_3",
+    "dp_ship_secondaries_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_dp_light_battery": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1944,
+   "modules": [
+    "dp_light_battery_4",
+    "dp_ship_secondaries_4",
+    "dp_ship_medium_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_torpedo": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1922,
+   "modules": [
+    "ship_torpedo_1",
+    "ship_torpedo_sub_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "magnetic_detonator": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "homing_torpedo": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_ship_torpedo_launcher": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [
+    "ship_torpedo_2",
+    "ship_torpedo_sub_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_ship_torpedo_launcher": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1940,
+   "modules": [
+    "ship_torpedo_3",
+    "ship_torpedo_sub_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_ship_torpedo_launcher": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1944,
+   "modules": [
+    "ship_torpedo_4",
+    "ship_torpedo_sub_4"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "damage_control_1": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "damage_control_2": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "damage_control_3": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fire_control_methods_1": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fire_control_methods_2": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fire_control_methods_3": {
+   "file": "MTG_naval_Support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_naval_mines": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1922,
+   "modules": [
+    "ship_mine_layer_1",
+    "ship_mine_sweeper_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "submarine_mine_laying": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1922,
+   "modules": [
+    "ship_mine_layer_sub"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_submarine_mine_laying": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_naval_mines": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "degaussing": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_naval_mines": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "airdrop_mines": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "airdrop_mines_bba": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [
+    "airdropped_mines"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "airsweep_mines": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "airsweep_mines_bba": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [
+    "demining_coil"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mtg_transport": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mtg_landing_craft": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "floating_harbor_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mtg_tank_landing_craft": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "sp_multi_product_supply_ships": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_standard_tenshioned_replenishment_alongside_method": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_improved_support_ship": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "support_ship_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_improved_repair_ship": {
+   "file": "MTG_naval_Support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "repair_ship_2"
+   ],
+   "subunits": [],
+   "folder": "mtgnavalsupportfolder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "gwtank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1918,
+   "modules": [
+    "tank_torsion_bar_suspension",
+    "tank_riveted_armor",
+    "tank_gasoline_engine",
+    "tank_diesel_engine",
+    "tank_petrol_electric_engine",
+    "tank_cast_armor",
+    "tank_christie_suspension",
+    "tank_bogie_suspension",
+    "tank_interleaved_suspension",
+    "tank_light_one_man_tank_turret",
+    "tank_light_two_man_tank_turret",
+    "tank_light_three_man_tank_turret",
+    "tank_light_fixed_superstructure_turret",
+    "tank_medium_one_man_tank_turret",
+    "tank_medium_two_man_tank_turret",
+    "tank_medium_three_man_tank_turret",
+    "tank_medium_fixed_superstructure_turret",
+    "tank_heavy_two_man_tank_turret",
+    "tank_heavy_three_man_tank_turret",
+    "tank_heavy_fixed_superstructure_turret",
+    "tank_super_heavy_four_man_tank_turret",
+    "tank_super_heavy_three_man_tank_turret",
+    "tank_modern_tank_turret",
+    "sloped_armor",
+    "extra_ammo_storage",
+    "wet_ammo_storage",
+    "smoke_launchers",
+    "expanded_fuel_tank"
+   ],
+   "equipments": [
+    "light_tank_chassis_0",
+    "medium_tank_chassis_0",
+    "heavy_tank_chassis_0",
+    "light_tank_destroyer_chassis_0",
+    "medium_tank_destroyer_chassis_0",
+    "heavy_tank_destroyer_chassis_0",
+    "light_tank_artillery_chassis_0",
+    "medium_tank_artillery_chassis_0",
+    "heavy_tank_artillery_chassis_0",
+    "light_tank_aa_chassis_0",
+    "medium_tank_aa_chassis_0",
+    "heavy_tank_aa_chassis_0"
+   ],
+   "subunits": [
+    "light_armor",
+    "medium_armor",
+    "heavy_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "light_tank_chassis_1",
+    "light_tank_destroyer_chassis_1",
+    "light_tank_artillery_chassis_1",
+    "light_tank_aa_chassis_1"
+   ],
+   "subunits": [
+    "light_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_tank_chassis_2",
+    "light_tank_destroyer_chassis_2",
+    "light_tank_artillery_chassis_2",
+    "light_tank_aa_chassis_2"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "amphibious_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [
+    "amphibious_tank_chassis_1"
+   ],
+   "subunits": [
+    "amphibious_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "amphibious_drive": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [
+    "amphibious_drive"
+   ],
+   "equipments": [
+    "light_tank_amphibious_chassis_0",
+    "medium_tank_amphibious_chassis_0",
+    "heavy_tank_amphibious_chassis_0",
+    "light_tank_amphibious_chassis_1",
+    "medium_tank_amphibious_chassis_1",
+    "heavy_tank_amphibious_chassis_1",
+    "light_tank_amphibious_chassis_2",
+    "medium_tank_amphibious_chassis_2",
+    "heavy_tank_amphibious_chassis_2",
+    "light_tank_amphibious_chassis_3",
+    "medium_tank_amphibious_chassis_3",
+    "heavy_tank_amphibious_chassis_3"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "light_tank_chassis_3",
+    "light_tank_destroyer_chassis_3",
+    "light_tank_artillery_chassis_3",
+    "light_tank_aa_chassis_3"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [
+    "medium_tank_chassis_1",
+    "medium_tank_destroyer_chassis_1",
+    "medium_tank_artillery_chassis_1",
+    "medium_tank_aa_chassis_1"
+   ],
+   "subunits": [
+    "medium_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "medium_tank_chassis_2",
+    "medium_tank_destroyer_chassis_2",
+    "medium_tank_artillery_chassis_2",
+    "medium_tank_aa_chassis_2"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "medium_tank_chassis_3",
+    "medium_tank_destroyer_chassis_3",
+    "medium_tank_artillery_chassis_3",
+    "medium_tank_aa_chassis_3"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "main_battle_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "modern_tank_chassis_1",
+    "modern_tank_destroyer_chassis_1",
+    "modern_tank_artillery_chassis_1",
+    "modern_tank_aa_chassis_1"
+   ],
+   "subunits": [
+    "modern_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_chassis_1",
+    "heavy_tank_destroyer_chassis_1",
+    "heavy_tank_artillery_chassis_1",
+    "heavy_tank_aa_chassis_1"
+   ],
+   "subunits": [
+    "heavy_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_chassis_2",
+    "heavy_tank_destroyer_chassis_2",
+    "heavy_tank_artillery_chassis_2",
+    "heavy_tank_aa_chassis_2"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_chassis_3",
+    "heavy_tank_destroyer_chassis_3",
+    "heavy_tank_artillery_chassis_3",
+    "heavy_tank_aa_chassis_3"
+   ],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "super_heavy_tank_chassis": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [
+    "tank_super_heavy_cannon"
+   ],
+   "equipments": [
+    "super_heavy_tank_chassis_1",
+    "super_heavy_tank_destroyer_chassis_1",
+    "super_heavy_tank_artillery_chassis_1",
+    "super_heavy_tank_aa_chassis_1"
+   ],
+   "subunits": [
+    "super_heavy_armor"
+   ],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armor_tech_1": {
+   "file": "NSB_armor.txt",
+   "year": 1936,
+   "modules": [
+    "tank_welded_armor"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armor_tech_2": {
+   "file": "NSB_armor.txt",
+   "year": 1938,
+   "modules": [
+    "armor_skirts"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armor_tech_3": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [
+    "lc_armored_skirts"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armor_tech_4": {
+   "file": "NSB_armor.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engine_tech_1": {
+   "file": "NSB_armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engine_tech_2": {
+   "file": "NSB_armor.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engine_tech_3": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engine_tech_4": {
+   "file": "NSB_armor.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "NOR_rikstanken_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1936,
+   "modules": [
+    "NOR_rikstanken_turret",
+    "NOR_tank_rikstanken_armor"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_advanced_flamethrower_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1941,
+   "modules": [
+    "advanced_flamethrower"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_lc_naval_engine_conversion_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_lc_transmission_improvements_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_lc_specialized_field_manuals_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_lc_weapon_fire_control_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_lc_high_impact_obliterator_cannon_tech": {
+   "file": "NSB_armor.txt",
+   "year": 1943,
+   "modules": [
+    "lc_high_impact_obliterator_cannon"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "nsb_armour_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "early_transport_plane": {
+   "file": "air_techs.txt",
+   "year": 1933,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_transport_plane": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "strategic_airlifter": {
+   "file": "air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_fighter": {
+   "file": "air_techs.txt",
+   "year": 1933,
+   "modules": [],
+   "equipments": [
+    "fighter_equipment_0"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_early_fighter": {
+   "file": "air_techs.txt",
+   "year": 1933,
+   "modules": [],
+   "equipments": [
+    "cv_fighter_equipment_0"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fighter1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "fighter_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_fighter1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "cv_fighter_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fighter2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "fighter_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_fighter2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "cv_fighter_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fighter3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "fighter_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_fighter3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "cv_fighter_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "jet_fighter1": {
+   "file": "air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "jet_fighter_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "jet_fighter2": {
+   "file": "air_techs.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [
+    "jet_fighter_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "supersonic_fighter1": {
+   "file": "air_techs.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [
+    "supersonic_fighter_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "CAS1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "CAS_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_CAS1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "cv_CAS_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "CAS2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "CAS_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_CAS2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "cv_CAS_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "CAS3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "CAS_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_CAS3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "cv_CAS_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "naval_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "nav_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_naval_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "cv_nav_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "naval_bomber2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "nav_bomber_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_naval_bomber2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "cv_nav_bomber_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "naval_bomber3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "nav_bomber_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "cv_naval_bomber3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "cv_nav_bomber_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_bomber": {
+   "file": "air_techs.txt",
+   "year": 1933,
+   "modules": [],
+   "equipments": [
+    "tac_bomber_equipment_0"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "heavy_fighter1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "heavy_fighter_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "heavy_fighter2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "heavy_fighter_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "heavy_fighter3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "heavy_fighter_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "scout_plane1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "scout_plane_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "scout_plane2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "scout_plane_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tactical_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "tac_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tactical_bomber2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "tac_bomber_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tactical_bomber3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "tac_bomber_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "jet_tactical_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "jet_tac_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "jet_tactical_bomber2": {
+   "file": "air_techs.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [
+    "jet_tac_bomber_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "strategic_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "strat_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "strategic_bomber2": {
+   "file": "air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "strat_bomber_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "strategic_bomber3": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "strat_bomber_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "jet_strategic_bomber1": {
+   "file": "air_techs.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [
+    "jet_strat_bomber_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "suicide_craft": {
+   "file": "air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "rocket_suicide_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "gwtank": {
+   "file": "armor.txt",
+   "year": 1918,
+   "modules": [],
+   "equipments": [
+    "gw_tank_equipment"
+   ],
+   "subunits": [
+    "light_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_tank": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "light_tank_equipment_1"
+   ],
+   "subunits": [
+    "light_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_td": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "light_tank_destroyer_equipment_1"
+   ],
+   "subunits": [
+    "light_tank_destroyer_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_art": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "light_tank_artillery_equipment_1"
+   ],
+   "subunits": [
+    "light_sp_artillery_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_spaa": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "light_tank_aa_equipment_1"
+   ],
+   "subunits": [
+    "light_sp_anti_air_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_tank": {
+   "file": "armor.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_tank_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_td": {
+   "file": "armor.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_tank_destroyer_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_art": {
+   "file": "armor.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_tank_artillery_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_spaa": {
+   "file": "armor.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_tank_aa_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "amphibious_tank": {
+   "file": "armor.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "amphibious_tank_equipment_1"
+   ],
+   "subunits": [
+    "amphibious_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "amphibious_tank_2": {
+   "file": "armor.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "amphibious_tank_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_tank": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "light_tank_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_td": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "light_tank_destroyer_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_art": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "light_tank_artillery_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_spaa": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "light_tank_aa_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_tank": {
+   "file": "armor.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "medium_tank_equipment_1"
+   ],
+   "subunits": [
+    "medium_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_td": {
+   "file": "armor.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "medium_tank_destroyer_equipment_1"
+   ],
+   "subunits": [
+    "medium_tank_destroyer_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_art": {
+   "file": "armor.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "medium_tank_artillery_equipment_1"
+   ],
+   "subunits": [
+    "medium_sp_artillery_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_spaa": {
+   "file": "armor.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "medium_tank_aa_equipment_1"
+   ],
+   "subunits": [
+    "medium_sp_anti_air_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_tank": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "medium_tank_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_td": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "medium_tank_destroyer_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_art": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "medium_tank_artillery_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_spaa": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "medium_tank_aa_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_tank": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "medium_tank_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_td": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "medium_tank_destroyer_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_art": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "medium_tank_artillery_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_spaa": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "medium_tank_aa_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "main_battle_tank": {
+   "file": "armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "modern_tank_equipment_1"
+   ],
+   "subunits": [
+    "modern_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_td": {
+   "file": "armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "modern_tank_destroyer_equipment_1"
+   ],
+   "subunits": [
+    "modern_tank_destroyer_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_art": {
+   "file": "armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "modern_tank_artillery_equipment_1"
+   ],
+   "subunits": [
+    "modern_sp_artillery_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_spaa": {
+   "file": "armor.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "modern_tank_aa_equipment_1"
+   ],
+   "subunits": [
+    "modern_sp_anti_air_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_tank": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_equipment_1"
+   ],
+   "subunits": [
+    "heavy_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_td": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_destroyer_equipment_1"
+   ],
+   "subunits": [
+    "heavy_tank_destroyer_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_art": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_artillery_equipment_1"
+   ],
+   "subunits": [
+    "heavy_sp_artillery_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_spaa": {
+   "file": "armor.txt",
+   "year": 1934,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_aa_equipment_1"
+   ],
+   "subunits": [
+    "heavy_sp_anti_air_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_tank": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_td": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_destroyer_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_art": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_artillery_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_spaa": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_aa_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_tank": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_td": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_destroyer_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_art": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_artillery_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_spaa": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "heavy_tank_aa_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "super_heavy_tank": {
+   "file": "armor.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "super_heavy_tank_equipment_1"
+   ],
+   "subunits": [
+    "super_heavy_armor"
+   ],
+   "folder": "armour_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "super_heavy_td": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "super_heavy_tank_destroyer_equipment_1"
+   ],
+   "subunits": [
+    "super_heavy_tank_destroyer_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "super_heavy_art": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "super_heavy_tank_artillery_equipment_1"
+   ],
+   "subunits": [
+    "super_heavy_sp_artillery_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "super_heavy_spaa": {
+   "file": "armor.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "super_heavy_tank_aa_equipment_1"
+   ],
+   "subunits": [
+    "super_heavy_sp_anti_air_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mountain_tanks": {
+   "file": "armor.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "jungle_tanks": {
+   "file": "armor.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "jungle_heavy_tanks": {
+   "file": "armor.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "gw_artillery": {
+   "file": "artillery.txt",
+   "year": 0,
+   "modules": [
+    "ship_anti_air_1",
+    "tank_small_cannon",
+    "secondary_turret_small_cannon"
+   ],
+   "equipments": [
+    "artillery_equipment_1"
+   ],
+   "subunits": [
+    "field_guns"
+   ],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "interwar_artillery": {
+   "file": "artillery.txt",
+   "year": 1936,
+   "modules": [
+    "tank_small_cannon_2",
+    "tank_close_support_gun"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "artillery1": {
+   "file": "artillery.txt",
+   "year": 1939,
+   "modules": [
+    "tank_medium_howitzer",
+    "tank_medium_cannon",
+    "lc_medium_cannon_turret",
+    "lc_assault_gun"
+   ],
+   "equipments": [
+    "artillery_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "artillery2": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "artillery3": {
+   "file": "artillery.txt",
+   "year": 1941,
+   "modules": [
+    "tank_medium_howitzer_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "artillery4": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [
+    "tank_medium_cannon_2"
+   ],
+   "equipments": [
+    "artillery_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "artillery5": {
+   "file": "artillery.txt",
+   "year": 1943,
+   "modules": [
+    "auto_loader",
+    "tank_heavy_howitzer"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mountain_gun": {
+   "file": "artillery.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "rocket_artillery": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [
+    "tank_rocket_launcher",
+    "rocket_rails",
+    "lc_rocket_launcher"
+   ],
+   "equipments": [
+    "rocket_artillery_equipment_1"
+   ],
+   "subunits": [
+    "rocket_battery"
+   ],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rocket_artillery2": {
+   "file": "artillery.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rocket_artillery3": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rocket_artillery4": {
+   "file": "artillery.txt",
+   "year": 1943,
+   "modules": [
+    "tank_rocket_launcher_2"
+   ],
+   "equipments": [
+    "rocket_artillery_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "interwar_antiair": {
+   "file": "artillery.txt",
+   "year": 1936,
+   "modules": [
+    "ship_anti_air_2",
+    "tank_auto_cannon",
+    "tank_anti_air_cannon",
+    "tank_heavy_cannon",
+    "lc_light_anti_air_battery"
+   ],
+   "equipments": [
+    "anti_air_equipment_1"
+   ],
+   "subunits": [
+    "anti_air_battery"
+   ],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antiair1": {
+   "file": "artillery.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antiair2": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [
+    "ship_anti_air_3",
+    "tank_auto_cannon_2",
+    "tank_anti_air_cannon_2",
+    "lc_heavy_anti_air_battery"
+   ],
+   "equipments": [
+    "anti_air_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antiair3": {
+   "file": "artillery.txt",
+   "year": 1941,
+   "modules": [
+    "tank_heavy_cannon_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antiair4": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antiair5": {
+   "file": "artillery.txt",
+   "year": 1943,
+   "modules": [
+    "ship_anti_air_4",
+    "tank_heavy_cannon_3",
+    "tank_anti_air_cannon_3",
+    "auto_loader",
+    "lc_heavy_anti_air_platform"
+   ],
+   "equipments": [
+    "anti_air_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "interwar_antitank": {
+   "file": "artillery.txt",
+   "year": 1936,
+   "modules": [
+    "tank_high_velocity_cannon",
+    "tank_heavy_cannon",
+    "tank_buster_1",
+    "lc_high_velocity_cannon_turret"
+   ],
+   "equipments": [
+    "anti_tank_equipment_1"
+   ],
+   "subunits": [
+    "anti_tank_battery"
+   ],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antitank1": {
+   "file": "artillery.txt",
+   "year": 1939,
+   "modules": [
+    "tank_medium_cannon",
+    "squeezebore_adaptor"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antitank2": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [
+    "tank_heavy_cannon_2",
+    "tank_buster_2"
+   ],
+   "equipments": [
+    "anti_tank_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antitank3": {
+   "file": "artillery.txt",
+   "year": 1941,
+   "modules": [
+    "tank_medium_cannon_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antitank4": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [
+    "tank_high_velocity_cannon_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "antitank5": {
+   "file": "artillery.txt",
+   "year": 1943,
+   "modules": [
+    "tank_high_velocity_cannon_3",
+    "tank_heavy_cannon_3",
+    "auto_loader",
+    "lc_heavy_high_velocity_cannons"
+   ],
+   "equipments": [
+    "anti_tank_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "SWE_bofors_antitank_gun": {
+   "file": "artillery.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_artillery_rocket_assisted_projectiles_tech": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_artillery_purpose_built_gun_motor_carriages_tech": {
+   "file": "artillery.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_shock_hardening_techniques": {
+   "file": "artillery.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_variable_time_fuze_shells": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "the_thunder_at_our_gates_artillery": {
+   "file": "artillery.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "sp_land_large_caliber_kinetic_energy_sabot_gd_tech": {
+   "file": "artillery.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_land_large_caliber_kinetic_energy_sabot_no_gd_tech": {
+   "file": "artillery.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_advance_sabot_shells": {
+   "file": "artillery.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "artillery_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "bba_early_transport_plane": {
+   "file": "bba_air_techs.txt",
+   "year": 1933,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "bba_improved_transport_plane": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "bba_strategic_airlifter": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "transport_plane_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "iw_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1926,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_0",
+    "small_plane_cas_airframe_0",
+    "small_plane_naval_bomber_airframe_0",
+    "small_plane_suicide_airframe_0",
+    "cv_small_plane_airframe_0",
+    "cv_small_plane_cas_airframe_0",
+    "cv_small_plane_naval_bomber_airframe_0",
+    "cv_small_plane_suicide_airframe_0"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_1",
+    "small_plane_cas_airframe_1",
+    "small_plane_naval_bomber_airframe_1",
+    "small_plane_suicide_airframe_1",
+    "cv_small_plane_airframe_1",
+    "cv_small_plane_cas_airframe_1",
+    "cv_small_plane_naval_bomber_airframe_1",
+    "cv_small_plane_suicide_airframe_1"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_2",
+    "small_plane_cas_airframe_2",
+    "small_plane_naval_bomber_airframe_2",
+    "small_plane_suicide_airframe_2",
+    "cv_small_plane_airframe_2",
+    "cv_small_plane_cas_airframe_2",
+    "cv_small_plane_naval_bomber_airframe_2",
+    "cv_small_plane_suicide_airframe_2"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_3",
+    "small_plane_cas_airframe_3",
+    "small_plane_naval_bomber_airframe_3",
+    "small_plane_suicide_airframe_3",
+    "cv_small_plane_airframe_3",
+    "cv_small_plane_cas_airframe_3",
+    "cv_small_plane_naval_bomber_airframe_3",
+    "cv_small_plane_suicide_airframe_3"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_4",
+    "small_plane_cas_airframe_4",
+    "small_plane_naval_bomber_airframe_4",
+    "small_plane_suicide_airframe_4",
+    "cv_small_plane_airframe_4",
+    "cv_small_plane_cas_airframe_4",
+    "cv_small_plane_naval_bomber_airframe_4",
+    "cv_small_plane_suicide_airframe_4"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "supersonic_small_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [
+    "small_plane_airframe_5"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "iw_medium_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1926,
+   "modules": [],
+   "equipments": [
+    "medium_plane_airframe_0",
+    "medium_plane_fighter_airframe_0",
+    "medium_plane_scout_plane_airframe_0"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_medium_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "medium_plane_airframe_1",
+    "medium_plane_fighter_airframe_1",
+    "medium_plane_scout_plane_airframe_1"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_medium_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "medium_plane_airframe_2",
+    "medium_plane_fighter_airframe_2",
+    "medium_plane_scout_plane_airframe_2"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_medium_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "medium_plane_airframe_3",
+    "medium_plane_fighter_airframe_3",
+    "medium_plane_scout_plane_airframe_3"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_medium_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "medium_plane_airframe_4",
+    "medium_plane_fighter_airframe_4",
+    "medium_plane_scout_plane_airframe_4"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "iw_large_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1926,
+   "modules": [],
+   "equipments": [
+    "large_plane_airframe_0",
+    "large_plane_maritime_patrol_plane_airframe_0"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_large_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "large_plane_airframe_1",
+    "large_plane_maritime_patrol_plane_airframe_1"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_large_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "large_plane_airframe_2",
+    "large_plane_maritime_patrol_plane_airframe_2"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_large_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "large_plane_airframe_3",
+    "large_plane_maritime_patrol_plane_airframe_3"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_large_airframe": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [
+    "large_plane_airframe_4",
+    "large_plane_maritime_patrol_plane_airframe_4"
+   ],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "early_bombs": {
+   "file": "bba_air_techs.txt",
+   "year": 1922,
+   "modules": [
+    "bomb_locks",
+    "small_bomb_bay",
+    "medium_bomb_bay",
+    "large_bomb_bay"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "heavy_bombs": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [
+    "heavy_bomb_locks"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armor_piercing_bombs": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [
+    "armor_piercing_bomb_locks"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "photo_reconnaisance": {
+   "file": "bba_air_techs.txt",
+   "year": 1922,
+   "modules": [
+    "recon_camera"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "air_torpedoe_1": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [
+    "torpedo_mounting"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "air_torpedoe_2": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [
+    "torpedo_mounting_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "air_torpedoe_3": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [
+    "torpedo_mounting_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aa_lmg": {
+   "file": "bba_air_techs.txt",
+   "year": 1922,
+   "modules": [
+    "light_mg_2x",
+    "light_mg_4x",
+    "lmg_defense_turret",
+    "lmg_defense_turret_2x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "survivability_studies": {
+   "file": "bba_air_techs.txt",
+   "year": 1939,
+   "modules": [
+    "self_sealing_fuel_tanks_small",
+    "self_sealing_fuel_tanks_medium",
+    "self_sealing_fuel_tanks_large",
+    "armor_plate_small",
+    "armor_plate_medium",
+    "armor_plate_large"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aa_hmg": {
+   "file": "bba_air_techs.txt",
+   "year": 1939,
+   "modules": [
+    "heavy_mg_2x",
+    "heavy_mg_4x",
+    "hmg_defense_turret",
+    "hmg_defense_turret_2x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aa_cannon_1": {
+   "file": "bba_air_techs.txt",
+   "year": 1939,
+   "modules": [
+    "aircraft_cannon_1_1x",
+    "aircraft_cannon_1_2x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aa_cannon_2": {
+   "file": "bba_air_techs.txt",
+   "year": 1943,
+   "modules": [
+    "large_aircraft_cannon_1x",
+    "large_aircraft_cannon_2x",
+    "cannon_defense_turret",
+    "cannon_defense_turret_2x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aa_cannon_3": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [
+    "aircraft_cannon_2_1x",
+    "aircraft_cannon_2_2x",
+    "cannon_defense_turret",
+    "cannon_defense_turret_2x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engines_1": {
+   "file": "bba_air_techs.txt",
+   "year": 1922,
+   "modules": [
+    "engine_1_1x",
+    "engine_1_2x",
+    "engine_1_3x",
+    "engine_1_4x",
+    "engine_1_6x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engines_2": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [
+    "engine_2_1x",
+    "engine_2_2x",
+    "engine_2_3x",
+    "engine_2_4x",
+    "engine_2_6x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engines_3": {
+   "file": "bba_air_techs.txt",
+   "year": 1940,
+   "modules": [
+    "engine_3_1x",
+    "engine_3_2x",
+    "engine_3_3x",
+    "engine_3_4x",
+    "engine_3_6x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "engines_4": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [
+    "engine_4_1x",
+    "engine_4_2x",
+    "engine_4_3x",
+    "engine_4_4x",
+    "engine_4_6x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "range_improvements": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [
+    "fuel_tanks_small",
+    "fuel_tanks_medium",
+    "fuel_tanks_large",
+    "drop_tanks"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "aircraft_construction": {
+   "file": "bba_air_techs.txt",
+   "year": 1936,
+   "modules": [
+    "dive_brakes_small",
+    "non_strategic_materials_small",
+    "floats",
+    "non_strategic_materials_medium",
+    "flying_boat_medium",
+    "non_strategic_materials_large",
+    "flying_boat_large"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "suicide_charge": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [
+    "fixed_explosive_charge"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_centrifugal_jet_tech": {
+   "file": "bba_air_techs.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "reinforced_wings_mothership": {
+   "file": "bba_air_techs.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "miniature_fighters": {
+   "file": "bba_air_techs.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "aerial_hangars": {
+   "file": "bba_air_techs.txt",
+   "year": 1946,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "bba_air_techs_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "electronic_mechanical_engineering": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1936,
+   "modules": [
+    "ship_fire_control_system_0"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "radio": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 0,
+   "modules": [
+    "tank_radio_1",
+    "radio_navigation_1",
+    "lc_radio_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_radio": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [
+    "radio_navigation_2",
+    "tank_radio_2",
+    "lc_radio_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_radio": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1941,
+   "modules": [
+    "tank_radio_3",
+    "lc_radio_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "radio_detection": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "cavity_magnatron": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [
+    "ship_radar_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "centimetric_radar": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [
+    "air_air_radar_1",
+    "air_ground_radar_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "phased_array": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1941,
+   "modules": [
+    "air_air_radar_2",
+    "ship_radar_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "monopulse_radar": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1942,
+   "modules": [
+    "ship_radar_4",
+    "air_ground_radar_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "mechanical_computing": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 0,
+   "modules": [
+    "bomb_sights_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "computing_machine": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_computing_machine": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [
+    "stabilizer",
+    "bomb_sights_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_computing_machine": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_encryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_encryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_encryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_decryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_decryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_decryption": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_fire_control_system": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 0,
+   "modules": [
+    "ship_fire_control_system_1"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_fire_control_system": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1939,
+   "modules": [
+    "ship_fire_control_system_2"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_fire_control_system": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1941,
+   "modules": [
+    "ship_fire_control_system_3"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_fortification_tech": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "land_fort_tech_1": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1938,
+   "modules": [
+    "lc_bunker_emplacement"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "land_fort_tech_2": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "coastal_fort_tech_1": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "coastal_fort_tech_2": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "experimental_rockets": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rocket_engines": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1944,
+   "modules": [
+    "rocket_engine_1"
+   ],
+   "equipments": [
+    "rocket_interceptor_equipment_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "sp_rockets_improved_guidance": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1943,
+   "modules": [
+    "guided_anti_ship_missile"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_rockets_rocket_bomber": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1944,
+   "modules": [
+    "rocket_propelled_bombs"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_rockets_improved_rocket_bomber": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1945,
+   "modules": [
+    "improved_rocket_propelled_bombs"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "improved_rocket_engines": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1945,
+   "modules": [
+    "rocket_engine_2"
+   ],
+   "equipments": [
+    "rocket_interceptor_equipment_2"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_rocket_engines": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1946,
+   "modules": [
+    "rocket_engine_3",
+    "guided_anti_ship_missile"
+   ],
+   "equipments": [
+    "rocket_interceptor_equipment_3"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "jet_engines": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1944,
+   "modules": [
+    "tank_gas_turbine_engine",
+    "jet_engine_1x",
+    "jet_engine_2x",
+    "jet_engine_3x",
+    "jet_engine_4x",
+    "jet_engine_6x"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "atomic_research": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "nuclear_reactor": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "nuclear_reactor_heavy_water": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "nukes": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "lar_decryption_bonus_tech": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_rockets_dual_chamber_rocket_engine_1": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1944,
+   "modules": [
+    "rocket_engine_2"
+   ],
+   "equipments": [
+    "rocket_interceptor_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_rockets_dual_chamber_rocket_engine_2": {
+   "file": "electronic_mechanical_engineering.txt",
+   "year": 1946,
+   "modules": [
+    "rocket_engine_3"
+   ],
+   "equipments": [
+    "rocket_interceptor_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "electronics_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "basic_machine_tools": {
+   "file": "industry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_machine_tools": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_machine_tools": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "assembly_line_production": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "flexible_line": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "streamlined_line": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_equipment_conversion": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_equipment_conversion": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "concentrated_industry": {
+   "file": "industry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "concentrated_industry2": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "concentrated_industry3": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "concentrated_industry4": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "concentrated_industry5": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "dispersed_industry": {
+   "file": "industry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "dispersed_industry2": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "dispersed_industry3": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "dispersed_industry4": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "dispersed_industry5": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_silos": {
+   "file": "industry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_refining": {
+   "file": "industry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_refining2": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_refining3": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_refining4": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "fuel_refining5": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "synth_oil_experiments": {
+   "file": "industry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "oil_processing": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_oil_processing": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_oil_processing": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_oil_processing": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rubber_processing": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_rubber_processing": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_rubber_processing": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "modern_rubber_processing": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "construction1": {
+   "file": "industry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "excavation1": {
+   "file": "industry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "construction2": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "excavation2": {
+   "file": "industry.txt",
+   "year": 1937,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "construction3": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "excavation3": {
+   "file": "industry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "construction4": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "excavation4": {
+   "file": "industry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "construction5": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "excavation5": {
+   "file": "industry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "industry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "infantry_weapons": {
+   "file": "infantry.txt",
+   "year": 1918,
+   "modules": [
+    "tank_heavy_machine_gun",
+    "secondary_turret_hmg",
+    "additional_machine_guns"
+   ],
+   "equipments": [
+    "infantry_equipment_0"
+   ],
+   "subunits": [
+    "infantry"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "infantry_weapons1": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "infantry_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "infantry_weapons2": {
+   "file": "infantry.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_infantry_weapons": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "infantry_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_infantry_weapons_2": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "infantry_at": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "infantry_at2": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_infantry_weapons": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "infantry_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_infantry_weapons2": {
+   "file": "infantry.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "paratroopers": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "paratrooper",
+    "hq_paratrooper"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "paratroopers2": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "paratroopers3": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "marines": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "marine"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "marines2": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "marines3": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_mountaineers": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "mountaineers"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_mountaineers2": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_mountaineers3": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rangers_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "ranger_battalion"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rangers_tech2": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "rangers_tech3": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_special_forces": {
+   "file": "infantry.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_special_forces": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_special_forces": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "extreme_environment_training": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "survival_training": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "elite_forces": {
+   "file": "infantry.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "jungle_warfare": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "jungle_training_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "desert_training_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "hills_training_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "urban_training_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "SWI_mountaineer_paratroopers_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "HUN_light_infantry_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "mountain_warfare": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "mountain_defensive_training": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "night_vision": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "night_vision2": {
+   "file": "infantry.txt",
+   "year": 1946,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "support_weapons": {
+   "file": "infantry.txt",
+   "year": 1918,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "fire_support",
+    "mot_fire_support"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "support_weapons2": {
+   "file": "infantry.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "support_weapons3": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "support_weapons4": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_trucks": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [
+    "tank_wheeled_suspension"
+   ],
+   "equipments": [
+    "motorized_equipment_0"
+   ],
+   "subunits": [
+    "mot_anti_tank_brigade",
+    "mot_artillery_brigade",
+    "mot_anti_air_brigade",
+    "hq_motorized"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "motorised_infantry": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "motorized_equipment_1"
+   ],
+   "subunits": [
+    "motorized"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "motorized_rocket_unit": {
+   "file": "infantry.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "motorized_rocket_equipment_1"
+   ],
+   "subunits": [
+    "motorized_rocket_brigade"
+   ],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armored_car1": {
+   "file": "infantry.txt",
+   "year": 1914,
+   "modules": [],
+   "equipments": [
+    "gw_armored_car_equipment"
+   ],
+   "subunits": [
+    "armored_car"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armored_car2": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "armored_car_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armored_car3": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "armored_car_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armored_car_at_upgrade": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "armored_car_at_equipment"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "SWE_lynx_armored_car": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "mechanised_infantry": {
+   "file": "infantry.txt",
+   "year": 1940,
+   "modules": [
+    "tank_half_track_suspension"
+   ],
+   "equipments": [
+    "mechanized_equipment_1"
+   ],
+   "subunits": [
+    "mechanized"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "militia_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "militia"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "amphibious_mechanized_infantry": {
+   "file": "infantry.txt",
+   "year": 1941,
+   "modules": [],
+   "equipments": [
+    "amphibious_mechanized_equipment_1"
+   ],
+   "subunits": [
+    "amphibious_mechanized"
+   ],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "amphibious_mechanized_infantry_2": {
+   "file": "infantry.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [
+    "amphibious_mechanized_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mechanised_infantry2": {
+   "file": "infantry.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [
+    "mechanized_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "mechanised_infantry3": {
+   "file": "infantry.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "mechanized_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "infantry_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "bicycle_infantry": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "bicycle_battalion"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "JAP_silver_wheels": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "JAP_lighter_tanks": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "camelry": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "camelry"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "elephantry": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "elephantry"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "penal_infantry": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "penal_battalion"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "blackshirt_assault_battalion_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "blackshirt_assault_battalion"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "mountain_warfare_militias_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "ETH_improved_irregular_infantry_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "molotov_cocktails_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "winter_logistics_support_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "winter_logistics_support"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "long_range_patrol_support_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "long_range_patrol_support"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sami_pathfinders_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "lotta_svard_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "SWE_sami_support_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "TOA_jungle_pioneers_support_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "jungle_pioneers_support"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "ToA_river_boats_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sturmtruppe_battalion_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "sturmtruppe_battalion"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "GER_heavy_armored_car": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "BEL_chasseurs_ardennais": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "BEL_chasseurs_ardennais_ncns": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "uranium_tipped_bullets": {
+   "file": "infantry.txt",
+   "year": 1947,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "PHI_battalion_combat_teams": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "revolutionary_mass_assault": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "MUN_CZE_establish_air_defense_zones": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_merge_the_financial_and_state_guard_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_anti_tank_development_tech": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_horska_artillery": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_recon_in_force": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_improved_supply_dumps": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_intergrate_fortification_engineers": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "MUN_camo_netting": {
+   "file": "infantry.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "northern_territory_recon_support_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "northern_territory_recon_support"
+   ],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "TtbE_river_fleet_tech": {
+   "file": "infantry.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "early_destroyer": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "destroyer_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_destroyer": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "destroyer_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_destroyer": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "destroyer_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_destroyer": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "destroyer_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_light_cruiser": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "light_cruiser_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_light_cruiser": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "light_cruiser_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_light_cruiser": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "light_cruiser_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_light_cruiser": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "light_cruiser_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_heavy_cruiser": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "heavy_cruiser_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_heavy_cruiser": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "heavy_cruiser_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_heavy_cruiser": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "heavy_cruiser_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_heavy_cruiser": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "heavy_cruiser_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_battlecruiser": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "battle_cruiser_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_battlecruiser": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "battle_cruiser_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_battleship": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "battleship_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_battleship": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "battleship_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_battleship": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "battleship_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_battleship": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "battleship_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "heavy_battleship": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "SH_battleship_1"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "heavy_battleship2": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "SH_battleship_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "transport": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "landing_craft": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "floating_harbor_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tank_landing_craft": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_carrier": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "carrier_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_carrier": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "carrier_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_carrier": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "carrier_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_carrier": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "carrier_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "early_submarine": {
+   "file": "naval.txt",
+   "year": 1922,
+   "modules": [],
+   "equipments": [
+    "submarine_1"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_submarine": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "submarine_2"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "improved_submarine": {
+   "file": "naval.txt",
+   "year": 1940,
+   "modules": [],
+   "equipments": [
+    "submarine_3"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_submarine": {
+   "file": "naval.txt",
+   "year": 1944,
+   "modules": [],
+   "equipments": [
+    "submarine_4"
+   ],
+   "subunits": [],
+   "folder": "naval_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "torpedo_cruiser": {
+   "file": "naval.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "torpedo_cruiser"
+   ],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "fleet_submarines": {
+   "file": "naval.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "advanced_modern_tank_turret_tech": {
+   "file": "special_projects_tech.txt",
+   "year": 1936,
+   "modules": [
+    "advanced_modern_tank_turret"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "land_multi_charge_large_caliber_gun_tech": {
+   "file": "special_projects_tech.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "commercial_nuclear_reactor_tech": {
+   "file": "special_projects_tech.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "stronghold_network_tech": {
+   "file": "special_projects_tech.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "isotope_separation_centrifugal": {
+   "file": "special_projects_tech.txt",
+   "year": 1943,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "thermonuclear_bombs": {
+   "file": "special_projects_tech.txt",
+   "year": 1950,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_support": {
+   "file": "support.txt",
+   "year": 1918,
+   "modules": [],
+   "equipments": [
+    "support_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_engineers": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "engineer",
+    "hq_engineer"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_engineers2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [
+    "dozer_blade"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_engineers3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [
+    "lc_obstacle_clearance_gear"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_engineers4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_recon": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "recon",
+    "mot_recon",
+    "armored_car_recon",
+    "light_tank_recon",
+    "hq_recon"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_recon2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_recon3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_recon4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_military_police": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "military_police",
+    "hq_military_police"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_military_police2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_military_police3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_military_police4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "camicie_nere_security_militias": {
+   "file": "support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "tech_maintenance_company": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "maintenance_company",
+    "hq_maintenance"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_maintenance_company2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [
+    "easy_maintenance"
+   ],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_maintenance_company3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_maintenance_company4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_field_hospital": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "field_hospital",
+    "hq_field_hospital"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_field_hospital2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_field_hospital3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_field_hospital4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "SWI_saint_bernard_tech": {
+   "file": "support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "NORDIC_supportCollaboration_tech": {
+   "file": "support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "tech_logistics_company": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "logistics_company",
+    "hq_logistics"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_logistics_company2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_logistics_company3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_logistics_company4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_signal_company": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "signal_company",
+    "hq_signal"
+   ],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_signal_company2": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_signal_company3": {
+   "file": "support.txt",
+   "year": 1942,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_signal_company4": {
+   "file": "support.txt",
+   "year": 1945,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "basic_train": {
+   "file": "support.txt",
+   "year": 1910,
+   "modules": [],
+   "equipments": [
+    "train_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "railway_gun": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [
+    "lc_hull_mounted_railway_gun"
+   ],
+   "equipments": [
+    "railway_gun_equipment_1"
+   ],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "wartime_train": {
+   "file": "support.txt",
+   "year": 1939,
+   "modules": [],
+   "equipments": [
+    "train_equipment_2"
+   ],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "armored_train": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [
+    "train_equipment_3"
+   ],
+   "subunits": [],
+   "folder": "support_folder",
+   "has_allow": false,
+   "is_doctrine": false
+  },
+  "tech_recon_focus_bonus": {
+   "file": "support.txt",
+   "year": 0,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_engineer_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "armored_engineer"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_maintenance_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "armored_maintenance"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_signal_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [
+    "lc_command_center"
+   ],
+   "equipments": [],
+   "subunits": [
+    "armored_signal"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_helicopter_transport_pods_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "helicopter_transport"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_helicopter_artillery_observers_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "helicopter_recon"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_helicopter_med_evac_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [],
+   "subunits": [
+    "helicopter_field_hospital"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "sp_armored_motorized_military_police_tech": {
+   "file": "support.txt",
+   "year": 1938,
+   "modules": [],
+   "equipments": [
+    "motorbike_equipment_1"
+   ],
+   "subunits": [
+    "motorized_military_police"
+   ],
+   "folder": "support_folder",
+   "has_allow": true,
+   "is_doctrine": false
+  },
+  "AST_war_carriers_tech": {
+   "file": "support.txt",
+   "year": 1936,
+   "modules": [],
+   "equipments": [],
+   "subunits": [],
+   "folder": null,
+   "has_allow": true,
+   "is_doctrine": false
+  }
+ }
+}

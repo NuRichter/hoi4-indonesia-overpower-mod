@@ -1,0 +1,2055 @@
+{
+ "best_by_category": {
+  "plane_engine_type": [
+   "engine_4_1x",
+   1944
+  ],
+  "twin_plane_engine_type": [
+   "engine_4_2x",
+   1944
+  ],
+  "medium_plane_engine_type": [
+   "engine_4_3x",
+   1944
+  ],
+  "quad_large_plane_engine_type": [
+   "engine_4_4x",
+   1944
+  ],
+  "large_plane_engine_type": [
+   "engine_4_6x",
+   1944
+  ],
+  "plane_jet_engine_type": [
+   "jet_engine_1x",
+   1944
+  ],
+  "twin_plane_jet_engine_type": [
+   "jet_engine_2x",
+   1944
+  ],
+  "medium_plane_jet_engine_type": [
+   "jet_engine_3x",
+   1944
+  ],
+  "quad_large_plane_jet_engine_type": [
+   "jet_engine_4x",
+   1944
+  ],
+  "large_plane_jet_engine_type": [
+   "jet_engine_6x",
+   1944
+  ],
+  "plane_rocket_engine_type": [
+   "rocket_engine_3",
+   1946
+  ],
+  "fighter_weapon": [
+   "aircraft_cannon_2_2x",
+   1945
+  ],
+  "cas_weapon": [
+   "tank_buster_2",
+   1940
+  ],
+  "tac_weapon": [
+   "medium_bomb_bay",
+   1922
+  ],
+  "strat_weapon": [
+   "improved_rocket_propelled_bombs",
+   1945
+  ],
+  "nav_bomber_weapon": [
+   "guided_anti_ship_missile",
+   1946
+  ],
+  "recon_camera": [
+   "recon_camera",
+   1922
+  ],
+  "mine_warfare_offense": [
+   "airdropped_mines",
+   1942
+  ],
+  "kamikaze_bomber_weapon": [
+   "fixed_explosive_charge",
+   1944
+  ],
+  "plane_special_module_small": [
+   "self_sealing_fuel_tanks_small",
+   1939
+  ],
+  "plane_special_module_medium": [
+   "self_sealing_fuel_tanks_medium",
+   1939
+  ],
+  "mine_warfare_defense": [
+   "demining_coil",
+   1942
+  ],
+  "plane_special_module_large": [
+   "self_sealing_fuel_tanks_large",
+   1939
+  ],
+  "plane_special_module_bomb_sights": [
+   "bomb_sights_2",
+   1940
+  ],
+  "plane_special_module_radio_navigation": [
+   "radio_navigation_2",
+   1938
+  ],
+  "plane_special_module_air_ground_radar": [
+   "air_ground_radar_2",
+   1942
+  ],
+  "plane_special_module_air_air_radar": [
+   "air_air_radar_2",
+   1941
+  ],
+  "plane_special_module_defense_turret": [
+   "cannon_defense_turret",
+   1945
+  ],
+  "plane_special_module_defense_turret_x2": [
+   "cannon_defense_turret_2x",
+   1945
+  ],
+  "ship_light_battery": [
+   "ship_light_battery_4",
+   1944
+  ],
+  "dp_light_battery": [
+   "dp_light_battery_4",
+   1944
+  ],
+  "ship_heavy_battery": [
+   "ship_heavy_battery_4",
+   1944
+  ],
+  "ship_super_heavy_battery": [
+   "ship_super_heavy_battery_1",
+   1936
+  ],
+  "ship_medium_battery": [
+   "ship_medium_battery_4",
+   1944
+  ],
+  "ship_light_medium_battery": [
+   "ship_light_medium_battery_4",
+   1944
+  ],
+  "ship_secondaries": [
+   "ship_secondaries_2",
+   1936
+  ],
+  "ship_dp_secondaries": [
+   "dp_ship_secondaries_4",
+   1944
+  ],
+  "ship_anti_air": [
+   "ship_anti_air_4",
+   1943
+  ],
+  "ship_fire_control_system": [
+   "ship_fire_control_system_3",
+   1941
+  ],
+  "ship_radar": [
+   "ship_radar_4",
+   1942
+  ],
+  "light_ship_engine": [
+   "light_ship_engine_4",
+   1943
+  ],
+  "sub_ship_engine": [
+   "sub_ship_engine_4",
+   1943
+  ],
+  "sub_ship_nuclear_engine": [
+   "sub_ship_nuclear_engine_1",
+   -1
+  ],
+  "cruiser_ship_engine": [
+   "cruiser_ship_engine_4",
+   1943
+  ],
+  "heavy_ship_engine": [
+   "heavy_ship_engine_4",
+   1943
+  ],
+  "heavy_ship_nuclear_engine": [
+   "heavy_ship_nuclear_engine_1",
+   -1
+  ],
+  "carrier_ship_engine": [
+   "carrier_ship_engine_4",
+   1943
+  ],
+  "carrier_ship_nuclear_engine": [
+   "carrier_ship_nuclear_engine_1",
+   -1
+  ],
+  "ship_torpedo": [
+   "ship_torpedo_4",
+   1944
+  ],
+  "ship_torpedo_sub": [
+   "ship_torpedo_sub_4",
+   1944
+  ],
+  "ship_mine_layer": [
+   "ship_mine_layer_1",
+   1922
+  ],
+  "ship_mine_layer_sub": [
+   "ship_mine_layer_sub",
+   1922
+  ],
+  "ship_mine_warfare": [
+   "ship_mine_sweeper_1",
+   1922
+  ],
+  "ship_depth_charge": [
+   "ship_depth_charge_4",
+   1943
+  ],
+  "ship_sub_snorkel": [
+   "ship_sub_snorkel_2",
+   1943
+  ],
+  "ship_sub_coating": [
+   "ship_anechoic_tile",
+   -1
+  ],
+  "ship_light_battery_sub": [
+   "ship_light_battery_sub",
+   -1
+  ],
+  "ship_airplane_launcher": [
+   "ship_airplane_launcher_2",
+   1936
+  ],
+  "ship_seaplane_tender": [
+   "ship_seaplane_tender_2",
+   1936
+  ],
+  "ship_deck_space": [
+   "ship_deck_space",
+   1922
+  ],
+  "big_ship_deck_space": [
+   "big_ship_deck_space",
+   -1
+  ],
+  "ship_escort_deck_space": [
+   "ship_escort_deck_space",
+   -1
+  ],
+  "ship_submarine_deck_space": [
+   "ship_submarine_deck_space",
+   -1
+  ],
+  "ship_rocket": [
+   "sub_missile_launcher",
+   -1
+  ],
+  "ship_nuclear_rocket": [
+   "slbm_launcher",
+   -1
+  ],
+  "ship_extra_fuel_tank": [
+   "ship_extra_fuel_tank",
+   1936
+  ],
+  "ship_sonar": [
+   "ship_sonar_4",
+   1943
+  ],
+  "ship_heavy_armor": [
+   "ship_armor_shbb",
+   1936
+  ],
+  "ship_cruiser_armor": [
+   "ship_armor_cruiser_3",
+   1936
+  ],
+  "ship_carrier_armor": [
+   "ship_armor_carrier_deck",
+   1922
+  ],
+  "ship_ice_carrier_armor": [
+   "ship_armor_ice_carrier_deck_3",
+   1944
+  ],
+  "tank_engine_type": [
+   "tank_gas_turbine_engine",
+   1944
+  ],
+  "tank_armor_type": [
+   "tank_welded_armor",
+   1936
+  ],
+  "tank_suspension_type": [
+   "tank_torsion_bar_suspension",
+   1918
+  ],
+  "tank_non_tracked_suspension_type": [
+   "tank_half_track_suspension",
+   1940
+  ],
+  "tank_light_turret_type": [
+   "NOR_rikstanken_turret",
+   1936
+  ],
+  "tank_medium_turret_type": [
+   "tank_medium_two_man_tank_turret",
+   1918
+  ],
+  "tank_heavy_turret_type": [
+   "tank_heavy_two_man_tank_turret",
+   1918
+  ],
+  "tank_super_heavy_turret_type": [
+   "tank_super_heavy_three_man_tank_turret",
+   1918
+  ],
+  "tank_modern_turret_type": [
+   "tank_modern_tank_turret",
+   1918
+  ],
+  "tank_small_main_armament": [
+   "tank_auto_cannon_2",
+   1940
+  ],
+  "tank_flamethrower": [
+   "advanced_flamethrower",
+   1941
+  ],
+  "tank_medium_main_armament": [
+   "tank_rocket_launcher_2",
+   1943
+  ],
+  "tank_heavy_main_armament": [
+   "tank_high_velocity_cannon_3",
+   1943
+  ],
+  "tank_super_heavy_main_armament": [
+   "tank_super_heavy_cannon",
+   1941
+  ],
+  "tank_radio_module": [
+   "tank_radio_3",
+   1941
+  ],
+  "tank_special_module": [
+   "auto_loader",
+   1943
+  ],
+  "tank_secondary_turret": [
+   "secondary_turret_hmg",
+   1918
+  ]
+ },
+ "modules": {
+  "engine_1_1x": {
+   "category": "plane_engine_type",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_1_2x": {
+   "category": "twin_plane_engine_type",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_1_3x": {
+   "category": "medium_plane_engine_type",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_1_4x": {
+   "category": "quad_large_plane_engine_type",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_1_6x": {
+   "category": "large_plane_engine_type",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_2_1x": {
+   "category": "plane_engine_type",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_2_2x": {
+   "category": "twin_plane_engine_type",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_2_3x": {
+   "category": "medium_plane_engine_type",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_2_4x": {
+   "category": "quad_large_plane_engine_type",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_2_6x": {
+   "category": "large_plane_engine_type",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_3_1x": {
+   "category": "plane_engine_type",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_3_2x": {
+   "category": "twin_plane_engine_type",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_3_3x": {
+   "category": "medium_plane_engine_type",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_3_4x": {
+   "category": "quad_large_plane_engine_type",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_3_6x": {
+   "category": "large_plane_engine_type",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_4_1x": {
+   "category": "plane_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_4_2x": {
+   "category": "twin_plane_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_4_3x": {
+   "category": "medium_plane_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_4_4x": {
+   "category": "quad_large_plane_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "engine_4_6x": {
+   "category": "large_plane_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_1x": {
+   "category": "plane_jet_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_2x": {
+   "category": "twin_plane_jet_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_3x": {
+   "category": "medium_plane_jet_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_4x": {
+   "category": "quad_large_plane_jet_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_6x": {
+   "category": "large_plane_jet_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_axial_1x": {
+   "category": "plane_jet_engine_type",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_axial_2x": {
+   "category": "twin_plane_jet_engine_type",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_axial_3x": {
+   "category": "medium_plane_jet_engine_type",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_axial_4x": {
+   "category": "quad_large_plane_jet_engine_type",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "jet_engine_axial_6x": {
+   "category": "large_plane_jet_engine_type",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "rocket_engine_1": {
+   "category": "plane_rocket_engine_type",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "rocket_engine_2": {
+   "category": "plane_rocket_engine_type",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "rocket_engine_3": {
+   "category": "plane_rocket_engine_type",
+   "year": 1946,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_mg_2x": {
+   "category": "fighter_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_mg_4x": {
+   "category": "fighter_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_mg_2x": {
+   "category": "fighter_weapon",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_mg_4x": {
+   "category": "fighter_weapon",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "aircraft_cannon_1_1x": {
+   "category": "fighter_weapon",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "aircraft_cannon_1_2x": {
+   "category": "fighter_weapon",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "aircraft_cannon_2_1x": {
+   "category": "fighter_weapon",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "aircraft_cannon_2_2x": {
+   "category": "fighter_weapon",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "large_aircraft_cannon_1x": {
+   "category": "fighter_weapon",
+   "year": 1943,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "large_aircraft_cannon_2x": {
+   "category": "fighter_weapon",
+   "year": 1943,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "bomb_locks": {
+   "category": "cas_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_bomb_locks": {
+   "category": "cas_weapon",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "armor_piercing_bomb_locks": {
+   "category": "cas_weapon",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "rocket_rails": {
+   "category": "cas_weapon",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "small_bomb_bay": {
+   "category": "cas_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "medium_bomb_bay": {
+   "category": "tac_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "large_bomb_bay": {
+   "category": "strat_weapon",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_buster_1": {
+   "category": "cas_weapon",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_buster_2": {
+   "category": "cas_weapon",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "torpedo_mounting": {
+   "category": "nav_bomber_weapon",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "torpedo_mounting_2": {
+   "category": "nav_bomber_weapon",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "torpedo_mounting_3": {
+   "category": "nav_bomber_weapon",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "recon_camera": {
+   "category": "recon_camera",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "airdropped_mines": {
+   "category": "mine_warfare_offense",
+   "year": 1942,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "guided_anti_ship_missile": {
+   "category": "nav_bomber_weapon",
+   "year": 1946,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "fixed_explosive_charge": {
+   "category": "kamikaze_bomber_weapon",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "earthshaker_bomb_release": {
+   "category": "strat_weapon",
+   "year": 0,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "rocket_propelled_bombs": {
+   "category": "strat_weapon",
+   "year": 1944,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "improved_rocket_propelled_bombs": {
+   "category": "strat_weapon",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "armor_plate_small": {
+   "category": "plane_special_module_small",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "fuel_tanks_small": {
+   "category": "plane_special_module_small",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "self_sealing_fuel_tanks_small": {
+   "category": "plane_special_module_small",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "non_strategic_materials_small": {
+   "category": "plane_special_module_small",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "drop_tanks": {
+   "category": "plane_special_module_small",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dive_brakes_small": {
+   "category": "plane_special_module_small",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "floats": {
+   "category": "plane_special_module_small",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "armor_plate_medium": {
+   "category": "plane_special_module_medium",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "fuel_tanks_medium": {
+   "category": "plane_special_module_medium",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "self_sealing_fuel_tanks_medium": {
+   "category": "plane_special_module_medium",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "non_strategic_materials_medium": {
+   "category": "plane_special_module_medium",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "flying_boat_medium": {
+   "category": "plane_special_module_medium",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "demining_coil": {
+   "category": "mine_warfare_defense",
+   "year": 1942,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "armor_plate_large": {
+   "category": "plane_special_module_large",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "fuel_tanks_large": {
+   "category": "plane_special_module_large",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "self_sealing_fuel_tanks_large": {
+   "category": "plane_special_module_large",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "non_strategic_materials_large": {
+   "category": "plane_special_module_large",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "flying_boat_large": {
+   "category": "plane_special_module_large",
+   "year": 1936,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "bomb_sights_1": {
+   "category": "plane_special_module_bomb_sights",
+   "year": 1,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "bomb_sights_2": {
+   "category": "plane_special_module_bomb_sights",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "radio_navigation_1": {
+   "category": "plane_special_module_radio_navigation",
+   "year": 1,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "radio_navigation_2": {
+   "category": "plane_special_module_radio_navigation",
+   "year": 1938,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "air_ground_radar_1": {
+   "category": "plane_special_module_air_ground_radar",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "air_ground_radar_2": {
+   "category": "plane_special_module_air_ground_radar",
+   "year": 1942,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "air_air_radar_1": {
+   "category": "plane_special_module_air_air_radar",
+   "year": 1940,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "air_air_radar_2": {
+   "category": "plane_special_module_air_air_radar",
+   "year": 1941,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "lmg_defense_turret": {
+   "category": "plane_special_module_defense_turret",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "lmg_defense_turret_2x": {
+   "category": "plane_special_module_defense_turret_x2",
+   "year": 1922,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "hmg_defense_turret": {
+   "category": "plane_special_module_defense_turret",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "hmg_defense_turret_2x": {
+   "category": "plane_special_module_defense_turret_x2",
+   "year": 1939,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cannon_defense_turret": {
+   "category": "plane_special_module_defense_turret",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cannon_defense_turret_2x": {
+   "category": "plane_special_module_defense_turret_x2",
+   "year": 1945,
+   "file": "00_plane_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_battery_1": {
+   "category": "ship_light_battery",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_battery_2": {
+   "category": "ship_light_battery",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_battery_3": {
+   "category": "ship_light_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_battery_4": {
+   "category": "ship_light_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_light_battery_1": {
+   "category": "dp_light_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_light_battery_2": {
+   "category": "dp_light_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_light_battery_3": {
+   "category": "dp_light_battery",
+   "year": 1940,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_light_battery_4": {
+   "category": "dp_light_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_heavy_battery_1": {
+   "category": "ship_heavy_battery",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_heavy_battery_2": {
+   "category": "ship_heavy_battery",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_heavy_battery_3": {
+   "category": "ship_heavy_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_heavy_battery_4": {
+   "category": "ship_heavy_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_super_heavy_battery_1": {
+   "category": "ship_super_heavy_battery",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_medium_battery_1": {
+   "category": "ship_medium_battery",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_medium_battery_2": {
+   "category": "ship_medium_battery",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_medium_battery_3": {
+   "category": "ship_medium_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_medium_battery_4": {
+   "category": "ship_medium_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_medium_battery_1": {
+   "category": "ship_light_medium_battery",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_medium_battery_2": {
+   "category": "ship_light_medium_battery",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_medium_battery_3": {
+   "category": "ship_light_medium_battery",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_medium_battery_4": {
+   "category": "ship_light_medium_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_ship_medium_1": {
+   "category": "ship_light_medium_battery",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_secondaries_1": {
+   "category": "ship_secondaries",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_secondaries_2": {
+   "category": "ship_secondaries",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_ship_secondaries_1": {
+   "category": "ship_dp_secondaries",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_ship_secondaries_2": {
+   "category": "ship_dp_secondaries",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_ship_secondaries_3": {
+   "category": "ship_dp_secondaries",
+   "year": 1940,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dp_ship_secondaries_4": {
+   "category": "ship_dp_secondaries",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_anti_air_1": {
+   "category": "ship_anti_air",
+   "year": 1,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_anti_air_2": {
+   "category": "ship_anti_air",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_anti_air_3": {
+   "category": "ship_anti_air",
+   "year": 1940,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_anti_air_4": {
+   "category": "ship_anti_air",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_fire_control_system_0": {
+   "category": "ship_fire_control_system",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_fire_control_system_1": {
+   "category": "ship_fire_control_system",
+   "year": 1,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_fire_control_system_2": {
+   "category": "ship_fire_control_system",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_fire_control_system_3": {
+   "category": "ship_fire_control_system",
+   "year": 1941,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_radar_1": {
+   "category": "ship_radar",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_radar_2": {
+   "category": "ship_radar",
+   "year": 1938,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_radar_3": {
+   "category": "ship_radar",
+   "year": 1941,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_radar_4": {
+   "category": "ship_radar",
+   "year": 1942,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_ship_engine_1": {
+   "category": "light_ship_engine",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_ship_engine_2": {
+   "category": "light_ship_engine",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_ship_engine_3": {
+   "category": "light_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "light_ship_engine_4": {
+   "category": "light_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_ship_engine_1": {
+   "category": "sub_ship_engine",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_ship_engine_2": {
+   "category": "sub_ship_engine",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_ship_engine_3": {
+   "category": "sub_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_ship_engine_4": {
+   "category": "sub_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_engine_sub_aip_1": {
+   "category": "sub_ship_engine",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_engine_sub_aip_2": {
+   "category": "sub_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_engine_sub_aip_3": {
+   "category": "sub_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_ship_nuclear_engine_1": {
+   "category": "sub_ship_nuclear_engine",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cruiser_ship_engine_1": {
+   "category": "cruiser_ship_engine",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cruiser_ship_engine_2": {
+   "category": "cruiser_ship_engine",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cruiser_ship_engine_3": {
+   "category": "cruiser_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "cruiser_ship_engine_4": {
+   "category": "cruiser_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_ship_engine_1": {
+   "category": "heavy_ship_engine",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_ship_engine_2": {
+   "category": "heavy_ship_engine",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_ship_engine_3": {
+   "category": "heavy_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_ship_engine_4": {
+   "category": "heavy_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "heavy_ship_nuclear_engine_1": {
+   "category": "heavy_ship_nuclear_engine",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "carrier_ship_engine_1": {
+   "category": "carrier_ship_engine",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "carrier_ship_engine_2": {
+   "category": "carrier_ship_engine",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "carrier_ship_engine_3": {
+   "category": "carrier_ship_engine",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "carrier_ship_engine_4": {
+   "category": "carrier_ship_engine",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "carrier_ship_nuclear_engine_1": {
+   "category": "carrier_ship_nuclear_engine",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_1": {
+   "category": "ship_torpedo",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_2": {
+   "category": "ship_torpedo",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_3": {
+   "category": "ship_torpedo",
+   "year": 1940,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_4": {
+   "category": "ship_torpedo",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_sub_1": {
+   "category": "ship_torpedo_sub",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_sub_2": {
+   "category": "ship_torpedo_sub",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_sub_3": {
+   "category": "ship_torpedo_sub",
+   "year": 1940,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_sub_4": {
+   "category": "ship_torpedo_sub",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_torpedo_sub_nuclear": {
+   "category": "ship_torpedo_sub",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_mine_layer_1": {
+   "category": "ship_mine_layer",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_mine_layer_sub": {
+   "category": "ship_mine_layer_sub",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_mine_sweeper_1": {
+   "category": "ship_mine_warfare",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_depth_charge_1": {
+   "category": "ship_depth_charge",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_depth_charge_2": {
+   "category": "ship_depth_charge",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_depth_charge_3": {
+   "category": "ship_depth_charge",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_depth_charge_4": {
+   "category": "ship_depth_charge",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sub_snorkel_1": {
+   "category": "ship_sub_snorkel",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sub_snorkel_2": {
+   "category": "ship_sub_snorkel",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_anechoic_tile": {
+   "category": "ship_sub_coating",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_light_battery_sub": {
+   "category": "ship_light_battery_sub",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_airplane_launcher_1": {
+   "category": "ship_airplane_launcher",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_airplane_launcher_2": {
+   "category": "ship_airplane_launcher",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_seaplane_tender_1": {
+   "category": "ship_seaplane_tender",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_seaplane_tender_2": {
+   "category": "ship_seaplane_tender",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_deck_space": {
+   "category": "ship_deck_space",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "big_ship_deck_space": {
+   "category": "big_ship_deck_space",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_escort_deck_space": {
+   "category": "ship_escort_deck_space",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_submarine_deck_space": {
+   "category": "ship_submarine_deck_space",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sub_missile_launcher": {
+   "category": "ship_rocket",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": [
+    "missile",
+    "ballistic_missile"
+   ]
+  },
+  "slbm_launcher": {
+   "category": "ship_nuclear_rocket",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": [
+    "nuclear_missile"
+   ]
+  },
+  "ship_extra_fuel_tank": {
+   "category": "ship_extra_fuel_tank",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sonar_1": {
+   "category": "ship_sonar",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sonar_2": {
+   "category": "ship_sonar",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sonar_3": {
+   "category": "ship_sonar",
+   "year": 1939,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_sonar_4": {
+   "category": "ship_sonar",
+   "year": 1943,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bb_1": {
+   "category": "ship_heavy_armor",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bc_1": {
+   "category": "ship_heavy_armor",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bb_2": {
+   "category": "ship_heavy_armor",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bc_2": {
+   "category": "ship_heavy_armor",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bb_3": {
+   "category": "ship_heavy_armor",
+   "year": 1,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_bc_3": {
+   "category": "ship_heavy_armor",
+   "year": 1,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_shbb": {
+   "category": "ship_heavy_armor",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_cruiser_1": {
+   "category": "ship_cruiser_armor",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_cruiser_2": {
+   "category": "ship_cruiser_armor",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_cruiser_3": {
+   "category": "ship_cruiser_armor",
+   "year": 1936,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_cruiser_4": {
+   "category": "ship_cruiser_armor",
+   "year": 1,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_carrier_deck": {
+   "category": "ship_carrier_armor",
+   "year": 1922,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_ice_carrier_deck_1": {
+   "category": "ship_ice_carrier_armor",
+   "year": 0,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_ice_carrier_deck_2": {
+   "category": "ship_ice_carrier_armor",
+   "year": 1942,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "ship_armor_ice_carrier_deck_3": {
+   "category": "ship_ice_carrier_armor",
+   "year": 1944,
+   "file": "00_ship_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_gasoline_engine": {
+   "category": "tank_engine_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_diesel_engine": {
+   "category": "tank_engine_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_petrol_electric_engine": {
+   "category": "tank_engine_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_gas_turbine_engine": {
+   "category": "tank_engine_type",
+   "year": 1944,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_riveted_armor": {
+   "category": "tank_armor_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_cast_armor": {
+   "category": "tank_armor_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_welded_armor": {
+   "category": "tank_armor_type",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "NOR_tank_rikstanken_armor": {
+   "category": "tank_armor_type",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_torsion_bar_suspension": {
+   "category": "tank_suspension_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_christie_suspension": {
+   "category": "tank_suspension_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_bogie_suspension": {
+   "category": "tank_suspension_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_interleaved_suspension": {
+   "category": "tank_suspension_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_wheeled_suspension": {
+   "category": "tank_non_tracked_suspension_type",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_half_track_suspension": {
+   "category": "tank_non_tracked_suspension_type",
+   "year": 1940,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_light_one_man_tank_turret": {
+   "category": "tank_light_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_light_two_man_tank_turret": {
+   "category": "tank_light_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_light_three_man_tank_turret": {
+   "category": "tank_light_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_light_fixed_superstructure_turret": {
+   "category": "tank_light_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_one_man_tank_turret": {
+   "category": "tank_medium_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_two_man_tank_turret": {
+   "category": "tank_medium_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_three_man_tank_turret": {
+   "category": "tank_medium_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_fixed_superstructure_turret": {
+   "category": "tank_medium_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_two_man_tank_turret": {
+   "category": "tank_heavy_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_three_man_tank_turret": {
+   "category": "tank_heavy_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_fixed_superstructure_turret": {
+   "category": "tank_heavy_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_super_heavy_three_man_tank_turret": {
+   "category": "tank_super_heavy_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_super_heavy_four_man_tank_turret": {
+   "category": "tank_super_heavy_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_modern_tank_turret": {
+   "category": "tank_modern_turret_type",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_machine_gun": {
+   "category": "tank_small_main_armament",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "flamethrower": {
+   "category": "tank_flamethrower",
+   "year": 0,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "advanced_flamethrower": {
+   "category": "tank_flamethrower",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_auto_cannon": {
+   "category": "tank_small_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_auto_cannon_2": {
+   "category": "tank_small_main_armament",
+   "year": 1940,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_anti_air_cannon": {
+   "category": "tank_small_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_anti_air_cannon_2": {
+   "category": "tank_small_main_armament",
+   "year": 1940,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_anti_air_cannon_3": {
+   "category": "tank_medium_main_armament",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_small_cannon": {
+   "category": "tank_small_main_armament",
+   "year": 1,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_small_cannon_2": {
+   "category": "tank_small_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_close_support_gun": {
+   "category": "tank_small_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_cannon": {
+   "category": "tank_medium_main_armament",
+   "year": 1939,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_cannon_2": {
+   "category": "tank_medium_main_armament",
+   "year": 1942,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_howitzer": {
+   "category": "tank_medium_main_armament",
+   "year": 1939,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_medium_howitzer_2": {
+   "category": "tank_medium_main_armament",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_rocket_launcher": {
+   "category": "tank_medium_main_armament",
+   "year": 1940,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_rocket_launcher_2": {
+   "category": "tank_medium_main_armament",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_high_velocity_cannon": {
+   "category": "tank_small_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_high_velocity_cannon_2": {
+   "category": "tank_medium_main_armament",
+   "year": 1942,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_high_velocity_cannon_3": {
+   "category": "tank_heavy_main_armament",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_cannon": {
+   "category": "tank_heavy_main_armament",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_cannon_2": {
+   "category": "tank_heavy_main_armament",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_cannon_3": {
+   "category": "tank_heavy_main_armament",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_heavy_howitzer": {
+   "category": "tank_heavy_main_armament",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_super_heavy_cannon": {
+   "category": "tank_super_heavy_main_armament",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "NOR_rikstanken_turret": {
+   "category": "tank_light_turret_type",
+   "year": 1936,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_radio_1": {
+   "category": "tank_radio_module",
+   "year": 1,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_radio_2": {
+   "category": "tank_radio_module",
+   "year": 1938,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "tank_radio_3": {
+   "category": "tank_radio_module",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "amphibious_drive": {
+   "category": "tank_special_module",
+   "year": 1941,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "secondary_turret_hmg": {
+   "category": "tank_secondary_turret",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "secondary_turret_small_cannon": {
+   "category": "tank_secondary_turret",
+   "year": 1,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "sloped_armor": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "stabilizer": {
+   "category": "tank_special_module",
+   "year": 1940,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "smoke_launchers": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "extra_ammo_storage": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "wet_ammo_storage": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "squeezebore_adaptor": {
+   "category": "tank_special_module",
+   "year": 1939,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "armor_skirts": {
+   "category": "tank_special_module",
+   "year": 1938,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "dozer_blade": {
+   "category": "tank_special_module",
+   "year": 1939,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "auto_loader": {
+   "category": "tank_special_module",
+   "year": 1943,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "easy_maintenance": {
+   "category": "tank_special_module",
+   "year": 1939,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "additional_machine_guns": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  },
+  "expanded_fuel_tank": {
+   "category": "tank_special_module",
+   "year": 1918,
+   "file": "00_tank_modules.txt",
+   "allow_equipment_type": null
+  }
+ }
+}

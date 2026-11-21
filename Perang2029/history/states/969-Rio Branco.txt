@@ -1,0 +1,19 @@
+state = {
+	id = 969
+	name = "STATE_969"
+	manpower = 48213
+	state_category = pastoral
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		victory_points = { 5214 1 }
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		5214 13340 13361
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

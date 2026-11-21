@@ -1,0 +1,20 @@
+state = {
+	id = 832
+	name = "STATE_832"
+	manpower = 937497
+	state_category = pastoral
+	history = {
+		owner = TMS
+		add_core_of = TMS
+		victory_points = { 1493 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		1493 1649 7618 10485
+	}
+	local_supplies = 4.0
+	buildings_max_level_factor = 1.000
+}

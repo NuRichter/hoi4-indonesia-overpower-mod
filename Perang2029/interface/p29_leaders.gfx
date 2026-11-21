@@ -1,0 +1,28 @@
+spriteTypes = {
+	spriteType = { name = "GFX_portrait_USA_donald_trump" texturefile = "gfx/leaders/P29/USA_donald_trump.dds" }
+	spriteType = { name = "GFX_idea_USA_donald_trump" texturefile = "gfx/leaders/P29/USA_donald_trump_small.dds" }
+	spriteType = { name = "GFX_portrait_PRC_xi_jinping" texturefile = "gfx/leaders/P29/PRC_xi_jinping.dds" }
+	spriteType = { name = "GFX_idea_PRC_xi_jinping" texturefile = "gfx/leaders/P29/PRC_xi_jinping_small.dds" }
+	spriteType = { name = "GFX_portrait_SOV_vladimir_putin" texturefile = "gfx/leaders/P29/SOV_vladimir_putin.dds" }
+	spriteType = { name = "GFX_idea_SOV_vladimir_putin" texturefile = "gfx/leaders/P29/SOV_vladimir_putin_small.dds" }
+	spriteType = { name = "GFX_portrait_JAP_sanae_takaichi" texturefile = "gfx/leaders/P29/JAP_sanae_takaichi.dds" }
+	spriteType = { name = "GFX_idea_JAP_sanae_takaichi" texturefile = "gfx/leaders/P29/JAP_sanae_takaichi_small.dds" }
+	spriteType = { name = "GFX_portrait_KOR_lee_jae_myung" texturefile = "gfx/leaders/P29/KOR_lee_jae_myung.dds" }
+	spriteType = { name = "GFX_idea_KOR_lee_jae_myung" texturefile = "gfx/leaders/P29/KOR_lee_jae_myung_small.dds" }
+	spriteType = { name = "GFX_portrait_NKO_kim_jong_un" texturefile = "gfx/leaders/P29/NKO_kim_jong_un.dds" }
+	spriteType = { name = "GFX_idea_NKO_kim_jong_un" texturefile = "gfx/leaders/P29/NKO_kim_jong_un_small.dds" }
+	spriteType = { name = "GFX_portrait_AST_anthony_albanese" texturefile = "gfx/leaders/P29/AST_anthony_albanese.dds" }
+	spriteType = { name = "GFX_idea_AST_anthony_albanese" texturefile = "gfx/leaders/P29/AST_anthony_albanese_small.dds" }
+	spriteType = { name = "GFX_portrait_MAL_anwar_ibrahim" texturefile = "gfx/leaders/P29/MAL_anwar_ibrahim.dds" }
+	spriteType = { name = "GFX_idea_MAL_anwar_ibrahim" texturefile = "gfx/leaders/P29/MAL_anwar_ibrahim_small.dds" }
+	spriteType = { name = "GFX_portrait_SNG_lawrence_wong" texturefile = "gfx/leaders/P29/SNG_lawrence_wong.dds" }
+	spriteType = { name = "GFX_idea_SNG_lawrence_wong" texturefile = "gfx/leaders/P29/SNG_lawrence_wong_small.dds" }
+	spriteType = { name = "GFX_portrait_PHI_bongbong_marcos" texturefile = "gfx/leaders/P29/PHI_bongbong_marcos.dds" }
+	spriteType = { name = "GFX_idea_PHI_bongbong_marcos" texturefile = "gfx/leaders/P29/PHI_bongbong_marcos_small.dds" }
+	spriteType = { name = "GFX_portrait_SIA_anutin_charnvirakul" texturefile = "gfx/leaders/P29/SIA_anutin_charnvirakul.dds" }
+	spriteType = { name = "GFX_idea_SIA_anutin_charnvirakul" texturefile = "gfx/leaders/P29/SIA_anutin_charnvirakul_small.dds" }
+	spriteType = { name = "GFX_portrait_FRA_emmanuel_macron" texturefile = "gfx/leaders/P29/FRA_emmanuel_macron.dds" }
+	spriteType = { name = "GFX_idea_FRA_emmanuel_macron" texturefile = "gfx/leaders/P29/FRA_emmanuel_macron_small.dds" }
+	spriteType = { name = "GFX_portrait_UKR_volodymyr_zelenskyy" texturefile = "gfx/leaders/P29/UKR_volodymyr_zelenskyy.dds" }
+	spriteType = { name = "GFX_idea_UKR_volodymyr_zelenskyy" texturefile = "gfx/leaders/P29/UKR_volodymyr_zelenskyy_small.dds" }
+}

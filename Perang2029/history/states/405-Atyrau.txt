@@ -1,0 +1,23 @@
+state = {
+	id = 405
+	name = "STATE_405"
+	manpower = 20945595
+	state_category = city
+	history = {
+		owner = UZB
+		add_core_of = UZB
+		victory_points = { 1459 3 }
+		victory_points = { 10488 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			air_base = 6
+		}
+	}
+	provinces = {
+		1459 4629 7682 10488 11687
+	}
+	local_supplies = 2.0
+	buildings_max_level_factor = 1.000
+}

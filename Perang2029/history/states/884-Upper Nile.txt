@@ -1,0 +1,20 @@
+state = {
+	id = 884
+	name = "STATE_884"
+	manpower = 11504302
+	state_category = pastoral
+	history = {
+		owner = SUD
+		add_core_of = SUD
+		victory_points = { 2096 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		2096 10859 10877 12800
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

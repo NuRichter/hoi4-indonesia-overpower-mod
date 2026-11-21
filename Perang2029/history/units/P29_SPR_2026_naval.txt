@@ -1,0 +1,28 @@
+units = {
+	fleet = {
+		name = "SPR Main Fleet"
+		naval_base = 10024
+		task_force = {
+			name = "SPR Surface Group"
+			location = 10024
+			ship = { name = "SPR CV-001" definition = carrier equipment = { ship_hull_carrier_3 = { amount = 1 owner = SPR version_name = "Modern CV" } } }
+			ship = { name = "SPR FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+			ship = { name = "SPR FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SPR version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "SPR Submarine Group"
+			location = 10024
+			ship = { name = "SPR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SPR version_name = "Modern SS" } } }
+			ship = { name = "SPR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SPR version_name = "Modern SS" } } }
+		}
+	}
+}

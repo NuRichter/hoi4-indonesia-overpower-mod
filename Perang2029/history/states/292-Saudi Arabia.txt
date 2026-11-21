@@ -1,0 +1,22 @@
+state = {
+	id = 292
+	name = "STATE_292"
+	manpower = 11474856
+	state_category = megalopolis
+	history = {
+		owner = SAU
+		add_core_of = SAU
+		victory_points = { 12727 5 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 9
+			arms_factory = 3
+			air_base = 10
+		}
+	}
+	provinces = {
+		5024 5093 7995 8004 8060 12727 12813 12870
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

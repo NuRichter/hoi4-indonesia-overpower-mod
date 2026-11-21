@@ -1,0 +1,31 @@
+state = {
+	id = 1055
+	name = "STATE_1055"
+	manpower = 6440537
+	state_category = town
+	resources = {
+		oil = 76.5
+		rubber = 44
+		coal = 31.5
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = { 12110 2 }
+		victory_points = { 12225 3 }
+		victory_points = { 10325 1 }
+		victory_points = { 7415 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 10
+			10325 = { naval_base = 1 }
+			12280 = { naval_base = 10 }
+		}
+	}
+	provinces = {
+		12280 10138 12110 7296 1225 1416 10266 12225 7355 10237 7231 7299 10178 12252 12196 1252 10181 4236 10325 4323 1404 7415 12243
+	}
+	local_supplies = 0.0
+}

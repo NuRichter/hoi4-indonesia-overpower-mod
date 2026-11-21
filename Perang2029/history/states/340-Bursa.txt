@@ -1,0 +1,25 @@
+state = {
+	id = 340
+	name = "STATE_340"
+	manpower = 5686107
+	state_category = large_city
+	resources = {
+		chromium = 39
+	}
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		victory_points = { 947 10 }
+		victory_points = { 9799 5 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+			dockyard = 1
+		}
+	}
+	provinces = {
+		785 947 3786 3851 6864 6912 9799 9887 11778 11867
+	}
+	local_supplies = 0.0
+}

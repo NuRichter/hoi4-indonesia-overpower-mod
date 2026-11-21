@@ -1,0 +1,19 @@
+state = {
+	id = 862
+	name = "STATE_862"
+	manpower = 305974
+	state_category = rural
+	history = {
+		owner = CAN
+		add_core_of = CAN
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		983 1341 1764 3911 7435 7875 10249 10700 11682 11902 12205 12276
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

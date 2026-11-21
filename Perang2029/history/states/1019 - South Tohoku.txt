@@ -1,0 +1,26 @@
+state = {
+	id = 1019
+	name = "STATE_1019"
+	manpower = 4951146
+	state_category = megalopolis
+	resources = {
+		steel = 5
+		coal = 1
+	}
+	history = {
+		owner = JAP
+		add_core_of = JAP
+		victory_points = { 7169 15 }
+		victory_points = { 4118 2 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 7
+			arms_factory = 2
+			dockyard = 3
+		}
+	}
+	provinces = {
+		1024 4067 4122 4153 4118 7169
+	}
+	local_supplies = 9.0
+}

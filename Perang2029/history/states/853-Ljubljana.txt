@@ -1,0 +1,20 @@
+state = {
+	id = 853
+	name = "STATE_853"
+	manpower = 320658
+	state_category = large_town
+	history = {
+		owner = SLV
+		add_core_of = SLV
+		victory_points = { 9627 3 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			air_base = 6
+		}
+	}
+	provinces = {
+		6650 9627
+	}
+	local_supplies = 5.0
+}

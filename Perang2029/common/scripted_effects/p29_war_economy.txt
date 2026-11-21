@@ -1,0 +1,199 @@
+###########################################################
+# Perang 2029 - EKONOMI PERANG ADAPTIF (Indonesia)
+# Produksi alutsista naik bertahap tiap bulan sesuai:
+#   - lama perang (p29_war_months)
+#   - cakupan konflik (jumlah musuh & musuh kekuatan besar -> p29_war_scale)
+#   - sumber daya yang masih dikuasai (p29_resource_factor 0..1)
+#   - doktrin produksi pilihan pemain/AI (p29_prod_doctrine)
+# Hasil: tier 0..10 -> modifier dinamis + pengiriman alutsista bulanan (darat, laut, udara, antariksa/rudal).
+###########################################################
+
+p29_INS_war_economy_tick = {
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = p29_INS_war_economy } } }
+		add_dynamic_modifier = { modifier = p29_INS_war_economy }
+		set_variable = { p29_prod_doctrine = 0 }
+	}
+	# ---------- 1. cakupan konflik ----------
+	set_variable = { p29_war_scale = 0 }
+	every_enemy_country = {
+		INS = { add_to_variable = { p29_war_scale = 0.34 } }
+		if = { limit = { is_major = yes } INS = { add_to_variable = { p29_war_scale = 1.5 } } }
+	}
+	clamp_variable = { var = p29_war_scale min = 0 max = 6 }
+	# ---------- 2. lama perang ----------
+	if = {
+		limit = { has_war = yes }
+		add_to_variable = { p29_war_months = 1 }
+	}
+	else = {
+		subtract_from_variable = { p29_war_months = 2 }
+	}
+	clamp_variable = { var = p29_war_months min = 0 max = 240 }
+	# ---------- 3. sumber daya strategis yang masih dikuasai ----------
+	set_variable = { p29_resource_factor = 0 }
+	every_state = {
+		limit = { OR = { state = 673 state = 1055 state = 334 state = 1049 state = 672 state = 1047 state = 1057 state = 669 state = 1022 state = 1056 } }
+		if = { limit = { controller = { tag = INS } } INS = { add_to_variable = { p29_resource_factor = 0.1 } } }
+	}
+	# wilayah taklukan menambah bahan baku (maks +50%)
+	set_temp_variable = { p29_extra_states = num_controlled_states }
+	subtract_from_temp_variable = { p29_extra_states = 21 }
+	multiply_temp_variable = { p29_extra_states = 0.005 }
+	clamp_temp_variable = { var = p29_extra_states min = 0 max = 0.5 }
+	add_to_variable = { p29_resource_factor = p29_extra_states }
+	# ---------- 4. tier produksi ----------
+	set_variable = { p29_prod_tier = p29_war_months }
+	divide_variable = { p29_prod_tier = 3 }
+	add_to_variable = { p29_prod_tier = p29_war_scale }
+	if = { limit = { has_war = no } set_variable = { p29_prod_tier = 0 } }
+	clamp_variable = { var = p29_prod_tier min = 0 max = 10 }
+	round_variable = p29_prod_tier
+	# ---------- 5. modifier dinamis ----------
+	set_variable = { p29_dm_output = p29_prod_tier }
+	multiply_variable = { p29_dm_output = 0.06 }
+	multiply_variable = { p29_dm_output = p29_resource_factor }
+	set_variable = { p29_dm_build = p29_prod_tier }
+	multiply_variable = { p29_dm_build = 0.10 }
+	set_variable = { p29_dm_conscription = p29_prod_tier }
+	multiply_variable = { p29_dm_conscription = 0.01 }
+	set_variable = { p29_dm_research = p29_prod_tier }
+	multiply_variable = { p29_dm_research = 0.03 }
+	set_variable = { p29_dm_stability = 0 }
+	if = { limit = { check_variable = { p29_prod_doctrine = 5 } } set_variable = { p29_dm_stability = -0.10 } multiply_variable = { p29_dm_output = 1.5 } }
+	if = { limit = { check_variable = { p29_prod_doctrine = 4 } } set_variable = { p29_dm_stability = 0.05 } multiply_variable = { p29_dm_output = 0.7 } }
+	# ---------- 6. pengiriman alutsista ----------
+	set_variable = { p29_dm_noncore = p29_prod_tier }
+	multiply_variable = { p29_dm_noncore = 0.05 }
+	# ---------- 6b. industrialisasi wilayah yang dikuasai (pabrik + SDM + SDA lokal) ----------
+	p29_INS_develop_controlled_territory = yes
+	if = {
+		limit = { check_variable = { p29_prod_tier > 0 } }
+		p29_INS_war_deliveries = yes
+		log = "[GetDateText] P29_WARECON tier=[?p29_prod_tier] months=[?p29_war_months] scale=[?p29_war_scale] res=[?p29_resource_factor] doctrine=[?p29_prod_doctrine]"
+	}
+}
+
+# multiplier per cabang sesuai doktrin produksi
+p29_INS_doctrine_multipliers = {
+	set_temp_variable = { p29_m_land = 1 }
+	set_temp_variable = { p29_m_sea = 1 }
+	set_temp_variable = { p29_m_air = 1 }
+	if = { limit = { check_variable = { p29_prod_doctrine = 1 } } set_temp_variable = { p29_m_sea = 2 } set_temp_variable = { p29_m_land = 0.5 } }
+	if = { limit = { check_variable = { p29_prod_doctrine = 2 } } set_temp_variable = { p29_m_air = 2 } set_temp_variable = { p29_m_land = 0.5 } }
+	if = { limit = { check_variable = { p29_prod_doctrine = 3 } } set_temp_variable = { p29_m_land = 2 } set_temp_variable = { p29_m_sea = 0.5 } }
+	if = { limit = { check_variable = { p29_prod_doctrine = 4 } } set_temp_variable = { p29_m_land = 0.7 } set_temp_variable = { p29_m_sea = 0.7 } set_temp_variable = { p29_m_air = 0.7 } }
+	if = { limit = { check_variable = { p29_prod_doctrine = 5 } } set_temp_variable = { p29_m_land = 1.5 } set_temp_variable = { p29_m_sea = 1.5 } set_temp_variable = { p29_m_air = 1.5 } }
+	multiply_temp_variable = { p29_m_land = p29_resource_factor }
+	multiply_temp_variable = { p29_m_sea = p29_resource_factor }
+	multiply_temp_variable = { p29_m_air = p29_resource_factor }
+}
+
+# amount = base * tier * branch multiplier
+p29_INS_war_deliveries = {
+	if = {
+		limit = { NOT = { has_country_flag = p29_designs_2029_ready } }
+		set_country_flag = p29_designs_2029_ready
+		p29_INS_designs_2029 = yes
+		set_technology = { ship_hull_super_heavy = 1 popup = no }
+	}
+	p29_INS_doctrine_multipliers = yes
+	# ---- DARAT ----
+	set_temp_variable = { a = 15000 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+	add_equipment_to_stockpile = { type = infantry_equipment_3 amount = var:a producer = INS }
+	set_temp_variable = { a = 1500 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = var:a producer = INS }
+	set_temp_variable = { a = 400 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+	add_equipment_to_stockpile = { type = artillery_equipment_3 amount = var:a producer = INS }
+	set_temp_variable = { a = 100 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+	add_equipment_to_stockpile = { type = motorized_rocket_equipment_1 amount = var:a producer = INS }
+	set_temp_variable = { a = 20000 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+	add_equipment_to_stockpile = { type = p29_drone_equipment_1 amount = var:a producer = INS }
+	if = {
+		limit = { has_dlc = "No Step Back" }
+		set_temp_variable = { a = 60 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_land }
+		add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = var:a producer = INS variant_name = "Harimau MBT-29" }
+	}
+	# ---- UDARA & ANTARIKSA (jet, rudal, pertahanan udara) ----
+	if = {
+		limit = { has_dlc = "By Blood Alone" }
+		set_temp_variable = { a = 40 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_air }
+		add_equipment_to_stockpile = { type = small_plane_airframe_4 amount = var:a producer = INS variant_name = "Garuda G-6 Siluman" }
+		set_temp_variable = { a = 15 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_air }
+		add_equipment_to_stockpile = { type = small_plane_cas_airframe_4 amount = var:a producer = INS variant_name = "Elang Hitam" }
+	}
+	set_temp_variable = { a = 1000 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_air }
+	add_equipment_to_stockpile = { type = ballistic_missile_equipment_3 amount = var:a producer = INS }
+	set_temp_variable = { a = 3000 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_air }
+	add_equipment_to_stockpile = { type = guided_missile_equipment_3 amount = var:a producer = INS }
+	set_temp_variable = { a = 4000 } multiply_temp_variable = { a = p29_prod_tier } multiply_temp_variable = { a = p29_m_air }
+	add_equipment_to_stockpile = { type = sam_missile_equipment_1 amount = var:a producer = INS }
+	# ---- LAUT (galangan nasional, tiap 3 bulan) ----
+	add_to_variable = { p29_naval_clock = 1 }
+	if = {
+		limit = { check_variable = { p29_naval_clock > 2 } has_dlc = "Man the Guns" }
+		set_variable = { p29_naval_clock = 0 }
+		set_temp_variable = { s = p29_prod_tier } multiply_temp_variable = { s = p29_m_sea } round_temp_variable = s
+		if = { limit = { check_variable = { s > 0 } }
+			create_ship = { type = ship_hull_cruiser_4 equipment_variant = "Kelas Merah Putih" creator = INS amount = 2 }
+			create_ship = { type = ship_hull_submarine_4 equipment_variant = "Kelas Nagapasa-II" creator = INS amount = 4 }
+		}
+		if = { limit = { check_variable = { s > 3 } }
+			create_ship = { type = ship_hull_cruiser_4 equipment_variant = "Kelas Merah Putih" creator = INS amount = 4 }
+			create_ship = { type = ship_hull_light_4 equipment_variant = "Kelas Martadinata-II" creator = INS amount = 4 }
+			create_ship = { type = ship_hull_submarine_4 equipment_variant = "Kelas Nagapasa-II" creator = INS amount = 8 }
+		}
+		if = { limit = { check_variable = { s > 5 } }
+			create_ship = { type = ship_hull_carrier_2 equipment_variant = "Kelas Rajawali (Kapal Induk Drone)" creator = INS amount = 2 }
+		}
+		if = { limit = { check_variable = { s > 7 } }
+			create_ship = { type = ship_hull_carrier_3 equipment_variant = "Kelas Garuda Jaya" creator = INS amount = 1 }
+			create_ship = { type = ship_hull_cruiser_4 equipment_variant = "Kelas Merah Putih" creator = INS amount = 6 }
+		}
+	}
+	# ---- MOTHERSHIP baru tiap 12 bulan pada tier puncak ----
+	if = {
+		limit = { check_variable = { p29_prod_tier > 8 } has_dlc = "Man the Guns" }
+		add_to_variable = { p29_mother_clock = 1 }
+		if = {
+			limit = { check_variable = { p29_mother_clock > 11 } }
+			set_variable = { p29_mother_clock = 0 }
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 }
+			log = "[GetDateText] P29_WARECON new mothership launched"
+		}
+	}
+	# ---- tenaga manusia dari 80 juta potensi mobilisasi ----
+	if = { limit = { check_variable = { p29_prod_tier > 2 } } add_manpower = 100000 }
+	if = { limit = { check_variable = { p29_prod_tier > 5 } } add_manpower = 200000 }
+	if = { limit = { check_variable = { p29_prod_tier > 8 } } add_manpower = 400000 }
+}
+
+# Wilayah yang dikuasai (pendudukan maupun aneksasi) dibangun menjadi basis produksi:
+# - hingga 3 state/bulan mendapat pabrik militer (pendudukan) atau sipil+militer (milik sendiri, bukan inti)
+# - kepatuhan dinaikkan agar SDM & SDA lokal bisa dipakai (lihat non_core_manpower di modifier dinamis)
+p29_INS_develop_controlled_territory = {
+	set_temp_variable = { p29_built = 0 }
+	every_controlled_state = {
+		limit = {
+			NOT = { is_core_of = INS }
+			infrastructure > 1
+			free_building_slots = { building = arms_factory size > 1 include_locked = no }
+		}
+		random_select_amount = 3
+		if = {
+			limit = { check_variable = { INS.p29_prod_tier > 0 } }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		}
+		if = {
+			limit = { is_owned_by = INS }
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		}
+		add_compliance = 3
+		INS = { add_to_temp_variable = { p29_built = 1 } }
+	}
+	if = {
+		limit = { check_variable = { p29_built > 0 } }
+		log = "[GetDateText] P29_TERRITORY developed [?p29_built] controlled non-core states"
+	}
+}

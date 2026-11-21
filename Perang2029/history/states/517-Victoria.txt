@@ -1,0 +1,28 @@
+state = {
+	id = 517
+	name = "STATE_517"
+	manpower = 7526305
+	state_category = metropolis
+	resources = {
+		steel = 6
+		chromium = 4
+	}
+	history = {
+		owner = AST
+		add_core_of = AST
+		victory_points = { 7798 20 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 7
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			7798 = { naval_base = 4 coastal_bunker = 1 }
+		}
+	}
+	provinces = {
+		1759 2130 2155 4776 4791 7755 7798 7811 10553 10581 10622 10637 12576 12932
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

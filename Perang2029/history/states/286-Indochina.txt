@@ -1,0 +1,28 @@
+state = {
+	id = 286
+	name = "STATE_286"
+	manpower = 12341984
+	state_category = large_city
+	resources = {
+		rubber = 22
+	}
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		victory_points = { 12204 1 }
+		victory_points = { 10309 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 6
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			10309 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1248 1285 1300 1328 1400 1605 4255 4334 4363 4405 7229 7271 7380 10180 10137 10162 10232 10309 12109 12150 12176 12204
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

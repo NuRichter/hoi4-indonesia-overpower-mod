@@ -1,0 +1,25 @@
+state = {
+	id = 956
+	name = "STATE_956"
+	manpower = 8154541
+	state_category = town
+	resources = {
+		oil = 6
+	}
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		victory_points = { 7500 2 }
+		victory_points = { 5163 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		2172 5163 7500 8208 10985 10975 13000
+	}
+	local_supplies = 0.0
+}

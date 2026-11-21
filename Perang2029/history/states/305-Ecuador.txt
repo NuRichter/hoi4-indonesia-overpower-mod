@@ -1,0 +1,26 @@
+state = {
+	id = 305
+	name = "STATE_305"
+	manpower = 17583034
+	state_category = city
+	resources = {
+		oil = 2
+	}
+	history = {
+		owner = ECU
+		add_core_of = ECU
+		victory_points = { 12798 10 }
+		victory_points = { 8252 5 }
+		victory_points = { 5120 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			air_base = 1
+			8252 = { naval_base = 4 }
+		}
+	}
+	provinces = {
+		5051 5120 8047 8075 8252 10888 11020 12798
+	}
+	local_supplies = 0.0
+}

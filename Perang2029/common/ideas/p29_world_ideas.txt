@@ -1,0 +1,118 @@
+###########################################################
+# Perang 2029 - modern world national spirits
+###########################################################
+ideas = {
+	country = {
+		p29_modern_state = {
+			picture = generic_central_management
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_factor = 0.05
+				max_fuel_factor = 0.50
+			}
+		}
+		p29_nato_member = {
+			picture = generic_conference
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				naval_damage_factor = 0.05
+				air_superiority_efficiency = 0.05
+			}
+		}
+		p29_global_hegemon = {
+			picture = generic_navy_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.50
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.15
+				naval_damage_factor = 0.10
+				navy_max_range_factor = 0.50
+				research_speed_factor = 0.10
+			}
+		}
+		p29_world_factory = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.25
+				production_speed_buildings_factor = 0.25
+			}
+		}
+		p29_sanctions_regime = {
+			picture = generic_economic_crisis
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				trade_opinion_factor = -0.50
+				research_speed_factor = -0.05
+			}
+		}
+		# applied to targets of Indonesian special operations
+		p29_emp_strike = {
+			picture = generic_radio_concern
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.30
+				army_attack_factor = -0.25
+				air_superiority_efficiency = -0.50
+				naval_detection = -0.50
+				industrial_capacity_factory = -0.20
+			}
+		}
+		p29_cyber_attacked = {
+			picture = generic_spy_coup
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				political_power_factor = -0.30
+				industrial_capacity_factory = -0.10
+			}
+		}
+		p29_nato_naval_mobilisation = {
+			picture = generic_navy_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.10
+				naval_damage_factor = 0.05
+				navy_fuel_consumption_factor = 0.20
+			}
+		}
+			p29_blockaded = {
+			picture = generic_economic_crisis
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { consumer_goods_factor = 0.05 production_lack_of_resource_penalty_factor = 0.10 stability_factor = -0.05 }
+		}
+		p29_siege_economy = {
+			picture = generic_stockpile_preparation
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { war_support_factor = 0.10 stability_factor = 0.05 production_factory_efficiency_gain_factor = 0.10 }
+		}
+		p29_papua_operation = {
+			picture = generic_mountain_warfare
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { army_attack_factor = 0.05 stability_factor = -0.03 required_garrison_factor = -0.25 }
+		}
+		p29_nato_rearmament = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { industrial_capacity_factory = 0.10 production_speed_arms_factory_factor = 0.25 consumer_goods_factor = 0.03 }
+		}
+	}
+}

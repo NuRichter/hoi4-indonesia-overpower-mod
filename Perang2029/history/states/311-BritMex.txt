@@ -1,0 +1,21 @@
+state = {
+	id = 311
+	name = "STATE_311"
+	manpower = 420000
+	state_category = pastoral
+	history = {
+		owner = BLZ
+		add_core_of = BLZ
+		victory_points = { 2077 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			2077 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		2077
+	}
+	local_supplies = 0.0
+}

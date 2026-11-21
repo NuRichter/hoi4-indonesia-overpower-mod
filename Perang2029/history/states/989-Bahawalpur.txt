@@ -1,0 +1,21 @@
+state = {
+	id = 989
+	name = "STATE_989"
+	manpower = 8406052
+	state_category = town
+	history = {
+		owner = PAK
+		add_core_of = PAK
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 10
+		}
+	}
+	provinces = {
+		10843 10866 12041 12718 12792 12876
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

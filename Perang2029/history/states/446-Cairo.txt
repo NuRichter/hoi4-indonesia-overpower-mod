@@ -1,0 +1,26 @@
+state = {
+	id = 446
+	name = "STATE_446"
+	manpower = 1044287
+	state_category = town
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		victory_points = { 12049 5 }
+		victory_points = { 4073 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			4073 = { naval_base = 1 }
+			12049 = { naval_base = 2 }
+		}
+	}
+	provinces = {
+		1155 4073 9947 12049
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 548
+	name = "STATE_548"
+	manpower = 51000000
+	state_category = town
+	resources = {
+		rubber = 3
+	}
+	history = {
+		owner = UGA
+		add_core_of = UGA
+		victory_points = { 12989 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			air_base = 6
+		}
+	}
+	provinces = {
+		3854 7088 7133 8223 12929 12989 13177
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

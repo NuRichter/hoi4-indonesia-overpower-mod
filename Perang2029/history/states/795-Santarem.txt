@@ -1,0 +1,24 @@
+state = {
+	id = 795
+	name = "STATE_795"
+	manpower = 1116634
+	state_category = rural
+	resources = {
+		chromium = 20
+	}
+	history = {
+		owner = POR
+		add_core_of = POR
+		victory_points = { 9869 1 }
+		victory_points = { 924 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		844 924 3846 3886 3926 6986 9869 11768
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

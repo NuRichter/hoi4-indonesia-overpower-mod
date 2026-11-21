@@ -1,0 +1,22 @@
+state = {
+	id = 498
+	name = "STATE_498"
+	manpower = 3129071
+	state_category = town
+	resources = {
+		tungsten = 3
+	}
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		victory_points = { 10933 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+		}
+	}
+	provinces = {
+		2175 10933 13273
+	}
+	local_supplies = 0.0
+}

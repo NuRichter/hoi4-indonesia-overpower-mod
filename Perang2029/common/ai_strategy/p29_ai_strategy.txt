@@ -1,0 +1,159 @@
+###########################################################
+# Perang 2029 - AI Indonesia & respons dunia (skrip AI HOI4)
+# Doktrin "Ketahanan Atrisi": kuasai laut sekitar Nusantara, bertahan berlapis,
+# produksi masif, dan baru menyerang bila perang sudah pecah.
+###########################################################
+
+# ---------------- INDONESIA: inti (selalu aktif) ----------------
+P29_INS_core = {
+	enable = { original_tag = INS }
+	abort_when_not_enabled = yes
+
+	# Supremasi laut di semua perairan Nusantara
+	ai_strategy = { type = naval_dominance id = 93 value = 300 }	# Laut Jawa
+	ai_strategy = { type = naval_dominance id = 72 value = 300 }	# Selat Malaka
+	ai_strategy = { type = naval_dominance id = 80 value = 250 }	# Laut Sulawesi
+	ai_strategy = { type = naval_dominance id = 75 value = 200 }	# Laut Cina Selatan
+	ai_strategy = { type = naval_dominance id = 99 value = 200 }	# Samudera Hindia Timur Jauh
+	ai_strategy = { type = naval_dominance id = 71 value = 150 }	# Samudera Hindia Timur
+	ai_strategy = { type = naval_dominance id = 92 value = 150 }	# Laut Timor
+	ai_strategy = { type = naval_dominance id = 91 value = 150 }	# Laut Arafura
+	ai_strategy = { type = naval_dominance id = 84 value = 150 }	# Laut Bismarck
+	ai_strategy = { type = naval_dominance id = 78 value = 120 }	# Laut Filipina
+
+	# Produksi: semua cabang, prioritas drone/udara/laut/rudal
+	ai_strategy = { type = equipment_production_factor id = fighter value = 60 }
+	ai_strategy = { type = equipment_production_factor id = cas value = 30 }
+	ai_strategy = { type = equipment_production_factor id = armor value = 40 }
+	ai_strategy = { type = equipment_production_factor id = artillery value = 25 }
+	ai_strategy = { type = equipment_production_factor id = anti_air value = 30 }
+	ai_strategy = { type = equipment_production_factor id = infantry value = 20 }
+
+	# Komposisi divisi: mekanis + lapis baja + marinir
+	ai_strategy = { type = role_ratio id = armor value = 25 }
+	ai_strategy = { type = role_ratio id = marines value = 15 }
+	ai_strategy = { type = role_ratio id = garrison value = 0 }
+	ai_strategy = { type = template_prio id = mechanized value = 100 }
+	ai_strategy = { type = template_prio id = armor value = 80 }
+	ai_strategy = { type = template_prio id = marines value = 60 }
+
+	# Infrastruktur militer
+	ai_strategy = { type = build_building id = air_base value = 50 }
+	ai_strategy = { type = build_building id = dockyard value = 60 }
+	ai_strategy = { type = build_building id = arms_factory value = 50 }
+
+	# Politik: pakai PP untuk keputusan & penasihat
+	ai_strategy = { type = pp_spend_priority id = decision value = 50 }
+	ai_strategy = { type = pp_spend_priority id = political_advisor value = 20 }
+
+	# Hubungan regional: tetangga ASEAN & Pasifik dirangkul
+	ai_strategy = { type = befriend id = MAL value = 100 }
+	ai_strategy = { type = befriend id = SNG value = 100 }
+	ai_strategy = { type = befriend id = BRN value = 100 }
+	ai_strategy = { type = befriend id = PHI value = 60 }
+	ai_strategy = { type = befriend id = SIA value = 80 }
+	ai_strategy = { type = befriend id = VIN value = 60 }
+	ai_strategy = { type = befriend id = TML value = 120 }
+	ai_strategy = { type = befriend id = PNG value = 120 }
+	ai_strategy = { type = protect id = TML value = 100 }
+	ai_strategy = { type = protect id = PNG value = 100 }
+	ai_strategy = { type = protect id = MAL value = 60 }
+	ai_strategy = { type = protect id = SNG value = 60 }
+}
+
+# ---------------- INDONESIA: saat perang dengan NATO ----------------
+P29_INS_war_with_usa = {
+	enable = { original_tag = INS has_war_with = USA }
+	abort_when_not_enabled = yes
+
+	ai_strategy = { type = antagonize id = USA value = 300 }
+	ai_strategy = { type = naval_dominance id = 81 value = 250 }	# Laut Koral (jalur Australia)
+	ai_strategy = { type = naval_dominance id = 74 value = 200 }	# Samudera Hindia Tenggara
+	ai_strategy = { type = equipment_production_factor id = fighter value = 80 }
+	ai_strategy = { type = strategic_air_importance id = 93 value = 200 }
+	ai_strategy = { type = strategic_air_importance id = 72 value = 200 }
+	ai_strategy = { type = strategic_air_importance id = 92 value = 150 }
+}
+P29_INS_war_with_australia = {
+	enable = { original_tag = INS has_war_with = AST }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = invade id = AST value = 200 }
+	ai_strategy = { type = antagonize id = AST value = 200 }
+}
+P29_INS_war_with_philippines = {
+	enable = { original_tag = INS has_war_with = PHI }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = invade id = PHI value = 150 }
+}
+P29_INS_war_with_japan = {
+	enable = { original_tag = INS has_war_with = JAP }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = invade id = JAP value = 80 }
+}
+
+# ---------------- INDONESIA: jalur Poros Timur ----------------
+P29_INS_eastern_axis = {
+	enable = { original_tag = INS has_completed_focus = P29_INS_poros_timur }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = befriend id = PRC value = 150 }
+	ai_strategy = { type = befriend id = SOV value = 150 }
+	ai_strategy = { type = alliance id = PRC value = 100 }
+}
+
+# ---------------- RESPON DUNIA ----------------
+P29_NATO_contain_indonesia = {
+	enable = {
+		has_idea = p29_nato_member
+		date > 2028.6.1
+		country_exists = INS
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = contain id = INS value = 100 }
+	ai_strategy = { type = antagonize id = INS value = 50 }
+}
+P29_USA_pacific_posture = {
+	enable = { original_tag = USA country_exists = INS }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = naval_dominance id = 78 value = 200 }
+	ai_strategy = { type = naval_dominance id = 81 value = 150 }
+	ai_strategy = { type = protect id = AST value = 150 }
+	ai_strategy = { type = protect id = JAP value = 150 }
+	ai_strategy = { type = protect id = PHI value = 120 }
+	ai_strategy = { type = protect id = FOR value = 100 }
+}
+P29_AST_fear_indonesia = {
+	enable = { original_tag = AST country_exists = INS }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = alliance id = USA value = 200 }
+	ai_strategy = { type = naval_dominance id = 92 value = 150 }
+	ai_strategy = { type = naval_dominance id = 81 value = 150 }
+}
+P29_ASEAN_bandwagon = {
+	enable = {
+		OR = { original_tag = MAL original_tag = SNG original_tag = BRN original_tag = TML original_tag = PNG }
+		country_exists = INS
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = befriend id = INS value = 100 }
+	ai_strategy = { type = alliance id = INS value = 50 }
+}
+P29_PRC_court_indonesia = {
+	enable = { original_tag = PRC country_exists = INS NOT = { has_war_with = INS } }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = befriend id = INS value = 120 }
+}
+P29_SOV_court_indonesia = {
+	enable = { original_tag = SOV country_exists = INS NOT = { has_war_with = INS } }
+	abort_when_not_enabled = yes
+	ai_strategy = { type = befriend id = INS value = 120 }
+}
+P29_peaceful_world = {
+	# negara yang tidak terlibat konflik tidak memulai perang ekspansi gaya 1936
+	enable = {
+		NOT = { original_tag = INS }
+		has_war = no
+		NOT = { has_global_flag = p29_total_war }
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = pp_spend_priority id = decision value = 10 }
+}

@@ -1,0 +1,19 @@
+state = {
+	id = 877
+	name = "STATE_877"
+	manpower = 16503
+	state_category = "wasteland"
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		victory_points = { 12549 1 }
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		1745 2877 4878 6211 12549 12634
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1
+}

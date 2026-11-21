@@ -1,0 +1,19 @@
+state = {
+	id = 896
+	name = "STATE_896"
+	manpower = 6971830
+	state_category = pastoral
+	history = {
+		owner = MZB
+		add_core_of = MZB
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		2120 5155 12935 12950
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

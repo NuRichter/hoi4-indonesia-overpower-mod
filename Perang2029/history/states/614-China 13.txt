@@ -1,0 +1,24 @@
+state = {
+	id = 614
+	name = "STATE_614"
+	manpower = 54461797
+	state_category = megalopolis
+	resources = {
+		coal = 5
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 4190 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 4
+			dockyard = 4
+		}
+	}
+	provinces = {
+		1169 1188 4032 4093 4114 4190 4208 7000 7109 10022 10053 11944 11996 12062
+	}
+	local_supplies = 0.0
+}

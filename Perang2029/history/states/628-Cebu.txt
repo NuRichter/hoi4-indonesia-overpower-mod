@@ -1,0 +1,23 @@
+state = {
+	id = 628
+	name = "STATE_628"
+	manpower = 29927032
+	state_category = city
+	history = {
+		owner = PHI
+		add_core_of = PHI
+		victory_points = { 12118 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			dockyard = 1
+			air_base = 10
+			12118 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1261 1368 7385 7423 10186 10302 12112 12118 12153
+	}
+	local_supplies = 6.0
+}

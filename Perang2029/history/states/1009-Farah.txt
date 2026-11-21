@@ -1,0 +1,22 @@
+state = {
+	id = 1009
+	name = "STATE_1009"
+	manpower = 1863016
+	state_category = rural
+	resources = {
+		chromium = 7
+	}
+	history = {
+		owner = AFG
+		add_core_of = AFG
+		victory_points = { 2017 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		2017 2062 2078 1948 2101
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

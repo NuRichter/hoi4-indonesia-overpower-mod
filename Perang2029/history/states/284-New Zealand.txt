@@ -1,0 +1,25 @@
+state = {
+	id = 284
+	name = "STATE_284"
+	manpower = 1602085
+	state_category = city
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = NZL
+		add_core_of = NZL
+		victory_points = { 1814 10 }
+		victory_points = { 12604 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			air_base = 6
+			1814 = { naval_base = 2 }
+		}
+	}
+	provinces = {
+		1801 1814 4804 7692 7783 7826 12604 12617
+	}
+	local_supplies = 0.0
+}

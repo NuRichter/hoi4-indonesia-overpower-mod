@@ -1,0 +1,24 @@
+state = {
+	id = 768
+	name = "STATE_768"
+	manpower = 14600000
+	state_category = rural
+	resources = {
+		tungsten = 3
+	}
+	history = {
+		owner = RWA
+		add_core_of = RWA
+		victory_points = { 9962 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 6
+		}
+	}
+	provinces = {
+		9962 13364
+	}
+	local_supplies = 1.0
+	buildings_max_level_factor = 1.000
+}

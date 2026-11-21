@@ -1,0 +1,19 @@
+state = {
+	id = 968
+	name = "STATE_968"
+	manpower = 59302
+	impassable = yes
+	state_category = wasteland
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = {
+		5008 13277 13338
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

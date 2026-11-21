@@ -1,0 +1,30 @@
+units = {
+	fleet = {
+		name = "NOR Main Fleet"
+		naval_base = 6115
+		task_force = {
+			name = "NOR Surface Group"
+			location = 6115
+			ship = { name = "NOR FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FFG" } } }
+			ship = { name = "NOR FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FFG" } } }
+			ship = { name = "NOR FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FFG" } } }
+			ship = { name = "NOR FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FFG" } } }
+			ship = { name = "NOR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+			ship = { name = "NOR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+			ship = { name = "NOR FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+			ship = { name = "NOR FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+			ship = { name = "NOR FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+			ship = { name = "NOR FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NOR version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "NOR Submarine Group"
+			location = 6115
+			ship = { name = "NOR SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+			ship = { name = "NOR SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+			ship = { name = "NOR SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+			ship = { name = "NOR SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+			ship = { name = "NOR SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+			ship = { name = "NOR SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NOR version_name = "Modern SS" } } }
+		}
+	}
+}

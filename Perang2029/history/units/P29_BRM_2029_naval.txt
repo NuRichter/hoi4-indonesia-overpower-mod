@@ -1,0 +1,26 @@
+units = {
+	fleet = {
+		name = "BRM Main Fleet"
+		naval_base = 1330
+		task_force = {
+			name = "BRM Surface Group"
+			location = 1330
+			ship = { name = "BRM FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FFG" } } }
+			ship = { name = "BRM FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FS" } } }
+			ship = { name = "BRM FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FS" } } }
+			ship = { name = "BRM FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRM version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "BRM Submarine Group"
+			location = 1330
+			ship = { name = "BRM SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRM version_name = "Modern SS" } } }
+			ship = { name = "BRM SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRM version_name = "Modern SS" } } }
+			ship = { name = "BRM SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRM version_name = "Modern SS" } } }
+		}
+	}
+}

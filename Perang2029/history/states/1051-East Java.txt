@@ -1,0 +1,32 @@
+state = {
+	id = 1051
+	name = "STATE_1051"
+	manpower = 124782949
+	state_category = megalopolis
+	resources = {
+		rubber = 34
+		oil = 76.5
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = { 13404 1 }
+		victory_points = { 13405 15 }
+		victory_points = { 13406 10 }
+		victory_points = { 13407 3 }
+		victory_points = { 13403 10 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 7
+			arms_factory = 3
+			dockyard = 2
+			air_base = 3
+			13403 = { naval_base = 10 }
+			13406 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		1209 1413 4306 4390 4608 7642 7654 10135 10479 10491 12277 12293 12472 13383 13405 13403 13404 13406 13407
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 734
+	name = "STATE_734"
+	manpower = 34675
+	state_category = small_island
+	history = {
+		owner = SOL
+		add_core_of = SOL
+		victory_points = { 7390 1 }
+		buildings = {
+			infrastructure = 3
+			7390 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		7390
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

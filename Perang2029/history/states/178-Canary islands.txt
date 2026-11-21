@@ -1,0 +1,20 @@
+state = {
+	id = 178
+	name = "STATE_178"
+	manpower = 1101004
+	state_category = rural
+	history = {
+		owner = SPR
+		add_core_of = SPR
+		victory_points = { 13071 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			13071 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		13071
+	}
+	local_supplies = 0.0
+}

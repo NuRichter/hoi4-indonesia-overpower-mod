@@ -1,0 +1,25 @@
+units = {
+	fleet = {
+		name = "SWE Main Fleet"
+		naval_base = 11215
+		task_force = {
+			name = "SWE Surface Group"
+			location = 11215
+			ship = { name = "SWE FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+			ship = { name = "SWE FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SWE version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "SWE Submarine Group"
+			location = 11215
+			ship = { name = "SWE SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SWE version_name = "Modern SS" } } }
+			ship = { name = "SWE SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SWE version_name = "Modern SS" } } }
+			ship = { name = "SWE SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SWE version_name = "Modern SS" } } }
+			ship = { name = "SWE SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = SWE version_name = "Modern SS" } } }
+		}
+	}
+}

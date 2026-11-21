@@ -1,0 +1,23 @@
+units = {
+	fleet = {
+		name = "HOL Main Fleet"
+		naval_base = 9498
+		task_force = {
+			name = "HOL Surface Group"
+			location = 9498
+			ship = { name = "HOL FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+			ship = { name = "HOL FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+			ship = { name = "HOL FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+			ship = { name = "HOL FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+			ship = { name = "HOL FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+			ship = { name = "HOL FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = HOL version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "HOL Submarine Group"
+			location = 9498
+			ship = { name = "HOL SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = HOL version_name = "Modern SS" } } }
+			ship = { name = "HOL SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = HOL version_name = "Modern SS" } } }
+			ship = { name = "HOL SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = HOL version_name = "Modern SS" } } }
+		}
+	}
+}

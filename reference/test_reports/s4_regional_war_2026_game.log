@@ -1,0 +1,51 @@
+[22:27:35][no_game_date]: 4490 defines loaded
+[22:27:43][no_game_date]: Loaded 13414 provinces.
+[22:27:48][no_game_date]: Resetting game
+[22:27:49][2026.12.12.12]: Executing History from -1.1.1.1 to  2.1.1.1
+[22:27:49][2026.12.12.12]: Executing History from 2.1.1.1 to  2026.12.12.12
+[22:27:52][2026.12.12.12]: 
+
+		[[ Launching SINGLEPLAYER-game ]]
+	Start-date: 2026.12.12.12
+
+[22:27:54][2026.12.12.12]: Start RestoreDeviceObjects
+[22:27:55][2026.12.12.12]: End RestoreDeviceObjects
+[22:27:55][2026.12.12.12]: Something went wrong with the Conflict Risk stuff
+[22:27:55][2026.12.12.12]: P29_TEST startup
+[22:27:55][2026.12.12.12]: Australia is declaring war on Republik Indonesia
+[22:27:55][2026.12.12.12]: P29_TEST hook: AST declared war on INS
+[22:27:55][2026.12.12.17]:  17:00, 12 December, 2026 P29_WARECON doctrine set to 1
+[22:27:56][2026.12.14.01]: Fatherland Front probability: -100
+[22:27:56][2026.12.14.01]: Fatherland Front Random chance: 55.10198
+[22:28:00][2026.12.21.01]: Fatherland Front probability: -100
+[22:28:00][2026.12.21.01]: Fatherland Front Random chance: 44.7478
+[22:28:04][2026.12.28.01]: Fatherland Front probability: -100
+[22:28:04][2026.12.28.01]: Fatherland Front Random chance: 54.79945
+[22:28:06][2027.01.01.01]:  1:00, 1 January, 2027 P29_WARECON tier=1 months=1 scale=0.34 res=1 doctrine=0
+[22:28:08][2027.01.04.01]: Fatherland Front probability: -100
+[22:28:08][2027.01.04.01]: Fatherland Front Random chance: 48.43762
+[22:28:12][2027.01.11.01]: Fatherland Front probability: -100
+[22:28:12][2027.01.11.01]: Fatherland Front Random chance: 47.1868
+[22:28:14][2027.01.15.16]: Australia is declaring war on Australian People's Republic
+[22:28:16][2027.01.18.01]: Fatherland Front probability: -100
+[22:28:16][2027.01.18.01]: Fatherland Front Random chance: 43.42807
+[22:28:20][2027.01.25.01]: Fatherland Front probability: -100
+[22:28:20][2027.01.25.01]: Fatherland Front Random chance: 12.52518
+[22:28:24][2027.02.01.01]: Fatherland Front probability: -100
+[22:28:24][2027.02.01.01]: Fatherland Front Random chance: 31.48408
+[22:28:28][2027.02.08.01]: Fatherland Front probability: -100
+[22:28:28][2027.02.08.01]: Fatherland Front Random chance: 55.0626
+[22:28:32][2027.02.15.01]: Fatherland Front probability: -100
+[22:28:32][2027.02.15.01]: Fatherland Front Random chance: 93.17371
+[22:28:36][2027.02.22.01]: Fatherland Front probability: -100
+[22:28:36][2027.02.22.01]: Fatherland Front Random chance: 55.64957
+[22:28:39][2027.03.01.01]: Fatherland Front probability: -100
+[22:28:39][2027.03.01.01]: Fatherland Front Random chance: 74.52825
+[22:28:44][2027.03.08.01]: Fatherland Front probability: -100
+[22:28:44][2027.03.08.01]: Fatherland Front Random chance: 59.50774
+[22:28:47][2027.03.15.01]: Fatherland Front probability: -100
+[22:28:47][2027.03.15.01]: Fatherland Front Random chance: 56.47248
+[22:28:51][2027.03.22.01]: Fatherland Front probability: -100
+[22:28:51][2027.03.22.01]: Fatherland Front Random chance: 24.86639
+[22:28:55][2027.03.29.01]: Fatherland Front probability: -100
+[22:28:55][2027.03.29.01]: Fatherland Front Random chance: 53.17016

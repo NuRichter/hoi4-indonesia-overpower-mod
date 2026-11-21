@@ -1,0 +1,18 @@
+units = {
+	fleet = {
+		name = "PHI Main Fleet"
+		naval_base = 10265
+		task_force = {
+			name = "PHI Surface Group"
+			location = 10265
+			ship = { name = "PHI FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FFG" } } }
+			ship = { name = "PHI FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FS" } } }
+			ship = { name = "PHI FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PHI version_name = "Modern FS" } } }
+		}
+	}
+}

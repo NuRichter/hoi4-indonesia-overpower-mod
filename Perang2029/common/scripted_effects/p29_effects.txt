@@ -1,0 +1,123 @@
+###########################################################
+# Perang 2029 - scripted effects (hand written)
+###########################################################
+
+# --- Rel kereta Nusantara (122.000 km) ---------------------------------
+p29_INS_build_railways = {
+	build_railway = { level = 5 start_province = 7381 target_province = 7421 fallback = yes }
+	build_railway = { level = 5 start_province = 7421 target_province = 13404 fallback = yes }
+	build_railway = { level = 5 start_province = 13398 target_province = 4652 fallback = yes }
+	build_railway = { level = 5 start_province = 4652 target_province = 10382 fallback = yes }
+	build_railway = { level = 5 start_province = 10382 target_province = 10322 fallback = yes }
+	build_railway = { level = 5 start_province = 10263 target_province = 10153 fallback = yes }
+	build_railway = { level = 5 start_province = 10505 target_province = 12371 fallback = yes }
+}
+
+# --- Pangkalan militer, radar, dermaga, benteng perbatasan --------------
+p29_INS_build_bases = {
+	every_owned_state = {
+		limit = { is_core_of = ROOT }
+		add_building_construction = { type = air_base level = 10 instant_build = yes }
+		add_building_construction = { type = radar_station level = 4 instant_build = yes }
+		add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
+		if = {
+			limit = { is_coastal = yes }
+			add_building_construction = {
+				type = naval_base
+				level = 5
+				instant_build = yes
+				province = { all_provinces = yes limit_to_coastal = yes }
+			}
+		}
+	}
+	# perbatasan darat: Kalimantan (Malaysia), Timor (Timor-Leste), Papua (PNG)
+	every_owned_state = {
+		limit = { OR = { state = 334 state = 1022 state = 1055 state = 1054 state = 669 state = 1057 } }
+		add_building_construction = {
+			type = bunker
+			level = 6
+			instant_build = yes
+			province = { all_provinces = yes limit_to_border = yes }
+		}
+	}
+}
+
+# --- Pabrik perang (345 darat + 102 pesawat + 87 dermaga + 210 amunisi) -
+p29_INS_build_war_industry = {
+	every_owned_state = {
+		limit = { is_core_of = ROOT }
+		add_extra_state_shared_building_slots = 25
+		add_building_construction = { type = arms_factory level = 12 instant_build = yes }
+		if = {
+			limit = { is_coastal = yes }
+			add_building_construction = { type = dockyard level = 5 instant_build = yes }
+		}
+	}
+}
+
+# --- Hilirisasi sumber daya alam ----------------------------------------
+p29_INS_add_resources = {
+	add_resource = { type = steel amount = 60 state = 673 }        # nikel Sulawesi
+	add_resource = { type = chromium amount = 30 state = 673 }
+	add_resource = { type = steel amount = 40 state = 1056 }
+	add_resource = { type = oil amount = 40 state = 1055 }         # Kalimantan Timur
+	add_resource = { type = steel amount = 30 state = 1055 }       # batu bara -> baja
+	add_resource = { type = aluminium amount = 40 state = 334 }    # bauksit Kalbar
+	add_resource = { type = rubber amount = 40 state = 1049 }
+	add_resource = { type = oil amount = 30 state = 1049 }
+	add_resource = { type = oil amount = 40 state = 672 }
+	add_resource = { type = tungsten amount = 25 state = 1047 }    # timah Bangka-Belitung
+	add_resource = { type = tungsten amount = 20 state = 1057 }    # Papua
+	add_resource = { type = aluminium amount = 20 state = 669 }
+	add_resource = { type = chromium amount = 20 state = 1022 }
+}
+
+# --- Pakta Pertahanan Nusantara ------------------------------------------
+p29_INS_form_pakta = {
+	if = {
+		limit = { is_in_faction = no }
+		create_faction_from_template = faction_template_p29_nusantara
+	}
+	every_country = {
+		limit = {
+			OR = { tag = MAL tag = SNG tag = BRN tag = PHI tag = SIA tag = VIN tag = CAM tag = LAO tag = BRM tag = TML
+				tag = PNG tag = FIJ tag = SOL tag = VAN tag = SAM tag = FSM tag = PLU }
+			exists = yes
+			is_in_faction = no
+		}
+		country_event = { id = p29_dip.2 days = 2 }
+	}
+}
+
+# --- 2029 world setup (called from on_startup) ---------------------------
+p29_setup_2029_world = {
+	INS = {
+		p29_INS_2029_buildings = yes
+		p29_INS_build_railways = yes
+		p29_INS_add_resources = yes
+		add_named_threat = { threat = 20 name = P29_INDONESIA_RISING_THREAT }
+	}
+	every_country = {
+		limit = { has_idea = p29_nato_member }
+		add_timed_idea = { idea = p29_nato_naval_mobilisation days = 365 }
+		add_opinion_modifier = { target = INS modifier = p29_western_distrust }
+		add_ai_strategy = { type = antagonize id = INS value = 100 }
+		add_ai_strategy = { type = contain id = INS value = 100 }
+	}
+	every_country = {
+		limit = { OR = { tag = PRC tag = SOV } }
+		add_opinion_modifier = { target = INS modifier = p29_eastern_courting }
+		add_ai_strategy = { type = befriend id = INS value = 150 }
+	}
+	INS = {
+		every_country = {
+			limit = { OR = { tag = PRC tag = SOV } }
+			INS = { add_opinion_modifier = { target = PREV modifier = p29_eastern_courting } }
+		}
+	}
+}
+
+# --- 2026 world setup ----------------------------------------------------
+p29_setup_2026_world = {
+	INS = { add_named_threat = { threat = 5 name = P29_REVOLUTION_THREAT } }
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 803
+	name = "STATE_803"
+	manpower = 382838
+	state_category = pastoral
+	history = {
+		owner = SER
+		add_core_of = SER
+		victory_points = { 11857 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		11832 11857 11868
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

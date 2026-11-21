@@ -1,0 +1,23 @@
+state = {
+	id = 1010
+	name = "STATE_1010"
+	manpower = 5707585
+	state_category = rural
+	resources = {
+		oil = 3
+	}
+	history = {
+		owner = IRQ
+		add_core_of = IRQ
+		victory_points = { 12413 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+		}
+	}
+	provinces = {
+		1631 4951 12413
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

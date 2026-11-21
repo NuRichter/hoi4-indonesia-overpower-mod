@@ -1,0 +1,22 @@
+state = {
+	id = 306
+	name = "STATE_306"
+	manpower = 32842728
+	state_category = megalopolis
+	history = {
+		owner = COL
+		add_core_of = COL
+		victory_points = { 10747 10 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 9
+			arms_factory = 2
+			dockyard = 1
+			air_base = 2
+		}
+	}
+	provinces = {
+		2079 7936 7991 7993 10747 10790 10846
+	}
+	local_supplies = 4.0
+}

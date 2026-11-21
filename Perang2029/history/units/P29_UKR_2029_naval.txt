@@ -1,0 +1,12 @@
+units = {
+	fleet = {
+		name = "UKR Main Fleet"
+		naval_base = 11670
+		task_force = {
+			name = "UKR Surface Group"
+			location = 11670
+			ship = { name = "UKR FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UKR version_name = "Modern FS" } } }
+			ship = { name = "UKR FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = UKR version_name = "Modern FS" } } }
+		}
+	}
+}

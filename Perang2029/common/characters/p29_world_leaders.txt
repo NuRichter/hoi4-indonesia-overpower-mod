@@ -1,0 +1,67 @@
+characters = {
+	USA_donald_trump = {
+		name = USA_donald_trump
+		portraits = { civilian = { large = GFX_portrait_USA_donald_trump small = GFX_idea_USA_donald_trump } }
+		country_leader = { ideology = conservatism expire = "2100.1.1.1" id = -1 }
+	}
+	PRC_xi_jinping = {
+		name = PRC_xi_jinping
+		portraits = { civilian = { large = GFX_portrait_PRC_xi_jinping small = GFX_idea_PRC_xi_jinping } }
+		country_leader = { ideology = marxism expire = "2100.1.1.1" id = -1 }
+	}
+	SOV_vladimir_putin = {
+		name = SOV_vladimir_putin
+		portraits = { civilian = { large = GFX_portrait_SOV_vladimir_putin small = GFX_idea_SOV_vladimir_putin } }
+		country_leader = { ideology = despotism expire = "2100.1.1.1" id = -1 }
+	}
+	JAP_sanae_takaichi = {
+		name = JAP_sanae_takaichi
+		portraits = { civilian = { large = GFX_portrait_JAP_sanae_takaichi small = GFX_idea_JAP_sanae_takaichi } }
+		country_leader = { ideology = conservatism expire = "2100.1.1.1" id = -1 }
+	}
+	KOR_lee_jae_myung = {
+		name = KOR_lee_jae_myung
+		portraits = { civilian = { large = GFX_portrait_KOR_lee_jae_myung small = GFX_idea_KOR_lee_jae_myung } }
+		country_leader = { ideology = liberalism expire = "2100.1.1.1" id = -1 }
+	}
+	NKO_kim_jong_un = {
+		name = NKO_kim_jong_un
+		portraits = { civilian = { large = GFX_portrait_NKO_kim_jong_un small = GFX_idea_NKO_kim_jong_un } }
+		country_leader = { ideology = stalinism expire = "2100.1.1.1" id = -1 }
+	}
+	AST_anthony_albanese = {
+		name = AST_anthony_albanese
+		portraits = { civilian = { large = GFX_portrait_AST_anthony_albanese small = GFX_idea_AST_anthony_albanese } }
+		country_leader = { ideology = socialism expire = "2100.1.1.1" id = -1 }
+	}
+	MAL_anwar_ibrahim = {
+		name = MAL_anwar_ibrahim
+		portraits = { civilian = { large = GFX_portrait_MAL_anwar_ibrahim small = GFX_idea_MAL_anwar_ibrahim } }
+		country_leader = { ideology = liberalism expire = "2100.1.1.1" id = -1 }
+	}
+	SNG_lawrence_wong = {
+		name = SNG_lawrence_wong
+		portraits = { civilian = { large = GFX_portrait_SNG_lawrence_wong small = GFX_idea_SNG_lawrence_wong } }
+		country_leader = { ideology = conservatism expire = "2100.1.1.1" id = -1 }
+	}
+	PHI_bongbong_marcos = {
+		name = PHI_bongbong_marcos
+		portraits = { civilian = { large = GFX_portrait_PHI_bongbong_marcos small = GFX_idea_PHI_bongbong_marcos } }
+		country_leader = { ideology = conservatism expire = "2100.1.1.1" id = -1 }
+	}
+	SIA_anutin_charnvirakul = {
+		name = SIA_anutin_charnvirakul
+		portraits = { civilian = { large = GFX_portrait_SIA_anutin_charnvirakul small = GFX_idea_SIA_anutin_charnvirakul } }
+		country_leader = { ideology = conservatism expire = "2100.1.1.1" id = -1 }
+	}
+	FRA_emmanuel_macron = {
+		name = FRA_emmanuel_macron
+		portraits = { civilian = { large = GFX_portrait_FRA_emmanuel_macron small = GFX_idea_FRA_emmanuel_macron } }
+		country_leader = { ideology = liberalism expire = "2100.1.1.1" id = -1 }
+	}
+	UKR_volodymyr_zelenskyy = {
+		name = UKR_volodymyr_zelenskyy
+		portraits = { civilian = { large = GFX_portrait_UKR_volodymyr_zelenskyy small = GFX_idea_UKR_volodymyr_zelenskyy } }
+		country_leader = { ideology = liberalism expire = "2100.1.1.1" id = -1 }
+	}
+}

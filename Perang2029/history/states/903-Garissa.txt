@@ -1,0 +1,19 @@
+state = {
+	id = 903
+	name = "STATE_903"
+	manpower = 10260000
+	state_category = pastoral
+	history = {
+		owner = KEN
+		add_core_of = KEN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		8133 10761 10976 12927
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

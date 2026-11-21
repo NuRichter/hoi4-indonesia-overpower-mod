@@ -1,0 +1,51 @@
+units = {
+	fleet = {
+		name = "PER Main Fleet"
+		naval_base = 7982
+		task_force = {
+			name = "PER Surface Group"
+			location = 7982
+			ship = { name = "PER FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FFG" } } }
+			ship = { name = "PER FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FS" } } }
+			ship = { name = "PER FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FS" } } }
+			ship = { name = "PER FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FS" } } }
+			ship = { name = "PER FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FS" } } }
+			ship = { name = "PER FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = PER version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "PER Submarine Group"
+			location = 7982
+			ship = { name = "PER SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-015" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-016" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-017" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-018" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-019" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-020" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-021" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-022" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-023" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-024" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+			ship = { name = "PER SS-025" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = PER version_name = "Modern SS" } } }
+		}
+	}
+}

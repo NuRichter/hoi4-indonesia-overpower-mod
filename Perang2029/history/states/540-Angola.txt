@@ -1,0 +1,23 @@
+state = {
+	id = 540
+	name = "STATE_540"
+	manpower = 19348837
+	state_category = town
+	history = {
+		owner = ANG
+		add_core_of = ANG
+		victory_points = { 8248 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 6
+			8248 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		5158 7548 8219 8248 12981 13371 13373
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 900
+	name = "STATE_900"
+	manpower = 12604109
+	state_category = large_town
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = NGA
+		add_core_of = NGA
+		victory_points = { 8034 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		1992 4889 7978 8034 10831
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

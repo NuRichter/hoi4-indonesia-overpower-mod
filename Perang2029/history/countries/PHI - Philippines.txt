@@ -1,0 +1,44 @@
+capital = 327
+oob = "P29_PHI_2026"
+
+set_research_slots = 4
+set_stability = 0.65
+set_war_support = 0.30
+set_convoys = 60
+
+p29_modern_technology = yes
+p29_special_projects_standard = yes
+p29_create_modern_designs = yes
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 308 producer = PHI }
+add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 5137 producer = PHI }
+add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 130 producer = PHI }
+if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 9 producer = PHI variant_name = "Modern MBT" } }
+
+if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_PHI_2026_naval" }
+if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_PHI_2026_air" }
+
+recruit_character = PHI_bongbong_marcos
+set_politics = {
+	ruling_party = democratic
+	last_election = "2024.11.5"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = { democratic = 68 neutrality = 20 fascism = 8 communism = 4 }
+
+add_ideas = { volunteer_only civilian_economy export_focus p29_modern_state }
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_battlefield_support
+
+#####################################################################
+# 1 JANUARI 2029 - proyeksi (tools/build_countries.py: PROJ_2029)
+#####################################################################
+2029.1.1 = {
+	oob = "P29_PHI_2029"
+	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_PHI_2029_naval" }
+	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_PHI_2029_air" }
+	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 7 producer = PHI variant_name = "Modern MBT" } }
+	add_political_power = 150
+}

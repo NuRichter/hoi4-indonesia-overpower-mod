@@ -1,0 +1,23 @@
+state = {
+	id = 1022
+	name = "STATE_1022"
+	manpower = 39210
+	impassable = yes
+	state_category = enclave
+	resources = {
+		steel = 6
+		chromium = 4
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		buildings = {
+			infrastructure = 4
+			air_base = 10
+		}
+	}
+	provinces = {
+		1230 2047 2170 2184 2222 4335 5176 5226 7424 8221
+	}
+	local_supplies = 0.0
+}

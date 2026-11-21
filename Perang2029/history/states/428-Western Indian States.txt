@@ -1,0 +1,25 @@
+state = {
+	id = 428
+	name = "STATE_428"
+	manpower = 54337830
+	state_category = megalopolis
+	resources = {
+		oil = 6
+	}
+	history = {
+		owner = RAJ
+		add_core_of = RAJ
+		victory_points = { 10118 1 }
+		victory_points = { 9975 10 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 8
+			arms_factory = 2
+			dockyard = 2
+		}
+	}
+	provinces = {
+		1061 1103 1144 1190 4064 4090 4132 7020 7165 7207 9975 10118 12037 12092
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 414
+	name = "STATE_414"
+	manpower = 1766095
+	state_category = rural
+	history = {
+		owner = PER
+		add_core_of = PER
+		victory_points = { 10913 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		1986 10913 11249 12809
+	}
+	local_supplies = 0.0
+}

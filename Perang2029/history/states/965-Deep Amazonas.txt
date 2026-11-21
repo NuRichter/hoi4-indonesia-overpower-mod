@@ -1,0 +1,20 @@
+state = {
+	id = 965
+	name = "STATE_965"
+	manpower = 106007
+	impassable = yes
+	state_category = pastoral
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		2147 5232
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

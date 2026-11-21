@@ -1,0 +1,24 @@
+state = {
+	id = 828
+	name = "STATE_828"
+	manpower = 490484
+	state_category = rural
+	resources = {
+		chromium = 8
+	}
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		victory_points = { 9628 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		9628 9647 11609
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

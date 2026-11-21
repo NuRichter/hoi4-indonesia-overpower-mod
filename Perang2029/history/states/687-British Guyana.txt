@@ -1,0 +1,24 @@
+state = {
+	id = 687
+	name = "STATE_687"
+	manpower = 830000
+	state_category = pastoral
+	resources = {
+		aluminium = 64
+	}
+	history = {
+		owner = GYA
+		add_core_of = GYA
+		victory_points = { 4982 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 6
+			4982 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		4982 8107 12716
+	}
+	local_supplies = 5.0
+}

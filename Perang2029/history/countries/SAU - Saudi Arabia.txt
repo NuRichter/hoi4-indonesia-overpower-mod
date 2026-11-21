@@ -1,0 +1,45 @@
+capital = 292
+oob = "P29_SAU_2026"
+
+set_research_slots = 4
+set_stability = 0.55
+set_war_support = 0.30
+set_convoys = 40
+
+p29_modern_technology = yes
+p29_special_projects_standard = yes
+p29_special_projects_advanced = yes
+p29_create_modern_designs = yes
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 937 producer = SAU }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 327 producer = SAU }
+add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 5592 producer = SAU }
+add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 264 producer = SAU }
+if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 542 producer = SAU variant_name = "Modern MBT" } }
+
+if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_SAU_2026_naval" }
+if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_SAU_2026_air" }
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "2024.11.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = { neutrality = 65 democratic = 20 fascism = 10 communism = 5 }
+
+add_ideas = { volunteer_only civilian_economy export_focus p29_modern_state }
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_battlefield_support
+
+#####################################################################
+# 1 JANUARI 2029 - proyeksi (tools/build_countries.py: PROJ_2029)
+#####################################################################
+2029.1.1 = {
+	oob = "P29_SAU_2029"
+	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_SAU_2029_naval" }
+	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_SAU_2029_air" }
+	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 275 producer = SAU variant_name = "Modern MBT" } }
+	add_political_power = 150
+}

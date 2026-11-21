@@ -1,0 +1,15 @@
+air_wings = {
+	671 = {
+		small_plane_airframe_4 = { owner = "VIN" amount = 16 version_name = "Modern FIGHTER" }
+		transport_plane_equipment_3 = { owner = "VIN" amount = 30 }
+	}
+	1066 = {
+		small_plane_airframe_4 = { owner = "VIN" amount = 15 version_name = "Modern FIGHTER" }
+	}
+	1017 = {
+		small_plane_airframe_4 = { owner = "VIN" amount = 15 version_name = "Modern FIGHTER" }
+	}
+	286 = {
+		small_plane_airframe_4 = { owner = "VIN" amount = 15 version_name = "Modern FIGHTER" }
+	}
+}

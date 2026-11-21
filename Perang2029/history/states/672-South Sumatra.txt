@@ -1,0 +1,28 @@
+state = {
+	id = 672
+	name = "STATE_672"
+	manpower = 12923108
+	state_category = city
+	resources = {
+		rubber = 139
+		oil = 41.5
+	}
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = { 10322 10 }
+		victory_points = { 4361 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			12165 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		7440 10294 4381 12268 12138 10150 10322 1401 12296 4276 12165 1342 4361 4320 12209 7308 1274 1313 1246
+	}
+	local_supplies = 0.0
+}

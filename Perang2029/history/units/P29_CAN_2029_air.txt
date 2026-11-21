@@ -1,0 +1,23 @@
+air_wings = {
+	276 = {
+		small_plane_airframe_4 = { owner = "CAN" amount = 14 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "CAN" amount = 3 version_name = "Modern PATROL" }
+		transport_plane_equipment_3 = { owner = "CAN" amount = 42 }
+	}
+	468 = {
+		small_plane_airframe_4 = { owner = "CAN" amount = 14 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "CAN" amount = 3 version_name = "Modern PATROL" }
+	}
+	469 = {
+		small_plane_airframe_4 = { owner = "CAN" amount = 14 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "CAN" amount = 3 version_name = "Modern PATROL" }
+	}
+	470 = {
+		small_plane_airframe_4 = { owner = "CAN" amount = 14 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "CAN" amount = 3 version_name = "Modern PATROL" }
+	}
+	467 = {
+		small_plane_airframe_4 = { owner = "CAN" amount = 14 version_name = "Modern FIGHTER" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "CAN" amount = 3 version_name = "Modern PATROL" }
+	}
+}

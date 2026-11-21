@@ -1,0 +1,22 @@
+spriteTypes = {
+	### Potret Arya Wiratama ###
+	spriteType = {
+		name = "GFX_portrait_p29_president"
+		texturefile = "gfx/leaders/INS/p29_president.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_p29_president"
+		texturefile = "gfx/interface/ministers/INS/p29_president_small.dds"
+	}
+
+	### Kompi Drone ###
+	spriteType = { name = "GFX_unit_p29_drone_company_icon_medium" textureFile = "gfx/interface/counters/divisions_large/unit_helicopter_recon_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_p29_drone_company_icon_medium_white" textureFile = "gfx/interface/counters/divisions_small/onmap_unit_helicopter_recon_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_p29_drone_company_icon_small" texturefile = "gfx/texticons/helicopter_recon_icon_small.dds" }
+	spriteType = { name = "GFX_unit_p29_drone_company_icon_small_texticon" texturefile = "gfx/texticons/helicopter_recon_icon_small.dds" }
+
+	### Equipment drone ###
+	spriteType = { name = "GFX_archetype_p29_drone_equipment_medium" texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds" }
+	spriteType = { name = "GFX_p29_drone_equipment_medium" texturefile = "gfx/interface/technologies/generic_helicopter.dds" }
+	spriteType = { name = "GFX_p29_drone_equipment_1_medium" texturefile = "gfx/interface/technologies/generic_helicopter.dds" }
+}

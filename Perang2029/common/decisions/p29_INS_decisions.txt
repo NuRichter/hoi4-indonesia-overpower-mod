@@ -1,0 +1,283 @@
+###########################################################
+# Perang 2029 - Keputusan Indonesia
+###########################################################
+p29_INS_komando_strategis = {
+	p29_INS_emp_strike = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = INS }
+		visible = { has_completed_focus = P29_INS_emp_dia }
+		target_trigger = { FROM = { has_war_with = ROOT } }
+		available = { has_war = yes }
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			FROM = {
+				add_timed_idea = { idea = p29_emp_strike days = 30 }
+				add_opinion_modifier = { target = ROOT modifier = p29_emp_victim }
+			}
+		}
+		ai_will_do = { factor = 50 }
+	}
+	p29_INS_cyber_offensive = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = INS }
+		visible = { has_completed_focus = P29_INS_supremasi_siber }
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }
+				NOT = { is_in_faction_with = ROOT }
+				exists = yes
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		complete_effect = {
+			FROM = {
+				add_timed_idea = { idea = p29_cyber_attacked days = 60 }
+				add_opinion_modifier = { target = ROOT modifier = p29_cyber_suspicion }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 20 FROM = { has_war_with = ROOT } }
+		}
+	}
+	p29_INS_icbm_salvo = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = INS }
+		visible = { has_completed_focus = P29_INS_icbm_konvensional }
+		target_trigger = { FROM = { has_war_with = ROOT } }
+		available = {
+			has_war = yes
+			has_equipment = { ballistic_missile_equipment = 1000 }
+		}
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 14
+		complete_effect = {
+			add_equipment_to_stockpile = { type = ballistic_missile_equipment_3 amount = -1000 producer = INS }
+			FROM = {
+				random_owned_controlled_state = {
+					damage_building = { type = arms_factory damage = 3 }
+					damage_building = { type = industrial_complex damage = 3 }
+					damage_building = { type = infrastructure damage = 2 }
+				}
+				random_owned_controlled_state = {
+					damage_building = { type = arms_factory damage = 3 }
+					damage_building = { type = dockyard damage = 3 }
+					damage_building = { type = air_base damage = 4 }
+				}
+				random_owned_controlled_state = {
+					damage_building = { type = industrial_complex damage = 3 }
+					damage_building = { type = infrastructure damage = 2 }
+				}
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	p29_INS_total_mobilisation = {
+		icon = GFX_decision_generic_nationalism
+		allowed = { original_tag = INS }
+		available = { OR = { has_war = yes threat > 0.5 } }
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 365
+		complete_effect = {
+			add_timed_idea = { idea = p29_INS_mobilisasi_total days = 365 }
+		}
+		ai_will_do = { factor = 0 modifier = { add = 30 has_war = yes } }
+	}
+}
+
+p29_INS_ekonomi_perang = {
+	p29_INS_prod_doctrine_seimbang = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 0 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 0 }
+			log = "[GetDateText] P29_WARECON doctrine set to 0"
+		}
+		ai_will_do = { factor = 20 }
+	}
+	p29_INS_prod_doctrine_laut = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 1 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 1 }
+			log = "[GetDateText] P29_WARECON doctrine set to 1"
+		}
+		ai_will_do = { factor = 5 modifier = { add = 60 OR = { has_war_with = USA has_war_with = JAP has_war_with = AST } } }
+	}
+	p29_INS_prod_doctrine_udara_antariksa = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 2 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 2 }
+			log = "[GetDateText] P29_WARECON doctrine set to 2"
+		}
+		ai_will_do = { factor = 5 modifier = { add = 40 has_war_with = USA } }
+	}
+	p29_INS_prod_doctrine_darat = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 3 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 3 }
+			log = "[GetDateText] P29_WARECON doctrine set to 3"
+		}
+		ai_will_do = { factor = 5 modifier = { add = 60 OR = { has_war_with = MAL has_war_with = PNG has_war_with = TML has_war_with = PRC } } }
+	}
+	p29_INS_prod_doctrine_atrisi = {
+		icon = GFX_decision_generic_nationalism
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 4 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 4 }
+			log = "[GetDateText] P29_WARECON doctrine set to 4"
+		}
+		ai_will_do = { factor = 5 modifier = { add = 60 check_variable = { p29_war_months > 24 } } }
+	}
+	p29_INS_prod_doctrine_mobilisasi_total = {
+		icon = GFX_decision_generic_nationalism
+		allowed = { original_tag = INS }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 5 } } }
+		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 60
+		complete_effect = {
+			set_country_flag = { flag = p29_doctrine_cooldown days = 180 value = 1 }
+			set_variable = { p29_prod_doctrine = 5 }
+			log = "[GetDateText] P29_WARECON doctrine set to 5"
+		}
+		ai_will_do = { factor = 5 modifier = { add = 50 surrender_progress > 0.2 } }
+	}
+}
+
+p29_INS_megaproyek = {
+	p29_INS_build_mothership_1 = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { has_country_flag = p29_mothership_1_done } }
+		available = { num_of_naval_factories > 20 }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 240
+		remove_effect = {
+			set_country_flag = p29_mothership_1_done
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 name = "KRI Nusantara I" }
+			add_to_variable = { p29_motherships_built = 1 }
+			if = {
+				limit = { check_variable = { p29_motherships_built > 4 } }
+				country_event = { id = p29_ins.19 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	p29_INS_build_mothership_2 = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { has_country_flag = p29_mothership_2_done } }
+		available = { num_of_naval_factories > 20 }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 240
+		remove_effect = {
+			set_country_flag = p29_mothership_2_done
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 name = "KRI Nusantara II" }
+			add_to_variable = { p29_motherships_built = 1 }
+			if = {
+				limit = { check_variable = { p29_motherships_built > 4 } }
+				country_event = { id = p29_ins.19 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	p29_INS_build_mothership_3 = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { has_country_flag = p29_mothership_3_done } }
+		available = { num_of_naval_factories > 20 }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 240
+		remove_effect = {
+			set_country_flag = p29_mothership_3_done
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 name = "KRI Nusantara III" }
+			add_to_variable = { p29_motherships_built = 1 }
+			if = {
+				limit = { check_variable = { p29_motherships_built > 4 } }
+				country_event = { id = p29_ins.19 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	p29_INS_build_mothership_4 = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { has_country_flag = p29_mothership_4_done } }
+		available = { num_of_naval_factories > 20 }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 240
+		remove_effect = {
+			set_country_flag = p29_mothership_4_done
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 name = "KRI Nusantara IV" }
+			add_to_variable = { p29_motherships_built = 1 }
+			if = {
+				limit = { check_variable = { p29_motherships_built > 4 } }
+				country_event = { id = p29_ins.19 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	p29_INS_build_mothership_5 = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = INS }
+		visible = { NOT = { has_country_flag = p29_mothership_5_done } }
+		available = { num_of_naval_factories > 20 }
+		cost = 75
+		fire_only_once = yes
+		days_remove = 240
+		remove_effect = {
+			set_country_flag = p29_mothership_5_done
+			create_ship = { type = ship_hull_super_heavy_1 equipment_variant = "Kelas Nusantara (Mothership)" creator = INS amount = 1 name = "KRI Nusantara V" }
+			add_to_variable = { p29_motherships_built = 1 }
+			if = {
+				limit = { check_variable = { p29_motherships_built > 4 } }
+				country_event = { id = p29_ins.19 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

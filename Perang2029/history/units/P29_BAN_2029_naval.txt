@@ -1,0 +1,29 @@
+units = {
+	fleet = {
+		name = "BAN Main Fleet"
+		naval_base = 11968
+		task_force = {
+			name = "BAN Surface Group"
+			location = 11968
+			ship = { name = "BAN FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FFG" } } }
+			ship = { name = "BAN FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+			ship = { name = "BAN FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+			ship = { name = "BAN FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+			ship = { name = "BAN FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+			ship = { name = "BAN FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+			ship = { name = "BAN FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BAN version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "BAN Submarine Group"
+			location = 11968
+			ship = { name = "BAN SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BAN version_name = "Modern SS" } } }
+			ship = { name = "BAN SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BAN version_name = "Modern SS" } } }
+		}
+	}
+}

@@ -1,0 +1,50 @@
+units = {
+	fleet = {
+		name = "NKO Main Fleet"
+		naval_base = 1003
+		task_force = {
+			name = "NKO Surface Group"
+			location = 1003
+			ship = { name = "NKO DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = NKO version_name = "Modern DDG" } } }
+			ship = { name = "NKO DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = NKO version_name = "Modern DDG" } } }
+			ship = { name = "NKO FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FFG" } } }
+			ship = { name = "NKO FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FFG" } } }
+			ship = { name = "NKO FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+			ship = { name = "NKO FS-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = NKO version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "NKO Submarine Group"
+			location = 1003
+			ship = { name = "NKO SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-010" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-011" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-012" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-013" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-014" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-015" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-016" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-017" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-018" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-019" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-020" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-021" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-022" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-023" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+			ship = { name = "NKO SS-024" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = NKO version_name = "Modern SS" } } }
+		}
+	}
+}

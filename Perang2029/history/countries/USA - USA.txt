@@ -1,0 +1,91 @@
+capital = 361
+oob = "P29_USA_2026"
+
+set_research_slots = 6
+set_stability = 0.65
+set_war_support = 0.30
+set_convoys = 620
+
+p29_modern_technology = yes
+p29_special_projects_standard = yes
+p29_special_projects_advanced = yes
+p29_special_projects_superpower = yes
+p29_special_projects_nuclear = yes
+set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
+add_nuclear_bombs = 40
+p29_create_modern_designs = yes
+add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 3399 producer = USA }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 1731 producer = USA }
+add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 102415 producer = USA }
+add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 5913 producer = USA }
+if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 2333 producer = USA variant_name = "Modern MBT" } }
+
+if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_USA_2026_naval" }
+if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_USA_2026_air" }
+
+recruit_character = USA_donald_trump
+set_politics = {
+	ruling_party = democratic
+	last_election = "2024.11.5"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = { democratic = 68 neutrality = 20 fascism = 8 communism = 4 }
+
+add_ideas = { volunteer_only civilian_economy export_focus p29_modern_state }
+add_ideas = p29_nato_member
+add_ideas = p29_global_hegemon
+create_faction_from_template = faction_template_p29_nato
+add_to_faction = CAN
+add_to_faction = ENG
+add_to_faction = FRA
+add_to_faction = GER
+add_to_faction = ITA
+add_to_faction = SPR
+add_to_faction = POR
+add_to_faction = HOL
+add_to_faction = BEL
+add_to_faction = LUX
+add_to_faction = DEN
+add_to_faction = NOR
+add_to_faction = ICE
+add_to_faction = POL
+add_to_faction = CZE
+add_to_faction = SLO
+add_to_faction = HUN
+add_to_faction = ROM
+add_to_faction = BUL
+add_to_faction = GRE
+add_to_faction = TUR
+add_to_faction = ALB
+add_to_faction = CRO
+add_to_faction = SLV
+add_to_faction = MNT
+add_to_faction = MAC
+add_to_faction = EST
+add_to_faction = LAT
+add_to_faction = LIT
+add_to_faction = FIN
+add_to_faction = SWE
+give_guarantee = JAP
+give_guarantee = KOR
+give_guarantee = PHI
+give_guarantee = AST
+give_guarantee = NZL
+give_guarantee = FOR
+
+set_grand_doctrine = superior_firepower
+set_grand_doctrine = new_base_strike
+set_grand_doctrine = new_operational_integrity
+
+#####################################################################
+# 1 JANUARI 2029 - proyeksi (tools/build_countries.py: PROJ_2029)
+#####################################################################
+2029.1.1 = {
+	retire_character = USA_donald_trump
+	oob = "P29_USA_2029"
+	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_USA_2029_naval" }
+	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_USA_2029_air" }
+	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 1175 producer = USA variant_name = "Modern MBT" } }
+	add_political_power = 150
+}

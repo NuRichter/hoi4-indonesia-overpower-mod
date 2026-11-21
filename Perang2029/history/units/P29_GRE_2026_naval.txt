@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "GRE Main Fleet"
+		naval_base = 4109
+		task_force = {
+			name = "GRE Surface Group"
+			location = 4109
+			ship = { name = "GRE FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+			ship = { name = "GRE FFG-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = GRE version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "GRE Submarine Group"
+			location = 4109
+			ship = { name = "GRE SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-007" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-008" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+			ship = { name = "GRE SS-009" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = GRE version_name = "Modern SS" } } }
+		}
+	}
+}

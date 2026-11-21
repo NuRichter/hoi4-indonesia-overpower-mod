@@ -1,0 +1,26 @@
+state = {
+	id = 802
+	name = "STATE_802"
+	manpower = 1600000
+	state_category = rural
+	resources = {
+		steel = 2
+	}
+	history = {
+		owner = KOS
+		add_core_of = KOS
+		add_core_of = SER
+		victory_points = { 6940 3 }
+		victory_points = { 9849 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 6
+		}
+	}
+	provinces = {
+		6940 9849 9874 9890
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

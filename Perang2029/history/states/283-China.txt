@@ -1,0 +1,25 @@
+state = {
+	id = 283
+	name = "STATE_283"
+	manpower = 7992500
+	state_category = large_town
+	resources = {
+		tungsten = 1
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 7911 1 }
+		victory_points = { 2022 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+		}
+	}
+	provinces = {
+		531 556 1647 1933 2022 4313 7397 7911 12797 12882
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

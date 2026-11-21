@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "MEX Main Fleet"
+		naval_base = 4965
+		task_force = {
+			name = "MEX Surface Group"
+			location = 4965
+			ship = { name = "MEX FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = MEX version_name = "Modern FFG" } } }
+			ship = { name = "MEX FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = MEX version_name = "Modern FS" } } }
+			ship = { name = "MEX FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = MEX version_name = "Modern FS" } } }
+			ship = { name = "MEX FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = MEX version_name = "Modern FS" } } }
+		}
+	}
+}

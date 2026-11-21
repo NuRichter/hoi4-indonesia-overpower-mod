@@ -1,0 +1,9 @@
+opinion_modifiers = {
+	p29_asean_partner = { value = 30 }
+	p29_western_distrust = { value = -40 }
+	p29_eastern_courting = { value = 40 }
+	p29_pakta_member = { value = 50 }
+	p29_cyber_suspicion = { value = -30 decay = 1 }
+	p29_deescalation_gesture = { value = 25 decay = 1 }
+	p29_emp_victim = { value = -60 decay = 1 }
+}

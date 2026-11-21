@@ -1,0 +1,23 @@
+state = {
+	id = 62
+	name = "STATE_62"
+	manpower = 1528299
+	state_category = large_city
+	history = {
+		owner = GER
+		add_core_of = GER
+		victory_points = { 9388 1 }
+		victory_points = { 3258 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 1
+			dockyard = 2
+			air_base = 8
+		}
+	}
+	provinces = {
+		349 3207 3258 3312 3340 9388 13257
+	}
+	local_supplies = 3.0
+}

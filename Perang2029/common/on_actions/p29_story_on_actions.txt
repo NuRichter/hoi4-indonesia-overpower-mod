@@ -1,0 +1,13 @@
+on_actions = {
+	on_monthly_INS = {
+		effect = { p29_INS_monthly = yes }
+	}
+	on_nuke_drop = {
+		effect = {
+			if = {
+				limit = { FROM = { OR = { owner = { tag = INS } controller = { tag = INS } } } }
+				add_to_variable = { global.p29_nukes_on_ins = 1 }
+			}
+		}
+	}
+}

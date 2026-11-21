@@ -1,0 +1,24 @@
+state = {
+	id = 605
+	name = "STATE_605"
+	manpower = 8048741
+	state_category = large_town
+	resources = {
+		steel = 10
+	}
+	history = {
+		owner = PRC
+		add_core_of = PRC
+		victory_points = { 11865 1 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+		}
+	}
+	provinces = {
+		1893 2030 2091 4041 4141 5048 7256 7948 10144 10304 10822 11865 12274
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,23 @@
+units = {
+	fleet = {
+		name = "SIA Main Fleet"
+		naval_base = 7408
+		task_force = {
+			name = "SIA Surface Group"
+			location = 7408
+			ship = { name = "SIA LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = SIA version_name = "Modern LHA" } } }
+			ship = { name = "SIA FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FFG" } } }
+			ship = { name = "SIA FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FS" } } }
+			ship = { name = "SIA FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FS" } } }
+			ship = { name = "SIA FS-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FS" } } }
+			ship = { name = "SIA FS-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FS" } } }
+			ship = { name = "SIA FS-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = SIA version_name = "Modern FS" } } }
+		}
+	}
+}

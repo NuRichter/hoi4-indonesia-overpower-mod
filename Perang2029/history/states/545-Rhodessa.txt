@@ -1,0 +1,21 @@
+state = {
+	id = 545
+	name = "STATE_545"
+	manpower = 16900000
+	state_category = town
+	history = {
+		owner = ZIM
+		add_core_of = ZIM
+		victory_points = { 10929 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			air_base = 6
+		}
+	}
+	provinces = {
+		1874 2151 2216 4851 7842 10929
+	}
+	local_supplies = 3.0
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,182 @@
+###########################################################
+# Perang 2029 - tokoh Republik Indonesia (fiksi kecuali disebut lain)
+###########################################################
+characters = {
+	INS_president = {
+		name = INS_president
+		portraits = {
+			civilian = {
+				large = GFX_portrait_p29_president
+				small = GFX_idea_p29_president
+			}
+			army = {
+				large = GFX_portrait_p29_president
+				small = GFX_idea_p29_president
+			}
+		}
+		country_leader = {
+			ideology = technocratic_monarchy
+			traits = { p29_arsitek_nusantara p29_panglima_revolusi p29_monarki_teknokrat_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { brilliant_strategist defensive_doctrine logistics_wizard inspirational_leader }
+			skill = 6
+			attack_skill = 6
+			defense_skill = 7
+			planning_skill = 6
+			logistics_skill = 7
+			legacy_id = -1
+		}
+	}
+
+	##### JENDERAL #####
+	INS_arya_wicaksana = {
+		name = INS_arya_wicaksana
+		portraits = { army = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds" } }
+		field_marshal = {
+			traits = { defensive_doctrine organizer old_guard }
+			skill = 5 attack_skill = 4 defense_skill = 6 planning_skill = 5 logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+	INS_sekar_ayuningtyas = {
+		name = INS_sekar_ayuningtyas
+		gender = female
+		portraits = { army = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_female_1.dds" } }
+		corps_commander = {
+			traits = { armor_officer panzer_leader }
+			skill = 5 attack_skill = 6 defense_skill = 4 planning_skill = 5 logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+	INS_dimas_pratama = {
+		name = INS_dimas_pratama
+		portraits = { army = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds" } }
+		corps_commander = {
+			traits = { jungle_rat infantry_officer engineer_officer }
+			skill = 5 attack_skill = 4 defense_skill = 6 planning_skill = 4 logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+	INS_rizky_anggara = {
+		name = INS_rizky_anggara
+		portraits = { army = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds" } }
+		corps_commander = {
+			traits = { naval_invader commando }
+			skill = 4 attack_skill = 5 defense_skill = 3 planning_skill = 4 logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+	INS_hendra_kusuma = {
+		name = INS_hendra_kusuma
+		portraits = { army = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds" } }
+		corps_commander = {
+			traits = { skilled_staffer career_officer }
+			skill = 4 attack_skill = 4 defense_skill = 4 planning_skill = 5 logistics_skill = 5
+			legacy_id = -1
+		}
+	}
+
+	##### LAKSAMANA #####
+	INS_satria_bahari = {
+		name = INS_satria_bahari
+		portraits = { navy = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_navy_1.dds" } }
+		navy_leader = {
+			traits = { superior_tactician air_controller naval_lineage }
+			skill = 6 attack_skill = 6 defense_skill = 5 maneuvering_skill = 5 coordination_skill = 6
+			legacy_id = -1
+		}
+	}
+	INS_nadia_samudra = {
+		name = INS_nadia_samudra
+		gender = female
+		portraits = { navy = { large = "gfx/leaders/Asia/Portrait_Asia_Generic_navy_2.dds" } }
+		navy_leader = {
+			traits = { seawolf spotter }
+			skill = 5 attack_skill = 6 defense_skill = 3 maneuvering_skill = 6 coordination_skill = 4
+			legacy_id = -1
+		}
+	}
+
+	##### MARSEKAL / KEPALA STAF #####
+	INS_galih_angkasa = {
+		name = INS_galih_angkasa
+		portraits = { civilian = { small = GFX_idea_generic_air_asia_2 } }
+		advisor = {
+			slot = air_chief
+			idea_token = INS_galih_angkasa_air_chief
+			ledger = air
+			allowed = { original_tag = INS }
+			cost = 50
+			traits = { air_chief_all_weather_3 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	##### PENASIHAT POLITIK & TEORITIKUS #####
+	INS_laras_pramesti = {
+		name = INS_laras_pramesti
+		gender = female
+		portraits = { civilian = { small = GFX_idea_generic_political_advisor_female_asia } }
+		advisor = {
+			slot = political_advisor
+			idea_token = INS_laras_pramesti_advisor
+			allowed = { original_tag = INS }
+			cost = 100
+			traits = { technocrat }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	INS_bramantyo_adiwangsa = {
+		name = INS_bramantyo_adiwangsa
+		portraits = { civilian = { small = GFX_idea_generic_political_advisor_asia_1 } }
+		advisor = {
+			slot = political_advisor
+			idea_token = INS_bramantyo_adiwangsa_advisor
+			allowed = { original_tag = INS }
+			cost = 100
+			traits = { silent_workhorse }
+			ai_will_do = { factor = 1 }
+		}
+	}
+	INS_aditya_nugraha = {
+		name = INS_aditya_nugraha
+		portraits = { civilian = { small = GFX_idea_generic_political_advisor_asia_2 } }
+		advisor = {
+			slot = political_advisor
+			idea_token = INS_aditya_nugraha_advisor
+			allowed = { original_tag = INS }
+			cost = 100
+			traits = { captain_of_industry }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	INS_raka_mahendra = {
+		name = INS_raka_mahendra
+		portraits = { civilian = { small = GFX_idea_generic_political_advisor_asia_3 } }
+		advisor = {
+			slot = political_advisor
+			idea_token = INS_raka_mahendra_advisor
+			allowed = { original_tag = INS }
+			cost = 100
+			traits = { war_industrialist }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	INS_kirana_mahesa = {
+		name = INS_kirana_mahesa
+		gender = female
+		portraits = { civilian = { small = GFX_idea_generic_political_advisor_female_asia } }
+		advisor = {
+			slot = theorist
+			idea_token = INS_kirana_mahesa_theorist
+			ledger = army
+			allowed = { original_tag = INS }
+			cost = 100
+			traits = { military_theorist }
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

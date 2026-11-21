@@ -1,0 +1,26 @@
+state = {
+	id = 75
+	name = "STATE_75"
+	manpower = 2600069
+	state_category = city
+	resources = {
+		steel = 4
+		oil = 2
+	}
+	history = {
+		owner = CZE
+		add_core_of = CZE
+		victory_points = { 3569 20 }
+		victory_points = { 6562 5 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 5
+		}
+	}
+	provinces = {
+		569 3553 3569 6562 6576 6590 11511
+	}
+	local_supplies = 3.0
+}

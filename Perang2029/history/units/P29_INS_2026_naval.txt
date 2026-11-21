@@ -1,0 +1,179 @@
+units = {
+	fleet = {
+		name = "Komando Armada I"
+		naval_base = 7381
+		task_force = {
+			name = "Gugus Tempur Laut Koarmada I"
+			location = 7381
+			ship = { name = "KRI Garibaldi" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = INS version_name = "Kelas Garibaldi (eks-Italia)" } } }
+			ship = { name = "KRI R.E. Martadinata" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI I Gusti Ngurah Rai" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Ahmad Yani" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Slamet Riyadi" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Yos Sudarso" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Korvet 01" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 02" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 03" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 04" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 05" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 06" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 07" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 08" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 09" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 10" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 11" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 12" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 13" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+		}
+		task_force = {
+			name = "Satuan Kapal Selam Koarmada I"
+			location = 7381
+			ship = { name = "KRI Nagapasa" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = INS version_name = "Kelas Nagapasa" } } }
+			ship = { name = "KRI Ardadedali" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = INS version_name = "Kelas Nagapasa" } } }
+		}
+	}
+	fleet = {
+		name = "Komando Armada II"
+		naval_base = 13403
+		task_force = {
+			name = "Gugus Tempur Laut Koarmada II"
+			location = 13403
+			ship = { name = "KRI Oswald Siahaan" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Abdul Halim Perdanakusuma" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Karel Satsuitubun" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Bung Tomo" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI John Lie" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Martadinata" } } }
+			ship = { name = "KRI Korvet 14" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 15" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 16" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 17" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 18" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 19" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 20" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 21" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 22" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 23" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 24" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 25" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+			ship = { name = "KRI Korvet 26" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kelas Diponegoro" } } }
+		}
+		task_force = {
+			name = "Satuan Kapal Selam Koarmada II"
+			location = 13403
+			ship = { name = "KRI Alugoro" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = INS version_name = "Kelas Nagapasa" } } }
+			ship = { name = "KRI Cakra" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = INS version_name = "Kelas Nagapasa" } } }
+		}
+	}
+	fleet = {
+		name = "Armada Otonom Arya"
+		naval_base = 12280
+		task_force = {
+			name = "Gugus Otonom Alpha"
+			location = 12280
+			ship = { name = "KPO Arya-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-009" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-010" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-011" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-012" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-013" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-014" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-015" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-016" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-017" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-018" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-019" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-020" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-021" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-022" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-023" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-024" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-025" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-026" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-027" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-028" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-029" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-030" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-031" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-032" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-033" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-034" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-035" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-036" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-037" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-038" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-039" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-040" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-041" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-042" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-043" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-044" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-045" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-046" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-047" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-048" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-049" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-050" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+		}
+		task_force = {
+			name = "Gugus Otonom Bravo"
+			location = 12280
+			ship = { name = "KPO Arya-051" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-052" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-053" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-054" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-055" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-056" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-057" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-058" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-059" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-060" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-061" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-062" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-063" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-064" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-065" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-066" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-067" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-068" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-069" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-070" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-071" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-072" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-073" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-074" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-075" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-076" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-077" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-078" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-079" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-080" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-081" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-082" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-083" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-084" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-085" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-086" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-087" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-088" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-089" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-090" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-091" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-092" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-093" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-094" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-095" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-096" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-097" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-098" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-099" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+			ship = { name = "KPO Arya-100" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = INS version_name = "Kapal Perang Otonom Arya" } } }
+		}
+	}
+}

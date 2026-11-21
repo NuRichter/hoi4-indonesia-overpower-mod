@@ -1,0 +1,22 @@
+state = {
+	id = 547
+	name = "STATE_547"
+	manpower = 18240000
+	state_category = town
+	history = {
+		owner = KEN
+		add_core_of = KEN
+		victory_points = { 1939 2 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 6
+		}
+	}
+	provinces = {
+		1939 2066 5079 10962 13135
+	}
+	local_supplies = 6.000
+	buildings_max_level_factor = 1.000
+}

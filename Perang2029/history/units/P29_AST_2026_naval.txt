@@ -1,0 +1,32 @@
+units = {
+	fleet = {
+		name = "AST Main Fleet"
+		naval_base = 12406
+		task_force = {
+			name = "AST Surface Group"
+			location = 12406
+			ship = { name = "AST LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = AST version_name = "Modern LHA" } } }
+			ship = { name = "AST LHA-002" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = AST version_name = "Modern LHA" } } }
+			ship = { name = "AST DDG-001" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = AST version_name = "Modern DDG" } } }
+			ship = { name = "AST DDG-002" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = AST version_name = "Modern DDG" } } }
+			ship = { name = "AST DDG-003" definition = light_cruiser equipment = { ship_hull_cruiser_4 = { amount = 1 owner = AST version_name = "Modern DDG" } } }
+			ship = { name = "AST FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+			ship = { name = "AST FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = AST version_name = "Modern FFG" } } }
+		}
+		task_force = {
+			name = "AST Submarine Group"
+			location = 12406
+			ship = { name = "AST SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+			ship = { name = "AST SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+			ship = { name = "AST SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+			ship = { name = "AST SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+			ship = { name = "AST SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+			ship = { name = "AST SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = AST version_name = "Modern SS" } } }
+		}
+	}
+}

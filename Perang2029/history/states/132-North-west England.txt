@@ -1,0 +1,29 @@
+state = {
+	id = 132
+	name = "STATE_132"
+	manpower = 8801395
+	state_category = metropolis
+	resources = {
+		steel = 31
+		aluminium = 2
+		coal = 33
+	}
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		victory_points = { 6384 30 }
+		victory_points = { 6318 5 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 7
+			arms_factory = 2
+			dockyard = 1
+			air_base = 10
+			6384 = { naval_base = 5 }
+		}
+	}
+	provinces = {
+		3205 6318 6335 6384
+	}
+	local_supplies = 0.0
+}

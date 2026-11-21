@@ -1,0 +1,26 @@
+music_station = "p29_nusantara"
+
+music = {
+	song = "p29_pawai_father_of_victory"
+	chance = {
+		factor = 1
+		modifier = { factor = 2 has_war = yes }
+	}
+}
+
+music = {
+	song = "p29_pawai_true_to_the_flag"
+	chance = {
+		factor = 1
+		modifier = { factor = 2 has_war = yes }
+	}
+}
+
+music = {
+	song = "p29_pawai_washington_post"
+	chance = {
+		factor = 1
+		modifier = { factor = 2 has_war = yes }
+	}
+}
+

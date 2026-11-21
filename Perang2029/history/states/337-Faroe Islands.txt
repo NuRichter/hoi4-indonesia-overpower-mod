@@ -1,0 +1,20 @@
+state = {
+	id = 337
+	name = "STATE_337"
+	manpower = 41437
+	state_category = small_island
+	history = {
+		owner = DEN
+		add_core_of = DEN
+		victory_points = { 13003 1 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			13003 = { naval_base = 1 }
+		}
+	}
+	provinces = {
+		13003
+	}
+	local_supplies = 0.0
+}

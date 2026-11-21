@@ -1,0 +1,17 @@
+air_wings = {
+	141 = {
+		small_plane_airframe_4 = { owner = "SWE" amount = 17 version_name = "Modern FIGHTER" }
+	}
+	138 = {
+		small_plane_airframe_4 = { owner = "SWE" amount = 14 version_name = "Modern FIGHTER" }
+	}
+	38 = {
+		small_plane_airframe_4 = { owner = "SWE" amount = 14 version_name = "Modern FIGHTER" }
+	}
+	140 = {
+		small_plane_airframe_4 = { owner = "SWE" amount = 14 version_name = "Modern FIGHTER" }
+	}
+	913 = {
+		small_plane_airframe_4 = { owner = "SWE" amount = 14 version_name = "Modern FIGHTER" }
+	}
+}

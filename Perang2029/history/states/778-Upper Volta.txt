@@ -1,0 +1,20 @@
+state = {
+	id = 778
+	name = "STATE_778"
+	manpower = 24000000
+	state_category = rural
+	history = {
+		owner = VOL
+		add_core_of = VOL
+		victory_points = { 10836 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 6
+		}
+	}
+	provinces = {
+		2001 7950 7983 8071 10836 12851
+	}
+	local_supplies = 1.0
+}

@@ -1,0 +1,5 @@
+air_wings = {
+	430 = {
+		small_plane_airframe_4 = { owner = "BAN" amount = 41 version_name = "Modern FIGHTER" }
+	}
+}

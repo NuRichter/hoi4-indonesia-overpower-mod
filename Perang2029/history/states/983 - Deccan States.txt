@@ -1,0 +1,21 @@
+state = {
+	id = 983
+	name = "STATE_983"
+	manpower = 8791698
+	state_category = large_town
+	history = {
+		owner = RAJ
+		add_core_of = RAJ
+		victory_points = { 12295 2 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+		}
+	}
+	provinces = {
+		4291 4395 7250 7411 10259 10799 12105 12208 12295
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 890
+	name = "STATE_890"
+	manpower = 10461324
+	state_category = pastoral
+	resources = {
+		rubber = 3
+	}
+	history = {
+		owner = COG
+		add_core_of = COG
+		victory_points = { 4941 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		1181 4201 4941 7161 10766 12783 13176
+	}
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

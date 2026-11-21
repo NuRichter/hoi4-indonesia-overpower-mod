@@ -1,0 +1,87 @@
+bookmarks = {
+	bookmark = {
+		name = "P29_BOOKMARK_REVOLUSI_NAME"
+		default = yes
+		desc = "P29_BOOKMARK_REVOLUSI_DESC"
+		date = 2026.12.12.12
+		picture = "GFX_select_date_1936"
+		default_country = "INS"
+
+		INS = {
+			history = "P29_INS_REVOLUSI_DESC"
+			ideology = neutrality
+			ideas = { p29_INS_pemerintahan_transisi p29_INS_markas_bawah_tanah p29_INS_radar_50_tahun }
+			focuses = { P29_INS_reformasi_militer P29_INS_tahap_satu P29_INS_reformasi_geopolitik }
+		}
+		USA = {
+			history = "P29_USA_DESC"
+			ideology = democratic
+			ideas = { p29_global_hegemon p29_nato_member }
+		}
+		PRC = {
+			history = "P29_PRC_DESC"
+			ideology = communism
+			ideas = { p29_world_factory }
+		}
+		SOV = {
+			history = "P29_SOV_DESC"
+			ideology = neutrality
+			ideas = { p29_sanctions_regime }
+		}
+		RAJ = {
+			history = "P29_RAJ_DESC"
+			ideology = democratic
+		}
+		JAP = {
+			history = "P29_JAP_DESC"
+			ideology = democratic
+		}
+		AST = {
+			history = "P29_AST_DESC"
+			ideology = democratic
+		}
+		"---" = { history = "P29_OTHER_DESC" }
+		MAL = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+		PHI = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+		VIN = { minor = yes history = "P29_MINOR_DESC" ideology = communism }
+		KOR = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+	}
+
+	bookmark = {
+		name = "P29_BOOKMARK_PERANG_NAME"
+		desc = "P29_BOOKMARK_PERANG_DESC"
+		date = 2029.1.1.12
+		picture = "GFX_select_date_1939"
+		default_country = "INS"
+
+		INS = {
+			history = "P29_INS_PERANG_DESC"
+			ideology = neutrality
+			ideas = { p29_INS_monarki_teknokrat p29_INS_doktrin_ketahanan_atrisi p29_INS_armada_mothership p29_INS_supremasi_teknologi }
+			focuses = { P29_INS_dunia_waspada P29_INS_pakta_nusantara P29_INS_pax_nusantara }
+		}
+		USA = {
+			history = "P29_USA_2029_DESC"
+			ideology = democratic
+			ideas = { p29_global_hegemon p29_nato_member }
+		}
+		PRC = {
+			history = "P29_PRC_2029_DESC"
+			ideology = communism
+			ideas = { p29_world_factory }
+		}
+		SOV = {
+			history = "P29_SOV_2029_DESC"
+			ideology = neutrality
+			ideas = { p29_sanctions_regime }
+		}
+		RAJ = { history = "P29_RAJ_DESC" ideology = democratic }
+		JAP = { history = "P29_JAP_DESC" ideology = democratic }
+		AST = { history = "P29_AST_2029_DESC" ideology = democratic }
+		"---" = { history = "P29_OTHER_DESC" }
+		MAL = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+		PHI = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+		ENG = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+		FRA = { minor = yes history = "P29_MINOR_DESC" ideology = democratic }
+	}
+}

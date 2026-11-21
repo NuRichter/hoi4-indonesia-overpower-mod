@@ -1,0 +1,26 @@
+state = {
+	id = 790
+	name = "STATE_790"
+	manpower = 2348243
+	state_category = large_town
+	resources = {
+		coal = 6
+	}
+	history = {
+		owner = SPR
+		add_core_of = SPR
+		victory_points = { 11707 3 }
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			11707 = { naval_base = 2 }
+		}
+	}
+	provinces = {
+		738 3729 3744 6749 9703 9719 11688 11707 13218
+	}
+	local_supplies = 0.0
+	buildings_max_level_factor = 1.000
+}

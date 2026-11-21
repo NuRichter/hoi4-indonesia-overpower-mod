@@ -1,0 +1,389 @@
+division_template = {
+	name = "Divisi Lapis Baja Nusantara"
+	regiments = {
+		modern_armor = { x = 0 y = 0 }
+		modern_armor = { x = 0 y = 1 }
+		modern_armor = { x = 0 y = 2 }
+		modern_armor = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mechanized = { x = 1 y = 3 }
+		mot_rocket_artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		p29_drone_company = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+		signal_company = { x = 0 y = 4 }
+		anti_air = { x = 0 y = 5 }
+	}
+}
+division_template = {
+	name = "Divisi Infanteri Mekanis"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 0 y = 3 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mot_artillery_brigade = { x = 2 y = 0 }
+		mot_artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		p29_drone_company = { x = 0 y = 0 }
+		helicopter_recon = { x = 0 y = 1 }
+		engineer = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+		signal_company = { x = 0 y = 4 }
+		anti_air = { x = 0 y = 5 }
+	}
+}
+division_template = {
+	name = "Divisi Marinir"
+	regiments = {
+		amphibious_mechanized = { x = 0 y = 0 }
+		amphibious_mechanized = { x = 0 y = 1 }
+		amphibious_mechanized = { x = 0 y = 2 }
+		amphibious_mechanized = { x = 0 y = 3 }
+		amphibious_mechanized = { x = 1 y = 0 }
+		amphibious_mechanized = { x = 1 y = 1 }
+		mot_artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		p29_drone_company = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		logistics_company = { x = 0 y = 2 }
+		signal_company = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "Divisi Lintas Udara"
+	regiments = {
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 0 y = 3 }
+		paratrooper = { x = 1 y = 0 }
+		paratrooper = { x = 1 y = 1 }
+	}
+	support = {
+		p29_drone_company = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+		helicopter_transport = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "Divisi Kostrad Pegunungan"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		p29_drone_company = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+		logistics_company = { x = 0 y = 3 }
+		helicopter_transport = { x = 0 y = 4 }
+	}
+}
+units = {
+	division = {
+		name = "1. Divisi Lapis Baja Reformasi"
+		location = 1209
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "2. Divisi Lapis Baja Reformasi"
+		location = 1413
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "3. Divisi Lapis Baja Reformasi"
+		location = 4306
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "4. Divisi Lapis Baja Reformasi"
+		location = 4390
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "5. Divisi Lapis Baja Reformasi"
+		location = 4608
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "6. Divisi Lapis Baja Reformasi"
+		location = 7642
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "7. Divisi Lapis Baja Reformasi"
+		location = 7654
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "8. Divisi Lapis Baja Reformasi"
+		location = 10135
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "9. Divisi Lapis Baja Reformasi"
+		location = 10479
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "10. Divisi Lapis Baja Reformasi"
+		location = 10491
+		division_template = "Divisi Lapis Baja Nusantara"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau MBT-29" } }
+	}
+	division = {
+		name = "1. Divisi Mekanis Reformasi"
+		location = 1398
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Divisi Mekanis Reformasi"
+		location = 10307
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Divisi Mekanis Reformasi"
+		location = 1386
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4. Divisi Mekanis Reformasi"
+		location = 13382
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5. Divisi Mekanis Reformasi"
+		location = 7421
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6. Divisi Mekanis Reformasi"
+		location = 1425
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7. Divisi Mekanis Reformasi"
+		location = 7381
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "8. Divisi Mekanis Reformasi"
+		location = 12249
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "9. Divisi Mekanis Reformasi"
+		location = 1589
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "10. Divisi Mekanis Reformasi"
+		location = 4308
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11. Divisi Mekanis Reformasi"
+		location = 1345
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "12. Divisi Mekanis Reformasi"
+		location = 4364
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "13. Divisi Mekanis Reformasi"
+		location = 12415
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "14. Divisi Mekanis Reformasi"
+		location = 7368
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "15. Divisi Mekanis Reformasi"
+		location = 7440
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "16. Divisi Mekanis Reformasi"
+		location = 10294
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "17. Divisi Mekanis Reformasi"
+		location = 12280
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "18. Divisi Mekanis Reformasi"
+		location = 1298
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "19. Divisi Mekanis Reformasi"
+		location = 4537
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "20. Divisi Mekanis Reformasi"
+		location = 1648
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "21. Divisi Mekanis Reformasi"
+		location = 4273
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "22. Divisi Mekanis Reformasi"
+		location = 7293
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "23. Divisi Mekanis Reformasi"
+		location = 1304
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "24. Divisi Mekanis Reformasi"
+		location = 1351
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "25. Divisi Mekanis Reformasi"
+		location = 7384
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "26. Divisi Mekanis Reformasi"
+		location = 1546
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "27. Divisi Mekanis Reformasi"
+		location = 1339
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "28. Divisi Mekanis Reformasi"
+		location = 4593
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "29. Divisi Mekanis Reformasi"
+		location = 4579
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "30. Divisi Mekanis Reformasi"
+		location = 1230
+		division_template = "Divisi Infanteri Mekanis"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+}

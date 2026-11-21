@@ -1,0 +1,31 @@
+units = {
+	fleet = {
+		name = "BRA Main Fleet"
+		naval_base = 10980
+		task_force = {
+			name = "BRA Surface Group"
+			location = 10980
+			ship = { name = "BRA LHA-001" definition = carrier equipment = { ship_hull_carrier_2 = { amount = 1 owner = BRA version_name = "Modern LHA" } } }
+			ship = { name = "BRA FFG-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-003" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-004" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-005" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-006" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-007" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FFG-008" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FFG" } } }
+			ship = { name = "BRA FS-001" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FS" } } }
+			ship = { name = "BRA FS-002" definition = destroyer equipment = { ship_hull_light_4 = { amount = 1 owner = BRA version_name = "Modern FS" } } }
+		}
+		task_force = {
+			name = "BRA Submarine Group"
+			location = 10980
+			ship = { name = "BRA SS-001" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+			ship = { name = "BRA SS-002" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+			ship = { name = "BRA SS-003" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+			ship = { name = "BRA SS-004" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+			ship = { name = "BRA SS-005" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+			ship = { name = "BRA SS-006" definition = submarine equipment = { ship_hull_submarine_4 = { amount = 1 owner = BRA version_name = "Modern SS" } } }
+		}
+	}
+}

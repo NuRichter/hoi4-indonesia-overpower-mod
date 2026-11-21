@@ -1,0 +1,11 @@
+air_wings = {
+	454 = {
+		small_plane_airframe_4 = { owner = "ISR" amount = 100 version_name = "Modern FIGHTER" }
+		small_plane_airframe_4 = { owner = "ISR" amount = 100 version_name = "Modern FIGHTER" }
+		small_plane_airframe_4 = { owner = "ISR" amount = 39 version_name = "Modern FIGHTER" }
+		small_plane_cas_airframe_4 = { owner = "ISR" amount = 45 version_name = "Modern CAS" }
+		medium_plane_airframe_4 = { owner = "ISR" amount = 20 version_name = "Modern TAC" }
+		large_plane_maritime_patrol_plane_airframe_4 = { owner = "ISR" amount = 6 version_name = "Modern PATROL" }
+		transport_plane_equipment_3 = { owner = "ISR" amount = 20 }
+	}
+}
