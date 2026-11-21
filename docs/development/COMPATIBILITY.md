@@ -39,3 +39,12 @@ Discovered locally on 2026-11-21 (not assumed).
 Workshop items (e.g. *The Fire Rises*, id 3350890356)
 cannot be subscribed from here. The Fire Rises is used only as a design reference from public pages; none of its
 files or assets are copied.
+
+## The Fire Rises (design reference only)
+
+Public sources (Steam Workshop changelog/description, TV Tropes) describe it as an alternate-2020 modern-day mod
+(divergent events, civil-war factions, Russo-Ukrainian war scenario) targeting **HOI4 1.17** (release 1.0.8 "Red Dawn").
+It is therefore not compatible with this installation (1.20) and is not used as a dependency. Used only
+as inspiration for the "small divergence → different world" narrative framing; no files or assets were copied.
+Sources: https://steamcommunity.com/sharedfiles/filedetails/changelog/3350890356 ,
+https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheFireRisesMod

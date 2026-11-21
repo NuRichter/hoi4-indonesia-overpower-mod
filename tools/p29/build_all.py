@@ -25,6 +25,7 @@ STEPS = [
     ("build_indonesia.py", "Indonesia scenario"),
     ("build_world.py", "states: Indonesian bases"),
     ("p29/gen_indonesia_2029.py", "Indonesia 2029 canon layer (reconciled stockpiles, air, navy, factories, stocks)"),
+    ("p29/gen_commanders.py", "approved historical commanders (empty until user approval)"),
     ("p29/gen_mobilisation.py", "national mobilisation engine + logistics"),
     ("p29/gen_endings.py", "alternate ending engine (36 archetypes)"),
     ("p29/gen_strategic_ai.py", "strategic AI: personalities, retaliation, expansion, world balance"),

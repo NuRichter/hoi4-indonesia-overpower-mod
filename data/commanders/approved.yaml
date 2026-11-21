@@ -1,0 +1,5 @@
+# Daftar komandan historis yang disetujui pengguna untuk dipakai di runtime (kosong = belum ada).
+# Contoh:
+# approved:
+#   - INS_hist_jenderal_soedirman
+approved: []

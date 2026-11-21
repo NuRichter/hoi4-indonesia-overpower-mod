@@ -32,3 +32,24 @@ Rollback: `git checkout 3f992e7 -- .`
 
 Tests: D_real_2026_60d (100 d/min, 1,780 error lines, no crash), D_real_2029_60d (89 d/min, 1,802 lines).
 Known problems: unlock_trait_command spam (ISSUE-007); Indonesia 2029 not yet at canon factory counts (Milestone F).
+
+## 2026-11-22 — Milestones F–H (+ start of I)
+
+- F: Indonesia 2029 canon layer (`gen_indonesia_2029.py`): reconciled 1:1 stockpiles, canon air/navy/factories,
+  logistics & ammunition variables, nuclear parameter 0 enforced (reactors no longer breed bombs), limited conscription base.
+- F: National Mobilisation Engine (`gen_mobilisation.py`, `mobilization.yaml`): pressure → tier → conscription
+  controller; legacy war-economy conscription lever and the instant "80 juta" pool removed (one mobilisation system).
+- Real crew complements for hulls/airframes: deployed Indonesian personnel 2.6 M vs canon 2.5 M active.
+- G: strategic AI (6 personalities, 5 retaliation policies, response/ally events, expansion with reach limits,
+  anti-hegemony coalition); Alternate Ending Engine (36 archetypes, single final, Earth Federation chain + flag).
+- G: theatre statistics (Barat/Timur/Utara/Selatan/Maritim/Cadangan) from live game state.
+- H: spectator launcher (`spectate.py`): overlay bookmark, full intel, console `fow`, optional recording +
+  post-production charts (`timelapse_compose.py`); 4 BAT launchers regenerated (`gen_launchers.py`).
+- H: reference-style overlay panel (6-power comparison table + Indonesian real-scale block).
+- Leaders: 140 current heads of state/government with verified free portraits (Wikidata/Commons).
+- Commanders: 101 documented deceased Indonesian commanders researched, 79 verified portraits; NOT in runtime
+  until `data/commanders/approved.yaml` lists them (`gen_commanders.py`).
+
+Tests: G01 (Australia attacks → coalition response, tier 0 → NATO joins → tier 5), M02 1 y (mobilised 20.4 M → 39.5 M),
+D_real_2026_60d regression (97.5 d/min). Bugs found by tests and fixed: invalid `num_ships` trigger, duplicate
+war-month counter, reactor nuke production, province-building error for reactors, oversized initial pool.

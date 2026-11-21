@@ -10,7 +10,7 @@ Severity: **C** critical, **H** high, **M** medium, **L** low. Updated 2026-11-2
 | ISSUE-004 | H | Data | HOI4-scaled numbers instead of real scale | **Fixed** (Milestones C/D; probes: USA 160 mil/548 civ/66 docks, PRC 132 docks, SIPRI warheads) |
 | ISSUE-005 | H | Scenario | Indonesia 2029 off-canon | **Fixed** (`gen_indonesia_2029.py`; reconciliation report `reports/validation/indonesia_2029_reconciliation.json`) |
 | ISSUE-006 | M | Map | Suriname, Kurils, South Sudan, Lesotho, Eswatini, Palestine, Korean DMZ | Partly fixed (Suriname, South Sudan, Sakhalin/Kurils). New states and province moves crash HOI4 1.20 (bisected) → documented limitation (MAP_ARCHITECTURE §3) |
-| ISSUE-007 | H | AI/perf | ~1,430 `unlock_trait_command` invalid AI commands per run, mostly in the first hour | Open; experiment cases `X_issue007_*` prepared (INS generals capped at skill 4, no starting traits) |
+| ISSUE-007 | H | AI/perf | ~1,430 `unlock_trait_command` invalid AI commands per run, mostly in the first hour | Open. Experiment 2026-11-22: capping INS generals at skill 4 and removing starting traits → 1,449 vs 1,466 lines (no effect); INS generals are **not** the cause. Next hypotheses: v1.20 doctrine/mastery traits after `set_grand_doctrine`, vanilla characters of tags without recruits. Engine noise only (no crash) |
 | ISSUE-008 | M | Economy | INS civilian factories fell 582 → 515 in 2029 baseline | Superseded: canon layer uses absolute top-up targets; later runs show civ 557 → 586 growth |
 | ISSUE-009 | M | Names | 1936 state/city names | **Fixed** (1,014 states, 472 cities) |
 | ISSUE-010 | M | Arch | 108 copied vanilla event files, "Invalid decision" noise (~120 lines) | Open (ADR-005) |
