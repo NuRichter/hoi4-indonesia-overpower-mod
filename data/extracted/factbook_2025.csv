@@ -1,0 +1,2987 @@
+iso3,field,value,unit,year,source_id,raw_name
+DZA,population,47735685.0,persons,2025,cia_factbook,Algeria
+DZA,population_male,24219668.0,persons,,cia_factbook,Algeria
+DZA,population_female,23516017.0,persons,,cia_factbook,Algeria
+DZA,gdp_ppp_usd_2021,672256000000.0,USD (2021 dollars),2022,cia_factbook,Algeria
+DZA,gdp_official_usd,263620000000.0,USD,2024,cia_factbook,Algeria
+DZA,labor_force,13294000.0,persons,2024,cia_factbook,Algeria
+DZA,railways_km,4020.0,km,2019,cia_factbook,Algeria
+DZA,airports,95.0,airports,2025,cia_factbook,Algeria
+DZA,ports,17.0,ports,2024,cia_factbook,Algeria
+DZA,electricity_capacity_kw,22591000.0,kW,2023,cia_factbook,Algeria
+DZA,electricity_consumption_kwh,85687000000.0,kWh/yr,2023,cia_factbook,Algeria
+DZA,coal_reserves_t,223000000.0,t,2023,cia_factbook,Algeria
+DZA,oil_production_bbl_day,1443000.0,bbl/day,2023,cia_factbook,Algeria
+DZA,oil_reserves_bbl,12200000000.0,bbl,2021,cia_factbook,Algeria
+DZA,military_expenditure_pct_gdp,8.0,percent of GDP,2024,cia_factbook,Algeria
+DZA,active_personnel,200000.0,persons,2025,cia_factbook,Algeria
+AGO,population,38984796.0,persons,2025,cia_factbook,Angola
+AGO,population_male,19115781.0,persons,,cia_factbook,Angola
+AGO,population_female,19869015.0,persons,,cia_factbook,Angola
+AGO,gdp_ppp_usd_2021,263610000000.0,USD (2021 dollars),2022,cia_factbook,Angola
+AGO,gdp_official_usd,80397000000.0,USD,2024,cia_factbook,Angola
+AGO,labor_force,15961000.0,persons,2024,cia_factbook,Angola
+AGO,railways_km,2761.0,km,2022,cia_factbook,Angola
+AGO,airports,107.0,airports,2025,cia_factbook,Angola
+AGO,ports,21.0,ports,2024,cia_factbook,Angola
+AGO,electricity_capacity_kw,7600000.0,kW,2023,cia_factbook,Angola
+AGO,electricity_consumption_kwh,16213999999.999998,kWh/yr,2023,cia_factbook,Angola
+AGO,oil_production_bbl_day,1175000.0,bbl/day,2023,cia_factbook,Angola
+AGO,oil_reserves_bbl,7783000000.0,bbl,2021,cia_factbook,Angola
+AGO,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Angola
+AGO,active_personnel,100000.0,persons,2025,cia_factbook,Angola
+BWA,population,2521534.0,persons,2025,cia_factbook,Botswana
+BWA,population_male,1234898.0,persons,,cia_factbook,Botswana
+BWA,population_female,1286636.0,persons,,cia_factbook,Botswana
+BWA,gdp_ppp_usd_2021,45498000000.0,USD (2021 dollars),2022,cia_factbook,Botswana
+BWA,gdp_official_usd,19401000000.0,USD,2024,cia_factbook,Botswana
+BWA,labor_force,1173000.0,persons,2024,cia_factbook,Botswana
+BWA,railways_km,888.0,km,2014,cia_factbook,Botswana
+BWA,airports,122.0,airports,2025,cia_factbook,Botswana
+BWA,electricity_capacity_kw,758000.0,kW,2023,cia_factbook,Botswana
+BWA,electricity_consumption_kwh,3879000000.0,kWh/yr,2023,cia_factbook,Botswana
+BWA,coal_production_t,2242000.0,t/yr,2023,cia_factbook,Botswana
+BWA,coal_reserves_t,1660000000.0,t,2023,cia_factbook,Botswana
+BWA,military_expenditure_pct_gdp,3.0,percent of GDP,2024,cia_factbook,Botswana
+BWA,active_personnel,10000.0,persons,2025,cia_factbook,Botswana
+BEN,population,15186090.0,persons,2025,cia_factbook,Benin
+BEN,population_male,7500771.0,persons,,cia_factbook,Benin
+BEN,population_female,7685319.0,persons,,cia_factbook,Benin
+BEN,gdp_ppp_usd_2021,49374000000.0,USD (2021 dollars),2022,cia_factbook,Benin
+BEN,gdp_official_usd,21483000000.0,USD,2024,cia_factbook,Benin
+BEN,labor_force,6397000.0,persons,2024,cia_factbook,Benin
+BEN,railways_km,438.0,km,2014,cia_factbook,Benin
+BEN,airports,10.0,airports,2025,cia_factbook,Benin
+BEN,ports,1.0,ports,2024,cia_factbook,Benin
+BEN,electricity_capacity_kw,505000.0,kW,2023,cia_factbook,Benin
+BEN,electricity_consumption_kwh,1459000000.0,kWh/yr,2023,cia_factbook,Benin
+BEN,oil_reserves_bbl,8000000.0,bbl,2021,cia_factbook,Benin
+BEN,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Benin
+BEN,active_personnel,12000.0,persons,2025,cia_factbook,Benin
+BDI,population,13590102.0,persons,2024,cia_factbook,Burundi
+BDI,population_male,6755456.0,persons,,cia_factbook,Burundi
+BDI,population_female,6834646.0,persons,,cia_factbook,Burundi
+BDI,gdp_ppp_usd_2021,11048000000.0,USD (2021 dollars),2022,cia_factbook,Burundi
+BDI,gdp_official_usd,2162000000.0,USD,2024,cia_factbook,Burundi
+BDI,labor_force,6107000.0,persons,2024,cia_factbook,Burundi
+BDI,airports,6.0,airports,2025,cia_factbook,Burundi
+BDI,electricity_capacity_kw,131000.0,kW,2023,cia_factbook,Burundi
+BDI,electricity_consumption_kwh,444018000.0,kWh/yr,2023,cia_factbook,Burundi
+BDI,military_expenditure_pct_gdp,3.5,percent of GDP,2024,cia_factbook,Burundi
+BDI,active_personnel,30000.0,persons,2025,cia_factbook,Burundi
+TCD,population,19674004.0,persons,2025,cia_factbook,Chad
+TCD,population_male,9756129.0,persons,,cia_factbook,Chad
+TCD,population_female,9917875.0,persons,,cia_factbook,Chad
+TCD,gdp_ppp_usd_2021,49012000000.0,USD (2021 dollars),2022,cia_factbook,Chad
+TCD,gdp_official_usd,20626000000.0,USD,2024,cia_factbook,Chad
+TCD,labor_force,6600000.0,persons,2024,cia_factbook,Chad
+TCD,airports,44.0,airports,2025,cia_factbook,Chad
+TCD,electricity_capacity_kw,167000.0,kW,2023,cia_factbook,Chad
+TCD,electricity_consumption_kwh,282103000.0,kWh/yr,2023,cia_factbook,Chad
+TCD,oil_production_bbl_day,124000.0,bbl/day,2023,cia_factbook,Chad
+TCD,oil_reserves_bbl,1500000000.0,bbl,2021,cia_factbook,Chad
+TCD,military_expenditure_pct_gdp,3.0,percent of GDP,2024,cia_factbook,Chad
+TCD,active_personnel,40000.0,persons,2025,cia_factbook,Chad
+COG,population,6097665.0,persons,2024,cia_factbook,Congo (Brazzaville)
+COG,population_male,3045973.0,persons,,cia_factbook,Congo (Brazzaville)
+COG,population_female,3051692.0,persons,,cia_factbook,Congo (Brazzaville)
+COG,gdp_ppp_usd_2021,37448000000.0,USD (2021 dollars),2022,cia_factbook,Congo (Brazzaville)
+COG,gdp_official_usd,15720000000.0,USD,2024,cia_factbook,Congo (Brazzaville)
+COG,labor_force,2563000.0,persons,2024,cia_factbook,Congo (Brazzaville)
+COG,railways_km,510.0,km,2014,cia_factbook,Congo (Brazzaville)
+COG,airports,56.0,airports,2025,cia_factbook,Congo (Brazzaville)
+COG,ports,5.0,ports,2024,cia_factbook,Congo (Brazzaville)
+COG,electricity_capacity_kw,842000.0,kW,2023,cia_factbook,Congo (Brazzaville)
+COG,electricity_consumption_kwh,2832000000.0,kWh/yr,2023,cia_factbook,Congo (Brazzaville)
+COG,oil_production_bbl_day,267000.0,bbl/day,2023,cia_factbook,Congo (Brazzaville)
+COG,oil_reserves_bbl,2882000000.0,bbl,2021,cia_factbook,Congo (Brazzaville)
+COG,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,Congo (Brazzaville)
+COG,active_personnel,14000.0,persons,2025,cia_factbook,Congo (Brazzaville)
+COD,population,119038825.0,persons,2025,cia_factbook,DRC
+COD,population_male,59509076.0,persons,,cia_factbook,DRC
+COD,population_female,59529749.0,persons,,cia_factbook,DRC
+COD,gdp_ppp_usd_2021,141867000000.0,USD (2021 dollars),2022,cia_factbook,DRC
+COD,gdp_official_usd,70749000000.0,USD,2024,cia_factbook,DRC
+COD,labor_force,38546000.0,persons,2024,cia_factbook,DRC
+COD,railways_km,4007.0,km,2014,cia_factbook,DRC
+COD,airports,273.0,airports,2025,cia_factbook,DRC
+COD,ports,3.0,ports,2024,cia_factbook,DRC
+COD,electricity_capacity_kw,3229000.0,kW,2023,cia_factbook,DRC
+COD,electricity_consumption_kwh,16069000000.0,kWh/yr,2023,cia_factbook,DRC
+COD,coal_reserves_t,987999000.0,t,2023,cia_factbook,DRC
+COD,oil_production_bbl_day,19000.0,bbl/day,2023,cia_factbook,DRC
+COD,oil_reserves_bbl,180000000.0,bbl,2021,cia_factbook,DRC
+COD,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,DRC
+COD,active_personnel,150000.0,persons,2025,cia_factbook,DRC
+CMR,population,31518954.0,persons,2025,cia_factbook,Cameroon
+CMR,population_male,15683611.0,persons,,cia_factbook,Cameroon
+CMR,population_female,15835343.0,persons,,cia_factbook,Cameroon
+CMR,gdp_ppp_usd_2021,133842999999.99998,USD (2021 dollars),2022,cia_factbook,Cameroon
+CMR,gdp_official_usd,51327000000.0,USD,2024,cia_factbook,Cameroon
+CMR,labor_force,11119000.0,persons,2024,cia_factbook,Cameroon
+CMR,railways_km,987.0,km,2014,cia_factbook,Cameroon
+CMR,airports,37.0,airports,2025,cia_factbook,Cameroon
+CMR,ports,7.0,ports,2024,cia_factbook,Cameroon
+CMR,electricity_capacity_kw,1798000.0,kW,2023,cia_factbook,Cameroon
+CMR,electricity_consumption_kwh,6161000000.0,kWh/yr,2023,cia_factbook,Cameroon
+CMR,oil_production_bbl_day,64000.0,bbl/day,2023,cia_factbook,Cameroon
+CMR,oil_reserves_bbl,200000000.0,bbl,2021,cia_factbook,Cameroon
+CMR,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Cameroon
+CMR,active_personnel,50000.0,persons,2025,cia_factbook,Cameroon
+COM,population,911707.0,persons,2025,cia_factbook,Comoros
+COM,population_male,441215.0,persons,,cia_factbook,Comoros
+COM,population_female,470492.0,persons,,cia_factbook,Comoros
+COM,gdp_ppp_usd_2021,2901000000.0,USD (2021 dollars),2022,cia_factbook,Comoros
+COM,gdp_official_usd,1546000000.0,USD,2024,cia_factbook,Comoros
+COM,labor_force,276400.0,persons,2024,cia_factbook,Comoros
+COM,airports,3.0,airports,2025,cia_factbook,Comoros
+COM,ports,4.0,ports,2024,cia_factbook,Comoros
+COM,electricity_capacity_kw,32000.0,kW,2023,cia_factbook,Comoros
+COM,electricity_consumption_kwh,113052000.0,kWh/yr,2023,cia_factbook,Comoros
+CAF,population,5750570.0,persons,2025,cia_factbook,none
+CAF,population_male,2864870.0,persons,,cia_factbook,none
+CAF,population_female,2885700.0,persons,,cia_factbook,none
+CAF,gdp_ppp_usd_2021,5795000000.0,USD (2021 dollars),2022,cia_factbook,none
+CAF,gdp_official_usd,2752000000.0,USD,2024,cia_factbook,none
+CAF,labor_force,2000000.0,persons,2024,cia_factbook,none
+CAF,airports,43.0,airports,2025,cia_factbook,none
+CAF,electricity_capacity_kw,63000.0,kW,2023,cia_factbook,none
+CAF,electricity_consumption_kwh,132104999.99999999,kWh/yr,2023,cia_factbook,none
+CAF,coal_reserves_t,3000000.0,t,2023,cia_factbook,none
+CAF,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,none
+CAF,active_personnel,15000.0,persons,2025,cia_factbook,none
+CPV,population,611014.0,persons,2024,cia_factbook,Cabo Verde
+CPV,population_male,297106.0,persons,,cia_factbook,Cabo Verde
+CPV,population_female,313908.0,persons,,cia_factbook,Cabo Verde
+CPV,gdp_ppp_usd_2021,4600000000.0,USD (2021 dollars),2022,cia_factbook,Cabo Verde
+CPV,gdp_official_usd,2768000000.0,USD,2024,cia_factbook,Cabo Verde
+CPV,labor_force,224500.0,persons,2024,cia_factbook,Cabo Verde
+CPV,airports,10.0,airports,2025,cia_factbook,Cabo Verde
+CPV,ports,2.0,ports,2024,cia_factbook,Cabo Verde
+CPV,electricity_capacity_kw,200000.0,kW,2023,cia_factbook,Cabo Verde
+CPV,electricity_consumption_kwh,400000000.0,kWh/yr,2023,cia_factbook,Cabo Verde
+CPV,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Cabo Verde
+CPV,active_personnel,1500.0,persons,2025,cia_factbook,Cabo Verde
+DJI,population,1013703.0,persons,2025,cia_factbook,Djibouti
+DJI,population_male,458988.0,persons,,cia_factbook,Djibouti
+DJI,population_female,554715.0,persons,,cia_factbook,Djibouti
+DJI,gdp_ppp_usd_2021,7028000000.0,USD (2021 dollars),2022,cia_factbook,Djibouti
+DJI,gdp_official_usd,4086000000.0000005,USD,2024,cia_factbook,Djibouti
+DJI,labor_force,265200.0,persons,2024,cia_factbook,Djibouti
+DJI,railways_km,97.0,km,2017,cia_factbook,Djibouti
+DJI,airports,10.0,airports,2025,cia_factbook,Djibouti
+DJI,ports,2.0,ports,2024,cia_factbook,Djibouti
+DJI,electricity_capacity_kw,210000.0,kW,2023,cia_factbook,Djibouti
+DJI,electricity_consumption_kwh,584997000.0,kWh/yr,2023,cia_factbook,Djibouti
+DJI,military_expenditure_pct_gdp,3.5,percent of GDP,2019,cia_factbook,Djibouti
+DJI,active_personnel,12000.0,persons,2025,cia_factbook,Djibouti
+EGY,population,112870457.0,persons,2025,cia_factbook,Egypt
+EGY,population_male,57960635.0,persons,,cia_factbook,Egypt
+EGY,population_female,54909822.0,persons,,cia_factbook,Egypt
+EGY,gdp_ppp_usd_2021,1842000000000.0,USD (2021 dollars),2022,cia_factbook,Egypt
+EGY,gdp_official_usd,389060000000.0,USD,2024,cia_factbook,Egypt
+EGY,labor_force,33749000.0,persons,2024,cia_factbook,Egypt
+EGY,railways_km,5085.0,km,2014,cia_factbook,Egypt
+EGY,airports,73.0,airports,2025,cia_factbook,Egypt
+EGY,ports,31.0,ports,2024,cia_factbook,Egypt
+EGY,electricity_capacity_kw,59680000.0,kW,2023,cia_factbook,Egypt
+EGY,electricity_consumption_kwh,162026000000.0,kWh/yr,2023,cia_factbook,Egypt
+EGY,coal_production_t,69000.0,t/yr,2023,cia_factbook,Egypt
+EGY,coal_reserves_t,182000000.0,t,2023,cia_factbook,Egypt
+EGY,oil_production_bbl_day,667000.0,bbl/day,2023,cia_factbook,Egypt
+EGY,oil_reserves_bbl,3300000000.0,bbl,2021,cia_factbook,Egypt
+EGY,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Egypt
+EGY,active_personnel,450000.0,persons,2025,cia_factbook,Egypt
+GNQ,population,1795834.0,persons,2024,cia_factbook,Equatorial Guinea
+GNQ,population_male,962385.0,persons,,cia_factbook,Equatorial Guinea
+GNQ,population_female,833449.0,persons,,cia_factbook,Equatorial Guinea
+GNQ,gdp_ppp_usd_2021,30539000000.0,USD (2021 dollars),2022,cia_factbook,Equatorial Guinea
+GNQ,gdp_official_usd,12766000000.0,USD,2024,cia_factbook,Equatorial Guinea
+GNQ,labor_force,715000.0,persons,2024,cia_factbook,Equatorial Guinea
+GNQ,airports,7.0,airports,2025,cia_factbook,Equatorial Guinea
+GNQ,ports,7.0,ports,2024,cia_factbook,Equatorial Guinea
+GNQ,electricity_capacity_kw,349000.0,kW,2023,cia_factbook,Equatorial Guinea
+GNQ,electricity_consumption_kwh,1402000000.0,kWh/yr,2023,cia_factbook,Equatorial Guinea
+GNQ,oil_production_bbl_day,98000.0,bbl/day,2023,cia_factbook,Equatorial Guinea
+GNQ,oil_reserves_bbl,1100000000.0,bbl,2021,cia_factbook,Equatorial Guinea
+GNQ,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Equatorial Guinea
+GNQ,active_personnel,2000.0,persons,2025,cia_factbook,Equatorial Guinea
+ERI,population,6416435.0,persons,2025,cia_factbook,Eritrea
+ERI,population_male,3158281.0,persons,,cia_factbook,Eritrea
+ERI,population_female,3258154.0,persons,,cia_factbook,Eritrea
+ERI,gdp_ppp_usd_2021,2398000000.0,USD (2021 dollars),2022,cia_factbook,Eritrea
+ERI,gdp_official_usd,2535000000.0,USD,2024,cia_factbook,Eritrea
+ERI,labor_force,1710000.0,persons,2024,cia_factbook,Eritrea
+ERI,railways_km,306.0,km,2018,cia_factbook,Eritrea
+ERI,airports,11.0,airports,2025,cia_factbook,Eritrea
+ERI,ports,2.0,ports,2024,cia_factbook,Eritrea
+ERI,electricity_capacity_kw,243000.0,kW,2023,cia_factbook,Eritrea
+ERI,electricity_consumption_kwh,388987000.0,kWh/yr,2023,cia_factbook,Eritrea
+ERI,military_expenditure_pct_gdp,10.0,percent of GDP,2019,cia_factbook,Eritrea
+ERI,active_personnel,200000.0,persons,2025,cia_factbook,Eritrea
+ETH,population,121372632.0,persons,2025,cia_factbook,Ethiopia
+ETH,population_male,60461406.0,persons,,cia_factbook,Ethiopia
+ETH,population_female,60911226.0,persons,,cia_factbook,Ethiopia
+ETH,gdp_ppp_usd_2021,332970000000.0,USD (2021 dollars),2022,cia_factbook,Ethiopia
+ETH,gdp_official_usd,126773000000.0,USD,2022,cia_factbook,Ethiopia
+ETH,labor_force,54470000.0,persons,2024,cia_factbook,Ethiopia
+ETH,railways_km,659.0,km,2017,cia_factbook,Ethiopia
+ETH,airports,58.0,airports,2025,cia_factbook,Ethiopia
+ETH,electricity_capacity_kw,5690000.0,kW,2023,cia_factbook,Ethiopia
+ETH,electricity_consumption_kwh,12298000000.0,kWh/yr,2023,cia_factbook,Ethiopia
+ETH,coal_production_t,456000.0,t/yr,2023,cia_factbook,Ethiopia
+ETH,oil_reserves_bbl,428000.0,bbl,2021,cia_factbook,Ethiopia
+ETH,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Ethiopia
+ETH,active_personnel,300000.0,persons,2025,cia_factbook,Ethiopia
+GMB,population,2523327.0,persons,2024,cia_factbook,The Gambia
+GMB,population_male,1250490.0,persons,,cia_factbook,The Gambia
+GMB,population_female,1272837.0,persons,,cia_factbook,The Gambia
+GMB,gdp_ppp_usd_2021,7549000000.0,USD (2021 dollars),2022,cia_factbook,The Gambia
+GMB,gdp_official_usd,2508000000.0,USD,2024,cia_factbook,The Gambia
+GMB,labor_force,783100.0,persons,2024,cia_factbook,The Gambia
+GMB,airports,1.0,airports,2025,cia_factbook,The Gambia
+GMB,ports,1.0,ports,2024,cia_factbook,The Gambia
+GMB,electricity_capacity_kw,162000.0,kW,2023,cia_factbook,The Gambia
+GMB,electricity_consumption_kwh,410824000.0,kWh/yr,2023,cia_factbook,The Gambia
+GMB,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,The Gambia
+GMB,active_personnel,4000.0,persons,2025,cia_factbook,The Gambia
+GAB,population,2513738.0,persons,2025,cia_factbook,Gabon
+GAB,population_male,1299085.0,persons,,cia_factbook,Gabon
+GAB,population_female,1214653.0,persons,,cia_factbook,Gabon
+GAB,gdp_ppp_usd_2021,45363000000.0,USD (2021 dollars),2022,cia_factbook,Gabon
+GAB,gdp_official_usd,20867000000.0,USD,2024,cia_factbook,Gabon
+GAB,labor_force,824400.0,persons,2024,cia_factbook,Gabon
+GAB,railways_km,649.0,km,2014,cia_factbook,Gabon
+GAB,airports,42.0,airports,2025,cia_factbook,Gabon
+GAB,ports,9.0,ports,2024,cia_factbook,Gabon
+GAB,electricity_capacity_kw,785000.0,kW,2023,cia_factbook,Gabon
+GAB,electricity_consumption_kwh,3173000000.0,kWh/yr,2023,cia_factbook,Gabon
+GAB,oil_production_bbl_day,204000.0,bbl/day,2023,cia_factbook,Gabon
+GAB,oil_reserves_bbl,2000000000.0,bbl,2021,cia_factbook,Gabon
+GAB,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Gabon
+GAB,active_personnel,7000.0,persons,2025,cia_factbook,Gabon
+GHA,population,35336133.0,persons,2025,cia_factbook,Ghana
+GHA,population_male,17278776.0,persons,,cia_factbook,Ghana
+GHA,population_female,18057357.0,persons,,cia_factbook,Ghana
+GHA,gdp_ppp_usd_2021,223043000000.0,USD (2021 dollars),2022,cia_factbook,Ghana
+GHA,gdp_official_usd,82825000000.0,USD,2024,cia_factbook,Ghana
+GHA,labor_force,13928000.0,persons,2024,cia_factbook,Ghana
+GHA,railways_km,947.0,km,2022,cia_factbook,Ghana
+GHA,airports,11.0,airports,2025,cia_factbook,Ghana
+GHA,ports,4.0,ports,2024,cia_factbook,Ghana
+GHA,electricity_capacity_kw,5519000.0,kW,2023,cia_factbook,Ghana
+GHA,electricity_consumption_kwh,19534000000.0,kWh/yr,2023,cia_factbook,Ghana
+GHA,oil_production_bbl_day,176000.0,bbl/day,2023,cia_factbook,Ghana
+GHA,oil_reserves_bbl,660000000.0,bbl,2021,cia_factbook,Ghana
+GHA,military_expenditure_pct_gdp,0.4,percent of GDP,2024,cia_factbook,Ghana
+GHA,active_personnel,20000.0,persons,2025,cia_factbook,Ghana
+GIN,population,14374590.0,persons,2025,cia_factbook,Guinea
+GIN,population_male,7179661.0,persons,,cia_factbook,Guinea
+GIN,population_female,7194929.0,persons,,cia_factbook,Guinea
+GIN,gdp_ppp_usd_2021,53297000000.0,USD (2021 dollars),2022,cia_factbook,Guinea
+GIN,gdp_official_usd,25334000000.0,USD,2024,cia_factbook,Guinea
+GIN,labor_force,4534000.0,persons,2024,cia_factbook,Guinea
+GIN,railways_km,1086.0,km,2017,cia_factbook,Guinea
+GIN,airports,16.0,airports,2025,cia_factbook,Guinea
+GIN,ports,4.0,ports,2024,cia_factbook,Guinea
+GIN,electricity_capacity_kw,1060000.0,kW,2023,cia_factbook,Guinea
+GIN,electricity_consumption_kwh,3624000000.0,kWh/yr,2023,cia_factbook,Guinea
+GIN,military_expenditure_pct_gdp,2.1,percent of GDP,2024,cia_factbook,Guinea
+GIN,active_personnel,12000.0,persons,2025,cia_factbook,Guinea
+CIV,population,31855971.0,persons,2025,cia_factbook,C&ocirc;te d'Ivoire
+CIV,population_male,15992906.0,persons,,cia_factbook,C&ocirc;te d'Ivoire
+CIV,population_female,15863065.0,persons,,cia_factbook,C&ocirc;te d'Ivoire
+CIV,gdp_ppp_usd_2021,190645000000.0,USD (2021 dollars),2022,cia_factbook,C&ocirc;te d'Ivoire
+CIV,gdp_official_usd,86538000000.0,USD,2024,cia_factbook,C&ocirc;te d'Ivoire
+CIV,labor_force,12595000.0,persons,2024,cia_factbook,C&ocirc;te d'Ivoire
+CIV,railways_km,660.0,km,2008,cia_factbook,C&ocirc;te d'Ivoire
+CIV,airports,29.0,airports,2025,cia_factbook,C&ocirc;te d'Ivoire
+CIV,ports,5.0,ports,2024,cia_factbook,C&ocirc;te d'Ivoire
+CIV,electricity_capacity_kw,2315000.0,kW,2023,cia_factbook,C&ocirc;te d'Ivoire
+CIV,electricity_consumption_kwh,8746000000.0,kWh/yr,2023,cia_factbook,C&ocirc;te d'Ivoire
+CIV,oil_production_bbl_day,29000.0,bbl/day,2023,cia_factbook,C&ocirc;te d'Ivoire
+CIV,oil_reserves_bbl,100000000.0,bbl,2021,cia_factbook,C&ocirc;te d'Ivoire
+CIV,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,C&ocirc;te d'Ivoire
+CIV,active_personnel,30000.0,persons,2025,cia_factbook,C&ocirc;te d'Ivoire
+KEN,population,55751717.0,persons,2025,cia_factbook,Kenya
+KEN,population_male,27857519.0,persons,,cia_factbook,Kenya
+KEN,population_female,27894198.0,persons,,cia_factbook,Kenya
+KEN,gdp_ppp_usd_2021,297938000000.0,USD (2021 dollars),2022,cia_factbook,Kenya
+KEN,gdp_official_usd,124499000000.0,USD,2024,cia_factbook,Kenya
+KEN,labor_force,23781000.0,persons,2024,cia_factbook,Kenya
+KEN,railways_km,3819.0,km,2018,cia_factbook,Kenya
+KEN,airports,368.0,airports,2025,cia_factbook,Kenya
+KEN,ports,4.0,ports,2024,cia_factbook,Kenya
+KEN,electricity_capacity_kw,3824000.0,kW,2023,cia_factbook,Kenya
+KEN,electricity_consumption_kwh,10002000000.0,kWh/yr,2023,cia_factbook,Kenya
+KEN,military_expenditure_pct_gdp,1.1,percent of GDP,2024,cia_factbook,Kenya
+KEN,active_personnel,25000.0,persons,2025,cia_factbook,Kenya
+LBR,population,5563541.0,persons,2025,cia_factbook,Liberia
+LBR,population_male,2774006.0,persons,,cia_factbook,Liberia
+LBR,population_female,2789535.0,persons,,cia_factbook,Liberia
+LBR,gdp_ppp_usd_2021,8484000000.0,USD (2021 dollars),2022,cia_factbook,Liberia
+LBR,gdp_official_usd,4750000000.0,USD,2024,cia_factbook,Liberia
+LBR,labor_force,2607000.0,persons,2024,cia_factbook,Liberia
+LBR,railways_km,429.0,km,2008,cia_factbook,Liberia
+LBR,airports,19.0,airports,2025,cia_factbook,Liberia
+LBR,ports,4.0,ports,2024,cia_factbook,Liberia
+LBR,electricity_capacity_kw,199000.0,kW,2023,cia_factbook,Liberia
+LBR,electricity_consumption_kwh,215960000.0,kWh/yr,2023,cia_factbook,Liberia
+LBR,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Liberia
+LBR,active_personnel,2000.0,persons,2025,cia_factbook,Liberia
+LSO,population,2222962.0,persons,2025,cia_factbook,Lesotho
+LSO,population_male,1099314.0,persons,,cia_factbook,Lesotho
+LSO,population_female,1123648.0,persons,,cia_factbook,Lesotho
+LSO,gdp_ppp_usd_2021,5893000000.0,USD (2021 dollars),2022,cia_factbook,Lesotho
+LSO,gdp_official_usd,2272000000.0,USD,2024,cia_factbook,Lesotho
+LSO,labor_force,884200.0,persons,2024,cia_factbook,Lesotho
+LSO,airports,34.0,airports,2025,cia_factbook,Lesotho
+LSO,electricity_capacity_kw,104000.0,kW,2023,cia_factbook,Lesotho
+LSO,electricity_consumption_kwh,833009000.0,kWh/yr,2023,cia_factbook,Lesotho
+LSO,coal_production_t,57000.0,t/yr,2023,cia_factbook,Lesotho
+LSO,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Lesotho
+LSO,active_personnel,2000.0,persons,2025,cia_factbook,Lesotho
+LBY,population,7361263.0,persons,2024,cia_factbook,Libya
+LBY,population_male,3747364.0,persons,,cia_factbook,Libya
+LBY,population_female,3613899.0,persons,,cia_factbook,Libya
+LBY,gdp_ppp_usd_2021,82756000000.0,USD (2021 dollars),2022,cia_factbook,Libya
+LBY,gdp_official_usd,46636000000.0,USD,2024,cia_factbook,Libya
+LBY,labor_force,2585000.0,persons,2024,cia_factbook,Libya
+LBY,airports,75.0,airports,2025,cia_factbook,Libya
+LBY,ports,14.0,ports,2024,cia_factbook,Libya
+LBY,electricity_capacity_kw,10519000.0,kW,2023,cia_factbook,Libya
+LBY,electricity_consumption_kwh,28826000000.0,kWh/yr,2023,cia_factbook,Libya
+LBY,oil_production_bbl_day,1245000.0,bbl/day,2023,cia_factbook,Libya
+LBY,oil_reserves_bbl,48363000000.0,bbl,2021,cia_factbook,Libya
+MDG,population,31345040.0,persons,2025,cia_factbook,Madagascar
+MDG,population_male,15647362.0,persons,,cia_factbook,Madagascar
+MDG,population_female,15697678.0,persons,,cia_factbook,Madagascar
+MDG,gdp_ppp_usd_2021,48782000000.0,USD (2021 dollars),2022,cia_factbook,Madagascar
+MDG,gdp_official_usd,17421000000.0,USD,2024,cia_factbook,Madagascar
+MDG,labor_force,16518999.999999998,persons,2024,cia_factbook,Madagascar
+MDG,railways_km,836.0,km,2018,cia_factbook,Madagascar
+MDG,airports,93.0,airports,2025,cia_factbook,Madagascar
+MDG,ports,13.0,ports,2024,cia_factbook,Madagascar
+MDG,electricity_capacity_kw,759000.0,kW,2023,cia_factbook,Madagascar
+MDG,electricity_consumption_kwh,2506000000.0,kWh/yr,2023,cia_factbook,Madagascar
+MDG,coal_reserves_t,150000000.0,t,2023,cia_factbook,Madagascar
+MDG,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Madagascar
+MWI,population,21763309.0,persons,2024,cia_factbook,Malawi
+MWI,population_male,10674594.0,persons,,cia_factbook,Malawi
+MWI,population_female,11088715.0,persons,,cia_factbook,Malawi
+MWI,gdp_ppp_usd_2021,34143000000.0,USD (2021 dollars),2022,cia_factbook,Malawi
+MWI,gdp_official_usd,11009000000.0,USD,2024,cia_factbook,Malawi
+MWI,labor_force,8602000.0,persons,2024,cia_factbook,Malawi
+MWI,railways_km,767.0,km,2014,cia_factbook,Malawi
+MWI,airports,27.0,airports,2025,cia_factbook,Malawi
+MWI,electricity_capacity_kw,731000.0,kW,2023,cia_factbook,Malawi
+MWI,electricity_consumption_kwh,1585000000.0,kWh/yr,2023,cia_factbook,Malawi
+MWI,coal_production_t,3000.0,t/yr,2023,cia_factbook,Malawi
+MWI,coal_reserves_t,801999000.0,t,2023,cia_factbook,Malawi
+MWI,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,Malawi
+MWI,active_personnel,10000.0,persons,2025,cia_factbook,Malawi
+MLI,population,22634423.0,persons,2025,cia_factbook,Mali
+MLI,population_male,10999331.0,persons,,cia_factbook,Mali
+MLI,population_female,11635092.0,persons,,cia_factbook,Mali
+MLI,gdp_ppp_usd_2021,64800000000.0,USD (2021 dollars),2022,cia_factbook,Mali
+MLI,gdp_official_usd,26588000000.0,USD,2024,cia_factbook,Mali
+MLI,labor_force,9126000.0,persons,2024,cia_factbook,Mali
+MLI,railways_km,593.0,km,2014,cia_factbook,Mali
+MLI,airports,30.0,airports,2025,cia_factbook,Mali
+MLI,electricity_capacity_kw,1222000.0,kW,2023,cia_factbook,Mali
+MLI,electricity_consumption_kwh,4261000000.0,kWh/yr,2023,cia_factbook,Mali
+MLI,military_expenditure_pct_gdp,4.3,percent of GDP,2024,cia_factbook,Mali
+MLI,active_personnel,40000.0,persons,2025,cia_factbook,Mali
+MAR,population,37387585.0,persons,2024,cia_factbook,Morocco
+MAR,population_male,18664263.0,persons,,cia_factbook,Morocco
+MAR,population_female,18723322.0,persons,,cia_factbook,Morocco
+MAR,gdp_ppp_usd_2021,328425000000.0,USD (2021 dollars),2022,cia_factbook,Morocco
+MAR,gdp_official_usd,154431000000.0,USD,2024,cia_factbook,Morocco
+MAR,labor_force,12475000.0,persons,2024,cia_factbook,Morocco
+MAR,railways_km,2067.0,km,2014,cia_factbook,Morocco
+MAR,airports,48.0,airports,2025,cia_factbook,Morocco
+MAR,ports,12.0,ports,2024,cia_factbook,Morocco
+MAR,electricity_capacity_kw,14615000.0,kW,2023,cia_factbook,Morocco
+MAR,electricity_consumption_kwh,36379000000.0,kWh/yr,2023,cia_factbook,Morocco
+MAR,coal_reserves_t,96000000.0,t,2023,cia_factbook,Morocco
+MAR,oil_production_bbl_day,25.0,bbl/day,2023,cia_factbook,Morocco
+MAR,oil_reserves_bbl,684000.0,bbl,2021,cia_factbook,Morocco
+MAR,military_expenditure_pct_gdp,4.0,percent of GDP,2024,cia_factbook,Morocco
+MAR,active_personnel,220000.0,persons,2025,cia_factbook,Morocco
+MUS,population,1311375.0,persons,2025,cia_factbook,Mauritius
+MUS,population_male,639707.0,persons,,cia_factbook,Mauritius
+MUS,population_female,671668.0,persons,,cia_factbook,Mauritius
+MUS,gdp_ppp_usd_2021,31296000000.0,USD (2021 dollars),2022,cia_factbook,Mauritius
+MUS,gdp_official_usd,14953000000.0,USD,2024,cia_factbook,Mauritius
+MUS,labor_force,594900.0,persons,2024,cia_factbook,Mauritius
+MUS,airports,5.0,airports,2025,cia_factbook,Mauritius
+MUS,ports,2.0,ports,2024,cia_factbook,Mauritius
+MUS,electricity_capacity_kw,955000.0,kW,2023,cia_factbook,Mauritius
+MUS,electricity_consumption_kwh,3084000000.0,kWh/yr,2023,cia_factbook,Mauritius
+MRT,population,5202109.0,persons,2025,cia_factbook,Mauritania
+MRT,population_male,2578114.0,persons,,cia_factbook,Mauritania
+MRT,population_female,2623995.0,persons,,cia_factbook,Mauritania
+MRT,gdp_ppp_usd_2021,29514000000.0,USD (2021 dollars),2022,cia_factbook,Mauritania
+MRT,gdp_official_usd,10767000000.0,USD,2024,cia_factbook,Mauritania
+MRT,labor_force,1210000.0,persons,2024,cia_factbook,Mauritania
+MRT,railways_km,728.0,km,2014,cia_factbook,Mauritania
+MRT,airports,25.0,airports,2025,cia_factbook,Mauritania
+MRT,ports,2.0,ports,2024,cia_factbook,Mauritania
+MRT,electricity_capacity_kw,812000.0,kW,2023,cia_factbook,Mauritania
+MRT,electricity_consumption_kwh,1700000000.0,kWh/yr,2023,cia_factbook,Mauritania
+MRT,oil_reserves_bbl,20000000.0,bbl,2021,cia_factbook,Mauritania
+MRT,military_expenditure_pct_gdp,2.4,percent of GDP,2024,cia_factbook,Mauritania
+MRT,active_personnel,17000.0,persons,2025,cia_factbook,Mauritania
+MOZ,population,34206144.0,persons,2025,cia_factbook,Mozambique
+MOZ,population_male,16880529.0,persons,,cia_factbook,Mozambique
+MOZ,population_female,17325615.0,persons,,cia_factbook,Mozambique
+MOZ,gdp_ppp_usd_2021,48222000000.0,USD (2021 dollars),2022,cia_factbook,Mozambique
+MOZ,gdp_official_usd,22417000000.0,USD,2024,cia_factbook,Mozambique
+MOZ,labor_force,15173000.0,persons,2024,cia_factbook,Mozambique
+MOZ,railways_km,4787.0,km,2014,cia_factbook,Mozambique
+MOZ,airports,92.0,airports,2025,cia_factbook,Mozambique
+MOZ,ports,11.0,ports,2024,cia_factbook,Mozambique
+MOZ,electricity_capacity_kw,2860000.0,kW,2023,cia_factbook,Mozambique
+MOZ,electricity_consumption_kwh,12983000000.0,kWh/yr,2023,cia_factbook,Mozambique
+MOZ,coal_production_t,10583000.0,t/yr,2023,cia_factbook,Mozambique
+MOZ,coal_reserves_t,1792000000.0,t,2023,cia_factbook,Mozambique
+MOZ,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,Mozambique
+MOZ,active_personnel,12000.0,persons,2025,cia_factbook,Mozambique
+NER,population,27322555.0,persons,2025,cia_factbook,Niger
+NER,population_male,13542629.0,persons,,cia_factbook,Niger
+NER,population_female,13779926.0,persons,,cia_factbook,Niger
+NER,gdp_ppp_usd_2021,43474000000.0,USD (2021 dollars),2022,cia_factbook,Niger
+NER,gdp_official_usd,19538000000.0,USD,2024,cia_factbook,Niger
+NER,labor_force,10486000.0,persons,2024,cia_factbook,Niger
+NER,airports,26.0,airports,2025,cia_factbook,Niger
+NER,electricity_capacity_kw,377000.0,kW,2023,cia_factbook,Niger
+NER,electricity_consumption_kwh,1645000000.0,kWh/yr,2023,cia_factbook,Niger
+NER,coal_production_t,427000.0,t/yr,2023,cia_factbook,Niger
+NER,coal_reserves_t,90000000.0,t,2023,cia_factbook,Niger
+NER,oil_production_bbl_day,13000.0,bbl/day,2023,cia_factbook,Niger
+NER,oil_reserves_bbl,150000000.0,bbl,2021,cia_factbook,Niger
+NER,military_expenditure_pct_gdp,2.2,percent of GDP,2024,cia_factbook,Niger
+NER,active_personnel,50000.0,persons,2025,cia_factbook,Niger
+NGA,population,244344065.0,persons,2025,cia_factbook,Nigeria
+NGA,population_male,123511557.0,persons,,cia_factbook,Nigeria
+NGA,population_female,120832508.0,persons,,cia_factbook,Nigeria
+NGA,gdp_ppp_usd_2021,1239000000000.0,USD (2021 dollars),2022,cia_factbook,Nigeria
+NGA,gdp_official_usd,187760000000.0,USD,2024,cia_factbook,Nigeria
+NGA,labor_force,113350000.0,persons,2024,cia_factbook,Nigeria
+NGA,railways_km,3798.0,km,2014,cia_factbook,Nigeria
+NGA,airports,50.0,airports,2025,cia_factbook,Nigeria
+NGA,ports,28.0,ports,2024,cia_factbook,Nigeria
+NGA,electricity_capacity_kw,4094000.0000000005,kW,2023,cia_factbook,Nigeria
+NGA,electricity_consumption_kwh,34134999999.999996,kWh/yr,2023,cia_factbook,Nigeria
+NGA,coal_production_t,1322000.0,t/yr,2023,cia_factbook,Nigeria
+NGA,coal_reserves_t,2144000000.0000002,t,2023,cia_factbook,Nigeria
+NGA,oil_production_bbl_day,1514000.0,bbl/day,2023,cia_factbook,Nigeria
+NGA,oil_reserves_bbl,36890000000.0,bbl,2021,cia_factbook,Nigeria
+NGA,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Nigeria
+NGA,active_personnel,140000.0,persons,2025,cia_factbook,Nigeria
+SDS,population,12703714.0,persons,2024,cia_factbook,South Sudan
+SDS,population_male,6476341.0,persons,,cia_factbook,South Sudan
+SDS,population_female,6227373.0,persons,,cia_factbook,South Sudan
+SDS,gdp_ppp_usd_2021,6945000000.0,USD (2021 dollars),2021,cia_factbook,South Sudan
+SDS,gdp_official_usd,4629000000.0,USD,2023,cia_factbook,South Sudan
+SDS,labor_force,5091000.0,persons,2023,cia_factbook,South Sudan
+SDS,railways_km,248.0,km,2018,cia_factbook,South Sudan
+SDS,airports,89.0,airports,2025,cia_factbook,South Sudan
+SDS,electricity_capacity_kw,136000.0,kW,2023,cia_factbook,South Sudan
+SDS,electricity_consumption_kwh,566034000.0,kWh/yr,2023,cia_factbook,South Sudan
+SDS,oil_production_bbl_day,146000.0,bbl/day,2023,cia_factbook,South Sudan
+SDS,oil_reserves_bbl,3750000000.0,bbl,2021,cia_factbook,South Sudan
+SDS,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,South Sudan
+SDS,active_personnel,200000.0,persons,2025,cia_factbook,South Sudan
+GNB,population,2132325.0,persons,2024,cia_factbook,Guinea-Bissau
+GNB,population_male,1042910.0,persons,,cia_factbook,Guinea-Bissau
+GNB,population_female,1089415.0,persons,,cia_factbook,Guinea-Bissau
+GNB,gdp_ppp_usd_2021,5399000000.0,USD (2021 dollars),2022,cia_factbook,Guinea-Bissau
+GNB,gdp_official_usd,2120000000.0,USD,2024,cia_factbook,Guinea-Bissau
+GNB,labor_force,845300.0,persons,2024,cia_factbook,Guinea-Bissau
+GNB,airports,7.0,airports,2025,cia_factbook,Guinea-Bissau
+GNB,ports,2.0,ports,2024,cia_factbook,Guinea-Bissau
+GNB,electricity_capacity_kw,29000.0,kW,2023,cia_factbook,Guinea-Bissau
+GNB,electricity_consumption_kwh,79800000.0,kWh/yr,2023,cia_factbook,Guinea-Bissau
+GNB,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,Guinea-Bissau
+GNB,active_personnel,4000.0,persons,2025,cia_factbook,Guinea-Bissau
+RWA,population,13623302.0,persons,2024,cia_factbook,Rwanda
+RWA,population_male,6684655.0,persons,,cia_factbook,Rwanda
+RWA,population_female,6938647.0,persons,,cia_factbook,Rwanda
+RWA,gdp_ppp_usd_2021,39485000000.0,USD (2021 dollars),2022,cia_factbook,Rwanda
+RWA,gdp_official_usd,14252000000.0,USD,2024,cia_factbook,Rwanda
+RWA,labor_force,5671000.0,persons,2024,cia_factbook,Rwanda
+RWA,airports,8.0,airports,2025,cia_factbook,Rwanda
+RWA,electricity_capacity_kw,294000.0,kW,2023,cia_factbook,Rwanda
+RWA,electricity_consumption_kwh,876401000.0,kWh/yr,2023,cia_factbook,Rwanda
+RWA,military_expenditure_pct_gdp,1.3,percent of GDP,2024,cia_factbook,Rwanda
+RWA,active_personnel,35000.0,persons,2025,cia_factbook,Rwanda
+SYC,population,98187.0,persons,2024,cia_factbook,Seychelles
+SYC,population_male,50973.0,persons,,cia_factbook,Seychelles
+SYC,population_female,47214.0,persons,,cia_factbook,Seychelles
+SYC,gdp_ppp_usd_2021,3354000000.0,USD (2021 dollars),2022,cia_factbook,Seychelles
+SYC,gdp_official_usd,2167000000.0,USD,2024,cia_factbook,Seychelles
+SYC,airports,16.0,airports,2025,cia_factbook,Seychelles
+SYC,ports,1.0,ports,2024,cia_factbook,Seychelles
+SYC,electricity_capacity_kw,156000.0,kW,2023,cia_factbook,Seychelles
+SYC,electricity_consumption_kwh,581227000.0,kWh/yr,2023,cia_factbook,Seychelles
+SYC,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Seychelles
+SYC,active_personnel,500.0,persons,2025,cia_factbook,Seychelles
+ZAF,population,61089926.0,persons,2025,cia_factbook,South Africa
+ZAF,population_male,29989969.0,persons,,cia_factbook,South Africa
+ZAF,population_female,31099957.0,persons,,cia_factbook,South Africa
+ZAF,gdp_ppp_usd_2021,859399000000.0,USD (2021 dollars),2022,cia_factbook,South Africa
+ZAF,gdp_official_usd,400261000000.0,USD,2024,cia_factbook,South Africa
+ZAF,labor_force,27766000.0,persons,2024,cia_factbook,South Africa
+ZAF,railways_km,30400.0,km,2021,cia_factbook,South Africa
+ZAF,airports,573.0,airports,2025,cia_factbook,South Africa
+ZAF,ports,8.0,ports,2024,cia_factbook,South Africa
+ZAF,electricity_capacity_kw,65989000.00000001,kW,2023,cia_factbook,South Africa
+ZAF,electricity_consumption_kwh,194978000000.0,kWh/yr,2023,cia_factbook,South Africa
+ZAF,coal_production_t,239712000.0,t/yr,2023,cia_factbook,South Africa
+ZAF,coal_reserves_t,9893000000.0,t,2023,cia_factbook,South Africa
+ZAF,oil_production_bbl_day,88000.0,bbl/day,2023,cia_factbook,South Africa
+ZAF,oil_reserves_bbl,15000000.0,bbl,2021,cia_factbook,South Africa
+ZAF,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,South Africa
+ZAF,active_personnel,70000.0,persons,2025,cia_factbook,South Africa
+SEN,population,18847519.0,persons,2024,cia_factbook,Senegal
+SEN,population_male,9283314.0,persons,,cia_factbook,Senegal
+SEN,population_female,9564205.0,persons,,cia_factbook,Senegal
+SEN,gdp_ppp_usd_2021,74642000000.0,USD (2021 dollars),2022,cia_factbook,Senegal
+SEN,gdp_official_usd,32267000000.000004,USD,2024,cia_factbook,Senegal
+SEN,labor_force,5763000.0,persons,2024,cia_factbook,Senegal
+SEN,railways_km,906.0,km,2017,cia_factbook,Senegal
+SEN,airports,20.0,airports,2025,cia_factbook,Senegal
+SEN,ports,6.0,ports,2024,cia_factbook,Senegal
+SEN,electricity_capacity_kw,1772000.0,kW,2023,cia_factbook,Senegal
+SEN,electricity_consumption_kwh,7547000000.0,kWh/yr,2023,cia_factbook,Senegal
+SEN,oil_production_bbl_day,9000.0,bbl/day,2023,cia_factbook,Senegal
+SEN,military_expenditure_pct_gdp,1.6,percent of GDP,2024,cia_factbook,Senegal
+SEN,active_personnel,25000.0,persons,2025,cia_factbook,Senegal
+SHN,population,7943.0,persons,2024,cia_factbook,none
+SHN,population_male,3978.0,persons,,cia_factbook,none
+SHN,population_female,3965.0,persons,,cia_factbook,none
+SHN,airports,2.0,airports,2025,cia_factbook,none
+SHN,ports,4.0,ports,2024,cia_factbook,none
+SHN,electricity_capacity_kw,5000.0,kW,2023,cia_factbook,none
+SHN,electricity_consumption_kwh,6962000.0,kWh/yr,2023,cia_factbook,none
+SLE,population,9331203.0,persons,2025,cia_factbook,Sierra Leone
+SLE,population_male,4620638.0,persons,,cia_factbook,Sierra Leone
+SLE,population_female,4710565.0,persons,,cia_factbook,Sierra Leone
+SLE,gdp_ppp_usd_2021,24312000000.0,USD (2021 dollars),2022,cia_factbook,Sierra Leone
+SLE,gdp_official_usd,7548000000.0,USD,2024,cia_factbook,Sierra Leone
+SLE,labor_force,2863000.0,persons,2024,cia_factbook,Sierra Leone
+SLE,airports,8.0,airports,2025,cia_factbook,Sierra Leone
+SLE,ports,3.0,ports,2024,cia_factbook,Sierra Leone
+SLE,electricity_capacity_kw,149000.0,kW,2023,cia_factbook,Sierra Leone
+SLE,electricity_consumption_kwh,131321000.0,kWh/yr,2023,cia_factbook,Sierra Leone
+SLE,military_expenditure_pct_gdp,0.5,percent of GDP,2024,cia_factbook,Sierra Leone
+SLE,active_personnel,10000.0,persons,2025,cia_factbook,Sierra Leone
+SOM,population,20324160.0,persons,2025,cia_factbook,Somalia
+SOM,population_male,10170863.0,persons,,cia_factbook,Somalia
+SOM,population_female,10153297.0,persons,,cia_factbook,Somalia
+SOM,gdp_ppp_usd_2021,24706000000.0,USD (2021 dollars),2022,cia_factbook,Somalia
+SOM,gdp_official_usd,12109000000.0,USD,2024,cia_factbook,Somalia
+SOM,labor_force,3439000.0,persons,2024,cia_factbook,Somalia
+SOM,airports,40.0,airports,2025,cia_factbook,Somalia
+SOM,ports,6.0,ports,2024,cia_factbook,Somalia
+SOM,electricity_capacity_kw,156000.0,kW,2023,cia_factbook,Somalia
+SOM,electricity_consumption_kwh,396792000.0,kWh/yr,2023,cia_factbook,Somalia
+SOM,military_expenditure_pct_gdp,6.0,percent of GDP,2021,cia_factbook,Somalia
+SOM,active_personnel,20000.0,persons,2025,cia_factbook,Somalia
+SDN,population,50467278.0,persons,2024,cia_factbook,Sudan
+SDN,population_male,25335092.0,persons,,cia_factbook,Sudan
+SDN,population_female,25132186.0,persons,,cia_factbook,Sudan
+SDN,gdp_ppp_usd_2021,154672000000.0,USD (2021 dollars),2022,cia_factbook,Sudan
+SDN,gdp_official_usd,49910000000.0,USD,2024,cia_factbook,Sudan
+SDN,labor_force,10949000.0,persons,2022,cia_factbook,Sudan
+SDN,railways_km,7251.0,km,2014,cia_factbook,Sudan
+SDN,airports,45.0,airports,2025,cia_factbook,Sudan
+SDN,ports,4.0,ports,2024,cia_factbook,Sudan
+SDN,electricity_capacity_kw,3815000.0,kW,2023,cia_factbook,Sudan
+SDN,electricity_consumption_kwh,13983000000.0,kWh/yr,2023,cia_factbook,Sudan
+SDN,oil_production_bbl_day,68000.0,bbl/day,2023,cia_factbook,Sudan
+SDN,oil_reserves_bbl,1250000000.0,bbl,2021,cia_factbook,Sudan
+SDN,military_expenditure_pct_gdp,1.0,percent of GDP,2021,cia_factbook,Sudan
+TGO,population,9143439.0,persons,2025,cia_factbook,Togo
+TGO,population_male,4488825.0,persons,,cia_factbook,Togo
+TGO,population_female,4654614.0,persons,,cia_factbook,Togo
+TGO,gdp_ppp_usd_2021,24199000000.0,USD (2021 dollars),2022,cia_factbook,Togo
+TGO,gdp_official_usd,9926000000.0,USD,2024,cia_factbook,Togo
+TGO,labor_force,3345000.0,persons,2024,cia_factbook,Togo
+TGO,railways_km,568.0,km,2014,cia_factbook,Togo
+TGO,airports,7.0,airports,2025,cia_factbook,Togo
+TGO,ports,2.0,ports,2024,cia_factbook,Togo
+TGO,electricity_capacity_kw,326000.0,kW,2023,cia_factbook,Togo
+TGO,electricity_consumption_kwh,1815000000.0,kWh/yr,2023,cia_factbook,Togo
+TGO,military_expenditure_pct_gdp,2.2,percent of GDP,2024,cia_factbook,Togo
+TGO,active_personnel,20000.0,persons,2025,cia_factbook,Togo
+STP,population,223561.0,persons,2024,cia_factbook,Sao Tome and Principe
+STP,population_male,111553.0,persons,,cia_factbook,Sao Tome and Principe
+STP,population_female,112008.0,persons,,cia_factbook,Sao Tome and Principe
+STP,gdp_ppp_usd_2021,1275000000.0,USD (2021 dollars),2022,cia_factbook,Sao Tome and Principe
+STP,gdp_official_usd,764274000.0,USD,2024,cia_factbook,Sao Tome and Principe
+STP,labor_force,34500.0,persons,2024,cia_factbook,Sao Tome and Principe
+STP,airports,2.0,airports,2025,cia_factbook,Sao Tome and Principe
+STP,ports,2.0,ports,2024,cia_factbook,Sao Tome and Principe
+STP,electricity_capacity_kw,29000.0,kW,2023,cia_factbook,Sao Tome and Principe
+STP,electricity_consumption_kwh,47050000.0,kWh/yr,2023,cia_factbook,Sao Tome and Principe
+STP,active_personnel,500.0,persons,2023,cia_factbook,Sao Tome and Principe
+TUN,population,11962995.0,persons,2025,cia_factbook,Tunisia
+TUN,population_male,5926741.0,persons,,cia_factbook,Tunisia
+TUN,population_female,6036254.0,persons,,cia_factbook,Tunisia
+TUN,gdp_ppp_usd_2021,153945000000.0,USD (2021 dollars),2022,cia_factbook,Tunisia
+TUN,gdp_official_usd,53410000000.0,USD,2024,cia_factbook,Tunisia
+TUN,labor_force,4247000.0,persons,2024,cia_factbook,Tunisia
+TUN,railways_km,2173.0,km,2014,cia_factbook,Tunisia
+TUN,airports,14.0,airports,2025,cia_factbook,Tunisia
+TUN,ports,16.0,ports,2024,cia_factbook,Tunisia
+TUN,electricity_capacity_kw,6639000.0,kW,2023,cia_factbook,Tunisia
+TUN,electricity_consumption_kwh,19153000000.0,kWh/yr,2023,cia_factbook,Tunisia
+TUN,oil_production_bbl_day,35000.0,bbl/day,2023,cia_factbook,Tunisia
+TUN,oil_reserves_bbl,425000000.0,bbl,2021,cia_factbook,Tunisia
+TUN,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,Tunisia
+TUN,active_personnel,35000.0,persons,2025,cia_factbook,Tunisia
+TZA,population,69145464.0,persons,2025,cia_factbook,Tanzania
+TZA,population_male,34597449.0,persons,,cia_factbook,Tanzania
+TZA,population_female,34548015.0,persons,,cia_factbook,Tanzania
+TZA,gdp_ppp_usd_2021,222506000000.0,USD (2021 dollars),2022,cia_factbook,Tanzania
+TZA,gdp_official_usd,78780000000.0,USD,2024,cia_factbook,Tanzania
+TZA,labor_force,32982999.999999996,persons,2024,cia_factbook,Tanzania
+TZA,railways_km,4097.0,km,2022,cia_factbook,Tanzania
+TZA,airports,206.0,airports,2025,cia_factbook,Tanzania
+TZA,ports,8.0,ports,2024,cia_factbook,Tanzania
+TZA,electricity_capacity_kw,1818000.0,kW,2023,cia_factbook,Tanzania
+TZA,electricity_consumption_kwh,9109000000.0,kWh/yr,2023,cia_factbook,Tanzania
+TZA,coal_production_t,2341000.0,t/yr,2023,cia_factbook,Tanzania
+TZA,coal_reserves_t,1410000000.0,t,2023,cia_factbook,Tanzania
+TZA,military_expenditure_pct_gdp,1.3,percent of GDP,2024,cia_factbook,Tanzania
+TZA,active_personnel,25000.0,persons,2025,cia_factbook,Tanzania
+UGA,population,50863850.0,persons,2025,cia_factbook,Uganda
+UGA,population_male,24835513.0,persons,,cia_factbook,Uganda
+UGA,population_female,26028337.0,persons,,cia_factbook,Uganda
+UGA,gdp_ppp_usd_2021,128923000000.0,USD (2021 dollars),2022,cia_factbook,Uganda
+UGA,gdp_official_usd,53652000000.0,USD,2024,cia_factbook,Uganda
+UGA,labor_force,22829000.0,persons,2024,cia_factbook,Uganda
+UGA,railways_km,1244.0,km,2014,cia_factbook,Uganda
+UGA,airports,39.0,airports,2025,cia_factbook,Uganda
+UGA,electricity_capacity_kw,1452000.0,kW,2023,cia_factbook,Uganda
+UGA,electricity_consumption_kwh,4253999999.9999995,kWh/yr,2023,cia_factbook,Uganda
+UGA,coal_reserves_t,799999000.0,t,2023,cia_factbook,Uganda
+UGA,oil_reserves_bbl,2500000000.0,bbl,2021,cia_factbook,Uganda
+UGA,military_expenditure_pct_gdp,2.0,percent of GDP,2023,cia_factbook,Uganda
+UGA,active_personnel,45000.0,persons,2025,cia_factbook,Uganda
+BFA,population,23490300.0,persons,2025,cia_factbook,Burkina Faso
+BFA,population_male,11529979.0,persons,,cia_factbook,Burkina Faso
+BFA,population_female,11960321.0,persons,,cia_factbook,Burkina Faso
+BFA,gdp_ppp_usd_2021,55508000000.0,USD (2021 dollars),2022,cia_factbook,Burkina Faso
+BFA,gdp_official_usd,23250000000.0,USD,2024,cia_factbook,Burkina Faso
+BFA,labor_force,6461000.0,persons,2024,cia_factbook,Burkina Faso
+BFA,railways_km,622.0,km,2014,cia_factbook,Burkina Faso
+BFA,airports,49.0,airports,2025,cia_factbook,Burkina Faso
+BFA,electricity_capacity_kw,749000.0,kW,2023,cia_factbook,Burkina Faso
+BFA,electricity_consumption_kwh,3096000000.0,kWh/yr,2023,cia_factbook,Burkina Faso
+BFA,military_expenditure_pct_gdp,4.5,percent of GDP,2024,cia_factbook,Burkina Faso
+NAM,population,2852777.0,persons,2025,cia_factbook,Namibia
+NAM,population_male,1402136.0,persons,,cia_factbook,Namibia
+NAM,population_female,1450641.0,persons,,cia_factbook,Namibia
+NAM,gdp_ppp_usd_2021,28761000000.0,USD (2021 dollars),2022,cia_factbook,Namibia
+NAM,gdp_official_usd,13372000000.0,USD,2024,cia_factbook,Namibia
+NAM,labor_force,1131000.0,persons,2024,cia_factbook,Namibia
+NAM,railways_km,2628.0,km,2014,cia_factbook,Namibia
+NAM,airports,259.0,airports,2025,cia_factbook,Namibia
+NAM,ports,2.0,ports,2024,cia_factbook,Namibia
+NAM,electricity_capacity_kw,646000.0,kW,2023,cia_factbook,Namibia
+NAM,electricity_consumption_kwh,3891000000.0,kWh/yr,2023,cia_factbook,Namibia
+NAM,coal_reserves_t,350000000.0,t,2023,cia_factbook,Namibia
+NAM,military_expenditure_pct_gdp,2.8,percent of GDP,2024,cia_factbook,Namibia
+NAM,active_personnel,12000.0,persons,2025,cia_factbook,Namibia
+SAH,labor_force,144000.0,persons,2010,cia_factbook,Western Sahara
+SAH,airports,6.0,airports,2013,cia_factbook,Western Sahara
+SWZ,population,1137268.0,persons,2025,cia_factbook,Eswatini
+SWZ,population_male,557204.0,persons,,cia_factbook,Eswatini
+SWZ,population_female,580064.0,persons,,cia_factbook,Eswatini
+SWZ,gdp_ppp_usd_2021,12135000000.0,USD (2021 dollars),2022,cia_factbook,Eswatini
+SWZ,gdp_official_usd,4892000000.0,USD,2024,cia_factbook,Eswatini
+SWZ,labor_force,390600.0,persons,2024,cia_factbook,Eswatini
+SWZ,railways_km,301.0,km,2014,cia_factbook,Eswatini
+SWZ,airports,16.0,airports,2025,cia_factbook,Eswatini
+SWZ,electricity_capacity_kw,285000.0,kW,2023,cia_factbook,Eswatini
+SWZ,electricity_consumption_kwh,1308000000.0,kWh/yr,2023,cia_factbook,Eswatini
+SWZ,coal_production_t,253000.0,t/yr,2023,cia_factbook,Eswatini
+SWZ,coal_reserves_t,4644000000.0,t,2023,cia_factbook,Eswatini
+SWZ,military_expenditure_pct_gdp,1.4,percent of GDP,2024,cia_factbook,Eswatini
+SWZ,active_personnel,3000.0,persons,2025,cia_factbook,Eswatini
+ZMB,population,22021971.0,persons,2025,cia_factbook,Zambia
+ZMB,population_male,11066079.0,persons,,cia_factbook,Zambia
+ZMB,population_female,10955892.0,persons,,cia_factbook,Zambia
+ZMB,gdp_ppp_usd_2021,72251000000.0,USD (2021 dollars),2022,cia_factbook,Zambia
+ZMB,gdp_official_usd,26326000000.0,USD,2024,cia_factbook,Zambia
+ZMB,labor_force,7407000.0,persons,2024,cia_factbook,Zambia
+ZMB,railways_km,3126.0,km,2014,cia_factbook,Zambia
+ZMB,airports,120.0,airports,2025,cia_factbook,Zambia
+ZMB,electricity_capacity_kw,3986000.0,kW,2023,cia_factbook,Zambia
+ZMB,electricity_consumption_kwh,14399000000.0,kWh/yr,2023,cia_factbook,Zambia
+ZMB,coal_production_t,2091000.0000000002,t/yr,2023,cia_factbook,Zambia
+ZMB,coal_reserves_t,945000000.0,t,2023,cia_factbook,Zambia
+ZMB,military_expenditure_pct_gdp,1.3,percent of GDP,2024,cia_factbook,Zambia
+ZMB,active_personnel,16000.0,persons,2025,cia_factbook,Zambia
+ZWE,population,17472752.0,persons,2025,cia_factbook,Zimbabwe
+ZWE,population_male,8503108.0,persons,,cia_factbook,Zimbabwe
+ZWE,population_female,8969644.0,persons,,cia_factbook,Zimbabwe
+ZWE,gdp_ppp_usd_2021,53399000000.0,USD (2021 dollars),2022,cia_factbook,Zimbabwe
+ZWE,gdp_official_usd,44188000000.0,USD,2024,cia_factbook,Zimbabwe
+ZWE,labor_force,6386000.0,persons,2024,cia_factbook,Zimbabwe
+ZWE,railways_km,3427.0,km,2014,cia_factbook,Zimbabwe
+ZWE,airports,144.0,airports,2025,cia_factbook,Zimbabwe
+ZWE,electricity_capacity_kw,2491000.0,kW,2023,cia_factbook,Zimbabwe
+ZWE,electricity_consumption_kwh,8346000000.0,kWh/yr,2023,cia_factbook,Zimbabwe
+ZWE,coal_production_t,7968000.0,t/yr,2023,cia_factbook,Zimbabwe
+ZWE,coal_reserves_t,502000000.0,t,2023,cia_factbook,Zimbabwe
+ZWE,oil_production_bbl_day,800.0,bbl/day,2023,cia_factbook,Zimbabwe
+ZWE,military_expenditure_pct_gdp,0.4,percent of GDP,2024,cia_factbook,Zimbabwe
+ZWE,active_personnel,30000.0,persons,2025,cia_factbook,Zimbabwe
+ATA,airports,31.0,airports,2025,cia_factbook,Antarctica
+ATA,ports,8.0,ports,2024,cia_factbook,Antarctica
+ATF,airports,4.0,airports,2025,cia_factbook,French Southern and Antarctic Lands
+ASM,population,43268.0,persons,2025,cia_factbook,American Samoa
+ASM,population_male,21478.0,persons,,cia_factbook,American Samoa
+ASM,population_female,21790.0,persons,,cia_factbook,American Samoa
+ASM,gdp_ppp_usd_2021,666900000000.0,USD (2021 dollars),2014,cia_factbook,American Samoa
+ASM,gdp_official_usd,871000000.0,USD,2022,cia_factbook,American Samoa
+ASM,airports,3.0,airports,2025,cia_factbook,American Samoa
+ASM,ports,1.0,ports,2024,cia_factbook,American Samoa
+ASM,electricity_capacity_kw,50000.0,kW,2023,cia_factbook,American Samoa
+ASM,electricity_consumption_kwh,157697000.0,kWh/yr,2023,cia_factbook,American Samoa
+AUS,population,27490921.0,persons,2025,cia_factbook,Australia
+AUS,population_male,13685935.0,persons,,cia_factbook,Australia
+AUS,population_female,13804986.0,persons,,cia_factbook,Australia
+AUS,gdp_ppp_usd_2021,1558000000000.0,USD (2021 dollars),2022,cia_factbook,Australia
+AUS,gdp_official_usd,1752000000000.0,USD,2024,cia_factbook,Australia
+AUS,labor_force,14912000.0,persons,2024,cia_factbook,Australia
+AUS,railways_km,32606.0,km,2022,cia_factbook,Australia
+AUS,airports,2257.0,airports,2025,cia_factbook,Australia
+AUS,ports,66.0,ports,2024,cia_factbook,Australia
+AUS,electricity_capacity_kw,108193000.0,kW,2023,cia_factbook,Australia
+AUS,electricity_consumption_kwh,267817999999.99997,kWh/yr,2023,cia_factbook,Australia
+AUS,coal_production_t,445077000.0,t/yr,2023,cia_factbook,Australia
+AUS,coal_reserves_t,149472000000.0,t,2023,cia_factbook,Australia
+AUS,oil_production_bbl_day,386000.0,bbl/day,2023,cia_factbook,Australia
+AUS,oil_reserves_bbl,2446000000.0,bbl,2021,cia_factbook,Australia
+AUS,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,Australia
+AUS,active_personnel,60000.0,persons,2025,cia_factbook,Australia
+SLB,population,738774.0,persons,2025,cia_factbook,Solomon Islands
+SLB,population_male,377067.0,persons,,cia_factbook,Solomon Islands
+SLB,population_female,361707.0,persons,,cia_factbook,Solomon Islands
+SLB,gdp_ppp_usd_2021,1967000000.0,USD (2021 dollars),2022,cia_factbook,Solomon Islands
+SLB,gdp_official_usd,1761000000.0,USD,2024,cia_factbook,Solomon Islands
+SLB,labor_force,435600.0,persons,2024,cia_factbook,Solomon Islands
+SLB,airports,36.0,airports,2025,cia_factbook,Solomon Islands
+SLB,ports,6.0,ports,2024,cia_factbook,Solomon Islands
+SLB,electricity_capacity_kw,37000.0,kW,2023,cia_factbook,Solomon Islands
+SLB,electricity_consumption_kwh,91031000.0,kWh/yr,2023,cia_factbook,Solomon Islands
+MNP,population,51118.0,persons,2024,cia_factbook,Northern Mariana Islands
+MNP,population_male,27044.0,persons,,cia_factbook,Northern Mariana Islands
+MNP,population_female,24074.0,persons,,cia_factbook,Northern Mariana Islands
+MNP,gdp_ppp_usd_2021,845000000.0,USD (2021 dollars),2014,cia_factbook,Northern Mariana Islands
+MNP,gdp_official_usd,1096000000.0,USD,2022,cia_factbook,Northern Mariana Islands
+MNP,airports,4.0,airports,2025,cia_factbook,Northern Mariana Islands
+MNP,ports,3.0,ports,2024,cia_factbook,Northern Mariana Islands
+COK,population,7592.0,persons,2025,cia_factbook,Cook Islands
+COK,population_male,3890.0,persons,,cia_factbook,Cook Islands
+COK,population_female,3702.0,persons,,cia_factbook,Cook Islands
+COK,gdp_ppp_usd_2021,306285000.0,USD (2021 dollars),2022,cia_factbook,Cook Islands
+COK,gdp_official_usd,409077000.0,USD,2024,cia_factbook,Cook Islands
+COK,airports,10.0,airports,2025,cia_factbook,Cook Islands
+COK,ports,1.0,ports,2024,cia_factbook,Cook Islands
+COK,electricity_capacity_kw,17000.0,kW,2023,cia_factbook,Cook Islands
+COK,electricity_consumption_kwh,37500000.0,kWh/yr,2023,cia_factbook,Cook Islands
+FJI,population,951611.0,persons,2024,cia_factbook,Fiji
+FJI,population_male,482304.0,persons,,cia_factbook,Fiji
+FJI,population_female,469307.0,persons,,cia_factbook,Fiji
+FJI,gdp_ppp_usd_2021,11734000000.0,USD (2021 dollars),2022,cia_factbook,Fiji
+FJI,gdp_official_usd,5841000000.0,USD,2024,cia_factbook,Fiji
+FJI,labor_force,387800.0,persons,2024,cia_factbook,Fiji
+FJI,railways_km,597.0,km,2008,cia_factbook,Fiji
+FJI,airports,26.0,airports,2025,cia_factbook,Fiji
+FJI,ports,5.0,ports,2024,cia_factbook,Fiji
+FJI,electricity_capacity_kw,427000.0,kW,2023,cia_factbook,Fiji
+FJI,electricity_consumption_kwh,1048000000.0,kWh/yr,2023,cia_factbook,Fiji
+FJI,military_expenditure_pct_gdp,1.4,percent of GDP,2024,cia_factbook,Fiji
+FJI,active_personnel,4000.0,persons,2025,cia_factbook,Fiji
+FSM,population,99603.0,persons,2024,cia_factbook,none
+FSM,population_male,48708.0,persons,,cia_factbook,none
+FSM,population_female,50895.0,persons,,cia_factbook,none
+FSM,gdp_ppp_usd_2021,427529000.0,USD (2021 dollars),2022,cia_factbook,none
+FSM,gdp_official_usd,471425000.0,USD,2024,cia_factbook,none
+FSM,airports,7.0,airports,2025,cia_factbook,none
+FSM,ports,4.0,ports,2024,cia_factbook,none
+PYF,population,305507.0,persons,2025,cia_factbook,French Polynesia
+PYF,population_male,156084.0,persons,,cia_factbook,French Polynesia
+PYF,population_female,149423.0,persons,,cia_factbook,French Polynesia
+PYF,gdp_ppp_usd_2021,5892000000.0,USD (2021 dollars),2022,cia_factbook,French Polynesia
+PYF,gdp_official_usd,6563000000.0,USD,2024,cia_factbook,French Polynesia
+PYF,labor_force,119100.0,persons,2024,cia_factbook,French Polynesia
+PYF,airports,54.0,airports,2025,cia_factbook,French Polynesia
+PYF,ports,6.0,ports,2024,cia_factbook,French Polynesia
+PYF,electricity_capacity_kw,345000.0,kW,2023,cia_factbook,French Polynesia
+PYF,electricity_consumption_kwh,669500000.0,kWh/yr,2023,cia_factbook,French Polynesia
+GUM,population,169532.0,persons,2024,cia_factbook,Guam
+GUM,population_male,87345.0,persons,,cia_factbook,Guam
+GUM,population_female,82187.0,persons,,cia_factbook,Guam
+GUM,gdp_official_usd,6910000000.0,USD,2022,cia_factbook,Guam
+GUM,labor_force,77700.0,persons,2024,cia_factbook,Guam
+GUM,airports,3.0,airports,2025,cia_factbook,Guam
+GUM,ports,1.0,ports,2024,cia_factbook,Guam
+GUM,electricity_capacity_kw,525000.0,kW,2023,cia_factbook,Guam
+GUM,electricity_consumption_kwh,1715000000.0,kWh/yr,2023,cia_factbook,Guam
+KIR,population,116545.0,persons,2024,cia_factbook,Kiribati
+KIR,population_male,56364.0,persons,,cia_factbook,Kiribati
+KIR,population_female,60181.0,persons,,cia_factbook,Kiribati
+KIR,gdp_ppp_usd_2021,405468000.0,USD (2021 dollars),2022,cia_factbook,Kiribati
+KIR,gdp_official_usd,307863000.0,USD,2024,cia_factbook,Kiribati
+KIR,airports,21.0,airports,2025,cia_factbook,Kiribati
+KIR,ports,3.0,ports,2024,cia_factbook,Kiribati
+KIR,electricity_capacity_kw,12000.0,kW,2023,cia_factbook,Kiribati
+KIR,electricity_consumption_kwh,27388000.0,kWh/yr,2023,cia_factbook,Kiribati
+NCL,population,307612.0,persons,2025,cia_factbook,New Caledonia
+NCL,population_male,153036.0,persons,,cia_factbook,New Caledonia
+NCL,population_female,154576.0,persons,,cia_factbook,New Caledonia
+NCL,gdp_ppp_usd_2021,8678000000.0,USD (2021 dollars),2022,cia_factbook,New Caledonia
+NCL,gdp_official_usd,10129000000.0,USD,2024,cia_factbook,New Caledonia
+NCL,labor_force,130800.0,persons,2024,cia_factbook,New Caledonia
+NCL,airports,21.0,airports,2025,cia_factbook,New Caledonia
+NCL,ports,3.0,ports,2024,cia_factbook,New Caledonia
+NCL,electricity_capacity_kw,1174000.0,kW,2023,cia_factbook,New Caledonia
+NCL,electricity_consumption_kwh,3020000000.0,kWh/yr,2023,cia_factbook,New Caledonia
+NCL,coal_reserves_t,2000000.0,t,2023,cia_factbook,New Caledonia
+NIU,population,1815.0,persons,2024,cia_factbook,Niue
+NIU,population_male,877.0,persons,2024,cia_factbook,Niue
+NIU,population_female,938.0,persons,2024,cia_factbook,Niue
+NIU,gdp_ppp_usd_2021,20900000.0,USD (2021 dollars),2019,cia_factbook,Niue
+NIU,airports,1.0,airports,2025,cia_factbook,Niue
+NIU,ports,1.0,ports,2024,cia_factbook,Niue
+NIU,electricity_capacity_kw,3000.0,kW,2023,cia_factbook,Niue
+NIU,electricity_consumption_kwh,3000000.0,kWh/yr,2023,cia_factbook,Niue
+NFK,population,1739.0,persons,2021,cia_factbook,Norfolk Island
+NFK,population_male,823.0,persons,,cia_factbook,Norfolk Island
+NFK,population_female,916.0,persons,,cia_factbook,Norfolk Island
+NFK,airports,1.0,airports,2025,cia_factbook,Norfolk Island
+NFK,ports,1.0,ports,2024,cia_factbook,Norfolk Island
+VUT,population,318007.0,persons,2024,cia_factbook,Vanuatu
+VUT,population_male,157932.0,persons,,cia_factbook,Vanuatu
+VUT,population_female,160075.0,persons,,cia_factbook,Vanuatu
+VUT,gdp_ppp_usd_2021,1008999999.9999999,USD (2021 dollars),2022,cia_factbook,Vanuatu
+VUT,gdp_official_usd,1161000000.0,USD,2024,cia_factbook,Vanuatu
+VUT,labor_force,118100.0,persons,2024,cia_factbook,Vanuatu
+VUT,airports,31.0,airports,2025,cia_factbook,Vanuatu
+VUT,ports,3.0,ports,2024,cia_factbook,Vanuatu
+VUT,electricity_capacity_kw,39000.0,kW,2023,cia_factbook,Vanuatu
+VUT,electricity_consumption_kwh,74766000.0,kWh/yr,2023,cia_factbook,Vanuatu
+NRU,population,9930.0,persons,2025,cia_factbook,Nauru
+NRU,population_male,4874.0,persons,,cia_factbook,Nauru
+NRU,population_female,5056.0,persons,,cia_factbook,Nauru
+NRU,gdp_ppp_usd_2021,147026000.0,USD (2021 dollars),2022,cia_factbook,Nauru
+NRU,gdp_official_usd,160351000.0,USD,2024,cia_factbook,Nauru
+NRU,airports,1.0,airports,2025,cia_factbook,Nauru
+NRU,ports,1.0,ports,2024,cia_factbook,Nauru
+NRU,electricity_capacity_kw,19000.0,kW,2023,cia_factbook,Nauru
+NRU,electricity_consumption_kwh,37893000.0,kWh/yr,2023,cia_factbook,Nauru
+NZL,population,5161211.0,persons,2024,cia_factbook,New Zealand
+NZL,population_male,2584607.0,persons,,cia_factbook,New Zealand
+NZL,population_female,2576604.0,persons,,cia_factbook,New Zealand
+NZL,gdp_ppp_usd_2021,253903000000.0,USD (2021 dollars),2022,cia_factbook,New Zealand
+NZL,gdp_official_usd,260236000000.0,USD,2024,cia_factbook,New Zealand
+NZL,labor_force,3124000.0,persons,2024,cia_factbook,New Zealand
+NZL,railways_km,4128.0,km,2018,cia_factbook,New Zealand
+NZL,airports,206.0,airports,2025,cia_factbook,New Zealand
+NZL,ports,22.0,ports,2024,cia_factbook,New Zealand
+NZL,electricity_capacity_kw,10643000.0,kW,2023,cia_factbook,New Zealand
+NZL,electricity_consumption_kwh,40794000000.0,kWh/yr,2023,cia_factbook,New Zealand
+NZL,coal_production_t,3011000.0,t/yr,2023,cia_factbook,New Zealand
+NZL,coal_reserves_t,6750000000.0,t,2023,cia_factbook,New Zealand
+NZL,oil_production_bbl_day,12000.0,bbl/day,2023,cia_factbook,New Zealand
+NZL,oil_reserves_bbl,40993000.0,bbl,2021,cia_factbook,New Zealand
+NZL,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,New Zealand
+NZL,active_personnel,8800.0,persons,2025,cia_factbook,New Zealand
+PCN,population,50.0,persons,2025,cia_factbook,Pitcairn Islands
+PLW,population,21947.0,persons,2025,cia_factbook,Palau
+PLW,population_male,11257.0,persons,,cia_factbook,Palau
+PLW,population_female,10690.0,persons,,cia_factbook,Palau
+PLW,gdp_ppp_usd_2021,278538000.0,USD (2021 dollars),2021,cia_factbook,Palau
+PLW,gdp_official_usd,281849000.0,USD,2023,cia_factbook,Palau
+PLW,airports,3.0,airports,2025,cia_factbook,Palau
+PLW,ports,1.0,ports,2024,cia_factbook,Palau
+MHL,population,82011.0,persons,2024,cia_factbook,Marshall Islands
+MHL,population_male,41581.0,persons,,cia_factbook,Marshall Islands
+MHL,population_female,40430.0,persons,,cia_factbook,Marshall Islands
+MHL,gdp_ppp_usd_2021,274300000.0,USD (2021 dollars),2022,cia_factbook,Marshall Islands
+MHL,gdp_official_usd,280358000.0,USD,2024,cia_factbook,Marshall Islands
+MHL,airports,33.0,airports,2025,cia_factbook,Marshall Islands
+MHL,ports,3.0,ports,2024,cia_factbook,Marshall Islands
+TON,population,104519.0,persons,2025,cia_factbook,Tonga
+TON,population_male,52421.0,persons,,cia_factbook,Tonga
+TON,population_female,52098.0,persons,,cia_factbook,Tonga
+TON,gdp_ppp_usd_2021,742114000.0,USD (2021 dollars),2021,cia_factbook,Tonga
+TON,gdp_official_usd,508735000.0,USD,2023,cia_factbook,Tonga
+TON,labor_force,34800.0,persons,2024,cia_factbook,Tonga
+TON,airports,6.0,airports,2025,cia_factbook,Tonga
+TON,ports,3.0,ports,2024,cia_factbook,Tonga
+TON,electricity_capacity_kw,34000.0,kW,2023,cia_factbook,Tonga
+TON,electricity_consumption_kwh,67010000.00000001,kWh/yr,2023,cia_factbook,Tonga
+TON,military_expenditure_pct_gdp,1.8,percent of GDP,2024,cia_factbook,Tonga
+TON,active_personnel,600.0,persons,2025,cia_factbook,Tonga
+TUV,population,11824.0,persons,2025,cia_factbook,Tuvalu
+TUV,population_male,5865.0,persons,,cia_factbook,Tuvalu
+TUV,population_female,5959.0,persons,,cia_factbook,Tuvalu
+TUV,gdp_ppp_usd_2021,54568000.0,USD (2021 dollars),2021,cia_factbook,Tuvalu
+TUV,gdp_official_usd,62280000.0,USD,2023,cia_factbook,Tuvalu
+TUV,airports,1.0,airports,2025,cia_factbook,Tuvalu
+TUV,ports,1.0,ports,2024,cia_factbook,Tuvalu
+WLF,population,15998.0,persons,2025,cia_factbook,Wallis and Futuna
+WLF,population_male,8217.0,persons,,cia_factbook,Wallis and Futuna
+WLF,population_female,7781.0,persons,,cia_factbook,Wallis and Futuna
+WLF,airports,2.0,airports,2025,cia_factbook,Wallis and Futuna
+WLF,ports,1.0,ports,2024,cia_factbook,Wallis and Futuna
+WSM,population,210223.0,persons,2025,cia_factbook,Samoa
+WSM,population_male,106542.0,persons,,cia_factbook,Samoa
+WSM,population_female,103681.0,persons,,cia_factbook,Samoa
+WSM,gdp_ppp_usd_2021,1258000000.0,USD (2021 dollars),2022,cia_factbook,Samoa
+WSM,gdp_official_usd,1068000000.0000001,USD,2024,cia_factbook,Samoa
+WSM,labor_force,57200.0,persons,2024,cia_factbook,Samoa
+WSM,airports,4.0,airports,2025,cia_factbook,Samoa
+WSM,ports,1.0,ports,2024,cia_factbook,Samoa
+WSM,electricity_capacity_kw,54000.0,kW,2023,cia_factbook,Samoa
+WSM,electricity_consumption_kwh,141846000.0,kWh/yr,2023,cia_factbook,Samoa
+ABW,population,125063.0,persons,2024,cia_factbook,Aruba
+ABW,population_male,59101.0,persons,,cia_factbook,Aruba
+ABW,population_female,65962.0,persons,,cia_factbook,Aruba
+ABW,gdp_ppp_usd_2021,3844000000.0,USD (2021 dollars),2021,cia_factbook,Aruba
+ABW,gdp_official_usd,3649000000.0,USD,2023,cia_factbook,Aruba
+ABW,airports,1.0,airports,2025,cia_factbook,Aruba
+ABW,ports,2.0,ports,2024,cia_factbook,Aruba
+ABW,electricity_capacity_kw,305000.0,kW,2023,cia_factbook,Aruba
+ABW,electricity_consumption_kwh,824036000.0,kWh/yr,2023,cia_factbook,Aruba
+ATG,population,102634.0,persons,2024,cia_factbook,Antigua and Barbuda
+ATG,population_male,48311.0,persons,,cia_factbook,Antigua and Barbuda
+ATG,population_female,54323.0,persons,,cia_factbook,Antigua and Barbuda
+ATG,gdp_ppp_usd_2021,2594000000.0,USD (2021 dollars),2022,cia_factbook,Antigua and Barbuda
+ATG,gdp_official_usd,2225000000.0,USD,2024,cia_factbook,Antigua and Barbuda
+ATG,airports,4.0,airports,2025,cia_factbook,Antigua and Barbuda
+ATG,ports,1.0,ports,2024,cia_factbook,Antigua and Barbuda
+ATG,electricity_capacity_kw,148000.0,kW,2023,cia_factbook,Antigua and Barbuda
+ATG,electricity_consumption_kwh,322923000.0,kWh/yr,2023,cia_factbook,Antigua and Barbuda
+ATG,active_personnel,300.0,persons,2025,cia_factbook,Antigua and Barbuda
+AIA,population,19416.0,persons,2024,cia_factbook,Anguilla
+AIA,population_male,9107.0,persons,,cia_factbook,Anguilla
+AIA,population_female,10309.0,persons,,cia_factbook,Anguilla
+AIA,gdp_ppp_usd_2021,336924000.0,USD (2021 dollars),2022,cia_factbook,Anguilla
+AIA,gdp_official_usd,452730000.0,USD,2024,cia_factbook,Anguilla
+AIA,airports,1.0,airports,2025,cia_factbook,Anguilla
+BRB,population,304139.0,persons,2024,cia_factbook,Barbados
+BRB,population_male,146587.0,persons,,cia_factbook,Barbados
+BRB,population_female,157552.0,persons,,cia_factbook,Barbados
+BRB,gdp_ppp_usd_2021,5214000000.0,USD (2021 dollars),2022,cia_factbook,Barbados
+BRB,gdp_official_usd,7165000000.0,USD,2024,cia_factbook,Barbados
+BRB,labor_force,147200.0,persons,2024,cia_factbook,Barbados
+BRB,airports,1.0,airports,2025,cia_factbook,Barbados
+BRB,ports,1.0,ports,2024,cia_factbook,Barbados
+BRB,electricity_capacity_kw,320000.0,kW,2023,cia_factbook,Barbados
+BRB,electricity_consumption_kwh,1024999999.9999999,kWh/yr,2023,cia_factbook,Barbados
+BRB,oil_production_bbl_day,2000.0,bbl/day,2023,cia_factbook,Barbados
+BRB,oil_reserves_bbl,1978000.0,bbl,2021,cia_factbook,Barbados
+BRB,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Barbados
+BRB,active_personnel,600.0,persons,2025,cia_factbook,Barbados
+BHS,population,415306.0,persons,2025,cia_factbook,The Bahamas
+BHS,population_male,192055.0,persons,,cia_factbook,The Bahamas
+BHS,population_female,223251.0,persons,,cia_factbook,The Bahamas
+BHS,gdp_ppp_usd_2021,13653000000.0,USD (2021 dollars),2022,cia_factbook,The Bahamas
+BHS,gdp_official_usd,15833000000.0,USD,2024,cia_factbook,The Bahamas
+BHS,labor_force,237100.0,persons,2024,cia_factbook,The Bahamas
+BHS,airports,54.0,airports,2025,cia_factbook,The Bahamas
+BHS,ports,6.0,ports,2024,cia_factbook,The Bahamas
+BHS,electricity_capacity_kw,608000.0,kW,2023,cia_factbook,The Bahamas
+BHS,electricity_consumption_kwh,2036000000.0,kWh/yr,2023,cia_factbook,The Bahamas
+BHS,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,The Bahamas
+BHS,active_personnel,1800.0,persons,2025,cia_factbook,The Bahamas
+BLZ,population,421960.0,persons,2025,cia_factbook,Belize
+BLZ,population_male,208844.0,persons,,cia_factbook,Belize
+BLZ,population_female,213116.0,persons,,cia_factbook,Belize
+BLZ,gdp_ppp_usd_2021,5062000000.0,USD (2021 dollars),2022,cia_factbook,Belize
+BLZ,gdp_official_usd,3516000000.0,USD,2024,cia_factbook,Belize
+BLZ,labor_force,190000.0,persons,2024,cia_factbook,Belize
+BLZ,airports,27.0,airports,2025,cia_factbook,Belize
+BLZ,ports,2.0,ports,2024,cia_factbook,Belize
+BLZ,electricity_capacity_kw,220000.0,kW,2023,cia_factbook,Belize
+BLZ,electricity_consumption_kwh,595389000.0,kWh/yr,2023,cia_factbook,Belize
+BLZ,oil_production_bbl_day,800.0,bbl/day,2023,cia_factbook,Belize
+BLZ,oil_reserves_bbl,6700000.0,bbl,2021,cia_factbook,Belize
+BLZ,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Belize
+CYM,population,66653.0,persons,2024,cia_factbook,Cayman Islands
+CYM,population_male,32379.0,persons,,cia_factbook,Cayman Islands
+CYM,population_female,34274.0,persons,,cia_factbook,Cayman Islands
+CYM,gdp_ppp_usd_2021,5199000000.0,USD (2021 dollars),2021,cia_factbook,Cayman Islands
+CYM,gdp_official_usd,7139000000.0,USD,2023,cia_factbook,Cayman Islands
+CYM,airports,3.0,airports,2025,cia_factbook,Cayman Islands
+CYM,ports,2.0,ports,2024,cia_factbook,Cayman Islands
+CYM,electricity_capacity_kw,176000.0,kW,2023,cia_factbook,Cayman Islands
+CYM,electricity_consumption_kwh,698767000.0,kWh/yr,2023,cia_factbook,Cayman Islands
+CRI,population,5304932.0,persons,2025,cia_factbook,Costa Rica
+CRI,population_male,2654314.0,persons,,cia_factbook,Costa Rica
+CRI,population_female,2650618.0,persons,,cia_factbook,Costa Rica
+CRI,gdp_ppp_usd_2021,126189000000.0,USD (2021 dollars),2022,cia_factbook,Costa Rica
+CRI,gdp_official_usd,95350000000.0,USD,2024,cia_factbook,Costa Rica
+CRI,labor_force,2357000.0,persons,2024,cia_factbook,Costa Rica
+CRI,railways_km,278.0,km,2014,cia_factbook,Costa Rica
+CRI,airports,132.0,airports,2025,cia_factbook,Costa Rica
+CRI,ports,6.0,ports,2024,cia_factbook,Costa Rica
+CRI,electricity_capacity_kw,3751000.0,kW,2023,cia_factbook,Costa Rica
+CRI,electricity_consumption_kwh,9957000000.0,kWh/yr,2023,cia_factbook,Costa Rica
+CRI,oil_production_bbl_day,400.0,bbl/day,2023,cia_factbook,Costa Rica
+CRI,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Costa Rica
+CUB,population,10059519.0,persons,2025,cia_factbook,Cuba
+CUB,population_male,4950615.0,persons,,cia_factbook,Cuba
+CUB,population_female,5108904.0,persons,,cia_factbook,Cuba
+CUB,gdp_ppp_usd_2021,83597000000.0,USD (2021 dollars),2022,cia_factbook,Cuba
+CUB,gdp_official_usd,259781000000.0,USD,2024,cia_factbook,Cuba
+CUB,labor_force,4859000.0,persons,2024,cia_factbook,Cuba
+CUB,railways_km,8367.0,km,2017,cia_factbook,Cuba
+CUB,airports,120.0,airports,2025,cia_factbook,Cuba
+CUB,ports,34.0,ports,2024,cia_factbook,Cuba
+CUB,electricity_capacity_kw,7264000.0,kW,2023,cia_factbook,Cuba
+CUB,electricity_consumption_kwh,11951000000.0,kWh/yr,2023,cia_factbook,Cuba
+CUB,oil_production_bbl_day,34000.0,bbl/day,2023,cia_factbook,Cuba
+CUB,oil_reserves_bbl,124000000.0,bbl,2021,cia_factbook,Cuba
+CUB,military_expenditure_pct_gdp,4.2,percent of GDP,2020,cia_factbook,Cuba
+CUB,active_personnel,50000.0,persons,2025,cia_factbook,Cuba
+DMA,population,74661.0,persons,2024,cia_factbook,Dominica
+DMA,population_male,37753.0,persons,,cia_factbook,Dominica
+DMA,population_female,36908.0,persons,,cia_factbook,Dominica
+DMA,gdp_ppp_usd_2021,1173000000.0,USD (2021 dollars),2022,cia_factbook,Dominica
+DMA,gdp_official_usd,688881000.0,USD,2024,cia_factbook,Dominica
+DMA,airports,2.0,airports,2025,cia_factbook,Dominica
+DMA,ports,2.0,ports,2024,cia_factbook,Dominica
+DMA,electricity_capacity_kw,41000.0,kW,2023,cia_factbook,Dominica
+DMA,electricity_consumption_kwh,145827000.0,kWh/yr,2023,cia_factbook,Dominica
+DOM,population,10899292.0,persons,2025,cia_factbook,The Dominican
+DOM,population_male,5506679.0,persons,,cia_factbook,The Dominican
+DOM,population_female,5392613.0,persons,,cia_factbook,The Dominican
+DOM,gdp_ppp_usd_2021,258160000000.00003,USD (2021 dollars),2022,cia_factbook,The Dominican
+DOM,gdp_official_usd,124282000000.0,USD,2024,cia_factbook,The Dominican
+DOM,labor_force,5413000.0,persons,2024,cia_factbook,The Dominican
+DOM,railways_km,496.0,km,2014,cia_factbook,The Dominican
+DOM,airports,32.0,airports,2025,cia_factbook,The Dominican
+DOM,ports,17.0,ports,2024,cia_factbook,The Dominican
+DOM,electricity_capacity_kw,6581000.0,kW,2023,cia_factbook,The Dominican
+DOM,electricity_consumption_kwh,22193000000.0,kWh/yr,2023,cia_factbook,The Dominican
+DOM,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,The Dominican
+SLV,population,6334723.0,persons,2025,cia_factbook,El Salvador
+SLV,population_male,3026645.0,persons,,cia_factbook,El Salvador
+SLV,population_female,3308078.0,persons,,cia_factbook,El Salvador
+SLV,gdp_ppp_usd_2021,69621000000.0,USD (2021 dollars),2022,cia_factbook,El Salvador
+SLV,gdp_official_usd,35365000000.0,USD,2024,cia_factbook,El Salvador
+SLV,labor_force,2890000.0,persons,2024,cia_factbook,El Salvador
+SLV,railways_km,12.5,km,2014,cia_factbook,El Salvador
+SLV,airports,27.0,airports,2025,cia_factbook,El Salvador
+SLV,ports,3.0,ports,2024,cia_factbook,El Salvador
+SLV,electricity_capacity_kw,2803000.0,kW,2023,cia_factbook,El Salvador
+SLV,electricity_consumption_kwh,6335000000.0,kWh/yr,2023,cia_factbook,El Salvador
+SLV,oil_production_bbl_day,3.0,bbl/day,2023,cia_factbook,El Salvador
+SLV,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,El Salvador
+SLV,active_personnel,25000.0,persons,2025,cia_factbook,El Salvador
+GRD,population,114621.0,persons,2024,cia_factbook,Grenada
+GRD,population_male,58168.0,persons,,cia_factbook,Grenada
+GRD,population_female,56453.0,persons,,cia_factbook,Grenada
+GRD,gdp_ppp_usd_2021,1916000000.0,USD (2021 dollars),2022,cia_factbook,Grenada
+GRD,gdp_official_usd,1391000000.0,USD,2024,cia_factbook,Grenada
+GRD,airports,2.0,airports,2025,cia_factbook,Grenada
+GRD,ports,1.0,ports,2024,cia_factbook,Grenada
+GRD,electricity_capacity_kw,60000.0,kW,2023,cia_factbook,Grenada
+GRD,electricity_consumption_kwh,221453000.0,kWh/yr,2023,cia_factbook,Grenada
+GTM,population,18255216.0,persons,2024,cia_factbook,Guatemala
+GTM,population_male,9050684.0,persons,,cia_factbook,Guatemala
+GTM,population_female,9204532.0,persons,,cia_factbook,Guatemala
+GTM,gdp_ppp_usd_2021,216815000000.0,USD (2021 dollars),2022,cia_factbook,Guatemala
+GTM,gdp_official_usd,113200000000.0,USD,2024,cia_factbook,Guatemala
+GTM,labor_force,7575000.0,persons,2024,cia_factbook,Guatemala
+GTM,railways_km,800.0,km,2018,cia_factbook,Guatemala
+GTM,airports,58.0,airports,2025,cia_factbook,Guatemala
+GTM,ports,3.0,ports,2024,cia_factbook,Guatemala
+GTM,electricity_capacity_kw,4995000.0,kW,2023,cia_factbook,Guatemala
+GTM,electricity_consumption_kwh,12222000000.0,kWh/yr,2023,cia_factbook,Guatemala
+GTM,oil_production_bbl_day,6000.0,bbl/day,2023,cia_factbook,Guatemala
+GTM,oil_reserves_bbl,86110000.0,bbl,2021,cia_factbook,Guatemala
+GTM,military_expenditure_pct_gdp,0.4,percent of GDP,2024,cia_factbook,Guatemala
+GTM,active_personnel,20000.0,persons,2025,cia_factbook,Guatemala
+HTI,population,11898812.0,persons,2025,cia_factbook,Haiti
+HTI,population_male,5863438.0,persons,,cia_factbook,Haiti
+HTI,population_female,6035374.0,persons,,cia_factbook,Haiti
+HTI,gdp_ppp_usd_2021,35059000000.0,USD (2021 dollars),2022,cia_factbook,Haiti
+HTI,gdp_official_usd,25224000000.0,USD,2024,cia_factbook,Haiti
+HTI,labor_force,5281000.0,persons,2024,cia_factbook,Haiti
+HTI,airports,17.0,airports,2025,cia_factbook,Haiti
+HTI,ports,5.0,ports,2024,cia_factbook,Haiti
+HTI,electricity_capacity_kw,472000.0,kW,2023,cia_factbook,Haiti
+HTI,electricity_consumption_kwh,861000000.0,kWh/yr,2023,cia_factbook,Haiti
+HTI,active_personnel,5000.0,persons,2025,cia_factbook,Haiti
+HND,population,9529188.0,persons,2024,cia_factbook,Honduras
+HND,population_male,4591247.0,persons,,cia_factbook,Honduras
+HND,population_female,4937941.0,persons,,cia_factbook,Honduras
+HND,gdp_ppp_usd_2021,66473000000.0,USD (2021 dollars),2022,cia_factbook,Honduras
+HND,gdp_official_usd,37094000000.0,USD,2024,cia_factbook,Honduras
+HND,labor_force,4296000.0,persons,2024,cia_factbook,Honduras
+HND,railways_km,699.0,km,2014,cia_factbook,Honduras
+HND,airports,129.0,airports,2025,cia_factbook,Honduras
+HND,ports,8.0,ports,2024,cia_factbook,Honduras
+HND,electricity_capacity_kw,3334000.0,kW,2023,cia_factbook,Honduras
+HND,electricity_consumption_kwh,8303000000.000001,kWh/yr,2023,cia_factbook,Honduras
+HND,oil_production_bbl_day,20.0,bbl/day,2023,cia_factbook,Honduras
+HND,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Honduras
+HND,active_personnel,15000.0,persons,2025,cia_factbook,Honduras
+JAM,population,2938503.0,persons,2025,cia_factbook,Jamaica
+JAM,population_male,1453759.0,persons,,cia_factbook,Jamaica
+JAM,population_female,1484744.0,persons,,cia_factbook,Jamaica
+JAM,gdp_ppp_usd_2021,28596000000.0,USD (2021 dollars),2022,cia_factbook,Jamaica
+JAM,gdp_official_usd,19930000000.0,USD,2024,cia_factbook,Jamaica
+JAM,labor_force,1570000.0,persons,2024,cia_factbook,Jamaica
+JAM,airports,20.0,airports,2025,cia_factbook,Jamaica
+JAM,ports,11.0,ports,2024,cia_factbook,Jamaica
+JAM,electricity_capacity_kw,1242000.0,kW,2023,cia_factbook,Jamaica
+JAM,electricity_consumption_kwh,3301000000.0,kWh/yr,2023,cia_factbook,Jamaica
+JAM,oil_production_bbl_day,3000.0,bbl/day,2023,cia_factbook,Jamaica
+JAM,military_expenditure_pct_gdp,1.4,percent of GDP,2024,cia_factbook,Jamaica
+JAM,active_personnel,4000.0,persons,2025,cia_factbook,Jamaica
+MSR,population,5468.0,persons,2024,cia_factbook,Montserrat
+MSR,population_male,2728.0,persons,,cia_factbook,Montserrat
+MSR,population_female,2740.0,persons,,cia_factbook,Montserrat
+MSR,gdp_ppp_usd_2021,80972000.0,USD (2021 dollars),2022,cia_factbook,Montserrat
+MSR,gdp_official_usd,84537000.0,USD,2024,cia_factbook,Montserrat
+MSR,airports,1.0,airports,2025,cia_factbook,Montserrat
+MSR,electricity_capacity_kw,6000.0,kW,2023,cia_factbook,Montserrat
+MSR,electricity_consumption_kwh,15968000.0,kWh/yr,2023,cia_factbook,Montserrat
+SXM,population,46738.0,persons,2025,cia_factbook,Sint Maarten
+SXM,population_male,23071.0,persons,,cia_factbook,Sint Maarten
+SXM,population_female,23667.0,persons,,cia_factbook,Sint Maarten
+SXM,gdp_ppp_usd_2021,1849000000.0,USD (2021 dollars),2022,cia_factbook,Sint Maarten
+SXM,gdp_official_usd,1735000000.0,USD,2024,cia_factbook,Sint Maarten
+SXM,airports,1.0,airports,2025,cia_factbook,Sint Maarten
+SXM,ports,2.0,ports,2024,cia_factbook,Sint Maarten
+NIC,population,6739380.0,persons,2025,cia_factbook,Nicaragua
+NIC,population_male,3304133.0,persons,,cia_factbook,Nicaragua
+NIC,population_female,3435247.0,persons,,cia_factbook,Nicaragua
+NIC,gdp_ppp_usd_2021,48985000000.0,USD (2021 dollars),2022,cia_factbook,Nicaragua
+NIC,gdp_official_usd,19694000000.0,USD,2024,cia_factbook,Nicaragua
+NIC,labor_force,3225000.0,persons,2024,cia_factbook,Nicaragua
+NIC,airports,39.0,airports,2025,cia_factbook,Nicaragua
+NIC,ports,5.0,ports,2024,cia_factbook,Nicaragua
+NIC,electricity_capacity_kw,1849000.0,kW,2023,cia_factbook,Nicaragua
+NIC,electricity_consumption_kwh,4654000000.0,kWh/yr,2023,cia_factbook,Nicaragua
+NIC,oil_production_bbl_day,200.0,bbl/day,2023,cia_factbook,Nicaragua
+NIC,military_expenditure_pct_gdp,0.5,percent of GDP,2024,cia_factbook,Nicaragua
+NIC,active_personnel,12000.0,persons,2025,cia_factbook,Nicaragua
+PAN,population,4536008.0,persons,2025,cia_factbook,Panama
+PAN,population_male,2284105.0,persons,,cia_factbook,Panama
+PAN,population_female,2251903.0,persons,,cia_factbook,Panama
+PAN,gdp_ppp_usd_2021,148891000000.0,USD (2021 dollars),2022,cia_factbook,Panama
+PAN,gdp_official_usd,86260000000.0,USD,2024,cia_factbook,Panama
+PAN,labor_force,2206000.0,persons,2024,cia_factbook,Panama
+PAN,railways_km,77.0,km,2014,cia_factbook,Panama
+PAN,airports,77.0,airports,2025,cia_factbook,Panama
+PAN,ports,12.0,ports,2024,cia_factbook,Panama
+PAN,electricity_capacity_kw,4485000.0,kW,2023,cia_factbook,Panama
+PAN,electricity_consumption_kwh,11777000000.0,kWh/yr,2023,cia_factbook,Panama
+PAN,military_expenditure_pct_gdp,1.1,percent of GDP,2024,cia_factbook,Panama
+MAF,population,33093.0,persons,2025,cia_factbook,Saint Martin
+MAF,population_male,15825.0,persons,,cia_factbook,Saint Martin
+MAF,population_female,17268.0,persons,,cia_factbook,Saint Martin
+MAF,gdp_official_usd,649206000.0,USD,2021,cia_factbook,Saint Martin
+MAF,airports,1.0,airports,2025,cia_factbook,Saint Martin
+PRI,population,2984841.0,persons,2025,cia_factbook,Puerto Rico
+PRI,population_male,1400771.0,persons,,cia_factbook,Puerto Rico
+PRI,population_female,1584070.0,persons,,cia_factbook,Puerto Rico
+PRI,gdp_ppp_usd_2021,136247000000.00002,USD (2021 dollars),2022,cia_factbook,Puerto Rico
+PRI,gdp_official_usd,125842000000.0,USD,2024,cia_factbook,Puerto Rico
+PRI,labor_force,1152000.0,persons,2024,cia_factbook,Puerto Rico
+PRI,airports,20.0,airports,2025,cia_factbook,Puerto Rico
+PRI,ports,14.0,ports,2024,cia_factbook,Puerto Rico
+PRI,electricity_capacity_kw,6898000.0,kW,2023,cia_factbook,Puerto Rico
+PRI,electricity_consumption_kwh,18669000000.0,kWh/yr,2023,cia_factbook,Puerto Rico
+KNA,population,55434.0,persons,2025,cia_factbook,Saint Kitts and Nevis
+KNA,population_male,27748.0,persons,,cia_factbook,Saint Kitts and Nevis
+KNA,population_female,27686.0,persons,,cia_factbook,Saint Kitts and Nevis
+KNA,gdp_ppp_usd_2021,1388000000.0,USD (2021 dollars),2022,cia_factbook,Saint Kitts and Nevis
+KNA,gdp_official_usd,1067000000.0,USD,2024,cia_factbook,Saint Kitts and Nevis
+KNA,railways_km,50.0,km,2008,cia_factbook,Saint Kitts and Nevis
+KNA,airports,2.0,airports,2025,cia_factbook,Saint Kitts and Nevis
+KNA,ports,2.0,ports,2024,cia_factbook,Saint Kitts and Nevis
+KNA,electricity_capacity_kw,72000.0,kW,2023,cia_factbook,Saint Kitts and Nevis
+KNA,electricity_consumption_kwh,182455000.0,kWh/yr,2023,cia_factbook,Saint Kitts and Nevis
+KNA,active_personnel,200.0,persons,2024,cia_factbook,Saint Kitts and Nevis
+LCA,population,168462.0,persons,2025,cia_factbook,Saint Lucia
+LCA,population_male,81678.0,persons,,cia_factbook,Saint Lucia
+LCA,population_female,86784.0,persons,,cia_factbook,Saint Lucia
+LCA,gdp_ppp_usd_2021,4105000000.0000005,USD (2021 dollars),2022,cia_factbook,Saint Lucia
+LCA,gdp_official_usd,2549000000.0,USD,2024,cia_factbook,Saint Lucia
+LCA,labor_force,102400.0,persons,2024,cia_factbook,Saint Lucia
+LCA,airports,2.0,airports,2025,cia_factbook,Saint Lucia
+LCA,ports,3.0,ports,2024,cia_factbook,Saint Lucia
+LCA,electricity_capacity_kw,93000.0,kW,2023,cia_factbook,Saint Lucia
+LCA,electricity_consumption_kwh,365178000.0,kWh/yr,2023,cia_factbook,Saint Lucia
+BLM,population,7079.0,persons,2025,cia_factbook,Saint Barthelemy
+BLM,population_male,3730.0,persons,,cia_factbook,Saint Barthelemy
+BLM,population_female,3349.0,persons,,cia_factbook,Saint Barthelemy
+BLM,airports,1.0,airports,2025,cia_factbook,Saint Barthelemy
+TTO,population,1410170.0,persons,2025,cia_factbook,Trinidad and Tobago
+TTO,population_male,708677.0,persons,,cia_factbook,Trinidad and Tobago
+TTO,population_female,701493.0,persons,,cia_factbook,Trinidad and Tobago
+TTO,gdp_ppp_usd_2021,42058000000.0,USD (2021 dollars),2022,cia_factbook,Trinidad and Tobago
+TTO,gdp_official_usd,26429000000.0,USD,2024,cia_factbook,Trinidad and Tobago
+TTO,labor_force,649900.0,persons,2024,cia_factbook,Trinidad and Tobago
+TTO,airports,3.0,airports,2025,cia_factbook,Trinidad and Tobago
+TTO,ports,10.0,ports,2024,cia_factbook,Trinidad and Tobago
+TTO,electricity_capacity_kw,2139000.0,kW,2023,cia_factbook,Trinidad and Tobago
+TTO,electricity_consumption_kwh,9001000000.0,kWh/yr,2023,cia_factbook,Trinidad and Tobago
+TTO,oil_production_bbl_day,72000.0,bbl/day,2023,cia_factbook,Trinidad and Tobago
+TTO,oil_reserves_bbl,242982000.0,bbl,2021,cia_factbook,Trinidad and Tobago
+TTO,military_expenditure_pct_gdp,0.9,percent of GDP,2024,cia_factbook,Trinidad and Tobago
+TCA,population,60439.0,persons,2024,cia_factbook,Turks and Caicos Islands
+TCA,population_male,30389.0,persons,,cia_factbook,Turks and Caicos Islands
+TCA,population_female,30050.0,persons,,cia_factbook,Turks and Caicos Islands
+TCA,gdp_ppp_usd_2021,1293000000.0,USD (2021 dollars),2022,cia_factbook,Turks and Caicos Islands
+TCA,gdp_official_usd,1745000000.0,USD,2024,cia_factbook,Turks and Caicos Islands
+TCA,airports,9.0,airports,2025,cia_factbook,Turks and Caicos Islands
+TCA,ports,3.0,ports,2024,cia_factbook,Turks and Caicos Islands
+TCA,electricity_capacity_kw,94000.0,kW,2023,cia_factbook,Turks and Caicos Islands
+TCA,electricity_consumption_kwh,252088000.0,kWh/yr,2023,cia_factbook,Turks and Caicos Islands
+CUW,population,153289.0,persons,2024,cia_factbook,Curacao
+CUW,population_male,73755.0,persons,,cia_factbook,Curacao
+CUW,population_female,79534.0,persons,,cia_factbook,Curacao
+CUW,gdp_ppp_usd_2021,3834000000.0,USD (2021 dollars),2021,cia_factbook,Curacao
+CUW,gdp_official_usd,3281000000.0,USD,2023,cia_factbook,Curacao
+CUW,airports,1.0,airports,2025,cia_factbook,Curacao
+CUW,ports,4.0,ports,2024,cia_factbook,Curacao
+VCT,population,100647.0,persons,2024,cia_factbook,Saint Vincent and the Grenadines
+VCT,population_male,51249.0,persons,,cia_factbook,Saint Vincent and the Grenadines
+VCT,population_female,49398.0,persons,,cia_factbook,Saint Vincent and the Grenadines
+VCT,gdp_ppp_usd_2021,1718000000.0,USD (2021 dollars),2022,cia_factbook,Saint Vincent and the Grenadines
+VCT,gdp_official_usd,1157000000.0,USD,2024,cia_factbook,Saint Vincent and the Grenadines
+VCT,labor_force,52100.0,persons,2024,cia_factbook,Saint Vincent and the Grenadines
+VCT,airports,5.0,airports,2025,cia_factbook,Saint Vincent and the Grenadines
+VCT,ports,1.0,ports,2024,cia_factbook,Saint Vincent and the Grenadines
+VCT,electricity_capacity_kw,55000.0,kW,2023,cia_factbook,Saint Vincent and the Grenadines
+VCT,electricity_consumption_kwh,140316000.0,kWh/yr,2023,cia_factbook,Saint Vincent and the Grenadines
+VGB,population,40102.0,persons,2024,cia_factbook,British Virgin Islands
+VGB,population_male,19042.0,persons,,cia_factbook,British Virgin Islands
+VGB,population_female,21060.0,persons,,cia_factbook,British Virgin Islands
+VGB,gdp_ppp_usd_2021,1537000000.0,USD (2021 dollars),2022,cia_factbook,British Virgin Islands
+VGB,gdp_official_usd,1598000000.0,USD,2024,cia_factbook,British Virgin Islands
+VGB,airports,3.0,airports,2025,cia_factbook,British Virgin Islands
+VGB,ports,1.0,ports,2024,cia_factbook,British Virgin Islands
+VGB,electricity_capacity_kw,63000.0,kW,2023,cia_factbook,British Virgin Islands
+VGB,electricity_consumption_kwh,163820000.0,kWh/yr,2023,cia_factbook,British Virgin Islands
+VIR,population,103792.0,persons,2025,cia_factbook,Virgin Islands
+VIR,population_male,49195.0,persons,,cia_factbook,Virgin Islands
+VIR,population_female,54597.0,persons,,cia_factbook,Virgin Islands
+VIR,gdp_ppp_usd_2021,4789000000.0,USD (2021 dollars),2020,cia_factbook,Virgin Islands
+VIR,gdp_official_usd,4672000000.0,USD,2022,cia_factbook,Virgin Islands
+VIR,labor_force,47200.0,persons,2024,cia_factbook,Virgin Islands
+VIR,airports,2.0,airports,2025,cia_factbook,Virgin Islands
+VIR,ports,6.0,ports,2024,cia_factbook,Virgin Islands
+VIR,electricity_capacity_kw,326000.0,kW,2023,cia_factbook,Virgin Islands
+VIR,electricity_consumption_kwh,618819000.0,kWh/yr,2023,cia_factbook,Virgin Islands
+AZE,population,10694370.0,persons,2025,cia_factbook,Azerbaijan
+AZE,population_male,5354376.0,persons,,cia_factbook,Azerbaijan
+AZE,population_female,5339994.0,persons,,cia_factbook,Azerbaijan
+AZE,gdp_ppp_usd_2021,213497000000.0,USD (2021 dollars),2022,cia_factbook,Azerbaijan
+AZE,gdp_official_usd,74316000000.0,USD,2024,cia_factbook,Azerbaijan
+AZE,labor_force,5020000.0,persons,2024,cia_factbook,Azerbaijan
+AZE,railways_km,2944.3,km,2017,cia_factbook,Azerbaijan
+AZE,airports,32.0,airports,2025,cia_factbook,Azerbaijan
+AZE,electricity_capacity_kw,8382999.999999999,kW,2023,cia_factbook,Azerbaijan
+AZE,electricity_consumption_kwh,23857000000.0,kWh/yr,2023,cia_factbook,Azerbaijan
+AZE,oil_production_bbl_day,618000.0,bbl/day,2023,cia_factbook,Azerbaijan
+AZE,oil_reserves_bbl,7000000000.0,bbl,2021,cia_factbook,Azerbaijan
+AZE,military_expenditure_pct_gdp,5.1,percent of GDP,2024,cia_factbook,Azerbaijan
+AZE,active_personnel,100000.0,persons,2025,cia_factbook,Azerbaijan
+ARM,population,2963837.0,persons,2025,cia_factbook,Armenia
+ARM,population_male,1451842.0,persons,,cia_factbook,Armenia
+ARM,population_female,1511995.0,persons,,cia_factbook,Armenia
+ARM,gdp_ppp_usd_2021,53108000000.0,USD (2021 dollars),2022,cia_factbook,Armenia
+ARM,gdp_official_usd,25787000000.0,USD,2024,cia_factbook,Armenia
+ARM,labor_force,1510000.0,persons,2024,cia_factbook,Armenia
+ARM,railways_km,686.0,km,2017,cia_factbook,Armenia
+ARM,airports,11.0,airports,2025,cia_factbook,Armenia
+ARM,electricity_capacity_kw,4265000.0,kW,2023,cia_factbook,Armenia
+ARM,electricity_consumption_kwh,7012000000.0,kWh/yr,2023,cia_factbook,Armenia
+ARM,coal_production_t,300.0,t/yr,2023,cia_factbook,Armenia
+ARM,coal_reserves_t,317000000.0,t,2023,cia_factbook,Armenia
+ARM,military_expenditure_pct_gdp,5.5,percent of GDP,2024,cia_factbook,Armenia
+ARM,active_personnel,50000.0,persons,2025,cia_factbook,Armenia
+GEO,population,4900961.0,persons,2024,cia_factbook,Georgia
+GEO,population_male,2343068.0,persons,,cia_factbook,Georgia
+GEO,population_female,2557893.0,persons,,cia_factbook,Georgia
+GEO,gdp_ppp_usd_2021,77838000000.0,USD (2021 dollars),2022,cia_factbook,Georgia
+GEO,gdp_official_usd,33776000000.000004,USD,2024,cia_factbook,Georgia
+GEO,labor_force,1833000.0,persons,2024,cia_factbook,Georgia
+GEO,railways_km,1363.0,km,2014,cia_factbook,Georgia
+GEO,airports,21.0,airports,2025,cia_factbook,Georgia
+GEO,ports,3.0,ports,2024,cia_factbook,Georgia
+GEO,electricity_capacity_kw,4526000.0,kW,2023,cia_factbook,Georgia
+GEO,electricity_consumption_kwh,12569000000.0,kWh/yr,2023,cia_factbook,Georgia
+GEO,coal_production_t,148000.0,t/yr,2023,cia_factbook,Georgia
+GEO,coal_reserves_t,900999000.0,t,2023,cia_factbook,Georgia
+GEO,oil_production_bbl_day,300.0,bbl/day,2023,cia_factbook,Georgia
+GEO,oil_reserves_bbl,35000000.0,bbl,2021,cia_factbook,Georgia
+GEO,military_expenditure_pct_gdp,1.7,percent of GDP,2024,cia_factbook,Georgia
+GEO,active_personnel,37000.0,persons,2025,cia_factbook,Georgia
+KGZ,population,6219751.0,persons,2025,cia_factbook,Kyrgyzstan
+KGZ,population_male,3043940.0,persons,,cia_factbook,Kyrgyzstan
+KGZ,population_female,3175811.0,persons,,cia_factbook,Kyrgyzstan
+KGZ,gdp_ppp_usd_2021,42826000000.0,USD (2021 dollars),2022,cia_factbook,Kyrgyzstan
+KGZ,gdp_official_usd,17478000000.0,USD,2024,cia_factbook,Kyrgyzstan
+KGZ,labor_force,3197000.0,persons,2024,cia_factbook,Kyrgyzstan
+KGZ,railways_km,424.0,km,2022,cia_factbook,Kyrgyzstan
+KGZ,airports,28.0,airports,2025,cia_factbook,Kyrgyzstan
+KGZ,electricity_capacity_kw,3944000.0,kW,2023,cia_factbook,Kyrgyzstan
+KGZ,electricity_consumption_kwh,14872000000.0,kWh/yr,2023,cia_factbook,Kyrgyzstan
+KGZ,coal_production_t,3685000.0,t/yr,2023,cia_factbook,Kyrgyzstan
+KGZ,coal_reserves_t,28499000000.0,t,2023,cia_factbook,Kyrgyzstan
+KGZ,oil_production_bbl_day,6000.0,bbl/day,2023,cia_factbook,Kyrgyzstan
+KGZ,oil_reserves_bbl,40000000.0,bbl,2021,cia_factbook,Kyrgyzstan
+KGZ,military_expenditure_pct_gdp,3.0,percent of GDP,2024,cia_factbook,Kyrgyzstan
+KGZ,active_personnel,15000.0,persons,2025,cia_factbook,Kyrgyzstan
+KAZ,population,20432662.0,persons,2025,cia_factbook,Kazakhstan
+KAZ,population_male,9902303.0,persons,,cia_factbook,Kazakhstan
+KAZ,population_female,10530359.0,persons,,cia_factbook,Kazakhstan
+KAZ,gdp_ppp_usd_2021,671285000000.0,USD (2021 dollars),2022,cia_factbook,Kazakhstan
+KAZ,gdp_official_usd,288406000000.0,USD,2024,cia_factbook,Kazakhstan
+KAZ,labor_force,10285000.0,persons,2024,cia_factbook,Kazakhstan
+KAZ,railways_km,16636.0,km,2021,cia_factbook,Kazakhstan
+KAZ,airports,132.0,airports,2025,cia_factbook,Kazakhstan
+KAZ,electricity_capacity_kw,27624000.0,kW,2023,cia_factbook,Kazakhstan
+KAZ,electricity_consumption_kwh,106201000000.0,kWh/yr,2023,cia_factbook,Kazakhstan
+KAZ,coal_production_t,120279000.0,t/yr,2023,cia_factbook,Kazakhstan
+KAZ,coal_reserves_t,25605000000.0,t,2023,cia_factbook,Kazakhstan
+KAZ,oil_production_bbl_day,1955000.0,bbl/day,2023,cia_factbook,Kazakhstan
+KAZ,oil_reserves_bbl,30000000000.0,bbl,2021,cia_factbook,Kazakhstan
+KAZ,military_expenditure_pct_gdp,0.9,percent of GDP,2024,cia_factbook,Kazakhstan
+KAZ,active_personnel,50000.0,persons,2025,cia_factbook,Kazakhstan
+RUS,population,140134279.0,persons,2025,cia_factbook,Russia
+RUS,population_male,65166555.0,persons,,cia_factbook,Russia
+RUS,population_female,74967724.0,persons,,cia_factbook,Russia
+RUS,gdp_ppp_usd_2021,5607000000000.0,USD (2021 dollars),2022,cia_factbook,Russia
+RUS,gdp_official_usd,2174000000000.0,USD,2024,cia_factbook,Russia
+RUS,labor_force,72517000.0,persons,2024,cia_factbook,Russia
+RUS,railways_km,85494.0,km,2019,cia_factbook,Russia
+RUS,airports,905.0,airports,2025,cia_factbook,Russia
+RUS,ports,67.0,ports,2024,cia_factbook,Russia
+RUS,electricity_capacity_kw,301926000.0,kW,2023,cia_factbook,Russia
+RUS,electricity_consumption_kwh,1010999999999.9999,kWh/yr,2023,cia_factbook,Russia
+RUS,coal_production_t,531130000.0,t/yr,2023,cia_factbook,Russia
+RUS,coal_reserves_t,162166000000.0,t,2023,cia_factbook,Russia
+RUS,oil_production_bbl_day,10879000.0,bbl/day,2023,cia_factbook,Russia
+RUS,oil_reserves_bbl,80000000000.0,bbl,2021,cia_factbook,Russia
+RUS,military_expenditure_pct_gdp,7.0,percent of GDP,2024,cia_factbook,Russia
+TJK,population,10593876.0,persons,2025,cia_factbook,Tajikistan
+TJK,population_male,5322920.0,persons,,cia_factbook,Tajikistan
+TJK,population_female,5270956.0,persons,,cia_factbook,Tajikistan
+TJK,gdp_ppp_usd_2021,42905000000.0,USD (2021 dollars),2022,cia_factbook,Tajikistan
+TJK,gdp_official_usd,14205000000.0,USD,2024,cia_factbook,Tajikistan
+TJK,labor_force,2780000.0,persons,2024,cia_factbook,Tajikistan
+TJK,railways_km,680.0,km,2014,cia_factbook,Tajikistan
+TJK,airports,19.0,airports,2025,cia_factbook,Tajikistan
+TJK,electricity_capacity_kw,6481000.0,kW,2023,cia_factbook,Tajikistan
+TJK,electricity_consumption_kwh,15275000000.0,kWh/yr,2023,cia_factbook,Tajikistan
+TJK,coal_production_t,2394000.0,t/yr,2023,cia_factbook,Tajikistan
+TJK,coal_reserves_t,4075000000.0,t,2023,cia_factbook,Tajikistan
+TJK,oil_production_bbl_day,300.0,bbl/day,2023,cia_factbook,Tajikistan
+TJK,oil_reserves_bbl,12000000.0,bbl,2021,cia_factbook,Tajikistan
+TJK,military_expenditure_pct_gdp,1.8,percent of GDP,2024,cia_factbook,Tajikistan
+TJK,active_personnel,10000.0,persons,2025,cia_factbook,Tajikistan
+TKM,population,5744151.0,persons,2024,cia_factbook,Turkmenistan
+TKM,population_male,2842870.0,persons,,cia_factbook,Turkmenistan
+TKM,population_female,2901281.0,persons,,cia_factbook,Turkmenistan
+TKM,gdp_ppp_usd_2021,123778000000.0,USD (2021 dollars),2022,cia_factbook,Turkmenistan
+TKM,gdp_official_usd,64239999999.99999,USD,2024,cia_factbook,Turkmenistan
+TKM,labor_force,2445000.0,persons,2024,cia_factbook,Turkmenistan
+TKM,railways_km,5113.0,km,2017,cia_factbook,Turkmenistan
+TKM,airports,23.0,airports,2025,cia_factbook,Turkmenistan
+TKM,electricity_capacity_kw,6512000.0,kW,2023,cia_factbook,Turkmenistan
+TKM,electricity_consumption_kwh,21526000000.0,kWh/yr,2023,cia_factbook,Turkmenistan
+TKM,coal_reserves_t,799999000.0,t,2023,cia_factbook,Turkmenistan
+TKM,oil_production_bbl_day,272000.0,bbl/day,2023,cia_factbook,Turkmenistan
+TKM,oil_reserves_bbl,600000000.0,bbl,2021,cia_factbook,Turkmenistan
+TKM,military_expenditure_pct_gdp,1.9,percent of GDP,2019,cia_factbook,Turkmenistan
+TKM,active_personnel,35000.0,persons,2025,cia_factbook,Turkmenistan
+UZB,population,37015151.0,persons,2025,cia_factbook,Uzbekistan
+UZB,population_male,18576048.0,persons,,cia_factbook,Uzbekistan
+UZB,population_female,18439103.0,persons,,cia_factbook,Uzbekistan
+UZB,gdp_ppp_usd_2021,335678000000.0,USD (2021 dollars),2022,cia_factbook,Uzbekistan
+UZB,gdp_official_usd,114965000000.0,USD,2024,cia_factbook,Uzbekistan
+UZB,labor_force,13974000.0,persons,2024,cia_factbook,Uzbekistan
+UZB,railways_km,4642.0,km,2018,cia_factbook,Uzbekistan
+UZB,airports,74.0,airports,2025,cia_factbook,Uzbekistan
+UZB,electricity_capacity_kw,17901000.0,kW,2023,cia_factbook,Uzbekistan
+UZB,electricity_consumption_kwh,75753000000.0,kWh/yr,2023,cia_factbook,Uzbekistan
+UZB,coal_production_t,6379000.0,t/yr,2023,cia_factbook,Uzbekistan
+UZB,coal_reserves_t,1375000000.0,t,2023,cia_factbook,Uzbekistan
+UZB,oil_production_bbl_day,64000.0,bbl/day,2023,cia_factbook,Uzbekistan
+UZB,oil_reserves_bbl,594000000.0,bbl,2021,cia_factbook,Uzbekistan
+UZB,military_expenditure_pct_gdp,2.8,percent of GDP,2019,cia_factbook,Uzbekistan
+UZB,active_personnel,50000.0,persons,2025,cia_factbook,Uzbekistan
+MMR,population,57931718.0,persons,2025,cia_factbook,Burma
+MMR,population_male,28591467.0,persons,,cia_factbook,Burma
+MMR,population_female,29340251.0,persons,,cia_factbook,Burma
+MMR,gdp_ppp_usd_2021,287624000000.0,USD (2021 dollars),2022,cia_factbook,Burma
+MMR,gdp_official_usd,74080000000.0,USD,2024,cia_factbook,Burma
+MMR,labor_force,22742000.0,persons,2024,cia_factbook,Burma
+MMR,railways_km,5031.0,km,2008,cia_factbook,Burma
+MMR,airports,74.0,airports,2025,cia_factbook,Burma
+MMR,ports,7.0,ports,2024,cia_factbook,Burma
+MMR,electricity_capacity_kw,7419000.0,kW,2023,cia_factbook,Burma
+MMR,electricity_consumption_kwh,23625000000.0,kWh/yr,2023,cia_factbook,Burma
+MMR,coal_production_t,1030999.9999999999,t/yr,2023,cia_factbook,Burma
+MMR,coal_reserves_t,252000000.0,t,2023,cia_factbook,Burma
+MMR,oil_production_bbl_day,7000.0,bbl/day,2023,cia_factbook,Burma
+MMR,oil_reserves_bbl,139000000.0,bbl,2021,cia_factbook,Burma
+MMR,military_expenditure_pct_gdp,3.9,percent of GDP,2023,cia_factbook,Burma
+MMR,active_personnel,150000.0,persons,2025,cia_factbook,Burma
+BRN,population,491900.0,persons,2024,cia_factbook,Brunei
+BRN,population_male,239140.0,persons,,cia_factbook,Brunei
+BRN,population_female,252760.0,persons,,cia_factbook,Brunei
+BRN,gdp_ppp_usd_2021,34771000000.0,USD (2021 dollars),2022,cia_factbook,Brunei
+BRN,gdp_official_usd,15463000000.0,USD,2024,cia_factbook,Brunei
+BRN,labor_force,233500.0,persons,2024,cia_factbook,Brunei
+BRN,airports,2.0,airports,2025,cia_factbook,Brunei
+BRN,ports,5.0,ports,2024,cia_factbook,Brunei
+BRN,electricity_capacity_kw,904000.0,kW,2023,cia_factbook,Brunei
+BRN,electricity_consumption_kwh,5081000000.0,kWh/yr,2023,cia_factbook,Brunei
+BRN,oil_production_bbl_day,95000.0,bbl/day,2023,cia_factbook,Brunei
+BRN,oil_reserves_bbl,1100000000.0,bbl,2021,cia_factbook,Brunei
+BRN,military_expenditure_pct_gdp,3.0,percent of GDP,2023,cia_factbook,Brunei
+BRN,active_personnel,7000.0,persons,2025,cia_factbook,Brunei
+KHM,population,17230333.0,persons,2025,cia_factbook,Cambodia
+KHM,population_male,8362224.0,persons,,cia_factbook,Cambodia
+KHM,population_female,8868109.0,persons,,cia_factbook,Cambodia
+KHM,gdp_ppp_usd_2021,111095000000.0,USD (2021 dollars),2022,cia_factbook,Cambodia
+KHM,gdp_official_usd,46353000000.0,USD,2024,cia_factbook,Cambodia
+KHM,labor_force,9904000.0,persons,2024,cia_factbook,Cambodia
+KHM,railways_km,642.0,km,2014,cia_factbook,Cambodia
+KHM,airports,12.0,airports,2025,cia_factbook,Cambodia
+KHM,ports,2.0,ports,2024,cia_factbook,Cambodia
+KHM,electricity_capacity_kw,3673000.0,kW,2023,cia_factbook,Cambodia
+KHM,electricity_consumption_kwh,16998000000.000002,kWh/yr,2023,cia_factbook,Cambodia
+KHM,coal_production_t,27000.0,t/yr,2023,cia_factbook,Cambodia
+KHM,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Cambodia
+CHN,population,1407181209.0,persons,2025,cia_factbook,China
+CHN,population_male,716908592.0,persons,,cia_factbook,China
+CHN,population_female,690272617.0,persons,,cia_factbook,China
+CHN,gdp_ppp_usd_2021,30361000000000.0,USD (2021 dollars),2022,cia_factbook,China
+CHN,gdp_official_usd,18744000000000.0,USD,2024,cia_factbook,China
+CHN,labor_force,773880000.0,persons,2024,cia_factbook,China
+CHN,railways_km,150000.0,km,2021,cia_factbook,China
+CHN,airports,552.0,airports,2025,cia_factbook,China
+CHN,ports,66.0,ports,2024,cia_factbook,China
+CHN,electricity_capacity_kw,2949000000.0,kW,2023,cia_factbook,China
+CHN,electricity_consumption_kwh,8894000000000.0,kWh/yr,2023,cia_factbook,China
+CHN,coal_production_t,4805000000.0,t/yr,2023,cia_factbook,China
+CHN,coal_reserves_t,157041000000.0,t,2023,cia_factbook,China
+CHN,oil_production_bbl_day,4984000.0,bbl/day,2023,cia_factbook,China
+CHN,oil_reserves_bbl,26023000000.0,bbl,2021,cia_factbook,China
+CHN,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,China
+HKG,population,7305556.0,persons,2025,cia_factbook,Hong Kong
+HKG,population_male,3367222.0,persons,,cia_factbook,Hong Kong
+HKG,population_female,3938334.0,persons,,cia_factbook,Hong Kong
+HKG,gdp_ppp_usd_2021,470420000000.0,USD (2021 dollars),2022,cia_factbook,Hong Kong
+HKG,gdp_official_usd,407107000000.0,USD,2024,cia_factbook,Hong Kong
+HKG,labor_force,3836000.0,persons,2024,cia_factbook,Hong Kong
+HKG,airports,2.0,airports,2025,cia_factbook,Hong Kong
+HKG,ports,1.0,ports,2024,cia_factbook,Hong Kong
+HKG,electricity_capacity_kw,13300000.0,kW,2023,cia_factbook,Hong Kong
+HKG,electricity_consumption_kwh,45540000000.0,kWh/yr,2023,cia_factbook,Hong Kong
+HKG,oil_production_bbl_day,96.0,bbl/day,2023,cia_factbook,Hong Kong
+IDN,population,283587097.0,persons,2025,cia_factbook,Indonesia
+IDN,population_male,141778977.0,persons,,cia_factbook,Indonesia
+IDN,population_female,141808120.0,persons,,cia_factbook,Indonesia
+IDN,gdp_ppp_usd_2021,3718000000000.0,USD (2021 dollars),2022,cia_factbook,Indonesia
+IDN,gdp_official_usd,1396000000000.0,USD,2024,cia_factbook,Indonesia
+IDN,labor_force,143144000.0,persons,2024,cia_factbook,Indonesia
+IDN,railways_km,8159.0,km,2014,cia_factbook,Indonesia
+IDN,airports,556.0,airports,2025,cia_factbook,Indonesia
+IDN,ports,123.0,ports,2024,cia_factbook,Indonesia
+IDN,electricity_capacity_kw,70826000.0,kW,2023,cia_factbook,Indonesia
+IDN,electricity_consumption_kwh,356135000000.0,kWh/yr,2023,cia_factbook,Indonesia
+IDN,coal_production_t,783453000.0,t/yr,2023,cia_factbook,Indonesia
+IDN,coal_reserves_t,35055000000.0,t,2023,cia_factbook,Indonesia
+IDN,oil_production_bbl_day,865000.0,bbl/day,2023,cia_factbook,Indonesia
+IDN,oil_reserves_bbl,2480000000.0,bbl,2021,cia_factbook,Indonesia
+IDN,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,Indonesia
+IDN,active_personnel,400000.0,persons,2025,cia_factbook,Indonesia
+JPN,population,123201945.0,persons,2024,cia_factbook,Japan
+JPN,population_male,59875269.0,persons,,cia_factbook,Japan
+JPN,population_female,63326676.0,persons,,cia_factbook,Japan
+JPN,gdp_ppp_usd_2021,5627000000000.0,USD (2021 dollars),2022,cia_factbook,Japan
+JPN,gdp_official_usd,4026000000000.0,USD,2024,cia_factbook,Japan
+JPN,labor_force,69382000.0,persons,2024,cia_factbook,Japan
+JPN,railways_km,27311.0,km,2015,cia_factbook,Japan
+JPN,airports,280.0,airports,2025,cia_factbook,Japan
+JPN,ports,163.0,ports,2024,cia_factbook,Japan
+JPN,electricity_capacity_kw,361617000.0,kW,2023,cia_factbook,Japan
+JPN,electricity_consumption_kwh,902769000000.0,kWh/yr,2023,cia_factbook,Japan
+JPN,coal_production_t,27657000.0,t/yr,2023,cia_factbook,Japan
+JPN,coal_reserves_t,350000000.0,t,2023,cia_factbook,Japan
+JPN,oil_production_bbl_day,8000.0,bbl/day,2023,cia_factbook,Japan
+JPN,oil_reserves_bbl,44115000.0,bbl,2021,cia_factbook,Japan
+JPN,military_expenditure_pct_gdp,1.4,percent of GDP,2024,cia_factbook,Japan
+JPN,active_personnel,240000.0,persons,2025,cia_factbook,Japan
+PRK,population,26402841.0,persons,2025,cia_factbook,North Korea
+PRK,population_male,12884269.0,persons,,cia_factbook,North Korea
+PRK,population_female,13518572.0,persons,,cia_factbook,North Korea
+PRK,gdp_ppp_usd_2021,14982000000.0,USD (2021 dollars),2021,cia_factbook,North Korea
+PRK,gdp_official_usd,16447000000.0,USD,2023,cia_factbook,North Korea
+PRK,labor_force,17637000.0,persons,2024,cia_factbook,North Korea
+PRK,railways_km,7435.0,km,2014,cia_factbook,North Korea
+PRK,airports,81.0,airports,2025,cia_factbook,North Korea
+PRK,ports,10.0,ports,2024,cia_factbook,North Korea
+PRK,electricity_capacity_kw,8356999.999999999,kW,2023,cia_factbook,North Korea
+PRK,electricity_consumption_kwh,22448000000.0,kWh/yr,2023,cia_factbook,North Korea
+PRK,coal_production_t,21928000.0,t/yr,2023,cia_factbook,North Korea
+PRK,coal_reserves_t,10600000000.0,t,2023,cia_factbook,North Korea
+PRK,military_expenditure_pct_gdp,2010.0,percent of GDP,,cia_factbook,North Korea
+KOR,population,51486343.0,persons,2025,cia_factbook,South Korea
+KOR,population_male,25636127.0,persons,,cia_factbook,South Korea
+KOR,population_female,25850216.0,persons,,cia_factbook,South Korea
+KOR,gdp_ppp_usd_2021,2507000000000.0,USD (2021 dollars),2021,cia_factbook,South Korea
+KOR,gdp_official_usd,1713000000000.0,USD,2023,cia_factbook,South Korea
+KOR,labor_force,29713000.0,persons,2024,cia_factbook,South Korea
+KOR,railways_km,3979.0,km,2016,cia_factbook,South Korea
+KOR,airports,92.0,airports,2025,cia_factbook,South Korea
+KOR,ports,15.0,ports,2024,cia_factbook,South Korea
+KOR,electricity_capacity_kw,151139000.0,kW,2023,cia_factbook,South Korea
+KOR,electricity_consumption_kwh,575359000000.0,kWh/yr,2023,cia_factbook,South Korea
+KOR,coal_production_t,16081000.0,t/yr,2023,cia_factbook,South Korea
+KOR,coal_reserves_t,326000000.0,t,2023,cia_factbook,South Korea
+KOR,oil_production_bbl_day,38000.0,bbl/day,2023,cia_factbook,South Korea
+KOR,military_expenditure_pct_gdp,2.3,percent of GDP,2025,cia_factbook,South Korea
+KOR,active_personnel,500000.0,persons,2025,cia_factbook,South Korea
+LAO,population,7953556.0,persons,2024,cia_factbook,Laos
+LAO,population_male,3966320.0,persons,,cia_factbook,Laos
+LAO,population_female,3987236.0,persons,,cia_factbook,Laos
+LAO,gdp_ppp_usd_2021,61856000000.0,USD (2021 dollars),2022,cia_factbook,Laos
+LAO,gdp_official_usd,16503000000.0,USD,2024,cia_factbook,Laos
+LAO,labor_force,3585000.0,persons,2024,cia_factbook,Laos
+LAO,railways_km,422.0,km,2023,cia_factbook,Laos
+LAO,airports,20.0,airports,2025,cia_factbook,Laos
+LAO,electricity_capacity_kw,12738000.0,kW,2023,cia_factbook,Laos
+LAO,electricity_consumption_kwh,12803000000.0,kWh/yr,2023,cia_factbook,Laos
+LAO,coal_production_t,16629000.000000002,t/yr,2023,cia_factbook,Laos
+LAO,coal_reserves_t,62000000.0,t,2023,cia_factbook,Laos
+LAO,military_expenditure_pct_gdp,0.2,percent of GDP,2019,cia_factbook,Laos
+LAO,active_personnel,30000.0,persons,2025,cia_factbook,Laos
+MAC,population,644426.0,persons,2024,cia_factbook,Macau
+MAC,population_male,304988.0,persons,,cia_factbook,Macau
+MAC,population_female,339438.0,persons,,cia_factbook,Macau
+MAC,gdp_ppp_usd_2021,40699000000.0,USD (2021 dollars),2022,cia_factbook,Macau
+MAC,gdp_official_usd,50183000000.0,USD,2024,cia_factbook,Macau
+MAC,labor_force,382100.0,persons,2024,cia_factbook,Macau
+MAC,airports,1.0,airports,2025,cia_factbook,Macau
+MAC,ports,1.0,ports,2024,cia_factbook,Macau
+MAC,electricity_capacity_kw,427000.0,kW,2023,cia_factbook,Macau
+MAC,electricity_consumption_kwh,5659000000.0,kWh/yr,2023,cia_factbook,Macau
+MNG,population,3281676.0,persons,2024,cia_factbook,Mongolia
+MNG,population_male,1595596.0,persons,,cia_factbook,Mongolia
+MNG,population_female,1686080.0,persons,,cia_factbook,Mongolia
+MNG,gdp_ppp_usd_2021,52572000000.0,USD (2021 dollars),2022,cia_factbook,Mongolia
+MNG,gdp_official_usd,23586000000.0,USD,2024,cia_factbook,Mongolia
+MNG,labor_force,1449000.0,persons,2024,cia_factbook,Mongolia
+MNG,railways_km,1815.0,km,2017,cia_factbook,Mongolia
+MNG,airports,37.0,airports,2025,cia_factbook,Mongolia
+MNG,electricity_capacity_kw,1510000.0,kW,2023,cia_factbook,Mongolia
+MNG,electricity_consumption_kwh,8997000000.0,kWh/yr,2023,cia_factbook,Mongolia
+MNG,coal_production_t,64824000.0,t/yr,2023,cia_factbook,Mongolia
+MNG,coal_reserves_t,2520000000.0,t,2023,cia_factbook,Mongolia
+MNG,oil_production_bbl_day,15000.0,bbl/day,2023,cia_factbook,Mongolia
+MNG,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Mongolia
+MNG,active_personnel,20000.0,persons,2025,cia_factbook,Mongolia
+MYS,population,34905275.0,persons,2025,cia_factbook,Malaysia
+MYS,population_male,17833074.0,persons,,cia_factbook,Malaysia
+MYS,population_female,17072201.0,persons,,cia_factbook,Malaysia
+MYS,gdp_ppp_usd_2021,1113000000000.0,USD (2021 dollars),2022,cia_factbook,Malaysia
+MYS,gdp_official_usd,421972000000.0,USD,2024,cia_factbook,Malaysia
+MYS,labor_force,18264000.0,persons,2024,cia_factbook,Malaysia
+MYS,railways_km,1851.0,km,2014,cia_factbook,Malaysia
+MYS,airports,100.0,airports,2025,cia_factbook,Malaysia
+MYS,ports,35.0,ports,2024,cia_factbook,Malaysia
+MYS,electricity_capacity_kw,37220000.0,kW,2023,cia_factbook,Malaysia
+MYS,electricity_consumption_kwh,178653000000.0,kWh/yr,2023,cia_factbook,Malaysia
+MYS,coal_production_t,4476000.0,t/yr,2023,cia_factbook,Malaysia
+MYS,coal_reserves_t,226000000.0,t,2023,cia_factbook,Malaysia
+MYS,oil_production_bbl_day,582000.0,bbl/day,2023,cia_factbook,Malaysia
+MYS,oil_reserves_bbl,3600000000.0,bbl,2021,cia_factbook,Malaysia
+MYS,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Malaysia
+MYS,active_personnel,110000.0,persons,2025,cia_factbook,Malaysia
+PNG,population,10273996.0,persons,2025,cia_factbook,Papua New Guinea
+PNG,population_male,5206211.0,persons,,cia_factbook,Papua New Guinea
+PNG,population_female,5067785.0,persons,,cia_factbook,Papua New Guinea
+PNG,gdp_ppp_usd_2021,42093000000.0,USD (2021 dollars),2022,cia_factbook,Papua New Guinea
+PNG,gdp_official_usd,32537999999.999996,USD,2024,cia_factbook,Papua New Guinea
+PNG,labor_force,3660000.0,persons,2024,cia_factbook,Papua New Guinea
+PNG,airports,569.0,airports,2025,cia_factbook,Papua New Guinea
+PNG,ports,22.0,ports,2024,cia_factbook,Papua New Guinea
+PNG,electricity_capacity_kw,1148000.0,kW,2023,cia_factbook,Papua New Guinea
+PNG,electricity_consumption_kwh,4399000000.0,kWh/yr,2023,cia_factbook,Papua New Guinea
+PNG,oil_production_bbl_day,32000.0,bbl/day,2023,cia_factbook,Papua New Guinea
+PNG,oil_reserves_bbl,159656000.0,bbl,2021,cia_factbook,Papua New Guinea
+PNG,military_expenditure_pct_gdp,0.3,percent of GDP,2024,cia_factbook,Papua New Guinea
+PNG,active_personnel,4000.0,persons,2025,cia_factbook,Papua New Guinea
+PHL,population,118277063.0,persons,2024,cia_factbook,Philippines
+PHL,population_male,59227092.0,persons,,cia_factbook,Philippines
+PHL,population_female,59049971.0,persons,,cia_factbook,Philippines
+PHL,gdp_ppp_usd_2021,1078000000000.0001,USD (2021 dollars),2022,cia_factbook,Philippines
+PHL,gdp_official_usd,461618000000.0,USD,2024,cia_factbook,Philippines
+PHL,labor_force,50979000.0,persons,2024,cia_factbook,Philippines
+PHL,railways_km,77.0,km,2017,cia_factbook,Philippines
+PHL,airports,256.0,airports,2025,cia_factbook,Philippines
+PHL,ports,70.0,ports,2024,cia_factbook,Philippines
+PHL,electricity_capacity_kw,29174000.0,kW,2023,cia_factbook,Philippines
+PHL,electricity_consumption_kwh,100824000000.0,kWh/yr,2023,cia_factbook,Philippines
+PHL,coal_production_t,14457000.0,t/yr,2023,cia_factbook,Philippines
+PHL,coal_reserves_t,361000000.0,t,2023,cia_factbook,Philippines
+PHL,oil_production_bbl_day,10000.0,bbl/day,2023,cia_factbook,Philippines
+PHL,oil_reserves_bbl,138500000.0,bbl,2021,cia_factbook,Philippines
+PHL,military_expenditure_pct_gdp,1.7,percent of GDP,2024,cia_factbook,Philippines
+PHL,active_personnel,145000.0,persons,2025,cia_factbook,Philippines
+SGP,population,6080545.0,persons,2025,cia_factbook,Singapore
+SGP,population_male,3040862.0,persons,,cia_factbook,Singapore
+SGP,population_female,3039683.0,persons,,cia_factbook,Singapore
+SGP,gdp_ppp_usd_2021,752948000000.0,USD (2021 dollars),2022,cia_factbook,Singapore
+SGP,gdp_official_usd,547386999999.99994,USD,2024,cia_factbook,Singapore
+SGP,labor_force,3722000.0,persons,2024,cia_factbook,Singapore
+SGP,airports,9.0,airports,2025,cia_factbook,Singapore
+SGP,ports,5.0,ports,2024,cia_factbook,Singapore
+SGP,electricity_capacity_kw,13134000.0,kW,2023,cia_factbook,Singapore
+SGP,electricity_consumption_kwh,56672000000.0,kWh/yr,2023,cia_factbook,Singapore
+SGP,military_expenditure_pct_gdp,3.0,percent of GDP,2024,cia_factbook,Singapore
+SGP,active_personnel,55000.0,persons,2025,cia_factbook,Singapore
+THA,population,70025248.0,persons,2025,cia_factbook,Thailand
+THA,population_male,34101016.0,persons,,cia_factbook,Thailand
+THA,population_female,35924232.0,persons,,cia_factbook,Thailand
+THA,gdp_ppp_usd_2021,1489000000000.0,USD (2021 dollars),2022,cia_factbook,Thailand
+THA,gdp_official_usd,526410999999.99994,USD,2024,cia_factbook,Thailand
+THA,labor_force,40623000.0,persons,2024,cia_factbook,Thailand
+THA,railways_km,4127.0,km,2017,cia_factbook,Thailand
+THA,airports,105.0,airports,2025,cia_factbook,Thailand
+THA,ports,21.0,ports,2024,cia_factbook,Thailand
+THA,electricity_capacity_kw,55971000.0,kW,2023,cia_factbook,Thailand
+THA,electricity_consumption_kwh,215281000000.0,kWh/yr,2023,cia_factbook,Thailand
+THA,coal_production_t,12812000.0,t/yr,2023,cia_factbook,Thailand
+THA,coal_reserves_t,1063000000.0,t,2023,cia_factbook,Thailand
+THA,oil_production_bbl_day,386000.0,bbl/day,2023,cia_factbook,Thailand
+THA,oil_reserves_bbl,252750000.0,bbl,2021,cia_factbook,Thailand
+THA,military_expenditure_pct_gdp,1.1,percent of GDP,2024,cia_factbook,Thailand
+THA,active_personnel,350000.0,persons,2025,cia_factbook,Thailand
+TLS,population,1404785.0,persons,2025,cia_factbook,Timor-Leste
+TLS,population_male,693940.0,persons,,cia_factbook,Timor-Leste
+TLS,population_female,710845.0,persons,,cia_factbook,Timor-Leste
+TLS,gdp_ppp_usd_2021,7322000000.0,USD (2021 dollars),2022,cia_factbook,Timor-Leste
+TLS,gdp_official_usd,1881000000.0,USD,2024,cia_factbook,Timor-Leste
+TLS,labor_force,615900.0,persons,2024,cia_factbook,Timor-Leste
+TLS,airports,11.0,airports,2025,cia_factbook,Timor-Leste
+TLS,ports,1.0,ports,2024,cia_factbook,Timor-Leste
+TLS,electricity_capacity_kw,277000.0,kW,2023,cia_factbook,Timor-Leste
+TLS,electricity_consumption_kwh,411519000.0,kWh/yr,2023,cia_factbook,Timor-Leste
+TLS,oil_production_bbl_day,5000.0,bbl/day,2023,cia_factbook,Timor-Leste
+TLS,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,Timor-Leste
+TWN,population,23600776.0,persons,2025,cia_factbook,Taiwan
+TWN,population_male,11596835.0,persons,,cia_factbook,Taiwan
+TWN,population_female,12003941.0,persons,,cia_factbook,Taiwan
+TWN,gdp_ppp_usd_2021,1512000000000.0,USD (2021 dollars),2021,cia_factbook,Taiwan
+TWN,gdp_official_usd,611391000000.0,USD,2023,cia_factbook,Taiwan
+TWN,railways_km,1613.1,km,2018,cia_factbook,Taiwan
+TWN,airports,57.0,airports,2025,cia_factbook,Taiwan
+TWN,ports,8.0,ports,2024,cia_factbook,Taiwan
+TWN,electricity_capacity_kw,64535000.0,kW,2023,cia_factbook,Taiwan
+TWN,electricity_consumption_kwh,270648000000.00003,kWh/yr,2023,cia_factbook,Taiwan
+TWN,coal_production_t,5212000.0,t/yr,2023,cia_factbook,Taiwan
+TWN,coal_reserves_t,1000000.0,t,2023,cia_factbook,Taiwan
+TWN,oil_production_bbl_day,800.0,bbl/day,2023,cia_factbook,Taiwan
+TWN,oil_reserves_bbl,2380000.0,bbl,2021,cia_factbook,Taiwan
+TWN,military_expenditure_pct_gdp,2.4,percent of GDP,2024,cia_factbook,Taiwan
+TWN,active_personnel,170000.0,persons,2025,cia_factbook,Taiwan
+VNM,population,106688169.0,persons,2025,cia_factbook,Vietnam
+VNM,population_male,53597784.0,persons,,cia_factbook,Vietnam
+VNM,population_female,53090385.0,persons,,cia_factbook,Vietnam
+VNM,gdp_ppp_usd_2021,1294000000000.0,USD (2021 dollars),2022,cia_factbook,Vietnam
+VNM,gdp_official_usd,476388000000.0,USD,2024,cia_factbook,Vietnam
+VNM,labor_force,57133000.0,persons,2024,cia_factbook,Vietnam
+VNM,railways_km,2600.0,km,2014,cia_factbook,Vietnam
+VNM,airports,36.0,airports,2025,cia_factbook,Vietnam
+VNM,ports,16.0,ports,2024,cia_factbook,Vietnam
+VNM,electricity_capacity_kw,85725000.0,kW,2023,cia_factbook,Vietnam
+VNM,electricity_consumption_kwh,277501000000.0,kWh/yr,2023,cia_factbook,Vietnam
+VNM,coal_production_t,51519000.0,t/yr,2023,cia_factbook,Vietnam
+VNM,coal_reserves_t,3116000000.0,t,2023,cia_factbook,Vietnam
+VNM,oil_production_bbl_day,187000.0,bbl/day,2023,cia_factbook,Vietnam
+VNM,oil_reserves_bbl,4400000000.0,bbl,2021,cia_factbook,Vietnam
+VNM,military_expenditure_pct_gdp,1.8,percent of GDP,2023,cia_factbook,Vietnam
+VNM,active_personnel,450000.0,persons,2025,cia_factbook,Vietnam
+ALB,population,2551837.0,persons,2025,cia_factbook,Albania
+ALB,population_male,1229151.0,persons,,cia_factbook,Albania
+ALB,population_female,1322686.0,persons,,cia_factbook,Albania
+ALB,gdp_ppp_usd_2021,47532000000.0,USD (2021 dollars),2022,cia_factbook,Albania
+ALB,gdp_official_usd,27178000000.0,USD,2024,cia_factbook,Albania
+ALB,labor_force,1370000.0,persons,2024,cia_factbook,Albania
+ALB,railways_km,424.0,km,2017,cia_factbook,Albania
+ALB,airports,3.0,airports,2025,cia_factbook,Albania
+ALB,ports,3.0,ports,2024,cia_factbook,Albania
+ALB,electricity_capacity_kw,2857000.0,kW,2023,cia_factbook,Albania
+ALB,electricity_consumption_kwh,7490000000.0,kWh/yr,2023,cia_factbook,Albania
+ALB,coal_production_t,473000.0,t/yr,2023,cia_factbook,Albania
+ALB,coal_reserves_t,522000000.0,t,2023,cia_factbook,Albania
+ALB,oil_production_bbl_day,14000.0,bbl/day,2023,cia_factbook,Albania
+ALB,oil_reserves_bbl,150000000.0,bbl,2021,cia_factbook,Albania
+ALB,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Albania
+ALB,active_personnel,7500.0,persons,2025,cia_factbook,Albania
+AND,population,85370.0,persons,2024,cia_factbook,Andorra
+AND,population_male,43652.0,persons,,cia_factbook,Andorra
+AND,population_female,41718.0,persons,,cia_factbook,Andorra
+AND,gdp_ppp_usd_2021,5094000000.0,USD (2021 dollars),2022,cia_factbook,Andorra
+AND,gdp_official_usd,4040000000.0,USD,2024,cia_factbook,Andorra
+AUT,population,9174390.0,persons,2025,cia_factbook,Austria
+AUT,population_male,4471802.0,persons,,cia_factbook,Austria
+AUT,population_female,4702588.0,persons,,cia_factbook,Austria
+AUT,gdp_ppp_usd_2021,593701000000.0,USD (2021 dollars),2022,cia_factbook,Austria
+AUT,gdp_official_usd,521642000000.00006,USD,2024,cia_factbook,Austria
+AUT,labor_force,4768000.0,persons,2024,cia_factbook,Austria
+AUT,railways_km,6123.0,km,2022,cia_factbook,Austria
+AUT,airports,62.0,airports,2025,cia_factbook,Austria
+AUT,electricity_capacity_kw,33371000.000000004,kW,2023,cia_factbook,Austria
+AUT,electricity_consumption_kwh,64611000000.00001,kWh/yr,2023,cia_factbook,Austria
+AUT,coal_production_t,1288000.0,t/yr,2023,cia_factbook,Austria
+AUT,oil_production_bbl_day,18000.0,bbl/day,2023,cia_factbook,Austria
+AUT,oil_reserves_bbl,35200000.0,bbl,2021,cia_factbook,Austria
+AUT,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Austria
+AUT,active_personnel,22000.0,persons,2025,cia_factbook,Austria
+BEL,population,11960170.0,persons,2025,cia_factbook,Belgium
+BEL,population_male,5907498.0,persons,,cia_factbook,Belgium
+BEL,population_female,6052672.0,persons,,cia_factbook,Belgium
+BEL,gdp_ppp_usd_2021,732865000000.0,USD (2021 dollars),2022,cia_factbook,Belgium
+BEL,gdp_official_usd,664564000000.0,USD,2024,cia_factbook,Belgium
+BEL,labor_force,5416000.0,persons,2024,cia_factbook,Belgium
+BEL,railways_km,3602.0,km,2020,cia_factbook,Belgium
+BEL,airports,48.0,airports,2025,cia_factbook,Belgium
+BEL,ports,7.0,ports,2024,cia_factbook,Belgium
+BEL,electricity_capacity_kw,28248000.0,kW,2023,cia_factbook,Belgium
+BEL,electricity_consumption_kwh,74537000000.0,kWh/yr,2023,cia_factbook,Belgium
+BEL,coal_production_t,1269000.0,t/yr,2023,cia_factbook,Belgium
+BEL,coal_reserves_t,4099999999.9999995,t,2023,cia_factbook,Belgium
+BEL,oil_production_bbl_day,11000.0,bbl/day,2023,cia_factbook,Belgium
+BEL,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Belgium
+BEL,active_personnel,23000.0,persons,2025,cia_factbook,Belgium
+BIH,population,3653499.0,persons,2025,cia_factbook,Bosnia and Herzegovina
+BIH,population_male,1778548.0,persons,,cia_factbook,Bosnia and Herzegovina
+BIH,population_female,1874951.0,persons,,cia_factbook,Bosnia and Herzegovina
+BIH,gdp_ppp_usd_2021,61843000000.0,USD (2021 dollars),2022,cia_factbook,Bosnia and Herzegovina
+BIH,gdp_official_usd,28343000000.0,USD,2024,cia_factbook,Bosnia and Herzegovina
+BIH,labor_force,1356000.0,persons,2024,cia_factbook,Bosnia and Herzegovina
+BIH,railways_km,965.0,km,2014,cia_factbook,Bosnia and Herzegovina
+BIH,airports,20.0,airports,2025,cia_factbook,Bosnia and Herzegovina
+BIH,ports,1.0,ports,2024,cia_factbook,Bosnia and Herzegovina
+BIH,electricity_capacity_kw,4682000.0,kW,2023,cia_factbook,Bosnia and Herzegovina
+BIH,electricity_consumption_kwh,12867000000.0,kWh/yr,2023,cia_factbook,Bosnia and Herzegovina
+BIH,coal_production_t,12311000.0,t/yr,2023,cia_factbook,Bosnia and Herzegovina
+BIH,coal_reserves_t,2264000000.0,t,2023,cia_factbook,Bosnia and Herzegovina
+BIH,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,Bosnia and Herzegovina
+BIH,active_personnel,10000.0,persons,2025,cia_factbook,Bosnia and Herzegovina
+BLR,population,9460972.0,persons,2025,cia_factbook,Belarus
+BLR,population_male,4414771.0,persons,,cia_factbook,Belarus
+BLR,population_female,5046201.0,persons,,cia_factbook,Belarus
+BLR,gdp_ppp_usd_2021,244890000000.0,USD (2021 dollars),2022,cia_factbook,Belarus
+BLR,gdp_official_usd,75962000000.0,USD,2024,cia_factbook,Belarus
+BLR,labor_force,4817000.0,persons,2024,cia_factbook,Belarus
+BLR,railways_km,5528.0,km,2014,cia_factbook,Belarus
+BLR,airports,46.0,airports,2025,cia_factbook,Belarus
+BLR,electricity_capacity_kw,12653000.0,kW,2023,cia_factbook,Belarus
+BLR,electricity_consumption_kwh,39883000000.0,kWh/yr,2023,cia_factbook,Belarus
+BLR,oil_production_bbl_day,30000.0,bbl/day,2023,cia_factbook,Belarus
+BLR,oil_reserves_bbl,198000000.0,bbl,2021,cia_factbook,Belarus
+BLR,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,Belarus
+BLR,active_personnel,60000.0,persons,2025,cia_factbook,Belarus
+BGR,population,6737997.0,persons,2025,cia_factbook,Bulgaria
+BGR,population_male,3281215.0,persons,,cia_factbook,Bulgaria
+BGR,population_female,3456782.0,persons,,cia_factbook,Bulgaria
+BGR,gdp_ppp_usd_2021,209683000000.0,USD (2021 dollars),2022,cia_factbook,Bulgaria
+BGR,gdp_official_usd,112212000000.0,USD,2024,cia_factbook,Bulgaria
+BGR,labor_force,3124000.0,persons,2024,cia_factbook,Bulgaria
+BGR,railways_km,4029.0,km,2020,cia_factbook,Bulgaria
+BGR,airports,107.0,airports,2025,cia_factbook,Bulgaria
+BGR,ports,2.0,ports,2024,cia_factbook,Bulgaria
+BGR,electricity_capacity_kw,12939000.0,kW,2023,cia_factbook,Bulgaria
+BGR,electricity_consumption_kwh,34220999999.999996,kWh/yr,2023,cia_factbook,Bulgaria
+BGR,coal_production_t,20970000.0,t/yr,2023,cia_factbook,Bulgaria
+BGR,coal_reserves_t,2174000000.0,t,2023,cia_factbook,Bulgaria
+BGR,oil_production_bbl_day,4000.0,bbl/day,2023,cia_factbook,Bulgaria
+BGR,oil_reserves_bbl,15000000.0,bbl,2021,cia_factbook,Bulgaria
+BGR,military_expenditure_pct_gdp,2.1,percent of GDP,2025,cia_factbook,Bulgaria
+BGR,active_personnel,28000.0,persons,2025,cia_factbook,Bulgaria
+CYP,population,1332293.0,persons,2025,cia_factbook,Cyprus
+CYP,population_male,681128.0,persons,,cia_factbook,Cyprus
+CYP,population_female,651165.0,persons,,cia_factbook,Cyprus
+CYP,gdp_ppp_usd_2021,47085000000.0,USD (2021 dollars),2022,cia_factbook,Cyprus
+CYP,gdp_official_usd,36333000000.0,USD,2024,cia_factbook,Cyprus
+CYP,labor_force,772300.0,persons,2024,cia_factbook,Cyprus
+CYP,airports,14.0,airports,2025,cia_factbook,Cyprus
+CYP,ports,6.0,ports,2024,cia_factbook,Cyprus
+CYP,electricity_capacity_kw,2288000.0,kW,2023,cia_factbook,Cyprus
+CYP,electricity_consumption_kwh,5197000000.0,kWh/yr,2023,cia_factbook,Cyprus
+CYP,military_expenditure_pct_gdp,1.7,percent of GDP,2024,cia_factbook,Cyprus
+CYP,active_personnel,15000.0,persons,2025,cia_factbook,Cyprus
+DNK,population,6051491.0,persons,2025,cia_factbook,Denmark
+DNK,population_male,3001698.0,persons,,cia_factbook,Denmark
+DNK,population_female,3049793.0,persons,,cia_factbook,Denmark
+DNK,gdp_ppp_usd_2021,414592000000.0,USD (2021 dollars),2022,cia_factbook,Denmark
+DNK,gdp_official_usd,429457000000.0,USD,2024,cia_factbook,Denmark
+DNK,labor_force,3210000.0,persons,2024,cia_factbook,Denmark
+DNK,railways_km,2682.0,km,2020,cia_factbook,Denmark
+DNK,airports,102.0,airports,2025,cia_factbook,Denmark
+DNK,ports,69.0,ports,2024,cia_factbook,Denmark
+DNK,electricity_capacity_kw,20794000.0,kW,2023,cia_factbook,Denmark
+DNK,electricity_consumption_kwh,35253000000.0,kWh/yr,2023,cia_factbook,Denmark
+DNK,oil_production_bbl_day,63000.0,bbl/day,2023,cia_factbook,Denmark
+DNK,oil_reserves_bbl,441000000.0,bbl,2021,cia_factbook,Denmark
+DNK,military_expenditure_pct_gdp,3.2,percent of GDP,2025,cia_factbook,Denmark
+DNK,active_personnel,17000.0,persons,2025,cia_factbook,Denmark
+IRL,population,5233461.0,persons,2024,cia_factbook,Ireland
+IRL,population_male,2590542.0,persons,,cia_factbook,Ireland
+IRL,population_female,2642919.0,persons,,cia_factbook,Ireland
+IRL,gdp_ppp_usd_2021,648943000000.0,USD (2021 dollars),2022,cia_factbook,Ireland
+IRL,gdp_official_usd,577389000000.0,USD,2024,cia_factbook,Ireland
+IRL,labor_force,2857000.0,persons,2024,cia_factbook,Ireland
+IRL,railways_km,1688.0,km,2020,cia_factbook,Ireland
+IRL,airports,100.0,airports,2025,cia_factbook,Ireland
+IRL,ports,21.0,ports,2024,cia_factbook,Ireland
+IRL,electricity_capacity_kw,12321000.0,kW,2023,cia_factbook,Ireland
+IRL,electricity_consumption_kwh,32281999999.999996,kWh/yr,2023,cia_factbook,Ireland
+IRL,coal_reserves_t,40000000.0,t,2023,cia_factbook,Ireland
+IRL,oil_production_bbl_day,600.0,bbl/day,2023,cia_factbook,Ireland
+IRL,military_expenditure_pct_gdp,0.2,percent of GDP,2024,cia_factbook,Ireland
+IRL,active_personnel,7500.0,persons,2025,cia_factbook,Ireland
+EST,population,1340478.0,persons,2025,cia_factbook,Estonia
+EST,population_male,634988.0,persons,,cia_factbook,Estonia
+EST,population_female,705490.0,persons,,cia_factbook,Estonia
+EST,gdp_ppp_usd_2021,58931000000.0,USD (2021 dollars),2022,cia_factbook,Estonia
+EST,gdp_official_usd,42765000000.0,USD,2024,cia_factbook,Estonia
+EST,labor_force,756200.0,persons,2024,cia_factbook,Estonia
+EST,railways_km,1441.0,km,2020,cia_factbook,Estonia
+EST,airports,34.0,airports,2025,cia_factbook,Estonia
+EST,ports,20.0,ports,2024,cia_factbook,Estonia
+EST,electricity_capacity_kw,3225000.0,kW,2023,cia_factbook,Estonia
+EST,electricity_consumption_kwh,8636000000.0,kWh/yr,2023,cia_factbook,Estonia
+EST,oil_production_bbl_day,24000.0,bbl/day,2023,cia_factbook,Estonia
+EST,military_expenditure_pct_gdp,3.4,percent of GDP,2025,cia_factbook,Estonia
+EST,active_personnel,7500.0,persons,2025,cia_factbook,Estonia
+CZE,population,10838703.0,persons,2025,cia_factbook,Czechia
+CZE,population_male,5337128.0,persons,,cia_factbook,Czechia
+CZE,population_female,5501575.0,persons,,cia_factbook,Czechia
+CZE,gdp_ppp_usd_2021,516431000000.00006,USD (2021 dollars),2022,cia_factbook,Czechia
+CZE,gdp_official_usd,345037000000.0,USD,2024,cia_factbook,Czechia
+CZE,labor_force,5541000.0,persons,2024,cia_factbook,Czechia
+CZE,railways_km,9548.0,km,2020,cia_factbook,Czechia
+CZE,airports,252.0,airports,2025,cia_factbook,Czechia
+CZE,electricity_capacity_kw,21802000.0,kW,2023,cia_factbook,Czechia
+CZE,electricity_consumption_kwh,63628000000.0,kWh/yr,2023,cia_factbook,Czechia
+CZE,coal_production_t,31946000.0,t/yr,2023,cia_factbook,Czechia
+CZE,coal_reserves_t,3595000000.0,t,2023,cia_factbook,Czechia
+CZE,oil_production_bbl_day,4000.0,bbl/day,2023,cia_factbook,Czechia
+CZE,oil_reserves_bbl,15000000.0,bbl,2021,cia_factbook,Czechia
+CZE,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Czechia
+CZE,active_personnel,28000.0,persons,2025,cia_factbook,Czechia
+FIN,population,5550449.0,persons,2025,cia_factbook,Finland
+FIN,population_male,2750057.0,persons,,cia_factbook,Finland
+FIN,population_female,2800392.0,persons,,cia_factbook,Finland
+FIN,gdp_ppp_usd_2021,317078000000.0,USD (2021 dollars),2022,cia_factbook,Finland
+FIN,gdp_official_usd,299836000000.0,USD,2024,cia_factbook,Finland
+FIN,labor_force,2898000.0,persons,2024,cia_factbook,Finland
+FIN,railways_km,5918.0,km,2020,cia_factbook,Finland
+FIN,airports,98.0,airports,2025,cia_factbook,Finland
+FIN,ports,37.0,ports,2024,cia_factbook,Finland
+FIN,electricity_capacity_kw,26782000.0,kW,2023,cia_factbook,Finland
+FIN,electricity_consumption_kwh,77419000000.0,kWh/yr,2023,cia_factbook,Finland
+FIN,coal_production_t,811000.0,t/yr,2023,cia_factbook,Finland
+FIN,oil_production_bbl_day,8000.0,bbl/day,2023,cia_factbook,Finland
+FIN,military_expenditure_pct_gdp,2.8,percent of GDP,2025,cia_factbook,Finland
+FIN,active_personnel,31000.0,persons,2025,cia_factbook,Finland
+FRO,population,52933.0,persons,2024,cia_factbook,Faroe Islands
+FRO,population_male,27400.0,persons,,cia_factbook,Faroe Islands
+FRO,population_female,25533.0,persons,,cia_factbook,Faroe Islands
+FRO,gdp_ppp_usd_2021,3613000000.0,USD (2021 dollars),2021,cia_factbook,Faroe Islands
+FRO,gdp_official_usd,3907000000.0,USD,2023,cia_factbook,Faroe Islands
+FRO,airports,1.0,airports,2025,cia_factbook,Faroe Islands
+FRO,ports,9.0,ports,2024,cia_factbook,Faroe Islands
+FRO,electricity_capacity_kw,180000.0,kW,2023,cia_factbook,Faroe Islands
+FRO,electricity_consumption_kwh,463285000.0,kWh/yr,2023,cia_factbook,Faroe Islands
+FRA,population,68512806.0,persons,2025,cia_factbook,France
+FRA,population_male,33627639.0,persons,,cia_factbook,France
+FRA,population_female,34885167.0,persons,,cia_factbook,France
+FRA,gdp_ppp_usd_2021,3655000000000.0,USD (2021 dollars),2022,cia_factbook,France
+FRA,gdp_official_usd,3162000000000.0,USD,2024,cia_factbook,France
+FRA,labor_force,31725000.0,persons,2024,cia_factbook,France
+FRA,railways_km,27860.0,km,2020,cia_factbook,France
+FRA,airports,1218.0,airports,2025,cia_factbook,France
+FRA,ports,66.0,ports,2024,cia_factbook,France
+FRA,electricity_capacity_kw,151463000.0,kW,2023,cia_factbook,France
+FRA,electricity_consumption_kwh,415542000000.0,kWh/yr,2023,cia_factbook,France
+FRA,coal_production_t,2157000.0,t/yr,2023,cia_factbook,France
+FRA,coal_reserves_t,160000000.0,t,2023,cia_factbook,France
+FRA,oil_production_bbl_day,80000.0,bbl/day,2023,cia_factbook,France
+FRA,oil_reserves_bbl,61719000.0,bbl,2021,cia_factbook,France
+FRA,military_expenditure_pct_gdp,2.1,percent of GDP,2025,cia_factbook,France
+FRA,active_personnel,200000.0,persons,2025,cia_factbook,France
+GGY,population,67923.0,persons,2025,cia_factbook,Guernsey
+GGY,population_male,33760.0,persons,,cia_factbook,Guernsey
+GGY,population_female,34163.0,persons,,cia_factbook,Guernsey
+GGY,gdp_official_usd,12508000000.0,USD,2023,cia_factbook,Guernsey
+GGY,labor_force,82400.0,persons,2024,cia_factbook,Guernsey
+GGY,airports,2.0,airports,2025,cia_factbook,Guernsey
+GGY,ports,3.0,ports,2024,cia_factbook,Guernsey
+DEU,population,84012284.0,persons,2025,cia_factbook,Germany
+DEU,population_male,41517301.0,persons,,cia_factbook,Germany
+DEU,population_female,42494983.0,persons,,cia_factbook,Germany
+DEU,gdp_ppp_usd_2021,5274000000000.0,USD (2021 dollars),2022,cia_factbook,Germany
+DEU,gdp_official_usd,4660000000000.0,USD,2024,cia_factbook,Germany
+DEU,labor_force,43772000.0,persons,2024,cia_factbook,Germany
+DEU,railways_km,39379.0,km,2020,cia_factbook,Germany
+DEU,airports,840.0,airports,2025,cia_factbook,Germany
+DEU,ports,35.0,ports,2024,cia_factbook,Germany
+DEU,electricity_capacity_kw,275658000.0,kW,2023,cia_factbook,Germany
+DEU,electricity_consumption_kwh,519691000000.00006,kWh/yr,2023,cia_factbook,Germany
+DEU,coal_production_t,109741000.0,t/yr,2023,cia_factbook,Germany
+DEU,coal_reserves_t,35400000000.0,t,2023,cia_factbook,Germany
+DEU,oil_production_bbl_day,131000.0,bbl/day,2023,cia_factbook,Germany
+DEU,oil_reserves_bbl,115200000.0,bbl,2021,cia_factbook,Germany
+DEU,military_expenditure_pct_gdp,2.4,percent of GDP,2025,cia_factbook,Germany
+DEU,active_personnel,185000.0,persons,2025,cia_factbook,Germany
+GRC,population,10424536.0,persons,2025,cia_factbook,Greece
+GRC,population_male,5105879.0,persons,,cia_factbook,Greece
+GRC,population_female,5318657.0,persons,,cia_factbook,Greece
+GRC,gdp_ppp_usd_2021,374753000000.0,USD (2021 dollars),2022,cia_factbook,Greece
+GRC,gdp_official_usd,257144999999.99997,USD,2024,cia_factbook,Greece
+GRC,labor_force,4655000.0,persons,2024,cia_factbook,Greece
+GRC,railways_km,2345.0,km,2020,cia_factbook,Greece
+GRC,airports,82.0,airports,2025,cia_factbook,Greece
+GRC,ports,57.0,ports,2024,cia_factbook,Greece
+GRC,electricity_capacity_kw,24169000.0,kW,2023,cia_factbook,Greece
+GRC,electricity_consumption_kwh,46929000000.0,kWh/yr,2023,cia_factbook,Greece
+GRC,coal_production_t,10469000.0,t/yr,2023,cia_factbook,Greece
+GRC,coal_reserves_t,2876000000.0,t,2023,cia_factbook,Greece
+GRC,oil_production_bbl_day,5000.0,bbl/day,2023,cia_factbook,Greece
+GRC,oil_reserves_bbl,10000000.0,bbl,2021,cia_factbook,Greece
+GRC,military_expenditure_pct_gdp,2.9,percent of GDP,2025,cia_factbook,Greece
+GRC,active_personnel,112000.0,persons,2025,cia_factbook,Greece
+HRV,population,4071208.0,persons,2025,cia_factbook,Croatia
+HRV,population_male,1968334.0,persons,,cia_factbook,Croatia
+HRV,population_female,2102874.0,persons,,cia_factbook,Croatia
+HRV,gdp_ppp_usd_2021,153693000000.0,USD (2021 dollars),2022,cia_factbook,Croatia
+HRV,gdp_official_usd,92526000000.0,USD,2024,cia_factbook,Croatia
+HRV,labor_force,1733000.0,persons,2024,cia_factbook,Croatia
+HRV,railways_km,2617.0,km,2020,cia_factbook,Croatia
+HRV,airports,45.0,airports,2025,cia_factbook,Croatia
+HRV,ports,16.0,ports,2024,cia_factbook,Croatia
+HRV,electricity_capacity_kw,5518000.0,kW,2023,cia_factbook,Croatia
+HRV,electricity_consumption_kwh,16408000000.000002,kWh/yr,2023,cia_factbook,Croatia
+HRV,oil_production_bbl_day,11000.0,bbl/day,2023,cia_factbook,Croatia
+HRV,oil_reserves_bbl,71000000.0,bbl,2021,cia_factbook,Croatia
+HRV,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Croatia
+HRV,active_personnel,15000.0,persons,2025,cia_factbook,Croatia
+HUN,population,9855745.0,persons,2024,cia_factbook,Hungary
+HUN,population_male,4812668.0,persons,,cia_factbook,Hungary
+HUN,population_female,5043077.0,persons,,cia_factbook,Hungary
+HUN,gdp_ppp_usd_2021,390513000000.0,USD (2021 dollars),2022,cia_factbook,Hungary
+HUN,gdp_official_usd,222905000000.0,USD,2024,cia_factbook,Hungary
+HUN,labor_force,4954000.0,persons,2024,cia_factbook,Hungary
+HUN,railways_km,7687.0,km,2020,cia_factbook,Hungary
+HUN,airports,109.0,airports,2025,cia_factbook,Hungary
+HUN,electricity_capacity_kw,14829000.0,kW,2023,cia_factbook,Hungary
+HUN,electricity_consumption_kwh,42739000000.0,kWh/yr,2023,cia_factbook,Hungary
+HUN,coal_production_t,4293000.0,t/yr,2023,cia_factbook,Hungary
+HUN,coal_reserves_t,2633000000.0,t,2023,cia_factbook,Hungary
+HUN,oil_production_bbl_day,36000.0,bbl/day,2023,cia_factbook,Hungary
+HUN,oil_reserves_bbl,12100000.0,bbl,2021,cia_factbook,Hungary
+HUN,military_expenditure_pct_gdp,2.1,percent of GDP,2025,cia_factbook,Hungary
+HUN,active_personnel,30000.0,persons,2025,cia_factbook,Hungary
+ISL,population,364036.0,persons,2024,cia_factbook,Iceland
+ISL,population_male,182268.0,persons,,cia_factbook,Iceland
+ISL,population_female,181768.0,persons,,cia_factbook,Iceland
+ISL,gdp_ppp_usd_2021,25012000000.0,USD (2021 dollars),2022,cia_factbook,Iceland
+ISL,gdp_official_usd,33463000000.0,USD,2024,cia_factbook,Iceland
+ISL,labor_force,248400.0,persons,2024,cia_factbook,Iceland
+ISL,airports,82.0,airports,2025,cia_factbook,Iceland
+ISL,ports,43.0,ports,2024,cia_factbook,Iceland
+ISL,electricity_capacity_kw,3005000.0,kW,2023,cia_factbook,Iceland
+ISL,electricity_consumption_kwh,19584000000.0,kWh/yr,2023,cia_factbook,Iceland
+IMN,population,92666.0,persons,2025,cia_factbook,Isle of Man
+IMN,population_male,46543.0,persons,,cia_factbook,Isle of Man
+IMN,population_female,46123.0,persons,,cia_factbook,Isle of Man
+IMN,gdp_official_usd,7431000000.0,USD,2022,cia_factbook,Isle of Man
+IMN,railways_km,63.0,km,2008,cia_factbook,Isle of Man
+IMN,airports,4.0,airports,2025,cia_factbook,Isle of Man
+IMN,ports,2.0,ports,2024,cia_factbook,Isle of Man
+ITA,population,60924851.0,persons,2025,cia_factbook,Italy
+ITA,population_male,29383949.0,persons,,cia_factbook,Italy
+ITA,population_female,31540902.0,persons,,cia_factbook,Italy
+ITA,gdp_ppp_usd_2021,3088000000000.0,USD (2021 dollars),2022,cia_factbook,Italy
+ITA,gdp_official_usd,2373000000000.0,USD,2024,cia_factbook,Italy
+ITA,labor_force,25828000.0,persons,2024,cia_factbook,Italy
+ITA,railways_km,18475.0,km,2020,cia_factbook,Italy
+ITA,airports,655.0,airports,2025,cia_factbook,Italy
+ITA,ports,123.0,ports,2024,cia_factbook,Italy
+ITA,electricity_capacity_kw,128692000.0,kW,2023,cia_factbook,Italy
+ITA,electricity_consumption_kwh,290664000000.0,kWh/yr,2023,cia_factbook,Italy
+ITA,coal_production_t,1572000.0,t/yr,2023,cia_factbook,Italy
+ITA,coal_reserves_t,609999000.0,t,2023,cia_factbook,Italy
+ITA,oil_production_bbl_day,111000.0,bbl/day,2023,cia_factbook,Italy
+ITA,oil_reserves_bbl,497934000.0,bbl,2021,cia_factbook,Italy
+ITA,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Italy
+ITA,active_personnel,170000.0,persons,2025,cia_factbook,Italy
+JEY,population,103944.0,persons,2025,cia_factbook,Jersey
+JEY,population_male,51317.0,persons,,cia_factbook,Jersey
+JEY,population_female,52627.0,persons,,cia_factbook,Jersey
+JEY,gdp_ppp_usd_2021,4980000000.0,USD (2021 dollars),2014,cia_factbook,Jersey
+JEY,gdp_official_usd,12508000000.0,USD,2023,cia_factbook,Jersey
+JEY,labor_force,82400.0,persons,2024,cia_factbook,Jersey
+JEY,airports,1.0,airports,2025,cia_factbook,Jersey
+JEY,ports,1.0,ports,2024,cia_factbook,Jersey
+KOS,population,1977093.0,persons,2024,cia_factbook,Kosovo
+KOS,population_male,1017992.0,persons,,cia_factbook,Kosovo
+KOS,population_female,959101.0,persons,,cia_factbook,Kosovo
+KOS,gdp_ppp_usd_2021,23025000000.0,USD (2021 dollars),2022,cia_factbook,Kosovo
+KOS,gdp_official_usd,11149000000.0,USD,2024,cia_factbook,Kosovo
+KOS,labor_force,500300.0,persons,2017,cia_factbook,Kosovo
+KOS,railways_km,437.0,km,2020,cia_factbook,Kosovo
+KOS,airports,2.0,airports,2025,cia_factbook,Kosovo
+KOS,electricity_capacity_kw,1555000.0,kW,2023,cia_factbook,Kosovo
+KOS,electricity_consumption_kwh,6571000000.0,kWh/yr,2023,cia_factbook,Kosovo
+KOS,coal_production_t,6924000.0,t/yr,2023,cia_factbook,Kosovo
+KOS,coal_reserves_t,1564000000.0,t,2023,cia_factbook,Kosovo
+KOS,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Kosovo
+LVA,population,1888439.0,persons,2025,cia_factbook,Latvia
+LVA,population_male,876654.0,persons,,cia_factbook,Latvia
+LVA,population_female,1011785.0,persons,,cia_factbook,Latvia
+LVA,gdp_ppp_usd_2021,70817000000.0,USD (2021 dollars),2022,cia_factbook,Latvia
+LVA,gdp_official_usd,43521000000.0,USD,2024,cia_factbook,Latvia
+LVA,labor_force,954900.0,persons,2024,cia_factbook,Latvia
+LVA,railways_km,2216.0,km,2020,cia_factbook,Latvia
+LVA,airports,55.0,airports,2025,cia_factbook,Latvia
+LVA,ports,5.0,ports,2024,cia_factbook,Latvia
+LVA,electricity_capacity_kw,3428000.0,kW,2023,cia_factbook,Latvia
+LVA,electricity_consumption_kwh,6822000000.0,kWh/yr,2023,cia_factbook,Latvia
+LVA,oil_production_bbl_day,2000.0,bbl/day,2023,cia_factbook,Latvia
+LVA,military_expenditure_pct_gdp,3.7,percent of GDP,2025,cia_factbook,Latvia
+LVA,active_personnel,9000.0,persons,2025,cia_factbook,Latvia
+LTU,population,2815687.0,persons,2025,cia_factbook,Lithuania
+LTU,population_male,1334600.0,persons,,cia_factbook,Lithuania
+LTU,population_female,1481087.0,persons,,cia_factbook,Lithuania
+LTU,gdp_ppp_usd_2021,132098999999.99998,USD (2021 dollars),2022,cia_factbook,Lithuania
+LTU,gdp_official_usd,84869000000.0,USD,2024,cia_factbook,Lithuania
+LTU,labor_force,1548000.0,persons,2024,cia_factbook,Lithuania
+LTU,railways_km,1911.0,km,2020,cia_factbook,Lithuania
+LTU,airports,64.0,airports,2025,cia_factbook,Lithuania
+LTU,ports,2.0,ports,2024,cia_factbook,Lithuania
+LTU,electricity_capacity_kw,5426000.0,kW,2023,cia_factbook,Lithuania
+LTU,electricity_consumption_kwh,10992000000.0,kWh/yr,2023,cia_factbook,Lithuania
+LTU,oil_production_bbl_day,4000.0,bbl/day,2023,cia_factbook,Lithuania
+LTU,oil_reserves_bbl,12000000.0,bbl,2021,cia_factbook,Lithuania
+LTU,military_expenditure_pct_gdp,4.0,percent of GDP,2025,cia_factbook,Lithuania
+LTU,active_personnel,20000.0,persons,2025,cia_factbook,Lithuania
+SVK,population,5563649.0,persons,2024,cia_factbook,Slovakia
+SVK,population_male,2684747.0,persons,,cia_factbook,Slovakia
+SVK,population_female,2878902.0,persons,,cia_factbook,Slovakia
+SVK,gdp_ppp_usd_2021,209794000000.0,USD (2021 dollars),2022,cia_factbook,Slovakia
+SVK,gdp_official_usd,141776000000.0,USD,2024,cia_factbook,Slovakia
+SVK,labor_force,2779000.0,persons,2024,cia_factbook,Slovakia
+SVK,railways_km,3627.0,km,2020,cia_factbook,Slovakia
+SVK,airports,116.0,airports,2025,cia_factbook,Slovakia
+SVK,electricity_capacity_kw,8138000.0,kW,2023,cia_factbook,Slovakia
+SVK,electricity_consumption_kwh,24180000000.0,kWh/yr,2023,cia_factbook,Slovakia
+SVK,coal_production_t,2315000.0,t/yr,2023,cia_factbook,Slovakia
+SVK,coal_reserves_t,19000000.0,t,2023,cia_factbook,Slovakia
+SVK,oil_production_bbl_day,7000.0,bbl/day,2023,cia_factbook,Slovakia
+SVK,oil_reserves_bbl,9000000.0,bbl,2021,cia_factbook,Slovakia
+SVK,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Slovakia
+SVK,active_personnel,17000.0,persons,2025,cia_factbook,Slovakia
+LIE,population,40547.0,persons,2025,cia_factbook,Liechtenstein
+LIE,population_male,20215.0,persons,,cia_factbook,Liechtenstein
+LIE,population_female,20332.0,persons,,cia_factbook,Liechtenstein
+LIE,gdp_ppp_usd_2021,6885000000.0,USD (2021 dollars),2022,cia_factbook,Liechtenstein
+LIE,gdp_official_usd,8395000000.0,USD,2024,cia_factbook,Liechtenstein
+LIE,railways_km,9.0,km,2018,cia_factbook,Liechtenstein
+LUX,population,671254.0,persons,2024,cia_factbook,Luxembourg
+LUX,population_male,338702.0,persons,,cia_factbook,Luxembourg
+LUX,population_female,332552.0,persons,,cia_factbook,Luxembourg
+LUX,gdp_ppp_usd_2021,86584000000.0,USD (2021 dollars),2022,cia_factbook,Luxembourg
+LUX,gdp_official_usd,93197000000.0,USD,2024,cia_factbook,Luxembourg
+LUX,labor_force,350000.0,persons,2024,cia_factbook,Luxembourg
+LUX,railways_km,271.0,km,2020,cia_factbook,Luxembourg
+LUX,airports,3.0,airports,2025,cia_factbook,Luxembourg
+LUX,electricity_capacity_kw,2212000.0,kW,2023,cia_factbook,Luxembourg
+LUX,electricity_consumption_kwh,5870000000.0,kWh/yr,2023,cia_factbook,Luxembourg
+LUX,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Luxembourg
+LUX,active_personnel,900.0,persons,2025,cia_factbook,Luxembourg
+MDA,population,3578930.0,persons,2025,cia_factbook,Moldova
+MDA,population_male,1687496.0,persons,,cia_factbook,Moldova
+MDA,population_female,1891434.0,persons,,cia_factbook,Moldova
+MDA,gdp_ppp_usd_2021,38835000000.0,USD (2021 dollars),2022,cia_factbook,Moldova
+MDA,gdp_official_usd,18200000000.0,USD,2024,cia_factbook,Moldova
+MDA,labor_force,1358000.0,persons,2024,cia_factbook,Moldova
+MDA,railways_km,1171.0,km,2014,cia_factbook,Moldova
+MDA,airports,10.0,airports,2025,cia_factbook,Moldova
+MDA,electricity_capacity_kw,779000.0,kW,2023,cia_factbook,Moldova
+MDA,electricity_consumption_kwh,5674000000.0,kWh/yr,2023,cia_factbook,Moldova
+MDA,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Moldova
+MNE,population,599849.0,persons,2024,cia_factbook,Montenegro
+MNE,population_male,294482.0,persons,,cia_factbook,Montenegro
+MNE,population_female,305367.0,persons,,cia_factbook,Montenegro
+MNE,gdp_ppp_usd_2021,15857000000.0,USD (2021 dollars),2022,cia_factbook,Montenegro
+MNE,gdp_official_usd,8070000000.0,USD,2024,cia_factbook,Montenegro
+MNE,labor_force,245300.0,persons,2024,cia_factbook,Montenegro
+MNE,railways_km,250.0,km,2017,cia_factbook,Montenegro
+MNE,airports,5.0,airports,2025,cia_factbook,Montenegro
+MNE,ports,4.0,ports,2024,cia_factbook,Montenegro
+MNE,electricity_capacity_kw,1082000.0,kW,2023,cia_factbook,Montenegro
+MNE,electricity_consumption_kwh,2719000000.0,kWh/yr,2023,cia_factbook,Montenegro
+MNE,coal_production_t,1862000.0,t/yr,2023,cia_factbook,Montenegro
+MNE,coal_reserves_t,337000000.0,t,2023,cia_factbook,Montenegro
+MNE,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Montenegro
+MNE,active_personnel,2000.0,persons,2025,cia_factbook,Montenegro
+MKD,population,2137556.0,persons,2025,cia_factbook,North Macedonia
+MKD,population_male,1065634.0,persons,,cia_factbook,North Macedonia
+MKD,population_female,1071922.0,persons,,cia_factbook,North Macedonia
+MKD,gdp_ppp_usd_2021,41801000000.0,USD (2021 dollars),2022,cia_factbook,North Macedonia
+MKD,gdp_official_usd,16684999999.999998,USD,2024,cia_factbook,North Macedonia
+MKD,labor_force,779200.0,persons,2024,cia_factbook,North Macedonia
+MKD,railways_km,699.0,km,2020,cia_factbook,North Macedonia
+MKD,airports,13.0,airports,2025,cia_factbook,North Macedonia
+MKD,electricity_capacity_kw,2467000.0,kW,2023,cia_factbook,North Macedonia
+MKD,electricity_consumption_kwh,5896000000.0,kWh/yr,2023,cia_factbook,North Macedonia
+MKD,coal_production_t,4000000.0,t/yr,2023,cia_factbook,North Macedonia
+MKD,coal_reserves_t,332000000.0,t,2023,cia_factbook,North Macedonia
+MKD,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,North Macedonia
+MKD,active_personnel,6000.0,persons,2025,cia_factbook,North Macedonia
+MCO,population,32047.0,persons,2025,cia_factbook,Monaco
+MCO,population_male,15467.0,persons,,cia_factbook,Monaco
+MCO,population_female,16580.0,persons,,cia_factbook,Monaco
+MCO,gdp_ppp_usd_2021,8329000000.000001,USD (2021 dollars),2022,cia_factbook,Monaco
+MCO,gdp_official_usd,10434000000.0,USD,2024,cia_factbook,Monaco
+MCO,ports,1.0,ports,2024,cia_factbook,Monaco
+MLT,population,521828.0,persons,2025,cia_factbook,Malta
+MLT,population_male,271180.0,persons,,cia_factbook,Malta
+MLT,population_female,250648.0,persons,,cia_factbook,Malta
+MLT,gdp_ppp_usd_2021,30689000000.0,USD (2021 dollars),2022,cia_factbook,Malta
+MLT,gdp_official_usd,24322000000.0,USD,2024,cia_factbook,Malta
+MLT,labor_force,318200.0,persons,2024,cia_factbook,Malta
+MLT,airports,1.0,airports,2025,cia_factbook,Malta
+MLT,ports,2.0,ports,2024,cia_factbook,Malta
+MLT,electricity_capacity_kw,829000.0,kW,2023,cia_factbook,Malta
+MLT,electricity_consumption_kwh,2766000000.0,kWh/yr,2023,cia_factbook,Malta
+MLT,military_expenditure_pct_gdp,0.5,percent of GDP,2024,cia_factbook,Malta
+MLT,active_personnel,2000.0,persons,2025,cia_factbook,Malta
+NLD,population,17833885.0,persons,2025,cia_factbook,Netherlands
+NLD,population_male,8874366.0,persons,,cia_factbook,Netherlands
+NLD,population_female,8959519.0,persons,,cia_factbook,Netherlands
+NLD,gdp_ppp_usd_2021,1263000000000.0,USD (2021 dollars),2022,cia_factbook,Netherlands
+NLD,gdp_official_usd,1228000000000.0,USD,2024,cia_factbook,Netherlands
+NLD,labor_force,10315000.0,persons,2024,cia_factbook,Netherlands
+NLD,railways_km,3055.0,km,2020,cia_factbook,Netherlands
+NLD,airports,44.0,airports,2025,cia_factbook,Netherlands
+NLD,ports,18.0,ports,2024,cia_factbook,Netherlands
+NLD,electricity_capacity_kw,59982000.0,kW,2023,cia_factbook,Netherlands
+NLD,electricity_consumption_kwh,108141000000.0,kWh/yr,2023,cia_factbook,Netherlands
+NLD,coal_production_t,1761000.0,t/yr,2023,cia_factbook,Netherlands
+NLD,coal_reserves_t,3247000000.0,t,2023,cia_factbook,Netherlands
+NLD,oil_production_bbl_day,70000.0,bbl/day,2023,cia_factbook,Netherlands
+NLD,oil_reserves_bbl,137747000.0,bbl,2021,cia_factbook,Netherlands
+NLD,military_expenditure_pct_gdp,2.5,percent of GDP,2025,cia_factbook,Netherlands
+NLD,active_personnel,43000.0,persons,2025,cia_factbook,Netherlands
+NOR,population,5509733.0,persons,2024,cia_factbook,Norway
+NOR,population_male,2780972.0,persons,,cia_factbook,Norway
+NOR,population_female,2728761.0,persons,,cia_factbook,Norway
+NOR,gdp_ppp_usd_2021,496877000000.0,USD (2021 dollars),2022,cia_factbook,Norway
+NOR,gdp_official_usd,483727000000.0,USD,2024,cia_factbook,Norway
+NOR,labor_force,3042000.0,persons,2024,cia_factbook,Norway
+NOR,railways_km,3848.0,km,2020,cia_factbook,Norway
+NOR,airports,146.0,airports,2025,cia_factbook,Norway
+NOR,ports,141.0,ports,2024,cia_factbook,Norway
+NOR,electricity_capacity_kw,41100000.0,kW,2023,cia_factbook,Norway
+NOR,electricity_consumption_kwh,127335000000.0,kWh/yr,2023,cia_factbook,Norway
+NOR,coal_production_t,120000.0,t/yr,2023,cia_factbook,Norway
+NOR,coal_reserves_t,2000000.0,t,2023,cia_factbook,Norway
+NOR,oil_production_bbl_day,2020000.0,bbl/day,2023,cia_factbook,Norway
+NOR,oil_reserves_bbl,8122000000.0,bbl,2021,cia_factbook,Norway
+NOR,military_expenditure_pct_gdp,3.4,percent of GDP,2025,cia_factbook,Norway
+NOR,active_personnel,27000.0,persons,2025,cia_factbook,Norway
+POL,population,38746310.0,persons,2024,cia_factbook,Poland
+POL,population_male,18441415.0,persons,,cia_factbook,Poland
+POL,population_female,20304895.0,persons,,cia_factbook,Poland
+POL,gdp_ppp_usd_2021,1598000000000.0,USD (2021 dollars),2022,cia_factbook,Poland
+POL,gdp_official_usd,914696000000.0,USD,2024,cia_factbook,Poland
+POL,labor_force,18245000.0,persons,2024,cia_factbook,Poland
+POL,railways_km,19461.0,km,2020,cia_factbook,Poland
+POL,airports,318.0,airports,2025,cia_factbook,Poland
+POL,ports,10.0,ports,2024,cia_factbook,Poland
+POL,electricity_capacity_kw,64806000.0,kW,2023,cia_factbook,Poland
+POL,electricity_consumption_kwh,159639000000.0,kWh/yr,2023,cia_factbook,Poland
+POL,coal_production_t,96720000.0,t/yr,2023,cia_factbook,Poland
+POL,coal_reserves_t,27758000000.0,t,2023,cia_factbook,Poland
+POL,oil_production_bbl_day,24000.0,bbl/day,2023,cia_factbook,Poland
+POL,oil_reserves_bbl,113000000.0,bbl,2021,cia_factbook,Poland
+POL,military_expenditure_pct_gdp,4.5,percent of GDP,2025,cia_factbook,Poland
+POL,active_personnel,235000.0,persons,2025,cia_factbook,Poland
+PRT,population,10194277.0,persons,2025,cia_factbook,Portugal
+PRT,population_male,4831166.0,persons,,cia_factbook,Portugal
+PRT,population_female,5363111.0,persons,,cia_factbook,Portugal
+PRT,gdp_ppp_usd_2021,428547000000.0,USD (2021 dollars),2022,cia_factbook,Portugal
+PRT,gdp_official_usd,308683000000.0,USD,2024,cia_factbook,Portugal
+PRT,labor_force,5464000.0,persons,2024,cia_factbook,Portugal
+PRT,railways_km,2526.0,km,2020,cia_factbook,Portugal
+PRT,airports,128.0,airports,2025,cia_factbook,Portugal
+PRT,ports,18.0,ports,2024,cia_factbook,Portugal
+PRT,electricity_capacity_kw,25409000.0,kW,2023,cia_factbook,Portugal
+PRT,electricity_consumption_kwh,50317000000.0,kWh/yr,2023,cia_factbook,Portugal
+PRT,coal_reserves_t,3000000.0,t,2023,cia_factbook,Portugal
+PRT,oil_production_bbl_day,8000.0,bbl/day,2023,cia_factbook,Portugal
+PRT,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Portugal
+PRT,active_personnel,25000.0,persons,2025,cia_factbook,Portugal
+SRB,population,6652212.0,persons,2024,cia_factbook,Serbia
+SRB,population_male,3242751.0,persons,,cia_factbook,Serbia
+SRB,population_female,3409461.0,persons,,cia_factbook,Serbia
+SRB,gdp_ppp_usd_2021,164166000000.0,USD (2021 dollars),2022,cia_factbook,Serbia
+SRB,gdp_official_usd,89084000000.0,USD,2024,cia_factbook,Serbia
+SRB,labor_force,3230000.0,persons,2024,cia_factbook,Serbia
+SRB,railways_km,3333.0,km,2020,cia_factbook,Serbia
+SRB,airports,46.0,airports,2025,cia_factbook,Serbia
+SRB,electricity_capacity_kw,8202000.0,kW,2023,cia_factbook,Serbia
+SRB,electricity_consumption_kwh,34413000000.0,kWh/yr,2023,cia_factbook,Serbia
+SRB,coal_production_t,33219000.0,t/yr,2023,cia_factbook,Serbia
+SRB,coal_reserves_t,7112000000.0,t,2023,cia_factbook,Serbia
+SRB,oil_production_bbl_day,13000.0,bbl/day,2023,cia_factbook,Serbia
+SRB,oil_reserves_bbl,77500000.0,bbl,2021,cia_factbook,Serbia
+SRB,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,Serbia
+SRB,active_personnel,25000.0,persons,2025,cia_factbook,Serbia
+ROU,population,18148155.0,persons,2024,cia_factbook,Romania
+ROU,population_male,8747795.0,persons,,cia_factbook,Romania
+ROU,population_female,9400360.0,persons,,cia_factbook,Romania
+ROU,gdp_ppp_usd_2021,750091000000.0,USD (2021 dollars),2022,cia_factbook,Romania
+ROU,gdp_official_usd,382768000000.0,USD,2024,cia_factbook,Romania
+ROU,labor_force,8263000.0,persons,2024,cia_factbook,Romania
+ROU,railways_km,10628.0,km,2020,cia_factbook,Romania
+ROU,airports,103.0,airports,2025,cia_factbook,Romania
+ROU,ports,11.0,ports,2024,cia_factbook,Romania
+ROU,electricity_capacity_kw,19748000.0,kW,2023,cia_factbook,Romania
+ROU,electricity_consumption_kwh,48730000000.0,kWh/yr,2023,cia_factbook,Romania
+ROU,coal_production_t,14752000.0,t/yr,2023,cia_factbook,Romania
+ROU,coal_reserves_t,291000000.0,t,2023,cia_factbook,Romania
+ROU,oil_production_bbl_day,67000.0,bbl/day,2023,cia_factbook,Romania
+ROU,oil_reserves_bbl,600000000.0,bbl,2021,cia_factbook,Romania
+ROU,military_expenditure_pct_gdp,2.3,percent of GDP,2025,cia_factbook,Romania
+ROU,active_personnel,70000.0,persons,2025,cia_factbook,Romania
+SVN,population,2097893.0,persons,2024,cia_factbook,Slovenia
+SVN,population_male,1051044.0,persons,,cia_factbook,Slovenia
+SVN,population_female,1046849.0,persons,,cia_factbook,Slovenia
+SVN,gdp_ppp_usd_2021,99403000000.0,USD (2021 dollars),2022,cia_factbook,Slovenia
+SVN,gdp_official_usd,72485000000.0,USD,2024,cia_factbook,Slovenia
+SVN,labor_force,1058000.0,persons,2024,cia_factbook,Slovenia
+SVN,railways_km,1207.0,km,2020,cia_factbook,Slovenia
+SVN,airports,42.0,airports,2025,cia_factbook,Slovenia
+SVN,ports,2.0,ports,2024,cia_factbook,Slovenia
+SVN,electricity_capacity_kw,4739000.0,kW,2023,cia_factbook,Slovenia
+SVN,electricity_consumption_kwh,12953000000.0,kWh/yr,2023,cia_factbook,Slovenia
+SVN,coal_production_t,2440000.0,t/yr,2023,cia_factbook,Slovenia
+SVN,coal_reserves_t,95000000.0,t,2023,cia_factbook,Slovenia
+SVN,oil_production_bbl_day,4.0,bbl/day,2021,cia_factbook,Slovenia
+SVN,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Slovenia
+SVN,active_personnel,6000.0,persons,2025,cia_factbook,Slovenia
+SMR,population,35291.0,persons,2025,cia_factbook,San Marino
+SMR,population_male,17035.0,persons,,cia_factbook,San Marino
+SMR,population_female,18256.0,persons,,cia_factbook,San Marino
+SMR,gdp_ppp_usd_2021,1947000000.0,USD (2021 dollars),2020,cia_factbook,San Marino
+SMR,gdp_official_usd,1832000000.0,USD,2022,cia_factbook,San Marino
+SMR,airports,1.0,airports,2025,cia_factbook,San Marino
+ESP,population,47280433.0,persons,2024,cia_factbook,Spain
+ESP,population_male,23069327.0,persons,,cia_factbook,Spain
+ESP,population_female,24211106.0,persons,,cia_factbook,Spain
+ESP,gdp_ppp_usd_2021,2229000000000.0,USD (2021 dollars),2022,cia_factbook,Spain
+ESP,gdp_official_usd,1723000000000.0,USD,2024,cia_factbook,Spain
+ESP,labor_force,24386000.0,persons,2024,cia_factbook,Spain
+ESP,railways_km,15489.0,km,2020,cia_factbook,Spain
+ESP,airports,365.0,airports,2025,cia_factbook,Spain
+ESP,ports,52.0,ports,2024,cia_factbook,Spain
+ESP,electricity_capacity_kw,130366000.00000001,kW,2023,cia_factbook,Spain
+ESP,electricity_consumption_kwh,227187000000.0,kWh/yr,2023,cia_factbook,Spain
+ESP,coal_production_t,1280000.0,t/yr,2023,cia_factbook,Spain
+ESP,coal_reserves_t,1187000000.0,t,2023,cia_factbook,Spain
+ESP,oil_production_bbl_day,47000.0,bbl/day,2023,cia_factbook,Spain
+ESP,oil_reserves_bbl,150000000.0,bbl,2021,cia_factbook,Spain
+ESP,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Spain
+ESP,active_personnel,120000.0,persons,2025,cia_factbook,Spain
+SWE,population,10643745.0,persons,2025,cia_factbook,Sweden
+SWE,population_male,5360755.0,persons,,cia_factbook,Sweden
+SWE,population_female,5282990.0,persons,,cia_factbook,Sweden
+SWE,gdp_ppp_usd_2021,662937000000.0,USD (2021 dollars),2022,cia_factbook,Sweden
+SWE,gdp_official_usd,610118000000.0,USD,2024,cia_factbook,Sweden
+SWE,labor_force,5699000.0,persons,2024,cia_factbook,Sweden
+SWE,railways_km,10910.0,km,2020,cia_factbook,Sweden
+SWE,airports,206.0,airports,2025,cia_factbook,Sweden
+SWE,ports,92.0,ports,2024,cia_factbook,Sweden
+SWE,electricity_capacity_kw,55307000.0,kW,2023,cia_factbook,Sweden
+SWE,electricity_consumption_kwh,125273000000.0,kWh/yr,2023,cia_factbook,Sweden
+SWE,coal_production_t,1042000.0,t/yr,2023,cia_factbook,Sweden
+SWE,coal_reserves_t,5000000.0,t,2023,cia_factbook,Sweden
+SWE,oil_production_bbl_day,11000.0,bbl/day,2023,cia_factbook,Sweden
+SWE,military_expenditure_pct_gdp,2.5,percent of GDP,2025,cia_factbook,Sweden
+SWE,active_personnel,25000.0,persons,2025,cia_factbook,Sweden
+CHE,population,8925741.0,persons,2025,cia_factbook,Switzerland
+CHE,population_male,4436858.0,persons,,cia_factbook,Switzerland
+CHE,population_female,4488883.0,persons,,cia_factbook,Switzerland
+CHE,gdp_ppp_usd_2021,726544000000.0,USD (2021 dollars),2022,cia_factbook,Switzerland
+CHE,gdp_official_usd,936564000000.0,USD,2024,cia_factbook,Switzerland
+CHE,labor_force,5153000.0,persons,2024,cia_factbook,Switzerland
+CHE,railways_km,5296.0,km,2020,cia_factbook,Switzerland
+CHE,airports,66.0,airports,2025,cia_factbook,Switzerland
+CHE,electricity_capacity_kw,26502000.0,kW,2023,cia_factbook,Switzerland
+CHE,electricity_consumption_kwh,55643000000.0,kWh/yr,2023,cia_factbook,Switzerland
+CHE,oil_production_bbl_day,300.0,bbl/day,2023,cia_factbook,Switzerland
+CHE,military_expenditure_pct_gdp,0.7,percent of GDP,2024,cia_factbook,Switzerland
+GBR,population,68751311.0,persons,2025,cia_factbook,United Kingdom
+GBR,population_male,34145455.0,persons,,cia_factbook,United Kingdom
+GBR,population_female,34605856.0,persons,,cia_factbook,United Kingdom
+GBR,gdp_ppp_usd_2021,3582000000000.0,USD (2021 dollars),2022,cia_factbook,United Kingdom
+GBR,gdp_official_usd,3644000000000.0,USD,2024,cia_factbook,United Kingdom
+GBR,labor_force,35359000.0,persons,2024,cia_factbook,United Kingdom
+GBR,railways_km,16390.0,km,2020,cia_factbook,United Kingdom
+GBR,airports,1057.0,airports,2025,cia_factbook,United Kingdom
+GBR,ports,185.0,ports,2024,cia_factbook,United Kingdom
+GBR,electricity_capacity_kw,114749000.0,kW,2023,cia_factbook,United Kingdom
+GBR,electricity_consumption_kwh,262166000000.0,kWh/yr,2023,cia_factbook,United Kingdom
+GBR,coal_production_t,1568000.0,t/yr,2023,cia_factbook,United Kingdom
+GBR,coal_reserves_t,26000000.0,t,2023,cia_factbook,United Kingdom
+GBR,oil_production_bbl_day,753000.0,bbl/day,2023,cia_factbook,United Kingdom
+GBR,oil_reserves_bbl,2500000000.0,bbl,2021,cia_factbook,United Kingdom
+GBR,military_expenditure_pct_gdp,2.4,percent of GDP,2025,cia_factbook,United Kingdom
+UKR,population,35661826.0,persons,2024,cia_factbook,Ukraine
+UKR,population_male,17510149.0,persons,,cia_factbook,Ukraine
+UKR,population_female,18151677.0,persons,,cia_factbook,Ukraine
+UKR,gdp_ppp_usd_2021,531796000000.00006,USD (2021 dollars),2022,cia_factbook,Ukraine
+UKR,gdp_official_usd,190741000000.0,USD,2024,cia_factbook,Ukraine
+UKR,labor_force,20539000.0,persons,2021,cia_factbook,Ukraine
+UKR,railways_km,21733.0,km,2014,cia_factbook,Ukraine
+UKR,airports,152.0,airports,2025,cia_factbook,Ukraine
+UKR,ports,26.0,ports,2024,cia_factbook,Ukraine
+UKR,electricity_capacity_kw,60297000.0,kW,2023,cia_factbook,Ukraine
+UKR,electricity_consumption_kwh,89402000000.0,kWh/yr,2023,cia_factbook,Ukraine
+UKR,coal_production_t,19603000.0,t/yr,2023,cia_factbook,Ukraine
+UKR,coal_reserves_t,34375000000.0,t,2023,cia_factbook,Ukraine
+UKR,oil_production_bbl_day,3000.0,bbl/day,2023,cia_factbook,Ukraine
+UKR,oil_reserves_bbl,395000000.0,bbl,2021,cia_factbook,Ukraine
+UKR,military_expenditure_pct_gdp,2022.0,percent of GDP,,cia_factbook,Ukraine
+VAT,population,1000.0,persons,2024,cia_factbook,Holy See (Vatican City)
+ARE,population,10093593.0,persons,2025,cia_factbook,none
+ARE,population_male,6831802.0,persons,,cia_factbook,none
+ARE,population_female,3261791.0,persons,,cia_factbook,none
+ARE,gdp_ppp_usd_2021,693842000000.0,USD (2021 dollars),2022,cia_factbook,none
+ARE,gdp_official_usd,537078999999.99994,USD,2024,cia_factbook,none
+ARE,labor_force,7090000.0,persons,2024,cia_factbook,none
+ARE,airports,42.0,airports,2025,cia_factbook,none
+ARE,ports,20.0,ports,2024,cia_factbook,none
+ARE,electricity_capacity_kw,44462000.0,kW,2023,cia_factbook,none
+ARE,electricity_consumption_kwh,157974000000.0,kWh/yr,2023,cia_factbook,none
+ARE,oil_production_bbl_day,4146000.0,bbl/day,2023,cia_factbook,none
+ARE,oil_reserves_bbl,97800000000.0,bbl,2021,cia_factbook,none
+ARE,military_expenditure_pct_gdp,4.0,percent of GDP,2024,cia_factbook,none
+ARE,active_personnel,65000.0,persons,2025,cia_factbook,none
+BHR,population,1566888.0,persons,2024,cia_factbook,Bahrain
+BHR,population_male,940022.0,persons,,cia_factbook,Bahrain
+BHR,population_female,626866.0,persons,,cia_factbook,Bahrain
+BHR,gdp_ppp_usd_2021,87781000000.0,USD (2021 dollars),2022,cia_factbook,Bahrain
+BHR,gdp_official_usd,47737000000.0,USD,2024,cia_factbook,Bahrain
+BHR,labor_force,913300.0,persons,2024,cia_factbook,Bahrain
+BHR,airports,3.0,airports,2025,cia_factbook,Bahrain
+BHR,ports,4.0,ports,2024,cia_factbook,Bahrain
+BHR,electricity_capacity_kw,7031000.0,kW,2023,cia_factbook,Bahrain
+BHR,electricity_consumption_kwh,35090000000.0,kWh/yr,2023,cia_factbook,Bahrain
+BHR,oil_production_bbl_day,190000.0,bbl/day,2023,cia_factbook,Bahrain
+BHR,oil_reserves_bbl,186500000.0,bbl,2021,cia_factbook,Bahrain
+BHR,military_expenditure_pct_gdp,3.0,percent of GDP,2024,cia_factbook,Bahrain
+BHR,active_personnel,10000.0,persons,2025,cia_factbook,Bahrain
+IRN,population,89177357.0,persons,2025,cia_factbook,Iran
+IRN,population_male,45098223.0,persons,,cia_factbook,Iran
+IRN,population_female,44079134.0,persons,,cia_factbook,Iran
+IRN,gdp_ppp_usd_2021,1373000000000.0,USD (2021 dollars),2022,cia_factbook,Iran
+IRN,gdp_official_usd,436906000000.0,USD,2024,cia_factbook,Iran
+IRN,labor_force,28575000.0,persons,2024,cia_factbook,Iran
+IRN,railways_km,8483.5,km,2014,cia_factbook,Iran
+IRN,airports,177.0,airports,2025,cia_factbook,Iran
+IRN,ports,18.0,ports,2024,cia_factbook,Iran
+IRN,electricity_capacity_kw,86058000.0,kW,2023,cia_factbook,Iran
+IRN,electricity_consumption_kwh,335175000000.0,kWh/yr,2023,cia_factbook,Iran
+IRN,coal_production_t,2209000.0,t/yr,2023,cia_factbook,Iran
+IRN,coal_reserves_t,1203000000.0,t,2023,cia_factbook,Iran
+IRN,oil_production_bbl_day,4112000.0,bbl/day,2023,cia_factbook,Iran
+IRN,oil_reserves_bbl,208600000000.0,bbl,2021,cia_factbook,Iran
+IRN,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,Iran
+IRN,active_personnel,600000.0,persons,2025,cia_factbook,Iran
+ISR,population,9402617.0,persons,2024,cia_factbook,Israel
+ISR,population_male,4731275.0,persons,,cia_factbook,Israel
+ISR,population_female,4671342.0,persons,,cia_factbook,Israel
+ISR,gdp_ppp_usd_2021,459698000000.0,USD (2021 dollars),2022,cia_factbook,Israel
+ISR,gdp_official_usd,540380000000.0,USD,2024,cia_factbook,Israel
+ISR,labor_force,4710000.0,persons,2024,cia_factbook,Israel
+ISR,railways_km,1497.0,km,2021,cia_factbook,Israel
+ISR,airports,40.0,airports,2025,cia_factbook,Israel
+ISR,ports,5.0,ports,2024,cia_factbook,Israel
+ISR,electricity_capacity_kw,22612000.0,kW,2023,cia_factbook,Israel
+ISR,electricity_consumption_kwh,63964000000.0,kWh/yr,2023,cia_factbook,Israel
+ISR,oil_production_bbl_day,15000.0,bbl/day,2023,cia_factbook,Israel
+ISR,oil_reserves_bbl,12730000.0,bbl,2021,cia_factbook,Israel
+ISR,military_expenditure_pct_gdp,8.0,percent of GDP,2024,cia_factbook,Israel
+ISR,active_personnel,170000.0,persons,2025,cia_factbook,Israel
+IRQ,population,42917742.0,persons,2025,cia_factbook,Iraq
+IRQ,population_male,21614894.0,persons,,cia_factbook,Iraq
+IRQ,population_female,21302848.0,persons,,cia_factbook,Iraq
+IRQ,gdp_ppp_usd_2021,592017000000.0,USD (2021 dollars),2022,cia_factbook,Iraq
+IRQ,gdp_official_usd,279641000000.0,USD,2024,cia_factbook,Iraq
+IRQ,labor_force,12008000.0,persons,2024,cia_factbook,Iraq
+IRQ,railways_km,2272.0,km,2014,cia_factbook,Iraq
+IRQ,airports,73.0,airports,2025,cia_factbook,Iraq
+IRQ,ports,6.0,ports,2024,cia_factbook,Iraq
+IRQ,electricity_capacity_kw,31339000.0,kW,2023,cia_factbook,Iraq
+IRQ,electricity_consumption_kwh,73521000000.0,kWh/yr,2023,cia_factbook,Iraq
+IRQ,oil_production_bbl_day,4448000.0,bbl/day,2023,cia_factbook,Iraq
+IRQ,oil_reserves_bbl,145019000000.0,bbl,2021,cia_factbook,Iraq
+IRQ,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,Iraq
+IRQ,active_personnel,200000.0,persons,2025,cia_factbook,Iraq
+JOR,population,11312507.0,persons,2025,cia_factbook,Jordan
+JOR,population_male,5908853.0,persons,,cia_factbook,Jordan
+JOR,population_female,5403654.0,persons,,cia_factbook,Jordan
+JOR,gdp_ppp_usd_2021,104307000000.0,USD (2021 dollars),2022,cia_factbook,Jordan
+JOR,gdp_official_usd,53352000000.0,USD,2024,cia_factbook,Jordan
+JOR,labor_force,3080000.0,persons,2024,cia_factbook,Jordan
+JOR,railways_km,509.0,km,2020,cia_factbook,Jordan
+JOR,airports,18.0,airports,2025,cia_factbook,Jordan
+JOR,ports,1.0,ports,2024,cia_factbook,Jordan
+JOR,electricity_capacity_kw,6891000.0,kW,2023,cia_factbook,Jordan
+JOR,electricity_consumption_kwh,20310000000.0,kWh/yr,2023,cia_factbook,Jordan
+JOR,oil_production_bbl_day,20.0,bbl/day,2023,cia_factbook,Jordan
+JOR,oil_reserves_bbl,1000000.0,bbl,2021,cia_factbook,Jordan
+JOR,military_expenditure_pct_gdp,4.5,percent of GDP,2024,cia_factbook,Jordan
+JOR,active_personnel,100000.0,persons,2025,cia_factbook,Jordan
+KWT,population,3172511.0,persons,2025,cia_factbook,Kuwait
+KWT,population_male,1827274.0,persons,,cia_factbook,Kuwait
+KWT,population_female,1345237.0,persons,,cia_factbook,Kuwait
+KWT,gdp_ppp_usd_2021,235815000000.0,USD (2021 dollars),2022,cia_factbook,Kuwait
+KWT,gdp_official_usd,160227000000.0,USD,2024,cia_factbook,Kuwait
+KWT,labor_force,3003000.0,persons,2024,cia_factbook,Kuwait
+KWT,airports,6.0,airports,2025,cia_factbook,Kuwait
+KWT,ports,6.0,ports,2024,cia_factbook,Kuwait
+KWT,electricity_capacity_kw,20294000.0,kW,2023,cia_factbook,Kuwait
+KWT,electricity_consumption_kwh,78047000000.0,kWh/yr,2023,cia_factbook,Kuwait
+KWT,oil_production_bbl_day,2910000.0,bbl/day,2023,cia_factbook,Kuwait
+KWT,oil_reserves_bbl,101500000000.0,bbl,2021,cia_factbook,Kuwait
+KWT,military_expenditure_pct_gdp,4.9,percent of GDP,2024,cia_factbook,Kuwait
+KWT,active_personnel,17000.0,persons,2025,cia_factbook,Kuwait
+LBN,population,5364482.0,persons,2024,cia_factbook,Lebanon
+LBN,population_male,2678543.0,persons,,cia_factbook,Lebanon
+LBN,population_female,2685939.0,persons,,cia_factbook,Lebanon
+LBN,gdp_ppp_usd_2021,66328999999.99999,USD (2021 dollars),2021,cia_factbook,Lebanon
+LBN,gdp_official_usd,20079000000.0,USD,2023,cia_factbook,Lebanon
+LBN,labor_force,1939000.0,persons,2023,cia_factbook,Lebanon
+LBN,railways_km,401.0,km,2017,cia_factbook,Lebanon
+LBN,airports,8.0,airports,2025,cia_factbook,Lebanon
+LBN,ports,5.0,ports,2024,cia_factbook,Lebanon
+LBN,electricity_capacity_kw,5161000.0,kW,2023,cia_factbook,Lebanon
+LBN,electricity_consumption_kwh,4077000000.0,kWh/yr,2023,cia_factbook,Lebanon
+LBN,military_expenditure_pct_gdp,2.9,percent of GDP,2022,cia_factbook,Lebanon
+LBN,active_personnel,70000.0,persons,2025,cia_factbook,Lebanon
+OMN,population,3969824.0,persons,2025,cia_factbook,Oman
+OMN,population_male,2130080.0,persons,,cia_factbook,Oman
+OMN,population_female,1839744.0,persons,,cia_factbook,Oman
+OMN,gdp_ppp_usd_2021,188169000000.0,USD (2021 dollars),2022,cia_factbook,Oman
+OMN,gdp_official_usd,106943000000.0,USD,2024,cia_factbook,Oman
+OMN,labor_force,2696000.0,persons,2024,cia_factbook,Oman
+OMN,airports,37.0,airports,2025,cia_factbook,Oman
+OMN,ports,7.0,ports,2024,cia_factbook,Oman
+OMN,electricity_capacity_kw,11589000.0,kW,2023,cia_factbook,Oman
+OMN,electricity_consumption_kwh,40738000000.0,kWh/yr,2023,cia_factbook,Oman
+OMN,oil_production_bbl_day,1056000.0,bbl/day,2023,cia_factbook,Oman
+OMN,oil_reserves_bbl,5373000000.0,bbl,2021,cia_factbook,Oman
+OMN,military_expenditure_pct_gdp,6.0,percent of GDP,2024,cia_factbook,Oman
+OMN,active_personnel,40000.0,persons,2025,cia_factbook,Oman
+QAT,population,2568426.0,persons,2025,cia_factbook,Qatar
+QAT,population_male,1970605.0,persons,,cia_factbook,Qatar
+QAT,population_female,597821.0,persons,,cia_factbook,Qatar
+QAT,gdp_ppp_usd_2021,304903000000.0,USD (2021 dollars),2022,cia_factbook,Qatar
+QAT,gdp_official_usd,217983000000.0,USD,2024,cia_factbook,Qatar
+QAT,labor_force,2123000.0,persons,2024,cia_factbook,Qatar
+QAT,airports,8.0,airports,2025,cia_factbook,Qatar
+QAT,ports,6.0,ports,2024,cia_factbook,Qatar
+QAT,electricity_capacity_kw,11400000.0,kW,2023,cia_factbook,Qatar
+QAT,electricity_consumption_kwh,51965000000.0,kWh/yr,2023,cia_factbook,Qatar
+QAT,oil_production_bbl_day,1818000.0,bbl/day,2023,cia_factbook,Qatar
+QAT,oil_reserves_bbl,25244000000.0,bbl,2021,cia_factbook,Qatar
+QAT,military_expenditure_pct_gdp,5.0,percent of GDP,2023,cia_factbook,Qatar
+QAT,active_personnel,15000.0,persons,2025,cia_factbook,Qatar
+SAU,population,36544431.0,persons,2024,cia_factbook,Saudi Arabia
+SAU,population_male,20700838.0,persons,,cia_factbook,Saudi Arabia
+SAU,population_female,15843593.0,persons,,cia_factbook,Saudi Arabia
+SAU,gdp_ppp_usd_2021,2161000000000.0,USD (2021 dollars),2022,cia_factbook,Saudi Arabia
+SAU,gdp_official_usd,1238000000000.0,USD,2024,cia_factbook,Saudi Arabia
+SAU,labor_force,17168000.0,persons,2024,cia_factbook,Saudi Arabia
+SAU,railways_km,5410.0,km,2016,cia_factbook,Saudi Arabia
+SAU,airports,90.0,airports,2025,cia_factbook,Saudi Arabia
+SAU,ports,16.0,ports,2024,cia_factbook,Saudi Arabia
+SAU,electricity_capacity_kw,119620000.0,kW,2023,cia_factbook,Saudi Arabia
+SAU,electricity_consumption_kwh,383512000000.0,kWh/yr,2023,cia_factbook,Saudi Arabia
+SAU,oil_production_bbl_day,11174000.0,bbl/day,2023,cia_factbook,Saudi Arabia
+SAU,oil_reserves_bbl,258600000000.00003,bbl,2021,cia_factbook,Saudi Arabia
+SAU,military_expenditure_pct_gdp,7.1,percent of GDP,2024,cia_factbook,Saudi Arabia
+SAU,active_personnel,250000.0,persons,2025,cia_factbook,Saudi Arabia
+SYR,population,24261882.0,persons,2025,cia_factbook,Syria
+SYR,population_male,12183128.0,persons,,cia_factbook,Syria
+SYR,population_female,12078754.0,persons,,cia_factbook,Syria
+SYR,gdp_ppp_usd_2021,99338000000.0,USD (2021 dollars),2021,cia_factbook,Syria
+SYR,gdp_official_usd,19993000000.0,USD,2023,cia_factbook,Syria
+SYR,labor_force,6617000.0,persons,2024,cia_factbook,Syria
+SYR,railways_km,2052.0,km,2014,cia_factbook,Syria
+SYR,airports,42.0,airports,2025,cia_factbook,Syria
+SYR,ports,3.0,ports,2024,cia_factbook,Syria
+SYR,electricity_capacity_kw,9636000.0,kW,2023,cia_factbook,Syria
+SYR,electricity_consumption_kwh,15522000000.0,kWh/yr,2023,cia_factbook,Syria
+SYR,oil_production_bbl_day,65000.0,bbl/day,2023,cia_factbook,Syria
+SYR,oil_reserves_bbl,2500000000.0,bbl,2021,cia_factbook,Syria
+SYR,military_expenditure_pct_gdp,6.5,percent of GDP,2019,cia_factbook,Syria
+TUR,population,84625585.0,persons,2025,cia_factbook,Turkey
+TUR,population_male,42489277.0,persons,,cia_factbook,Turkey
+TUR,population_female,42136308.0,persons,,cia_factbook,Turkey
+TUR,gdp_ppp_usd_2021,2783000000000.0,USD (2021 dollars),2022,cia_factbook,Turkey
+TUR,gdp_official_usd,1323000000000.0,USD,2024,cia_factbook,Turkey
+TUR,labor_force,36081000.0,persons,2024,cia_factbook,Turkey
+TUR,railways_km,11497.0,km,2018,cia_factbook,Turkey
+TUR,airports,116.0,airports,2025,cia_factbook,Turkey
+TUR,ports,54.0,ports,2024,cia_factbook,Turkey
+TUR,electricity_capacity_kw,106281000.0,kW,2023,cia_factbook,Turkey
+TUR,electricity_consumption_kwh,285177000000.0,kWh/yr,2023,cia_factbook,Turkey
+TUR,coal_production_t,82534000.0,t/yr,2023,cia_factbook,Turkey
+TUR,coal_reserves_t,10975000000.0,t,2023,cia_factbook,Turkey
+TUR,oil_production_bbl_day,83000.0,bbl/day,2023,cia_factbook,Turkey
+TUR,oil_reserves_bbl,366000000.0,bbl,2021,cia_factbook,Turkey
+TUR,military_expenditure_pct_gdp,2.3,percent of GDP,2025,cia_factbook,Turkey
+TUR,active_personnel,495000.0,persons,2025,cia_factbook,Turkey
+PSX,population,3310554.0,persons,2025,cia_factbook,West Bank
+PSX,population_male,1682493.0,persons,,cia_factbook,West Bank
+PSX,population_female,1628061.0,persons,,cia_factbook,West Bank
+PSX,gdp_ppp_usd_2021,29016000000.0,USD (2021 dollars),2022,cia_factbook,West Bank
+PSX,gdp_official_usd,13711000000.0,USD,2024,cia_factbook,West Bank
+PSX,labor_force,1391000.0,persons,2022,cia_factbook,West Bank
+PSX,airports,1.0,airports,2025,cia_factbook,West Bank
+PSX,electricity_capacity_kw,352000.0,kW,2023,cia_factbook,West Bank
+PSX,electricity_consumption_kwh,6956000000.0,kWh/yr,2023,cia_factbook,West Bank
+PSX,active_personnel,28000.0,persons,2024,cia_factbook,West Bank
+YEM,population,34505496.0,persons,2025,cia_factbook,Yemen
+YEM,population_male,17275539.0,persons,,cia_factbook,Yemen
+YEM,population_female,17229957.0,persons,,cia_factbook,Yemen
+YEM,gdp_ppp_usd_2021,19294000000.0,USD (2021 dollars),2022,cia_factbook,Yemen
+YEM,gdp_official_usd,8278000000.0,USD,2024,cia_factbook,Yemen
+YEM,labor_force,7848000.0,persons,2024,cia_factbook,Yemen
+YEM,airports,37.0,airports,2025,cia_factbook,Yemen
+YEM,ports,10.0,ports,2024,cia_factbook,Yemen
+YEM,electricity_capacity_kw,1790000.0,kW,2023,cia_factbook,Yemen
+YEM,electricity_consumption_kwh,2579000000.0,kWh/yr,2023,cia_factbook,Yemen
+YEM,oil_production_bbl_day,15000.0,bbl/day,2023,cia_factbook,Yemen
+YEM,oil_reserves_bbl,3000000000.0,bbl,2021,cia_factbook,Yemen
+BMU,population,72800.0,persons,2024,cia_factbook,Bermuda
+BMU,population_male,35401.0,persons,,cia_factbook,Bermuda
+BMU,population_female,37399.0,persons,,cia_factbook,Bermuda
+BMU,gdp_ppp_usd_2021,6355000000.0,USD (2021 dollars),2022,cia_factbook,Bermuda
+BMU,gdp_official_usd,8980000000.0,USD,2024,cia_factbook,Bermuda
+BMU,airports,1.0,airports,2025,cia_factbook,Bermuda
+BMU,ports,4.0,ports,2024,cia_factbook,Bermuda
+BMU,electricity_capacity_kw,172000.0,kW,2023,cia_factbook,Bermuda
+BMU,electricity_consumption_kwh,590380000.0,kWh/yr,2023,cia_factbook,Bermuda
+BMU,active_personnel,350.0,persons,2025,cia_factbook,Bermuda
+CAN,population,39187155.0,persons,2025,cia_factbook,Canada
+CAN,population_male,19515416.0,persons,,cia_factbook,Canada
+CAN,population_female,19671739.0,persons,,cia_factbook,Canada
+CAN,gdp_ppp_usd_2021,2271000000000.0,USD (2021 dollars),2022,cia_factbook,Canada
+CAN,gdp_official_usd,2241000000000.0,USD,2024,cia_factbook,Canada
+CAN,labor_force,22868000.0,persons,2024,cia_factbook,Canada
+CAN,railways_km,49422.0,km,2021,cia_factbook,Canada
+CAN,airports,1459.0,airports,2025,cia_factbook,Canada
+CAN,ports,284.0,ports,2024,cia_factbook,Canada
+CAN,electricity_capacity_kw,161988000.0,kW,2023,cia_factbook,Canada
+CAN,electricity_consumption_kwh,555683000000.0,kWh/yr,2023,cia_factbook,Canada
+CAN,coal_production_t,50687000.0,t/yr,2023,cia_factbook,Canada
+CAN,coal_reserves_t,6582000000.0,t,2023,cia_factbook,Canada
+CAN,oil_production_bbl_day,5688000.0,bbl/day,2023,cia_factbook,Canada
+CAN,oil_reserves_bbl,170300000000.0,bbl,2021,cia_factbook,Canada
+CAN,military_expenditure_pct_gdp,2.0,percent of GDP,2025,cia_factbook,Canada
+CAN,active_personnel,75000.0,persons,2025,cia_factbook,Canada
+GRL,population,57751.0,persons,2024,cia_factbook,Greenland
+GRL,population_male,29843.0,persons,,cia_factbook,Greenland
+GRL,population_female,27908.0,persons,,cia_factbook,Greenland
+GRL,gdp_ppp_usd_2021,3926000000.0,USD (2021 dollars),2021,cia_factbook,Greenland
+GRL,gdp_official_usd,3327000000.0,USD,2023,cia_factbook,Greenland
+GRL,airports,25.0,airports,2025,cia_factbook,Greenland
+GRL,ports,23.0,ports,2024,cia_factbook,Greenland
+GRL,electricity_capacity_kw,190000.0,kW,2023,cia_factbook,Greenland
+GRL,electricity_consumption_kwh,534500000.0,kWh/yr,2023,cia_factbook,Greenland
+GRL,coal_reserves_t,383000000.0,t,2023,cia_factbook,Greenland
+MEX,population,130739927.0,persons,2024,cia_factbook,Mexico
+MEX,population_male,63899138.0,persons,,cia_factbook,Mexico
+MEX,population_female,66840789.0,persons,,cia_factbook,Mexico
+MEX,gdp_ppp_usd_2021,2751000000000.0,USD (2021 dollars),2022,cia_factbook,Mexico
+MEX,gdp_official_usd,1853000000000.0,USD,2024,cia_factbook,Mexico
+MEX,labor_force,60959000.0,persons,2024,cia_factbook,Mexico
+MEX,railways_km,23389.0,km,2017,cia_factbook,Mexico
+MEX,airports,1580.0,airports,2025,cia_factbook,Mexico
+MEX,ports,35.0,ports,2024,cia_factbook,Mexico
+MEX,electricity_capacity_kw,105586000.0,kW,2023,cia_factbook,Mexico
+MEX,electricity_consumption_kwh,332042000000.0,kWh/yr,2023,cia_factbook,Mexico
+MEX,coal_production_t,6296000.0,t/yr,2023,cia_factbook,Mexico
+MEX,coal_reserves_t,1160000000.0,t,2023,cia_factbook,Mexico
+MEX,oil_production_bbl_day,2101000.0,bbl/day,2023,cia_factbook,Mexico
+MEX,oil_reserves_bbl,5786000000.0,bbl,2021,cia_factbook,Mexico
+MEX,military_expenditure_pct_gdp,0.9,percent of GDP,2024,cia_factbook,Mexico
+MEX,active_personnel,260000.0,persons,2025,cia_factbook,Mexico
+SPM,population,5070.0,persons,2025,cia_factbook,Saint Pierre and Miquelon
+SPM,population_male,2442.0,persons,,cia_factbook,Saint Pierre and Miquelon
+SPM,population_female,2628.0,persons,,cia_factbook,Saint Pierre and Miquelon
+SPM,gdp_ppp_usd_2021,261300000.0,USD (2021 dollars),2015,cia_factbook,Saint Pierre and Miquelon
+SPM,gdp_official_usd,261300000.0,USD,2015,cia_factbook,Saint Pierre and Miquelon
+SPM,airports,2.0,airports,2025,cia_factbook,Saint Pierre and Miquelon
+SPM,ports,2.0,ports,2024,cia_factbook,Saint Pierre and Miquelon
+SPM,electricity_capacity_kw,26000.0,kW,2023,cia_factbook,Saint Pierre and Miquelon
+SPM,electricity_consumption_kwh,48714000.0,kWh/yr,2023,cia_factbook,Saint Pierre and Miquelon
+USA,population,338016259.0,persons,2025,cia_factbook,United States
+USA,population_male,167543554.0,persons,,cia_factbook,United States
+USA,population_female,170472705.0,persons,,cia_factbook,United States
+USA,gdp_ppp_usd_2021,24276000000000.0,USD (2021 dollars),2022,cia_factbook,United States
+USA,gdp_official_usd,29185000000000.0,USD,2024,cia_factbook,United States
+USA,labor_force,174174000.0,persons,2024,cia_factbook,United States
+USA,railways_km,293564.2,km,2014,cia_factbook,United States
+USA,airports,16116.0,airports,2025,cia_factbook,United States
+USA,ports,666.0,ports,2024,cia_factbook,United States
+USA,electricity_capacity_kw,1235000000.0,kW,2023,cia_factbook,United States
+USA,electricity_consumption_kwh,4085000000000.0,kWh/yr,2023,cia_factbook,United States
+USA,coal_production_t,534234000.00000006,t/yr,2023,cia_factbook,United States
+USA,coal_reserves_t,247883000000.0,t,2023,cia_factbook,United States
+USA,oil_production_bbl_day,20953000.0,bbl/day,2023,cia_factbook,United States
+USA,oil_reserves_bbl,38212000000.0,bbl,2021,cia_factbook,United States
+USA,military_expenditure_pct_gdp,3.2,percent of GDP,2025,cia_factbook,United States
+ARG,population,45418098.0,persons,2025,cia_factbook,Argentina
+ARG,population_male,22535980.0,persons,,cia_factbook,Argentina
+ARG,population_female,22882118.0,persons,,cia_factbook,Argentina
+ARG,gdp_ppp_usd_2021,1255000000000.0,USD (2021 dollars),2022,cia_factbook,Argentina
+ARG,gdp_official_usd,633267000000.0,USD,2024,cia_factbook,Argentina
+ARG,labor_force,22286000.0,persons,2024,cia_factbook,Argentina
+ARG,railways_km,17866.0,km,2018,cia_factbook,Argentina
+ARG,airports,764.0,airports,2025,cia_factbook,Argentina
+ARG,ports,37.0,ports,2024,cia_factbook,Argentina
+ARG,electricity_capacity_kw,47631000.0,kW,2023,cia_factbook,Argentina
+ARG,electricity_consumption_kwh,114667000000.0,kWh/yr,2023,cia_factbook,Argentina
+ARG,coal_production_t,869000.0,t/yr,2023,cia_factbook,Argentina
+ARG,coal_reserves_t,799999000.0,t,2023,cia_factbook,Argentina
+ARG,oil_production_bbl_day,807000.0,bbl/day,2023,cia_factbook,Argentina
+ARG,oil_reserves_bbl,2483000000.0,bbl,2021,cia_factbook,Argentina
+ARG,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Argentina
+ARG,active_personnel,75000.0,persons,2025,cia_factbook,Argentina
+BOL,population,12436103.0,persons,2025,cia_factbook,Bolivia
+BOL,population_male,6257914.0,persons,,cia_factbook,Bolivia
+BOL,population_female,6178189.0,persons,,cia_factbook,Bolivia
+BOL,gdp_ppp_usd_2021,116927000000.0,USD (2021 dollars),2022,cia_factbook,Bolivia
+BOL,gdp_official_usd,49668000000.0,USD,2024,cia_factbook,Bolivia
+BOL,labor_force,6859000.0,persons,2024,cia_factbook,Bolivia
+BOL,railways_km,3960.0,km,2019,cia_factbook,Bolivia
+BOL,airports,201.0,airports,2025,cia_factbook,Bolivia
+BOL,electricity_capacity_kw,4375000.0,kW,2023,cia_factbook,Bolivia
+BOL,electricity_consumption_kwh,10863000000.0,kWh/yr,2023,cia_factbook,Bolivia
+BOL,coal_reserves_t,1000000.0,t,2023,cia_factbook,Bolivia
+BOL,oil_production_bbl_day,58000.0,bbl/day,2023,cia_factbook,Bolivia
+BOL,oil_reserves_bbl,240900000.0,bbl,2021,cia_factbook,Bolivia
+BOL,military_expenditure_pct_gdp,1.2,percent of GDP,2024,cia_factbook,Bolivia
+BOL,active_personnel,35000.0,persons,2025,cia_factbook,Bolivia
+BRA,population,221359387.0,persons,2025,cia_factbook,Brazil
+BRA,population_male,108753532.0,persons,,cia_factbook,Brazil
+BRA,population_female,112605855.0,persons,,cia_factbook,Brazil
+BRA,gdp_ppp_usd_2021,3902000000000.0,USD (2021 dollars),2022,cia_factbook,Brazil
+BRA,gdp_official_usd,2178999999999.9998,USD,2024,cia_factbook,Brazil
+BRA,labor_force,106790000.0,persons,2024,cia_factbook,Brazil
+BRA,railways_km,29849.9,km,2014,cia_factbook,Brazil
+BRA,airports,5297.0,airports,2025,cia_factbook,Brazil
+BRA,ports,45.0,ports,2024,cia_factbook,Brazil
+BRA,electricity_capacity_kw,240251000.0,kW,2023,cia_factbook,Brazil
+BRA,electricity_consumption_kwh,608451000000.0,kWh/yr,2023,cia_factbook,Brazil
+BRA,coal_production_t,15556000.0,t/yr,2023,cia_factbook,Brazil
+BRA,coal_reserves_t,6596000000.0,t,2023,cia_factbook,Brazil
+BRA,oil_production_bbl_day,4221000.0,bbl/day,2023,cia_factbook,Brazil
+BRA,oil_reserves_bbl,12715000000.0,bbl,2021,cia_factbook,Brazil
+BRA,military_expenditure_pct_gdp,1.1,percent of GDP,2024,cia_factbook,Brazil
+BRA,active_personnel,360000.0,persons,2025,cia_factbook,Brazil
+CHL,population,19091343.0,persons,2025,cia_factbook,Chile
+CHL,population_male,9379883.0,persons,,cia_factbook,Chile
+CHL,population_female,9711460.0,persons,,cia_factbook,Chile
+CHL,gdp_ppp_usd_2021,578173000000.0,USD (2021 dollars),2022,cia_factbook,Chile
+CHL,gdp_official_usd,330267000000.0,USD,2024,cia_factbook,Chile
+CHL,labor_force,10088000.0,persons,2024,cia_factbook,Chile
+CHL,railways_km,7281.5,km,2014,cia_factbook,Chile
+CHL,airports,379.0,airports,2025,cia_factbook,Chile
+CHL,ports,39.0,ports,2024,cia_factbook,Chile
+CHL,electricity_capacity_kw,39238000.0,kW,2023,cia_factbook,Chile
+CHL,electricity_consumption_kwh,83295000000.0,kWh/yr,2023,cia_factbook,Chile
+CHL,coal_production_t,474000.0,t/yr,2023,cia_factbook,Chile
+CHL,coal_reserves_t,1181000000.0,t,2023,cia_factbook,Chile
+CHL,oil_production_bbl_day,11000.0,bbl/day,2023,cia_factbook,Chile
+CHL,oil_reserves_bbl,150000000.0,bbl,2021,cia_factbook,Chile
+CHL,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Chile
+CHL,active_personnel,70000.0,persons,2025,cia_factbook,Chile
+COL,population,49842298.0,persons,2025,cia_factbook,Colombia
+COL,population_male,24320959.0,persons,,cia_factbook,Colombia
+COL,population_female,25521339.0,persons,,cia_factbook,Colombia
+COL,gdp_ppp_usd_2021,955016000000.0,USD (2021 dollars),2022,cia_factbook,Colombia
+COL,gdp_official_usd,418542000000.0,USD,2024,cia_factbook,Colombia
+COL,labor_force,26822000.0,persons,2024,cia_factbook,Colombia
+COL,railways_km,2141.0,km,2019,cia_factbook,Colombia
+COL,airports,661.0,airports,2025,cia_factbook,Colombia
+COL,ports,14.0,ports,2024,cia_factbook,Colombia
+COL,electricity_capacity_kw,21053000.0,kW,2023,cia_factbook,Colombia
+COL,electricity_consumption_kwh,82309000000.0,kWh/yr,2023,cia_factbook,Colombia
+COL,coal_production_t,52376000.0,t/yr,2023,cia_factbook,Colombia
+COL,coal_reserves_t,4554000000.0,t,2023,cia_factbook,Colombia
+COL,oil_production_bbl_day,800000.0,bbl/day,2023,cia_factbook,Colombia
+COL,oil_reserves_bbl,2036000000.0,bbl,2021,cia_factbook,Colombia
+COL,military_expenditure_pct_gdp,3.4,percent of GDP,2024,cia_factbook,Colombia
+COL,active_personnel,260000.0,persons,2025,cia_factbook,Colombia
+ECU,population,18479841.0,persons,2025,cia_factbook,Ecuador
+ECU,population_male,9097614.0,persons,,cia_factbook,Ecuador
+ECU,population_female,9382227.0,persons,,cia_factbook,Ecuador
+ECU,gdp_ppp_usd_2021,252861000000.0,USD (2021 dollars),2022,cia_factbook,Ecuador
+ECU,gdp_official_usd,124676000000.0,USD,2024,cia_factbook,Ecuador
+ECU,labor_force,8821000.0,persons,2024,cia_factbook,Ecuador
+ECU,railways_km,965.0,km,2022,cia_factbook,Ecuador
+ECU,airports,317.0,airports,2025,cia_factbook,Ecuador
+ECU,ports,6.0,ports,2024,cia_factbook,Ecuador
+ECU,electricity_capacity_kw,8438000.0,kW,2023,cia_factbook,Ecuador
+ECU,electricity_consumption_kwh,29305000000.0,kWh/yr,2023,cia_factbook,Ecuador
+ECU,coal_reserves_t,24000000.0,t,2023,cia_factbook,Ecuador
+ECU,oil_production_bbl_day,480000.0,bbl/day,2023,cia_factbook,Ecuador
+ECU,oil_reserves_bbl,8273000000.0,bbl,2021,cia_factbook,Ecuador
+ECU,military_expenditure_pct_gdp,2.2,percent of GDP,2024,cia_factbook,Ecuador
+ECU,active_personnel,40000.0,persons,2025,cia_factbook,Ecuador
+FLK,population,3142.0,persons,2021,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,population_male,1645.0,persons,,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,population_female,1497.0,persons,,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,gdp_official_usd,206400000.0,USD,2015,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,airports,34.0,airports,2025,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,ports,1.0,ports,2024,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,electricity_capacity_kw,10000.0,kW,2023,cia_factbook,Falkland Islands (Islas Malvinas)
+FLK,electricity_consumption_kwh,18257000.0,kWh/yr,2023,cia_factbook,Falkland Islands (Islas Malvinas)
+GUY,population,794099.0,persons,2024,cia_factbook,Guyana
+GUY,population_male,405244.0,persons,,cia_factbook,Guyana
+GUY,population_female,388855.0,persons,,cia_factbook,Guyana
+GUY,gdp_ppp_usd_2021,30457000000.0,USD (2021 dollars),2022,cia_factbook,Guyana
+GUY,gdp_official_usd,24836000000.0,USD,2024,cia_factbook,Guyana
+GUY,labor_force,292200.0,persons,2024,cia_factbook,Guyana
+GUY,airports,55.0,airports,2025,cia_factbook,Guyana
+GUY,ports,3.0,ports,2024,cia_factbook,Guyana
+GUY,electricity_capacity_kw,259000.0,kW,2023,cia_factbook,Guyana
+GUY,electricity_consumption_kwh,1070000000.0000001,kWh/yr,2023,cia_factbook,Guyana
+GUY,oil_production_bbl_day,391000.0,bbl/day,2023,cia_factbook,Guyana
+GUY,military_expenditure_pct_gdp,0.9,percent of GDP,2024,cia_factbook,Guyana
+GUY,active_personnel,3500.0,persons,2025,cia_factbook,Guyana
+SUR,population,653605.0,persons,2025,cia_factbook,Suriname
+SUR,population_male,323747.0,persons,,cia_factbook,Suriname
+SUR,population_female,329858.0,persons,,cia_factbook,Suriname
+SUR,gdp_ppp_usd_2021,11680000000.0,USD (2021 dollars),2022,cia_factbook,Suriname
+SUR,gdp_official_usd,4714000000.0,USD,2024,cia_factbook,Suriname
+SUR,labor_force,255500.0,persons,2024,cia_factbook,Suriname
+SUR,airports,55.0,airports,2025,cia_factbook,Suriname
+SUR,ports,4.0,ports,2024,cia_factbook,Suriname
+SUR,electricity_capacity_kw,537000.0,kW,2023,cia_factbook,Suriname
+SUR,electricity_consumption_kwh,1896000000.0,kWh/yr,2023,cia_factbook,Suriname
+SUR,oil_production_bbl_day,14000.0,bbl/day,2023,cia_factbook,Suriname
+SUR,oil_reserves_bbl,89000000.0,bbl,2021,cia_factbook,Suriname
+SUR,military_expenditure_pct_gdp,1.2,percent of GDP,2019,cia_factbook,Suriname
+PRY,population,7604044.0,persons,2025,cia_factbook,Paraguay
+PRY,population_male,3809407.0,persons,,cia_factbook,Paraguay
+PRY,population_female,3794637.0,persons,,cia_factbook,Paraguay
+PRY,gdp_ppp_usd_2021,103159000000.0,USD (2021 dollars),2022,cia_factbook,Paraguay
+PRY,gdp_official_usd,44458000000.0,USD,2024,cia_factbook,Paraguay
+PRY,labor_force,3502000.0,persons,2024,cia_factbook,Paraguay
+PRY,railways_km,30.0,km,2014,cia_factbook,Paraguay
+PRY,airports,83.0,airports,2025,cia_factbook,Paraguay
+PRY,ports,1.0,ports,2024,cia_factbook,Paraguay
+PRY,electricity_capacity_kw,8928000.0,kW,2023,cia_factbook,Paraguay
+PRY,electricity_consumption_kwh,14835000000.0,kWh/yr,2023,cia_factbook,Paraguay
+PRY,oil_production_bbl_day,2000.0,bbl/day,2023,cia_factbook,Paraguay
+PRY,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,Paraguay
+PRY,active_personnel,15000.0,persons,2025,cia_factbook,Paraguay
+PER,population,32768614.0,persons,2025,cia_factbook,Peru
+PER,population_male,16016448.0,persons,,cia_factbook,Peru
+PER,population_female,16752166.0,persons,,cia_factbook,Peru
+PER,gdp_ppp_usd_2021,520871999999.99994,USD (2021 dollars),2022,cia_factbook,Peru
+PER,gdp_official_usd,289222000000.0,USD,2024,cia_factbook,Peru
+PER,labor_force,18918000.0,persons,2024,cia_factbook,Peru
+PER,railways_km,1854.4,km,2017,cia_factbook,Peru
+PER,airports,174.0,airports,2025,cia_factbook,Peru
+PER,ports,20.0,ports,2024,cia_factbook,Peru
+PER,electricity_capacity_kw,16164000.000000002,kW,2023,cia_factbook,Peru
+PER,electricity_consumption_kwh,53300000000.0,kWh/yr,2023,cia_factbook,Peru
+PER,coal_production_t,1382000.0,t/yr,2023,cia_factbook,Peru
+PER,coal_reserves_t,1567000000.0,t,2023,cia_factbook,Peru
+PER,oil_production_bbl_day,118000.0,bbl/day,2023,cia_factbook,Peru
+PER,oil_reserves_bbl,858890000.0,bbl,2021,cia_factbook,Peru
+PER,military_expenditure_pct_gdp,0.8,percent of GDP,2024,cia_factbook,Peru
+PER,active_personnel,85000.0,persons,2025,cia_factbook,Peru
+SGS,ports,3.0,ports,2024,cia_factbook,South Georgia and South Sandwich Islands
+URY,population,3449444.0,persons,2025,cia_factbook,Uruguay
+URY,population_male,1678419.0,persons,,cia_factbook,Uruguay
+URY,population_female,1771025.0,persons,,cia_factbook,Uruguay
+URY,gdp_ppp_usd_2021,104456000000.0,USD (2021 dollars),2022,cia_factbook,Uruguay
+URY,gdp_official_usd,80962000000.0,USD,2024,cia_factbook,Uruguay
+URY,labor_force,1768000.0,persons,2024,cia_factbook,Uruguay
+URY,railways_km,1673.0,km,2016,cia_factbook,Uruguay
+URY,airports,65.0,airports,2025,cia_factbook,Uruguay
+URY,ports,8.0,ports,2024,cia_factbook,Uruguay
+URY,electricity_capacity_kw,5682000.0,kW,2023,cia_factbook,Uruguay
+URY,electricity_consumption_kwh,9826000000.0,kWh/yr,2023,cia_factbook,Uruguay
+URY,oil_production_bbl_day,400.0,bbl/day,2023,cia_factbook,Uruguay
+URY,military_expenditure_pct_gdp,2.1,percent of GDP,2024,cia_factbook,Uruguay
+URY,active_personnel,23000.0,persons,2025,cia_factbook,Uruguay
+VEN,population,31755435.0,persons,2025,cia_factbook,Venezuela
+VEN,population_male,15808263.0,persons,,cia_factbook,Venezuela
+VEN,population_female,15947172.0,persons,,cia_factbook,Venezuela
+VEN,gdp_ppp_usd_2021,98768000000.0,USD (2021 dollars),2021,cia_factbook,Venezuela
+VEN,gdp_official_usd,139395000000.0,USD,2023,cia_factbook,Venezuela
+VEN,labor_force,11136000.0,persons,2024,cia_factbook,Venezuela
+VEN,railways_km,447.0,km,2014,cia_factbook,Venezuela
+VEN,airports,509.0,airports,2025,cia_factbook,Venezuela
+VEN,ports,31.0,ports,2024,cia_factbook,Venezuela
+VEN,electricity_capacity_kw,33493000.000000004,kW,2023,cia_factbook,Venezuela
+VEN,electricity_consumption_kwh,56493000000.0,kWh/yr,2023,cia_factbook,Venezuela
+VEN,coal_production_t,149000.0,t/yr,2023,cia_factbook,Venezuela
+VEN,coal_reserves_t,730999000.0,t,2023,cia_factbook,Venezuela
+VEN,oil_production_bbl_day,801000.0,bbl/day,2023,cia_factbook,Venezuela
+VEN,oil_reserves_bbl,303806000000.0,bbl,2021,cia_factbook,Venezuela
+VEN,military_expenditure_pct_gdp,0.6,percent of GDP,2024,cia_factbook,Venezuela
+VEN,active_personnel,150000.0,persons,2025,cia_factbook,Venezuela
+AFG,population,49474805.0,persons,2025,cia_factbook,Afghanistan
+AFG,population_male,25051967.0,persons,,cia_factbook,Afghanistan
+AFG,population_female,24422838.0,persons,,cia_factbook,Afghanistan
+AFG,gdp_ppp_usd_2021,85768000000.0,USD (2021 dollars),2021,cia_factbook,Afghanistan
+AFG,gdp_official_usd,17152000000.000002,USD,2023,cia_factbook,Afghanistan
+AFG,labor_force,9133000.0,persons,2024,cia_factbook,Afghanistan
+AFG,airports,68.0,airports,2025,cia_factbook,Afghanistan
+AFG,electricity_capacity_kw,627000.0,kW,2023,cia_factbook,Afghanistan
+AFG,electricity_consumption_kwh,6468000000.0,kWh/yr,2023,cia_factbook,Afghanistan
+AFG,coal_production_t,767000.0,t/yr,2023,cia_factbook,Afghanistan
+AFG,coal_reserves_t,66000000.0,t,2023,cia_factbook,Afghanistan
+AFG,military_expenditure_pct_gdp,3.3,percent of GDP,2019,cia_factbook,Afghanistan
+BGD,population,174370536.0,persons,2025,cia_factbook,Bangladesh
+BGD,population_male,83908720.0,persons,,cia_factbook,Bangladesh
+BGD,population_female,90461816.0,persons,,cia_factbook,Bangladesh
+BGD,gdp_ppp_usd_2021,1336000000000.0,USD (2021 dollars),2022,cia_factbook,Bangladesh
+BGD,gdp_official_usd,450119000000.0,USD,2024,cia_factbook,Bangladesh
+BGD,labor_force,77355000.0,persons,2024,cia_factbook,Bangladesh
+BGD,railways_km,2460.0,km,2014,cia_factbook,Bangladesh
+BGD,airports,17.0,airports,2025,cia_factbook,Bangladesh
+BGD,ports,2.0,ports,2024,cia_factbook,Bangladesh
+BGD,electricity_capacity_kw,22699000.0,kW,2023,cia_factbook,Bangladesh
+BGD,electricity_consumption_kwh,107285000000.0,kWh/yr,2023,cia_factbook,Bangladesh
+BGD,coal_production_t,767000.0,t/yr,2023,cia_factbook,Bangladesh
+BGD,coal_reserves_t,3260000000.0,t,2023,cia_factbook,Bangladesh
+BGD,oil_production_bbl_day,13000.0,bbl/day,2023,cia_factbook,Bangladesh
+BGD,oil_reserves_bbl,28000000.0,bbl,2021,cia_factbook,Bangladesh
+BGD,military_expenditure_pct_gdp,0.9,percent of GDP,2024,cia_factbook,Bangladesh
+BGD,active_personnel,170000.0,persons,2025,cia_factbook,Bangladesh
+BTN,population,892877.0,persons,2025,cia_factbook,Bhutan
+BTN,population_male,461679.0,persons,,cia_factbook,Bhutan
+BTN,population_female,431198.0,persons,,cia_factbook,Bhutan
+BTN,gdp_ppp_usd_2021,10437000000.0,USD (2021 dollars),2021,cia_factbook,Bhutan
+BTN,gdp_official_usd,3019000000.0,USD,2023,cia_factbook,Bhutan
+BTN,labor_force,406500.0,persons,2024,cia_factbook,Bhutan
+BTN,airports,4.0,airports,2025,cia_factbook,Bhutan
+BTN,electricity_capacity_kw,2344000.0,kW,2023,cia_factbook,Bhutan
+BTN,electricity_consumption_kwh,11914000000.0,kWh/yr,2023,cia_factbook,Bhutan
+BTN,coal_production_t,4000.0,t/yr,2023,cia_factbook,Bhutan
+BTN,active_personnel,8000.0,persons,2025,cia_factbook,Bhutan
+LKA,population,22050561.0,persons,2025,cia_factbook,Sri Lanka
+LKA,population_male,10668528.0,persons,,cia_factbook,Sri Lanka
+LKA,population_female,11382033.0,persons,,cia_factbook,Sri Lanka
+LKA,gdp_ppp_usd_2021,293878000000.0,USD (2021 dollars),2022,cia_factbook,Sri Lanka
+LKA,gdp_official_usd,98963000000.0,USD,2024,cia_factbook,Sri Lanka
+LKA,labor_force,8499000.0,persons,2024,cia_factbook,Sri Lanka
+LKA,railways_km,1562.0,km,2016,cia_factbook,Sri Lanka
+LKA,airports,18.0,airports,2025,cia_factbook,Sri Lanka
+LKA,ports,6.0,ports,2024,cia_factbook,Sri Lanka
+LKA,electricity_capacity_kw,5326000.0,kW,2023,cia_factbook,Sri Lanka
+LKA,electricity_consumption_kwh,15763000000.0,kWh/yr,2023,cia_factbook,Sri Lanka
+LKA,military_expenditure_pct_gdp,1.5,percent of GDP,2024,cia_factbook,Sri Lanka
+LKA,active_personnel,210000.0,persons,2025,cia_factbook,Sri Lanka
+IND,population,1419316933.0,persons,2025,cia_factbook,India
+IND,population_male,730902574.0,persons,,cia_factbook,India
+IND,population_female,688414359.0,persons,,cia_factbook,India
+IND,gdp_ppp_usd_2021,12251000000000.0,USD (2021 dollars),2022,cia_factbook,India
+IND,gdp_official_usd,3913000000000.0,USD,2024,cia_factbook,India
+IND,labor_force,607691000.0,persons,2024,cia_factbook,India
+IND,railways_km,65554.0,km,2014,cia_factbook,India
+IND,airports,315.0,airports,2025,cia_factbook,India
+IND,ports,56.0,ports,2024,cia_factbook,India
+IND,electricity_capacity_kw,499136000.0,kW,2023,cia_factbook,India
+IND,electricity_consumption_kwh,1500000000000.0,kWh/yr,2023,cia_factbook,India
+IND,coal_production_t,1020000000.0,t/yr,2023,cia_factbook,India
+IND,coal_reserves_t,127727000000.0,t,2023,cia_factbook,India
+IND,oil_production_bbl_day,822000.0,bbl/day,2023,cia_factbook,India
+IND,oil_reserves_bbl,4605000000.0,bbl,2021,cia_factbook,India
+IND,military_expenditure_pct_gdp,2.0,percent of GDP,2024,cia_factbook,India
+IOT,airports,1.0,airports,2025,cia_factbook,none
+IOT,ports,1.0,ports,2024,cia_factbook,none
+MDV,population,388858.0,persons,2024,cia_factbook,Maldives
+MDV,population_male,197739.0,persons,,cia_factbook,Maldives
+MDV,population_female,191119.0,persons,,cia_factbook,Maldives
+MDV,gdp_ppp_usd_2021,11194000000.0,USD (2021 dollars),2022,cia_factbook,Maldives
+MDV,gdp_official_usd,6975000000.0,USD,2024,cia_factbook,Maldives
+MDV,labor_force,270300.0,persons,2024,cia_factbook,Maldives
+MDV,airports,20.0,airports,2025,cia_factbook,Maldives
+MDV,ports,1.0,ports,2024,cia_factbook,Maldives
+MDV,electricity_capacity_kw,432000.0,kW,2023,cia_factbook,Maldives
+MDV,electricity_consumption_kwh,821397000.0,kWh/yr,2023,cia_factbook,Maldives
+MDV,active_personnel,4000.0,persons,2025,cia_factbook,Maldives
+NPL,population,31334402.0,persons,2025,cia_factbook,Nepal
+NPL,population_male,15352706.0,persons,,cia_factbook,Nepal
+NPL,population_female,15981696.0,persons,,cia_factbook,Nepal
+NPL,gdp_ppp_usd_2021,141546000000.0,USD (2021 dollars),2022,cia_factbook,Nepal
+NPL,gdp_official_usd,42914000000.0,USD,2024,cia_factbook,Nepal
+NPL,labor_force,8435000.0,persons,2024,cia_factbook,Nepal
+NPL,railways_km,59.0,km,2018,cia_factbook,Nepal
+NPL,airports,51.0,airports,2025,cia_factbook,Nepal
+NPL,electricity_capacity_kw,2853000.0,kW,2023,cia_factbook,Nepal
+NPL,electricity_consumption_kwh,9806000000.0,kWh/yr,2023,cia_factbook,Nepal
+NPL,coal_production_t,9000.0,t/yr,2023,cia_factbook,Nepal
+NPL,coal_reserves_t,8000000.0,t,2023,cia_factbook,Nepal
+NPL,military_expenditure_pct_gdp,1.0,percent of GDP,2024,cia_factbook,Nepal
+NPL,active_personnel,95000.0,persons,2025,cia_factbook,Nepal
+PAK,population,257047044.0,persons,2025,cia_factbook,Pakistan
+PAK,population_male,130727015.0,persons,,cia_factbook,Pakistan
+PAK,population_female,126320029.0,persons,,cia_factbook,Pakistan
+PAK,gdp_ppp_usd_2021,1347000000000.0,USD (2021 dollars),2022,cia_factbook,Pakistan
+PAK,gdp_official_usd,373072000000.0,USD,2024,cia_factbook,Pakistan
+PAK,labor_force,83644000.0,persons,2024,cia_factbook,Pakistan
+PAK,railways_km,11881.0,km,2021,cia_factbook,Pakistan
+PAK,airports,117.0,airports,2025,cia_factbook,Pakistan
+PAK,ports,3.0,ports,2024,cia_factbook,Pakistan
+PAK,electricity_capacity_kw,43512000.0,kW,2023,cia_factbook,Pakistan
+PAK,electricity_consumption_kwh,145357000000.0,kWh/yr,2023,cia_factbook,Pakistan
+PAK,coal_production_t,13765000.0,t/yr,2023,cia_factbook,Pakistan
+PAK,coal_reserves_t,2857000000.0,t,2023,cia_factbook,Pakistan
+PAK,oil_production_bbl_day,91000.0,bbl/day,2023,cia_factbook,Pakistan
+PAK,oil_reserves_bbl,540000000.0,bbl,2021,cia_factbook,Pakistan
+PAK,military_expenditure_pct_gdp,2.5,percent of GDP,2024,cia_factbook,Pakistan
+PAK,active_personnel,650000.0,persons,2025,cia_factbook,Pakistan

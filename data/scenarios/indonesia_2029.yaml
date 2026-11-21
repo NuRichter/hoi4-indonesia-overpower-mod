@@ -1,0 +1,134 @@
+# Indonesia 2029 — USER-DEFINED FICTIONAL SCENARIO (layer B, scenario_assumption)
+# Source: user specification of 2026-11-21 ("Revisi total untuk mod nya") and Operation Garuda §7.
+# These are alternate-history gameplay assumptions, NOT claims about real Indonesian capabilities.
+# Every value keeps the user's wording in `as_stated`. Ambiguities are flagged instead of resolved silently.
+meta:
+  country: IDN
+  tag: INS
+  reference_date: 2029-01-01
+  layer: scenario
+  source: user_specification_2026-11-21
+  confidence: scenario_defined
+
+population:
+  total: {value: 295400000, unit: persons, as_stated: "Populasi: 295.400.000"}
+  male_share: {value: 0.51, unit: fraction}
+  female_share: {value: 0.49, unit: fraction}
+
+personnel:
+  total_military: {value: 9700000, unit: persons, as_stated: "Total Personel: 9,700,000"}
+  active: {value: 2500000, unit: persons}
+  reserve: {value: 7200000, unit: persons}
+  annual_mobilization_potential: {value: 80000000, unit: persons/yr, as_stated: "Potential Mobilize: Maksimal 80 juta dalam setahun",
+    notes: "potential; actual mobilisation governed by data/scenarios/mobilization.yaml (ceiling 90,000,000)"}
+
+land:
+  tanks: {value: 17300, unit: vehicles}
+  armored_vehicles: {value: 550000, unit: vehicles}
+  artillery_and_mortars: {value: 157200, unit: pieces, as_stated: "Artilleries and Mortars (include pocket mortar)"}
+  mobile_launchers_non_icbm: {value: 13300, unit: launchers}
+  icbm_mobile_launchers: {value: 10000, unit: launchers}
+  icbm_silo_tubes: {value: 79030, unit: launch tubes}
+  icbm_silo_sites: {value: 3400, unit: sites}
+
+air:
+  total_excluding_drones: {value: 31797, unit: airframes,
+    generation_mix: {gen3: 0.05, gen4: 0.10, gen5: 0.45, gen6: 0.30, gen7: 0.10},
+    reconciliation: "8190+1940+677+1510+590+6890+12000 = 31797 (subtypes reconcile exactly; helicopters included)"}
+  fighters: {value: 8190, unit: airframes}
+  attack: {value: 1940, unit: airframes}
+  tankers: {value: 677, unit: airframes}
+  transports: {value: 1510, unit: airframes}
+  radar_aew: {value: 590, unit: airframes}
+  attack_helicopters: {value: 6890, unit: airframes}
+  helicopters: {value: 12000, unit: airframes}
+  drones_all_types: {value: 790000, unit: airframes}
+
+naval:
+  aircraft_carriers: {operational: 7, in_development: 8}
+  helicopter_carriers: {operational: 21, in_development: 11}
+  drone_carriers: {operational: 32, in_development: 52}
+  motherships:
+    value: 5
+    notes: "science-fiction strategic assets (3 km x 2 km x 350 m); represented as custom gameplay entities"
+    locations: [point_nemo, south_atlantic, far_south_pacific_near_antarctica, far_south_atlantic_near_antarctica, indian_ocean]
+  destroyers: {value: 541}
+  frigates: {value: 201}
+  corvettes: {value: 239}
+  submarines: {value: 1120}
+  tankers_logistics: {value: 167}
+  other_vessels: {value: 1700, as_stated: "Another ships: ~1.700", precision: approximate}
+  deployments_2029:
+    submarines_atlantic: 300
+    submarines_north_america_west_coast: 100
+    submarines_arctic: 40
+    surface_fleets: [indian_ocean, pacific]
+
+munitions:
+  icbm_conventional:
+    value: 131000
+    unit: missiles
+    yield_tnt_equivalent_kt: [3, 25]
+    nuclear: false
+    notes: "Conventional (non-nuclear) per user. Modelled as ballistic-missile equipment, never as HOI4 nukes (ADR-007)."
+  missiles_all_types: {value: 1200000, unit: rounds,
+    ambiguity: "May or may not include the 131,000 ICBMs. Model treats them as SEPARATE (no double counting): 1,200,000 non-ICBM missiles."}
+  small_arms_ammunition: {value: 55000000000, unit: rounds}
+  artillery_ammunition: {value: 7000000, unit: rounds}
+  weapons_all_types: {value: 55640000, unit: weapons, as_stated: "Total semua jenis Senjata: 55.640.000",
+    ambiguity: "Category not defined. Model maps it to small arms (infantry_equipment, 1 unit = 1 weapon)."}
+  special_weapons: ["DIA EMP Device"]
+  nuclear_warheads: {value: null, notes: "NOT specified by the user. Runtime parameter P29_INS_NUCLEAR_WARHEADS defaults to 0 (ADR-007)."}
+
+logistics_endurance_2039_targets:   # explicitly stated as 2039 targets by the user
+  food: {years: 200, basis: "4 meals per person per day"}
+  water: {years: 500, basis: "6 litres per person per day"}
+  crude_oil: {years: 120, basis: "40 litres per person per day", plus_inventory_bbl: 1000000000, notes: "partly synthetic"}
+  steel_concrete_nickel: {years: 600, basis: "intensive use"}
+  coal: {years: 90, basis: "intensive use"}
+  war_economy_endurance: {years: [70, 120], basis: "attrition war vs NATO + Pacific allies"}
+
+space:
+  spacecraft: 2920
+  satellites_civil: 1190
+  satellites_military: 454
+  moon_personnel: 105000
+  mars_personnel: 12250
+
+infrastructure:
+  waterways_km: 30000
+  railways_km: 122000
+  roadways_km: 7200000
+  power_plants_conventional: 332
+  power_plants_nuclear: 103
+  water_refineries: 543
+  oil_refineries: 432
+  ports_including_airports: 1293
+  war_factories_land: 345
+  war_factories_ship_docks: 87
+  war_factories_aircraft: 102
+  war_factories_spacecraft: 21
+  factories_ammunition: 210
+  factories_rockets_missiles: 100
+  factories_food_chain: 3200
+  factories_water_chain: 489
+  supply_chain_buildings: 10200
+  data_centers: 2120
+  semiconductor_buildings: 19
+
+technology_indicators:   # narrative indicators, mapped to research/modifiers, not physical quantities
+  ai_lead_years: 69
+  quantum_lead_years: 7
+  cyber_lead_years: 19
+  semiconductor_node_nm: 0.5
+  semiconductor_supply_chain_self_sufficiency: 0.90
+  radar_lead_years: 50
+
+military_doctrine: "Ketahanan Atrisi"
+global_firepower_rank_claim: {value: 3, notes: "user narrative: would be 1 without nuclear arsenal weighting"}
+
+# Engine parameters that the user did NOT specify (needed to run the engine). Tunable, documented in WORLD_DATA_SCHEMA.md.
+engine_parameters:
+  P29_INS_NUCLEAR_WARHEADS: 0
+  ins_2029_civilian_factories: 450     # construction capacity for the 2027-28 build programme; not a user figure
+  ins_drones_as_aircraft: 0.0125        # share of drones that are large UAVs flown as air wings (≈10,000); rest = land equipment

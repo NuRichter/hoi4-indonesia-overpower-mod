@@ -1,0 +1,49 @@
+# Dynamic National Mobilization Engine — configuration (Operation Garuda Addendum 02 §1)
+# layer: scenario. The reference progression is a TARGET under high-intensity war, not a calendar.
+meta: {source: "Addendum 02, 2026-11-22", confidence: scenario_defined}
+
+ceiling_persons: 90000000            # configurable maximum of the scenario's mobilisation pool
+
+reference_progression:               # total mobilised military personnel at year end under high-intensity war
+  2029: 9000000
+  2030: 15000000
+  2031: 25000000
+  2032: 32000000
+  2033: 40000000
+  2034: 45000000
+  # 2035+: computed dynamically (pressure model), never above ceiling_persons
+
+register_categories:                 # every person belongs to exactly one category (no double counting)
+  - active
+  - registered_reserve
+  - activated_reserve
+  - newly_trained
+  - auxiliary
+  - awaiting_assignment
+  - deployed                         # read from the engine (deployed_army/navy/airforce manpower)
+
+readiness_levels: [fully_trained, experienced, recently_trained, reserve_activated, basic_readiness, awaiting_equipment]
+
+tiers:
+  0: {name: "Kesiapsiagaan Damai", pressure_min: 0}
+  1: {name: "Siaga Meningkat", pressure_min: 15}
+  2: {name: "Konflik Regional Besar", pressure_min: 30}
+  3: {name: "Perang Multi-Negara", pressure_min: 50}
+  4: {name: "Perang Eksistensial", pressure_min: 70}
+  5: {name: "Mobilisasi Nasional Maksimum", pressure_min: 90}
+
+pressure_weights:                    # conceptual score, calibrated by simulation tests M01-M05
+  hostile_power: 1.0
+  war_intensity: 1.0
+  theatres: 6.0                      # per active theatre
+  losses_per_100k: 2.0
+  replacement_demand: 1.0
+  economic_sustainability: -1.0
+  available_reserves: -1.0
+  deescalation: -10.0
+
+training:
+  monthly_training_capacity_persons: 1500000   # max persons moved newly_trained per month at tier 5
+  demobilisation_rate_per_month: 0.04
+
+evaluation_interval_days: 30          # configurable evaluation frequency (performance)

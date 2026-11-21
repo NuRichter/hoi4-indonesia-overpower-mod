@@ -1,0 +1,83 @@
+# Engine compatibility layer — conversion constants (ADR-003). Every native HOI4 value derived from a real
+# quantity uses one of these rules; tools/p29/engine_map.py records the rule id next to each output.
+meta: {owner: "engine compatibility layer", money_year: 2026}
+
+money:
+  usd_per_ic: 1000000                  # 1 IC = US$1 million of production value
+  mil_factory_ic_per_day: 4.5          # POWERED_FACTORY_SPEED_MIL (v1.20)
+  dock_ic_per_day: 2.5                 # POWERED_FACTORY_SPEED_NAV
+  civ_cp_per_day: 5.0                  # POWERED_FACTORY_SPEED
+
+factories:                             # rule F1/F2/F3
+  F1_mil: "mil = milex_usd * procurement_share * ppp_factor / (usd_per_ic * mil_factory_ic_per_day * 365)"
+  procurement_share_default: 0.25
+  procurement_share_at_war: 0.40       # RUS, UKR (active war 2026)
+  ppp_factor_bounds: [1.0, 3.0]        # gdp_ppp / gdp_nominal, capped
+  F2_civ: "civ = gdp_ppp_usd / usd_ppp_per_civ_factory"
+  usd_ppp_per_civ_factory: 60000000000
+  F3_dock: "dock = naval_procurement_docks + commercial_shipbuilding_share * world_shipbuilding_docks"
+  naval_procurement_share: 0.25        # share of procurement spent on ships, for countries with navies
+  world_shipbuilding_docks: 160        # US$145bn/yr world commercial shipbuilding ≈ 160 docks at 2.5 IC/day
+  commercial_shipbuilding_share:       # Clarksons 2024 completions by CGT, approximate (confidence medium)
+    CHN: 0.53
+    KOR: 0.28
+    JPN: 0.13
+    ITA: 0.008
+    DEU: 0.006
+    FIN: 0.004
+    FRA: 0.004
+    VNM: 0.006
+    PHL: 0.004
+    TUR: 0.005
+    USA: 0.002
+    IDN: 0.002
+    TWN: 0.004
+    IND: 0.002
+    ROU: 0.002
+    NOR: 0.002
+    NLD: 0.003
+    RUS: 0.003
+  minimum_civ: 1
+
+resources:                             # rule R1: native units = real / unit_size (rounded to 0.1)
+  oil:       {unit_size: 1000, real_unit: "bbl/day", field: oil_production_bbl_day, price_usd: 70, per_unit_kt_yr: 50}
+  steel:     {unit_size: 50000, real_unit: "t/yr crude steel", field: steel_crude_t, price_usd: 550, per_unit_kt_yr: 50}
+  aluminium: {unit_size: 10000, real_unit: "t/yr primary aluminium", field: aluminium_primary_t, price_usd: 2500, per_unit_kt_yr: 10}
+  chromium:  {unit_size: 50000, real_unit: "t/yr chromite (gross weight)", field: chromite_t, price_usd: 300, per_unit_kt_yr: 50}
+  tungsten:  {unit_size: 500, real_unit: "t/yr W content", field: tungsten_mine_t, price_usd: 45000, per_unit_kt_yr: 0.5}
+  rubber:    {unit_size: 10000, real_unit: "t/yr natural rubber", field: natural_rubber_t, price_usd: 1700, per_unit_kt_yr: 10}
+  coal:      {unit_size: 1000000, real_unit: "t/yr coal", field: coal_production_t, price_usd: 110, per_unit_kt_yr: 1000}
+  not_listed_means_zero: true          # producer lists omit non-producers; DB keeps null, engine uses 0 (rule R2)
+  convoy_capacity_kt_yr: 120           # one HOI4 convoy ≈ 15 kt per voyage × 8 voyages/yr (rule R3: convoys per unit)
+
+energy:                                # rule E1
+  E1: "factory_energy_consumption modifier = -(1 - coal_share_of_electricity), coal share from electricity mix"
+  min_coal_share: 0.05                 # keeps some energy dependence everywhere
+
+personnel:                             # rule P1/P2
+  army_share_default: 0.70             # when GFP army personnel missing
+  division_manpower_target: 12000      # average modern division (template manpower) used to size OOBs
+  conscription_law_by_mobilised_share: # (active+reserve+paramilitary)/population -> law
+    - [0.015, volunteer_only]
+    - [0.030, limited_conscription]
+    - [0.060, extensive_conscription]
+    - [0.120, service_by_requirement]
+    - [1.000, all_adults_serve]
+
+equipment:                             # rule Q1 (1:1) and fallbacks Q2
+  small_arms_per_soldier: 1.5          # Small Arms Survey 2018: ~133 M military firearms / ~90 M personnel (estimate)
+  trucks_per_1000_personnel: 60        # estimate: motorized_equipment not covered by GFP
+  fallback_per_1000_active:            # Q2: only when GFP has no inventory for a country (flagged engine_fallback)
+    tanks: 0.5
+    armored_vehicles: 15
+    towed_artillery: 2
+    mlrs: 0.3
+    fighters: 0.3
+    attack_aircraft: 0.2
+    transports: 0.3
+    helicopters: 1.0
+    patrol_vessels: 0.5
+
+infrastructure:                        # rule I1: road density km per km2 -> infrastructure level
+  thresholds: [[0.05, 1], [0.15, 2], [0.40, 3], [1.00, 4], [999, 5]]
+  rail_density_thresholds_km_per_1000km2: [[2, 1], [10, 2], [25, 3], [50, 4], [999, 5]]

@@ -1,0 +1,18 @@
+iso3,field,value,unit,year,source_id,raw_name
+AUS,tungsten_mine_t,1000.0,t W content/yr,2024,usgs_mcs2025_tungsten,Australia
+AUT,tungsten_mine_t,800.0,t W content/yr,2024,usgs_mcs2025_tungsten,Austria
+BOL,tungsten_mine_t,1600.0,t W content/yr,2024,usgs_mcs2025_tungsten,Bolivia
+CHN,tungsten_mine_t,67000.0,t W content/yr,2024,usgs_mcs2025_tungsten,China
+PRK,tungsten_mine_t,1700.0,t W content/yr,2024,usgs_mcs2025_tungsten,North Korea
+PRT,tungsten_mine_t,500.0,t W content/yr,2024,usgs_mcs2025_tungsten,Portugal
+RUS,tungsten_mine_t,2000.0,t W content/yr,2024,usgs_mcs2025_tungsten,Russia
+RWA,tungsten_mine_t,1200.0,t W content/yr,2024,usgs_mcs2025_tungsten,Rwanda
+ESP,tungsten_mine_t,700.0,t W content/yr,2024,usgs_mcs2025_tungsten,Spain
+VNM,tungsten_mine_t,3400.0,t W content/yr,2024,usgs_mcs2025_tungsten,Vietnam
+BRA,chromite_t,1400000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,Brazil
+FIN,chromite_t,1900000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,Finland
+IND,chromite_t,4100000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,India
+KAZ,chromite_t,6500000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,Kazakhstan
+ZAF,chromite_t,21000000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,South Africa
+TUR,chromite_t,8000000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,Turkey
+ZWE,chromite_t,1100000.0,t gross weight/yr,2024,usgs_mcs2025_chromium,Zimbabwe

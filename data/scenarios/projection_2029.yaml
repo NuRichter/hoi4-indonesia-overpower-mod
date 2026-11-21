@@ -1,0 +1,48 @@
+# Projection 2026 -> 2029 for all countries except Indonesia (layer B, label: projection)
+# Method: (1) explicit program-based targets where announced procurement exists (from the previous session's
+# research table, reviewed), else (2) generic annual growth rates. Projections never overwrite layer A.
+meta: {source: "tools legacy PROJ_2029 table (2026-11-21) + generic rates", confidence: projection_low}
+
+generic_annual_growth:
+  population: from_owid_2018_2023_cagr     # country-specific; fallback 0.008
+  active_personnel: 0.005
+  aircraft: 0.01
+  ships: 0.01
+  armored_vehicles: 0.01
+  tanks: 0.0
+  gdp_ppp: 0.03
+  military_expenditure: 0.04
+
+nuclear_warheads_2029:                     # stockpile (SIPRI Jan-2025 baseline + stated trends)
+  CHN: {value: 1000, basis: "SIPRI: ~100 new warheads per year since 2023"}
+  IND: {value: 200, basis: "+~6 per year"}
+  PAK: {value: 180, basis: "+~3 per year"}
+  PRK: {value: 70, basis: "+~6 per year"}
+  # others unchanged from layer A
+
+program_targets_2029:                      # absolute values (1:1) where procurement programmes are documented
+  USA: {active_personnel: 1360000, aircraft_carriers: 11, helicopter_carriers: 10, destroyers: 89, submarines: 68, fighters: 1900, attack_aircraft: 900, tanks: 4700}
+  CHN: {active_personnel: 2035000, aircraft_carriers: 4, helicopter_carriers: 6, destroyers: 65, frigates: 55, corvettes: 50, submarines: 70, fighters: 1800, attack_aircraft: 400, tanks: 6000}
+  RUS: {active_personnel: 1500000, aircraft_carriers: 1, destroyers: 12, frigates: 14, corvettes: 82, submarines: 64, fighters: 900, attack_aircraft: 720, tanks: 6500}
+  IND: {active_personnel: 1440000, aircraft_carriers: 2, destroyers: 16, frigates: 24, corvettes: 22, submarines: 22, fighters: 540, attack_aircraft: 130, tanks: 4000}
+  JPN: {active_personnel: 255000, helicopter_carriers: 4, destroyers: 44, frigates: 12, submarines: 24, fighters: 260, tanks: 700}
+  KOR: {active_personnel: 450000, helicopter_carriers: 2, destroyers: 16, frigates: 20, submarines: 24, fighters: 300, tanks: 1900}
+  GBR: {active_personnel: 140000, aircraft_carriers: 2, destroyers: 6, frigates: 9, submarines: 10, fighters: 130, tanks: 150}
+  FRA: {active_personnel: 270000, aircraft_carriers: 1, helicopter_carriers: 3, destroyers: 11, frigates: 8, submarines: 10, fighters: 240, tanks: 430}
+  DEU: {active_personnel: 203000, frigates: 13, corvettes: 10, submarines: 8, fighters: 150, tanks: 360}
+  ITA: {active_personnel: 170000, aircraft_carriers: 2, destroyers: 4, frigates: 15, submarines: 9, fighters: 110, tanks: 230}
+  POL: {active_personnel: 300000, frigates: 3, submarines: 1, fighters: 100, tanks: 1600}
+  TUR: {active_personnel: 481000, helicopter_carriers: 2, frigates: 22, corvettes: 10, submarines: 16, fighters: 230, tanks: 2350}
+  AUS: {active_personnel: 62000, helicopter_carriers: 2, destroyers: 3, frigates: 8, submarines: 6, tanks: 75}
+  TWN: {active_personnel: 230000, destroyers: 4, frigates: 22, corvettes: 7, submarines: 6, fighters: 290, tanks: 1150}
+  PHL: {active_personnel: 165000, frigates: 6, corvettes: 2, fighters: 12, tanks: 30}
+  VNM: {active_personnel: 450000, frigates: 11, corvettes: 17, submarines: 6, fighters: 70, tanks: 2000}
+  SGP: {active_personnel: 51000, frigates: 6, corvettes: 8, submarines: 6, fighters: 110, tanks: 170}
+  MYS: {active_personnel: 113000, frigates: 4, corvettes: 4, submarines: 2, fighters: 30, tanks: 60}
+  PAK: {active_personnel: 660000, frigates: 12, corvettes: 8, submarines: 11, fighters: 360, tanks: 2800}
+  ISR: {active_personnel: 170000, corvettes: 9, submarines: 6, fighters: 260, tanks: 1300}
+  IRN: {active_personnel: 610000, frigates: 7, corvettes: 5, submarines: 25, fighters: 200, tanks: 2700}
+  PRK: {active_personnel: 1320000, destroyers: 4, frigates: 2, corvettes: 8, submarines: 27, fighters: 341, tanks: 4900}
+  UKR: {active_personnel: 900000, corvettes: 2, fighters: 100, tanks: 1300}
+  SAU: {active_personnel: 250000, frigates: 8, corvettes: 9, fighters: 300, tanks: 1100}
+  EGY: {active_personnel: 440000, helicopter_carriers: 2, frigates: 14, corvettes: 7, submarines: 8, fighters: 250, tanks: 3620}

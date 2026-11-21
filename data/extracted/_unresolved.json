@@ -1,0 +1,40 @@
+{
+ "factbook": [
+  "Akrotiri",
+  "Baker Island, Howland Island, Jarvis Island, Johnston Atoll,",
+  "Bouvet Island",
+  "Christmas Island",
+  "Clipperton Island",
+  "Cocos (Keeling) Islands",
+  "Coral Sea Islands",
+  "Dhekelia",
+  "Gaza, Gaza Strip",
+  "Gibraltar",
+  "Jan Mayen",
+  "Navassa Island",
+  "Paracel Islands",
+  "Spratly Islands",
+  "Svalbard (sometimes referred to as Spitsbergen, the largest ",
+  "Tokelau",
+  "Wake Island"
+ ],
+ "wiki_electricity": [
+  "French Guiana",
+  "Gibraltar",
+  "Guadeloupe",
+  "Martinique",
+  "R\u00e9union",
+  "U.S. Virgin Islands"
+ ],
+ "wiki_imf_weo": [
+  "Channel Islands",
+  "U.S. Virgin Islands",
+  "Zanzibar"
+ ],
+ "wiki_faostat_rice": [
+  "1,000\u201310,000 tonnes",
+  "10,000\u2013100,000 tonnes",
+  "100,000\u20131,000,000 tonnes",
+  "<1,000 tonnes"
+ ]
+}

@@ -35,8 +35,8 @@ ISO_TAG = {
     "TKM": "TMS", "TGO": "TOG", "TTO": "TRI", "TUN": "TUN", "TUR": "TUR", "TZA": "TZN", "ARE": "UAE", "UGA": "UGA",
     "UKR": "UKR", "URY": "URG", "USA": "USA", "UZB": "UZB", "VUT": "VAN", "VEN": "VEN", "VNM": "VIN", "BFA": "VOL",
     "YEM": "YEM", "ZMB": "ZAM", "ZWE": "ZIM", "SUR": "SUR",
-    # not yet represented by a dedicated tag in the baseline mod (candidates for new tags)
-    "SDS": None, "LSO": None, "SWZ": None, "PSX": "PAL", "SAH": "WES", "SOL_SOMALILAND": None, "CYN": None,
+    # SSU/LES/SWZ are NEW tags created by this mod (South Sudan, Lesotho, Eswatini); others not represented
+    "SDS": "SSU", "LSO": "LES", "SWZ": "SWZ", "PSX": "PAL", "SAH": "WES", "SOL_SOMALILAND": None, "CYN": None,
     "COM": None, "MUS": None, "SYC": None, "STP": None, "BRB": "BAS", "LCA": "BAS", "VCT": "BAS", "GRD": "BAS",
     "ATG": "BAS", "DMA": "BAS", "KNA": "BAS", "TON": None, "KIR": None, "MHL": None, "NRU": None, "TUV": None,
     "AND": None, "MCO": None, "LIE": None, "SMR": None, "VAT": None,

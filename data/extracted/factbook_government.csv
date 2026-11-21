@@ -1,0 +1,238 @@
+iso3,capital,lat,lon,long_name,short_name,government_type
+DZA,Algiers,36.75,3.05,People's Democratic Republic of Algeria,Algeria,presidential republic
+AGO,Luanda,-8.833333333333334,13.216666666666667,Republic of Angola,Angola,presidential republic
+BWA,Gaborone,-24.633333333333333,25.9,Republic of Botswana,Botswana,parliamentary republic
+BEN,Porto-Novo (constitutional capital),6.483333333333333,2.6166666666666667,Republic of Benin,Benin,presidential republic
+BDI,"Gitega (political capital), Bujumbura (commercial capital)",-3.4166666666666665,29.916666666666668,Republic of Burundi,Burundi,presidential republic
+TCD,N'Djamena,12.1,15.033333333333333,Republic of Chad,Chad,presidential republic
+COG,Brazzaville,-4.25,15.283333333333333,Republic of the Congo,Congo (Brazzaville),presidential republic
+COD,Kinshasa,-4.316666666666666,15.3,Democratic Republic of the Congo,DRC,semi-presidential republic
+CMR,Yaounde,3.8666666666666667,11.516666666666667,Republic of Cameroon,Cameroon,presidential republic
+COM,Moroni,-11.7,43.233333333333334,Union of the Comoros,Comoros,federal presidential republic
+CAF,Bangui,4.366666666666666,18.583333333333332,Central African Republic,none,presidential republic
+CPV,Praia,14.916666666666666,-23.516666666666666,Republic of Cabo Verde,Cabo Verde,parliamentary republic
+DJI,Djibouti,11.583333333333334,43.15,Republic of Djibouti,Djibouti,presidential republic
+EGY,Cairo,30.05,31.25,Arab Republic of Egypt,Egypt,presidential republic
+GNQ,Malabo,3.75,8.783333333333333,Republic of Equatorial Guinea,Equatorial Guinea,presidential republic
+ERI,Asmara,15.333333333333334,38.93333333333333,State of Eritrea,Eritrea,authoritarian
+ETH,Addis Ababa,9.033333333333333,38.7,Federal Democratic Republic of Ethiopia,Ethiopia,federal parliamentary republic
+GMB,Banjul,13.45,-16.566666666666666,Republic of The Gambia,The Gambia,presidential republic
+GAB,Libreville,0.38333333333333336,9.45,Gabonese Republic,Gabon,presidential republic
+GHA,Accra,5.55,-0.21666666666666667,Republic of Ghana,Ghana,presidential republic
+GIN,Conakry,9.5,-13.7,Republic of Guinea,Guinea,presidential republic
+CIV,"Yamoussoukro (legislative capital), Abidjan (administrative and economic capital)",6.816666666666666,-5.266666666666667,Republic of C&ocirc;te d'Ivoire,C&ocirc;te d'Ivoire,presidential republic
+KEN,Nairobi,-1.2833333333333332,36.81666666666667,Republic of Kenya,Kenya,presidential republic
+LBR,Monrovia,6.3,-10.8,Republic of Liberia,Liberia,presidential republic
+LSO,Maseru,-29.316666666666666,27.483333333333334,Kingdom of Lesotho,Lesotho,parliamentary constitutional monarchy
+LBY,Tripoli (Tarabulus),32.88333333333333,13.166666666666666,State of Libya,Libya,in transition
+MDG,Antananarivo,-18.916666666666668,47.516666666666666,Republic of Madagascar,Madagascar,semi-presidential republic
+MWI,Lilongwe,-13.966666666666667,33.78333333333333,Republic of Malawi,Malawi,presidential republic
+MLI,Bamako,12.65,-8.0,Republic of Mali,Mali,semi-presidential republic
+MAR,Rabat,34.016666666666666,-6.816666666666666,Kingdom of Morocco,Morocco,parliamentary constitutional monarchy
+MUS,Port Louis,-20.15,57.483333333333334,Republic of Mauritius,Mauritius,parliamentary republic
+MRT,Nouakchott,18.066666666666666,-15.966666666666667,Islamic Republic of Mauritania,Mauritania,presidential republic
+MOZ,Maputo,-25.95,32.583333333333336,Republic of Mozambique,Mozambique,presidential republic
+NER,Niamey,13.516666666666667,2.1166666666666667,Republic of Niger,Niger,"formerly, semi-presidential republic"
+NGA,Abuja,9.083333333333334,7.533333333333333,Federal Republic of Nigeria,Nigeria,federal presidential republic
+SDS,Juba,4.85,31.616666666666667,Republic of South Sudan,South Sudan,presidential republic
+GNB,Bissau,11.85,-15.583333333333334,Republic of Guinea-Bissau,Guinea-Bissau,semi-presidential republic
+RWA,Kigali,-1.95,30.05,Republic of Rwanda,Rwanda,presidential republic
+SYC,Victoria,-4.616666666666667,55.45,Republic of Seychelles,Seychelles,presidential republic
+ZAF,Pretoria (administrative capital),-25.7,28.216666666666665,Republic of South Africa,South Africa,parliamentary republic
+SEN,Dakar,14.733333333333333,-17.633333333333333,Republic of Senegal,Senegal,presidential republic
+SHN,Jamestown,-15.933333333333334,-5.716666666666667,"Saint Helena, Ascension, and Tristan da Cunha",none,parliamentary democracy
+SLE,Freetown,8.483333333333333,-13.233333333333333,Republic of Sierra Leone,Sierra Leone,presidential republic
+SOM,Mogadishu,2.066666666666667,45.333333333333336,Federal Republic of Somalia,Somalia,federal parliamentary republic
+SDN,Khartoum,15.6,32.53333333333333,Republic of the Sudan,Sudan,presidential republic
+TGO,Lome,6.116666666666666,1.2166666666666668,Togolese Republic,Togo,presidential republic
+STP,Sao Tome,0.3333333333333333,6.733333333333333,Democratic Republic of Sao Tome and Principe,Sao Tome and Principe,semi-presidential republic
+TUN,Tunis,36.8,10.183333333333334,Republic of Tunisia,Tunisia,parliamentary republic
+TZA,Dodoma,-6.8,39.28333333333333,United Republic of Tanzania,Tanzania,presidential republic
+UGA,Kampala,0.31666666666666665,32.55,Republic of Uganda,Uganda,presidential republic
+BFA,Ouagadougou,12.366666666666667,-1.5166666666666666,none,Burkina Faso,presidential republic
+NAM,Windhoek,-22.566666666666666,17.083333333333332,Republic of Namibia,Namibia,presidential republic
+SAH,,,,none,Western Sahara,"legal status of territory and issue of sovereignty unresolved; territory contested by Morocco and Polisario Front (Popular Front for the Liberation of the Saguia el Hamra and Rio de Oro), which in February 1976 formally proclaimed a government-in-exile of the Sahrawi Arab Democratic Republic (SADR), near Tindouf, Algeria, led by President Mohamed ABDELAZIZ until his death in May 2016; current President Brahim GHALI elected in July 2016; territory partitioned between Morocco and Mauritania in April 1976 when Spain withdrew, with Morocco acquiring northern two-thirds; Mauritania, under pressure from Polisario guerrillas, abandoned all claims to its portion in August 1979; Morocco moved to occupy that sector shortly thereafter and has since asserted administrative control; the Polisario's government-in-exile was seated as an Organization of African Unity (OAU) member in 1984; Morocco between 1980 and 1987 built a fortified sand berm delineating the roughly 75% of Western Sahara west of the barrier that currently is controlled by Morocco; guerrilla activities continued sporadically until a UN-monitored cease-fire was implemented on 6 September 1991 (Security Council Resolution 690) by the United Nations Mission for the Referendum in Western Sahara (MINURSO)"
+SWZ,Mbabane (administrative capital),-26.316666666666666,31.133333333333333,Kingdom of Eswatini,Eswatini,absolute monarchy
+ZMB,Lusaka,-15.416666666666666,28.283333333333335,Republic of Zambia,Zambia,presidential republic
+ZWE,Harare,-17.816666666666666,31.033333333333335,Republic of Zimbabwe,Zimbabwe,presidential republic
+ATA,,,,none,Antarctica,"the <strong>Antarctic Treaty and its follow-on agreements </strong>govern the use of Antarctica, ensuring it is used only for peaceful purposes and scientific research; signed in 1959 and in force since 1961, the original Treaty bans military activity, weapons testing, and nuclear waste disposal, while allowing military personnel to assist with research or other peaceful efforts; it promotes international cooperation in science, guarantees the free exchange of research, and freezes territorial claims; the Treaty covers all land and ice south of 60° south latitude, and allows Treaty nations to inspect any station or facility<br><br>decisions are made by consensus at annual meetings, and member countries implement these decisions through their national laws (see “Legal system”); additional agreements have strengthened the Treaty system, including conventions to protect seals (1972) and other marine life (1980), as well as an environmental protocol (1991, took effect in 1998); the protocol bans mining and includes strict rules on environmental impact, waste, pollution, wildlife, and protected areas; as of December 2024, there are <strong>58 member nations</strong>: <strong>29 consultative members</strong>, including the 7 claimant countries (Argentina, Australia, Chile, France, New Zealand, Norway, and the UK), and <strong>29 non-consultative members</strong>; a permanent Antarctic Treaty Secretariat, established in 2004 in Buenos Aires, supports the system"
+ATF,,,,Territory of the French Southern and Antarctic Lands,French Southern and Antarctic Lands,
+HMD,,,,Territory of Heard Island and McDonald Islands,Heard Island and McDonald Islands,
+ASM,Pago Pago,-14.266666666666667,-170.7,American Samoa,American Samoa,"unincorporated, unorganized Territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches"
+AUS,Canberra,-35.266666666666666,149.13333333333333,Commonwealth of Australia,Australia,federal parliamentary democracy&nbsp;under a constitutional monarchy; a Commonwealth realm
+ATC,,,,Territory of Ashmore and Cartier Islands,Ashmore and Cartier Islands,
+SLB,Honiara,-9.433333333333334,159.95,none,Solomon Islands,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+MNP,Saipan,15.2,145.75,Commonwealth of the Northern Mariana Islands,Northern Mariana Islands,"a commonwealth in political union with and under the sovereignty of the US; republican form of government with separate executive, legislative, and judicial branches"
+COK,Avarua,-21.2,-159.76666666666668,none,Cook Islands,parliamentary democracy
+FJI,Suva (on Viti Levu),-18.133333333333333,178.41666666666666,Republic of Fiji,Fiji,parliamentary republic
+FSM,Palikir,6.916666666666667,158.15,Federated States of Micronesia,none,federal republic in free association with the US
+PYF,Papeete (located on Tahiti),-17.533333333333335,-149.56666666666666,Overseas Lands of French Polynesia,French Polynesia,parliamentary democracy (Assembly of French Polynesia); an overseas collectivity of France
+GUM,Hagatna (Agana),13.466666666666667,144.73333333333332,none,Guam,"unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches"
+KIR,Tarawa,1.35,173.03333333333333,Republic of Kiribati,Kiribati,presidential republic
+NCL,Noumea,-22.266666666666666,166.45,Territory of New Caledonia and Dependencies,New Caledonia,parliamentary democracy (Territorial Congress); an overseas collectivity of France
+NIU,Alofi,-19.016666666666666,-169.91666666666666,none,Niue,parliamentary democracy
+NFK,Kingston,-29.05,167.96666666666667,Territory of Norfolk Island,Norfolk Island,administered as an overseas territory of Australia
+VUT,Port-Vila (on Efate),-17.733333333333334,168.31666666666666,Republic of Vanuatu,Vanuatu,parliamentary republic
+NRU,no official capital,,,Republic of Nauru,Nauru,parliamentary republic
+NZL,Wellington,-41.3,174.78333333333333,none,New Zealand,parliamentary democracy&nbsp;under a constitutional monarchy; a Commonwealth realm
+PCN,Adamstown,-25.066666666666666,-130.08333333333334,"Pitcairn, Henderson, Ducie, and Oeno Islands",Pitcairn Islands,parliamentary democracy
+PLW,Ngerulmud,7.5,134.61666666666667,Republic of Palau,Palau,presidential republic in free association with the US
+MHL,Majuro,7.1,171.38333333333333,Republic of the Marshall Islands,Marshall Islands,mixed presidential-parliamentary system in free association with the US
+TON,Nuku'alofa,-21.133333333333333,-175.2,Kingdom of Tonga,Tonga,constitutional monarchy
+TUV,Funafuti,-8.516666666666667,179.21666666666667,none,Tuvalu,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+WLF,Mata-Utu (on Ile Uvea),-13.95,-171.93333333333334,Territory of the Wallis and Futuna Islands,Wallis and Futuna,parliamentary democracy (Territorial Assembly); overseas collectivity of France
+WSM,Apia,-13.816666666666666,-171.76666666666668,Independent State of Samoa,Samoa,parliamentary republic
+ABW,Oranjestad,12.516666666666667,-70.03333333333333,Country of Aruba,Aruba,parliamentary democracy; part of the Kingdom of the Netherlands
+ATG,Saint John's,17.116666666666667,-61.85,Antigua and Barbuda,Antigua and Barbuda,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+AIA,The Valley,18.216666666666665,-63.05,none,Anguilla,parliamentary democracy (House of Assembly); self-governing overseas territory of the UK
+BRB,Bridgetown,13.1,-59.61666666666667,none,Barbados,parliamentary republic; a Commonwealth realm
+BHS,Nassau,25.083333333333332,-77.35,Commonwealth of The Bahamas,The Bahamas,parliamentary democracy&nbsp;under a constitutional monarchy; a Commonwealth realm
+BLZ,Belmopan,17.25,-88.76666666666667,none,Belize,parliamentary democracy (National Assembly) under a constitutional monarchy; a Commonwealth realm
+CYM,George Town (on Grand Cayman),19.3,-81.38333333333334,none,Cayman Islands,parliamentary democracy; self-governing overseas territory of the UK
+CRI,San Jos&eacute,9.933333333333334,-84.08333333333333,Republic of Costa Rica,Costa Rica,presidential republic
+CUB,Havana,23.116666666666667,-82.35,Republic of Cuba,Cuba,communist state
+DMA,Roseau,15.3,-61.4,Commonwealth of Dominica,Dominica,parliamentary republic
+DOM,Santo Domingo,18.466666666666665,-69.9,Dominican Republic,The Dominican,presidential republic
+SLV,San Salvador,13.7,-89.2,Republic of El Salvador,El Salvador,presidential republic
+GRD,Saint George's,12.05,-61.75,none,Grenada,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+GTM,Guatemala City,14.616666666666667,-90.51666666666667,Republic of Guatemala,Guatemala,presidential republic
+HTI,Port-au-Prince,18.533333333333335,-72.33333333333333,Republic of Haiti,Haiti,semi-presidential republic
+HND,Tegucigalpa,14.1,-87.21666666666667,Republic of Honduras,Honduras,presidential republic
+JAM,Kingston,18.0,-76.8,none,Jamaica,parliamentary democracy (Parliament) under a constitutional monarchy; a Commonwealth realm
+MSR,Plymouth,16.7,-62.21666666666667,none,Montserrat,parliamentary democracy; self-governing overseas territory of the UK
+SXM,Philipsburg,18.016666666666666,-63.03333333333333,Country of Sint Maarten,Sint Maarten,<p>parliamentary democracy under a constitutional monarchy</p>
+NIC,Managua,12.133333333333333,-86.25,Republic of Nicaragua,Nicaragua,presidential republic
+PAN,Panama City,8.966666666666667,-79.53333333333333,Republic of Panama,Panama,presidential republic
+MAF,Marigot,18.066666666666666,-63.083333333333336,Overseas Collectivity of Saint Martin,Saint Martin,parliamentary democracy (Territorial Council); overseas collectivity of France
+PRI,San Juan,18.466666666666665,-66.11666666666666,Commonwealth of Puerto Rico,Puerto Rico,"unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches; note - reference Puerto Rican Federal Relations Act, 2 March 1917, as amended by Public Law 600, 3 July 1950"
+KNA,Basseterre,17.3,-62.71666666666667,Federation of Saint Kitts and Nevis,Saint Kitts and Nevis,federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+LCA,Castries,14.0,-61.0,none,Saint Lucia,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+BLM,Gustavia,17.883333333333333,-62.85,Overseas Collectivity of Saint Barthelemy,Saint Barthelemy,parliamentary democracy (Territorial Council); overseas collectivity of France
+TTO,Port of Spain,10.65,-61.516666666666666,Republic of Trinidad and Tobago,Trinidad and Tobago,parliamentary republic
+TCA,Grand Turk (Cockburn Town),21.466666666666665,-71.13333333333334,none,Turks and Caicos Islands,parliamentary democracy
+CUW,Willemstad,12.1,-68.91666666666667,Country of Curacao,Curacao,parliamentary democracy
+VCT,Kingstown,13.133333333333333,-61.21666666666667,none,Saint Vincent and the Grenadines,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+VGB,Road Town,18.416666666666668,-64.61666666666666,none,British Virgin Islands,Overseas Territory of the UK with limited self-government; parliamentary democracy
+VIR,Charlotte Amalie,18.35,-64.93333333333334,none,Virgin Islands,"unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches"
+AZE,"Baku (Baki, Baky)",40.38333333333333,49.86666666666667,Republic of Azerbaijan,Azerbaijan,presidential republic
+ARM,Yerevan,40.166666666666664,44.5,Republic of Armenia,Armenia,parliamentary democracy; note - constitutional changes adopted in December 2015 transformed the government to a parliamentary system
+GEO,Tbilisi,41.68333333333333,44.833333333333336,none,Georgia,semi-presidential republic
+KGZ,Bishkek,42.86666666666667,74.6,Kyrgyz Republic,Kyrgyzstan,parliamentary republic
+KAZ,Astana,51.166666666666664,71.41666666666667,Republic of Kazakhstan,Kazakhstan,presidential republic
+RUS,Moscow,55.75,37.6,Russian Federation,Russia,semi-presidential federation
+TJK,Dushanbe,38.55,68.76666666666667,Republic of Tajikistan,Tajikistan,presidential republic
+TKM,Ashgabat (Ashkhabad),37.95,58.38333333333333,none,Turkmenistan,presidential republic; authoritarian
+UZB,Tashkent (Toshkent),41.31666666666667,69.25,Republic of Uzbekistan,Uzbekistan,presidential republic; highly authoritarian
+MMR,"Rangoon (aka Yangon, continues to be recognized as the primary Burmese capital by the US Government)",16.8,96.16666666666667,Union of Burma,Burma,military regime
+BRN,Bandar Seri Begawan,4.883333333333333,114.93333333333334,Brunei Darussalam,Brunei,absolute monarchy or sultanate
+KHM,Phnom Penh,11.55,104.91666666666667,Kingdom of Cambodia,Cambodia,parliamentary constitutional monarchy
+CHN,Beijing,39.916666666666664,116.38333333333334,People's Republic of China,China,communist party-led state
+HKG,,,,Hong Kong Special Administrative Region,Hong Kong,presidential limited democracy; a special administrative region of the People's Republic of China
+IDN,Jakarta,-6.166666666666667,106.81666666666666,Republic of Indonesia,Indonesia,presidential republic
+JPN,Tokyo,35.68333333333333,139.75,none,Japan,parliamentary constitutional monarchy
+PRK,Pyongyang,39.016666666666666,125.75,Democratic People's Republic of Korea,North Korea,"dictatorship, single-party communist state"
+KOR,Seoul,37.55,126.98333333333333,Republic of Korea,South Korea,presidential republic
+LAO,Vientiane (Viangchan),17.966666666666665,102.6,Lao People's Democratic Republic,Laos,communist party-led state
+MAC,,,,Macau Special Administrative Region,Macau,executive-led limited democracy; a special administrative region of the People's Republic of China
+MNG,Ulaanbaatar,47.916666666666664,106.91666666666667,none,Mongolia,semi-presidential republic
+MYS,Kuala Lumpur,3.1666666666666665,101.7,none,Malaysia,federal parliamentary constitutional monarchy
+PNG,Port Moresby,-9.45,147.18333333333334,Independent State of Papua New Guinea,Papua New Guinea,parliamentary democracy under a constitutional monarchy; a Commonwealth realm
+PHL,Manila,14.6,120.96666666666667,Republic of the Philippines,Philippines,presidential republic
+SGP,Singapore,1.2833333333333332,103.85,Republic of Singapore,Singapore,parliamentary republic
+THA,Bangkok,13.75,100.51666666666667,Kingdom of Thailand,Thailand,constitutional monarchy
+TLS,Dili,-8.583333333333334,125.6,Democratic Republic of Timor-Leste,Timor-Leste,semi-presidential republic
+TWN,Taipei,25.033333333333335,121.51666666666667,none,Taiwan,semi-presidential republic
+VNM,Hanoi (Ha Noi),21.033333333333335,105.85,Socialist Republic of Vietnam,Vietnam,communist party-led state
+ALB,Tirana (Tirane),41.31666666666667,19.816666666666666,Republic of Albania,Albania,parliamentary republic
+AND,Andorra la Vella,42.5,1.5166666666666666,Principality of Andorra,Andorra,"parliamentary democracy (since March 1993) that retains its chiefs of state in the form of a co-principality; the two princes are the President of France and Bishop of Seu d'Urgell, Spain"
+AUT,Vienna,48.2,16.366666666666667,Republic of Austria,Austria,federal parliamentary republic
+BEL,Brussels,51.4,4.583333333333333,Kingdom of Belgium,Belgium,federal parliamentary democracy under a constitutional monarchy
+BIH,Sarajevo,43.86666666666667,18.416666666666668,none,Bosnia and Herzegovina,parliamentary republic
+BLR,Minsk,53.9,27.566666666666666,Republic of Belarus,Belarus,"presidential republic in name, although in fact a dictatorship"
+BGR,Sofia,42.68333333333333,23.316666666666666,Republic of Bulgaria,Bulgaria,parliamentary republic
+CYP,Nicosia (Lefkosia/Lefkosa),35.166666666666664,33.36666666666667,Republic of Cyprus,Cyprus,"Republic of Cyprus - presidential republic; self-declared ""Turkish Republic of Northern Cyprus"" (TRNC) - parliamentary republic with enhanced presidency"
+DNK,Copenhagen,55.666666666666664,12.583333333333334,Kingdom of Denmark,Denmark,parliamentary constitutional monarchy
+IRL,Dublin,53.31666666666667,-6.233333333333333,none,Ireland,parliamentary republic
+EST,Tallinn,59.43333333333333,24.716666666666665,Republic of Estonia,Estonia,parliamentary republic
+CZE,Prague,50.083333333333336,14.466666666666667,Czech Republic,Czechia,parliamentary republic
+FIN,Helsinki,60.166666666666664,24.933333333333334,Republic of Finland,Finland,parliamentary republic
+FRO,Torshavn,62.0,-6.766666666666667,none,Faroe Islands,parliamentary democracy (Faroese Parliament); part of the Kingdom of Denmark
+FRA,Paris,48.86666666666667,2.3333333333333335,French Republic,France,semi-presidential republic
+GGY,Saint Peter Port,49.45,-2.533333333333333,Bailiwick of Guernsey,Guernsey,parliamentary democracy (States of Deliberation)
+DEU,Berlin,52.516666666666666,13.4,Federal Republic of Germany,Germany,federal parliamentary republic
+GRC,Athens,37.983333333333334,23.733333333333334,Hellenic Republic,Greece,parliamentary republic
+HRV,Zagreb,45.8,16.0,Republic of Croatia,Croatia,parliamentary republic
+HUN,Budapest,47.5,19.083333333333332,none,Hungary,parliamentary republic
+ISL,Reykjavik,64.15,-21.95,none,Iceland,unitary parliamentary republic
+IMN,Douglas,54.15,-4.483333333333333,none,Isle of Man,parliamentary democracy (Tynwald)
+ITA,Rome,41.9,12.483333333333333,Italian Republic,Italy,parliamentary republic
+JEY,Saint Helier,49.18333333333333,-2.1,Bailiwick of Jersey,Jersey,parliamentary democracy (Assembly of the States of Jersey)
+KOS,"Pristina (Prishtine, Prishtina)",42.666666666666664,21.166666666666668,Republic of Kosovo,Kosovo,parliamentary republic
+LVA,Riga,56.95,24.1,Republic of Latvia,Latvia,parliamentary republic
+LTU,Vilnius,54.68333333333333,25.316666666666666,Republic of Lithuania,Lithuania,semi-presidential republic
+SVK,Bratislava,48.15,17.116666666666667,Slovak Republic,Slovakia,parliamentary republic
+LIE,Vaduz,47.13333333333333,9.516666666666667,Principality of Liechtenstein,Liechtenstein,constitutional monarchy
+LUX,Luxembourg,49.6,6.116666666666666,Grand Duchy of Luxembourg,Luxembourg,constitutional monarchy
+MDA,Chisinau in Romanian (Kishinev in Russian),47.0,28.85,Republic of Moldova,Moldova,parliamentary republic
+MNE,Podgorica,42.43333333333333,19.266666666666666,none,Montenegro,parliamentary republic
+MKD,Skopje,42.0,21.433333333333334,Republic of North Macedonia,North Macedonia,parliamentary republic
+MCO,Monaco,43.733333333333334,7.416666666666667,Principality of Monaco,Monaco,constitutional monarchy
+MLT,Valletta,35.88333333333333,14.5,Republic of Malta,Malta,parliamentary republic
+NLD,Amsterdam,52.35,4.916666666666667,Kingdom of the Netherlands,Netherlands,parliamentary constitutional monarchy; part of the Kingdom of the Netherlands
+NOR,Oslo,59.916666666666664,10.75,Kingdom of Norway,Norway,parliamentary constitutional monarchy
+POL,Warsaw,52.25,21.0,Republic of Poland,Poland,parliamentary republic
+PRT,Lisbon,38.71666666666667,-9.133333333333333,Portuguese Republic,Portugal,semi-presidential republic
+SRB,Belgrade (Beograd),44.833333333333336,20.5,Republic of Serbia,Serbia,parliamentary republic
+ROU,Bucharest,44.43333333333333,26.1,none,Romania,semi-presidential republic
+SVN,Ljubljana,46.05,14.516666666666667,Republic of Slovenia,Slovenia,parliamentary republic
+SMR,San Marino (city),43.93333333333333,12.416666666666666,Republic of San Marino,San Marino,parliamentary republic
+ESP,Madrid,40.4,-3.6833333333333336,Kingdom of Spain,Spain,parliamentary constitutional monarchy
+SWE,Stockholm,59.333333333333336,18.05,Kingdom of Sweden,Sweden,parliamentary constitutional monarchy
+CHE,Bern,46.916666666666664,7.466666666666667,Swiss Confederation,Switzerland,federal republic (formally a confederation)
+GBR,London,51.5,-0.08333333333333333,"United Kingdom of Great Britain and Northern Ireland; note - the island of Great Britain includes England, Scotland, and Wales",United Kingdom,parliamentary constitutional monarchy; a Commonwealth realm
+UKR,Kyiv (Kiev is the transliteration from Russian),50.43333333333333,30.516666666666666,none,Ukraine,semi-presidential republic
+VAT,Vatican City,41.9,12.45,The Holy See (Vatican City State),Holy See (Vatican City),"ecclesiastical elective monarchy; self-described as an ""absolute monarchy"""
+ARE,Abu Dhabi,24.466666666666665,54.36666666666667,United Arab Emirates,none,federation of monarchies
+BHR,Manama,26.233333333333334,50.56666666666667,Kingdom of Bahrain,Bahrain,constitutional monarchy
+IRN,Tehran,35.7,51.416666666666664,Islamic Republic of Iran,Iran,theocratic republic
+ISR,Jerusalem,31.766666666666666,35.233333333333334,State of Israel,Israel,parliamentary democracy
+IRQ,Baghdad,33.333333333333336,44.4,Republic of Iraq,Iraq,federal parliamentary republic
+JOR,Amman,31.95,35.93333333333333,Hashemite Kingdom of Jordan,Jordan,parliamentary constitutional monarchy
+KWT,Kuwait City,29.366666666666667,47.96666666666667,State of Kuwait,Kuwait,constitutional monarchy (emirate)
+LBN,Beirut,33.86666666666667,35.5,Lebanese Republic,Lebanon,parliamentary democratic republic
+OMN,Muscat,23.616666666666667,58.583333333333336,Sultanate of Oman,Oman,absolute monarchy
+QAT,Doha,25.283333333333335,51.53333333333333,State of Qatar,Qatar,absolute monarchy
+SAU,Riyadh,24.65,46.7,Kingdom of Saudi Arabia,Saudi Arabia,absolute monarchy
+SYR,Damascus,33.5,36.3,Syrian Arab Republic,Syria,transitional presidential republic
+TUR,Ankara,39.93333333333333,32.86666666666667,Republic of Turkey,Turkey,presidential republic
+PSX,,,,none,West Bank,
+YEM,Sanaa,15.35,44.2,Republic of Yemen,Yemen,in transition
+BMU,Hamilton,32.28333333333333,-64.78333333333333,none,Bermuda,Overseas Territory of the UK with limited self-government; parliamentary democracy
+CAN,Ottawa,45.416666666666664,-75.7,none,Canada,federal parliamentary democracy (Parliament of Canada) under a constitutional monarchy; a Commonwealth realm; federal and state authorities and responsibilities regulated in constitution
+GRL,Nuuk,64.18333333333334,-51.75,none,Greenland,parliamentary democracy (Parliament of Greenland or Inatsisartut)
+MEX,Mexico City (Ciudad de Mexico),19.433333333333334,-99.13333333333334,United Mexican States,Mexico,federal presidential republic
+SPM,Saint-Pierre,46.766666666666666,-56.18333333333333,Territorial Collectivity of Saint Pierre and Miquelon,Saint Pierre and Miquelon,parliamentary democracy (Territorial Council); overseas collectivity of France
+USA,"Washington, D.C.",38.88333333333333,-77.03333333333333,United States of America,United States,constitutional federal republic
+ARG,Buenos Aires,-34.6,-58.36666666666667,Argentine Republic,Argentina,presidential republic
+BOL,La Paz (administrative capital),-16.5,-68.15,Plurinational State of Bolivia,Bolivia,presidential republic
+BRA,Bras&iacute,-15.783333333333333,-47.916666666666664,Federative Republic of Brazil,Brazil,federal presidential republic
+CHL,Santiago,-33.45,-70.66666666666667,Republic of Chile,Chile,presidential republic
+COL,Bogot&aacute,4.6,-74.08333333333333,Republic of Colombia,Colombia,presidential republic
+ECU,Quito,-0.21666666666666667,-78.5,Republic of Ecuador,Ecuador,presidential republic
+FLK,Stanley,-51.7,-57.85,none,Falkland Islands (Islas Malvinas),parliamentary democracy (Legislative Assembly); self-governing overseas territory of the UK
+GUY,Georgetown,6.8,-58.15,Cooperative Republic of Guyana,Guyana,parliamentary republic
+SUR,Paramaribo,5.833333333333333,-55.166666666666664,Republic of Suriname,Suriname,presidential republic
+PRY,Asunci&oacute,-25.266666666666666,-57.666666666666664,Republic of Paraguay,Paraguay,presidential republic
+PER,Lima,-12.05,-77.05,Republic of Peru,Peru,presidential republic
+SGS,,,,South Georgia and the South Sandwich Islands,South Georgia and South Sandwich Islands,
+URY,Montevideo,-34.85,-56.166666666666664,Oriental Republic of Uruguay,Uruguay,presidential republic
+VEN,Caracas,10.483333333333333,-66.86666666666666,Bolivarian Republic of Venezuela,Venezuela,federal presidential republic
+AFG,Kabul,34.516666666666666,69.18333333333334,Islamic Republic of Afghanistan (prior to 15 August 2021); current country name disputed,Afghanistan,theocratic; the United States does not recognize the Taliban Government
+BGD,Dhaka,23.716666666666665,90.4,People's Republic of Bangladesh,Bangladesh,parliamentary republic
+BTN,Thimphu,27.466666666666665,89.63333333333334,Kingdom of Bhutan,Bhutan,constitutional monarchy
+LKA,Colombo (commercial capital),6.916666666666667,79.83333333333333,Democratic Socialist Republic of Sri Lanka,Sri Lanka,presidential republic
+IND,New Delhi,28.6,77.2,Republic of India,India,federal parliamentary republic
+IOT,administered from London,,,British Indian Ocean Territory,none,
+MDV,Mal&eacute,4.166666666666667,73.5,Republic of Maldives,Maldives,presidential republic
+NPL,Kathmandu,27.716666666666665,85.31666666666666,none,Nepal,federal parliamentary republic
+PAK,Islamabad,33.68333333333333,73.05,Islamic Republic of Pakistan,Pakistan,federal parliamentary republic

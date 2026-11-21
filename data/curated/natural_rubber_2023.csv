@@ -1,0 +1,28 @@
+# Natural rubber production, tonnes/yr, reference year 2023.
+# source_id: analyst_estimate (values recalled from FAOSTAT 2023 / ANRPC order of magnitude; NOT retrieved from an API:
+# FAOSTAT API returned HTTP 521/401 on 2026-11-22). confidence: low. Replace with a retrieved dataset when available.
+iso3,value,unit,year,confidence
+THA,4700000,t/yr,2023,low
+IDN,2650000,t/yr,2023,low
+CIV,1550000,t/yr,2023,low
+VNM,1290000,t/yr,2023,low
+CHN,850000,t/yr,2023,low
+IND,860000,t/yr,2023,low
+MYS,350000,t/yr,2023,low
+PHL,420000,t/yr,2023,low
+KHM,390000,t/yr,2023,low
+LAO,300000,t/yr,2023,low
+MMR,280000,t/yr,2023,low
+BRA,400000,t/yr,2023,low
+NGA,150000,t/yr,2023,low
+GTM,120000,t/yr,2023,low
+LBR,70000,t/yr,2023,low
+LKA,70000,t/yr,2023,low
+CMR,60000,t/yr,2023,low
+GHA,50000,t/yr,2023,low
+MEX,80000,t/yr,2023,low
+GAB,30000,t/yr,2023,low
+BGD,30000,t/yr,2023,low
+COD,20000,t/yr,2023,low
+ECU,15000,t/yr,2023,low
+COL,10000,t/yr,2023,low
