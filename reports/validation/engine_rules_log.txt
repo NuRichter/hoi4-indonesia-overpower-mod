@@ -1,0 +1,33 @@
+B2 state categories p29_hub_N with N in (16, 24, 32, 48, 64, 96, 128, 192, 256, 320) building slots
+Q5 nuclear reserve refill on_nuke_drop (engine cap 999)
+E1 dynamic modifier p29_energy_mix (factory_energy_consumption = p29_energy_mod)
+Q3 infantry_equipment need x10 in 11 unit files
+M1 infantry_equipment: vanilla latest 0.69 IC -> target 0.003 (factor 0.0043) [assault rifle + share of crew weapons/optics per soldier (1 unit = 1 weapon after need patch)]
+M1 support_equipment: vanilla latest 4.0 IC -> target 0.5 (factor 0.1250) [radio/engineering/medical kit set]
+M1 artillery_equipment: vanilla latest 4.5 IC -> target 1.5 (factor 0.3333) [towed 155 mm howitzer / heavy mortar mix]
+M1 rocket_artillery_equipment: vanilla latest 5.0 IC -> target 5.0 (factor 1.0000) [MLRS launcher (HIMARS ~US$5 M)]
+M1 motorized_rocket_equipment: vanilla latest 12.0 IC -> target 5.0 (factor 0.4167) [truck-mounted MLRS]
+M1 anti_air_equipment: vanilla latest 6.0 IC -> target 2.5 (factor 0.4167) [SHORAD launcher/gun]
+M1 anti_tank_equipment: vanilla latest 6.0 IC -> target 0.25 (factor 0.0417) [ATGM team set (Javelin CLU + missiles)]
+M1 motorized_equipment: vanilla latest 2.5 IC -> target 0.15 (factor 0.0600) [military truck]
+M1 mechanized_equipment: vanilla latest 12.0 IC -> target 3.0 (factor 0.2500) [IFV/APC (Bradley/BMP class)]
+M1 amphibious_mechanized_equipment: vanilla latest 10.0 IC -> target 3.5 (factor 0.3500) [amphibious IFV]
+M1 armored_car_equipment: vanilla latest 6.0 IC -> target 1.5 (factor 0.2500) [wheeled armoured car]
+M1 helicopter_equipment: vanilla latest 9.0 IC -> target 25.0 (factor 2.7778) [utility/attack helicopter average]
+M1 ballistic_missile_equipment: vanilla latest 90.0 IC -> target 8.0 (factor 0.0889) [SRBM/IRBM/conventional ICBM average]
+M1 guided_missile_equipment: vanilla latest 74.0 IC -> target 2.0 (factor 0.0270) [cruise / anti-ship missile]
+M1 sam_missile_equipment: vanilla latest 30.0 IC -> target 1.5 (factor 0.0500) [SAM interceptor (PAC-3 ~US$4 M, short-range ~US$0.5 M)]
+M1 nuclear_missile_equipment: vanilla latest 1200.0 IC -> target 60.0 (factor 0.0500) [ICBM incl. warhead (Minuteman III class)]
+M1 convoy: vanilla latest 70.0 IC -> target 40.0 (factor 0.5714) [merchant ship]
+M1 train_equipment: vanilla latest 105.0 IC -> target 5.0 (factor 0.0476) [locomotive + wagons set]
+M1 transport_plane_equipment: vanilla latest 38.0 IC -> target 75.0 (factor 1.9737) [C-130J]
+R3 oil: 1 unit = 1000 bbl/day; value US$25.6 M/yr -> cic 0.0140; convoys 0.417
+R3 steel: 1 unit = 50000 t/yr crude steel; value US$27.5 M/yr -> cic 0.0151; convoys 0.417
+R3 aluminium: 1 unit = 10000 t/yr primary aluminium; value US$25.0 M/yr -> cic 0.0137; convoys 0.083
+R3 chromium: 1 unit = 50000 t/yr chromite (gross weight); value US$15.0 M/yr -> cic 0.0082; convoys 0.417
+R3 tungsten: 1 unit = 500 t/yr W content; value US$22.5 M/yr -> cic 0.0123; convoys 0.004
+R3 rubber: 1 unit = 10000 t/yr natural rubber; value US$17.0 M/yr -> cic 0.0093; convoys 0.083
+R3 coal: 1 unit = 1000000 t/yr coal; value US$110.0 M/yr -> cic 0.0603; convoys 8.333
+B1 arms_factory: state_max -> 150 (real factory counts per state)
+B1 industrial_complex: state_max -> 150 (real factory counts per state)
+B1 dockyard: state_max -> 60 (real factory counts per state)

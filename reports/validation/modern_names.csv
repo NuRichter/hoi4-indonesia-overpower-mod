@@ -1,0 +1,1487 @@
+kind,id,state,owner,old,new,method,km
+vp,5098,1001,PER,Kermānshāhān,Kermanshah,geonames_match,0
+vp,2089,1011,IRQ,,Basrah,nearest_large_city,42
+vp,12726,1011,IRQ,,Al Madīnah,nearest_large_city,7
+vp,13313,1014,BHR,,Al Muharraq,nearest_large_city,27
+vp,4379,1017,VIN,,Phong Điền,nearest_large_city,58
+vp,7169,1019,JAP,,Kōriyama,nearest_large_city,35
+vp,4118,1019,JAP,,Suginami,nearest_large_city,12
+vp,10055,1020,JAP,,Shinagawa,nearest_large_city,42
+vp,12299,1021,SNG,,Singapore,nearest_large_city,46
+vp,10199,1024,MAL,,Lahad Datu,nearest_large_city,59
+vp,12228,1024,MAL,,Tawau,nearest_large_city,30
+vp,1421,1025,PHI,,Zamboanga,nearest_large_city,20
+vp,10243,1026,PHI,,Iligan,nearest_large_city,42
+vp,7351,1027,PHI,,Caloocan,nearest_large_city,58
+vp,1415,1027,PHI,,Angeles City,nearest_large_city,46
+vp,6928,1028,NKO,,Paju,nearest_large_city,59
+vp,898,1028,NKO,,Chongjin,nearest_large_city,60
+vp,1148,1029,KOR,,Gwangju,nearest_large_city,44
+vp,3924,103,CRO,,Split,nearest_large_city,33
+vp,10115,1031,KOR,,Jeju City,nearest_large_city,25
+vp,10004,1033,PRC,,Qinzhou,nearest_large_city,28
+vp,10076,1034,PRC,,Sanming,nearest_large_city,20
+vp,4091,1034,PRC,,Nanping,nearest_large_city,44
+vp,4619,1036,PRC,,Hengyang,nearest_large_city,22
+vp,12467,1036,PRC,,Xiangtan,nearest_large_city,45
+vp,6999,1037,PRC,,Banan,nearest_large_city,52
+vp,11972,1037,PRC,,Bijie,nearest_large_city,49
+vp,1069,1038,PRC,,Jining,nearest_large_city,43
+vp,4181,1038,PRC,,Huainan,nearest_large_city,49
+vp,4925,1041,PRC,,Chengdu,nearest_large_city,55
+vp,1367,1041,PRC,,Mianyang,nearest_large_city,44
+vp,5100,1044,PRC,,Zhangye,nearest_large_city,41
+vp,5025,1045,PRC,,Guyuan,nearest_large_city,56
+vp,7314,1046,PRC,Yulin,Yulinshi,geonames_match,0
+vp,12212,1049,INS,Jambi,Jambi City,geonames_match,0
+vp,9821,105,MNT,Kotor,Podgorica,nearest_large_city,47
+vp,13404,1051,INS,,Magelang,nearest_large_city,53
+vp,13405,1051,INS,,Semarang,nearest_large_city,31
+vp,13406,1051,INS,,Yogyakarta,nearest_large_city,16
+vp,13407,1051,INS,,Surakarta,nearest_large_city,12
+vp,13403,1051,INS,,Surabaya,nearest_large_city,47
+vp,13386,1052,INS,,Denpasar,nearest_large_city,32
+vp,12110,1055,INS,,Banjarmasin,nearest_large_city,51
+vp,7381,1058,INS,Batavia,Jakarta,geonames_match,0
+vp,13376,1060,MAL,,Singapore,nearest_large_city,18
+vp,1291,1061,MAL,,Sungai Petani,nearest_large_city,49
+vp,12144,1061,MAL,,Alor Setar,nearest_large_city,38
+vp,7329,1062,MAL,,Kota Bharu,nearest_large_city,41
+vp,12199,1062,MAL,,Kuala Terengganu,nearest_large_city,45
+vp,7399,1063,MAL,,Kuantan,nearest_large_city,20
+vp,1376,1064,MAL,,Teluk Intan,nearest_large_city,46
+vp,13408,1065,MAL,,Kota Kuala Muda,nearest_large_city,53
+vp,4401,1066,VIN,,Ho Chi Minh City,nearest_large_city,40
+vp,7408,1076,SIA,,Bangkok,nearest_large_city,17
+vp,10221,1077,SIA,,Khlong Luang,nearest_large_city,58
+vp,7151,1084,PAL,,Amman,nearest_large_city,48
+vp,9357,11,LIT,,Kaunas,nearest_large_city,55
+vp,11105,111,FIN,,Helsinki,nearest_large_city,12
+vp,6009,111,FIN,,Vantaa,nearest_large_city,47
+vp,11293,113,IRE,,Dublin,nearest_large_city,15
+vp,6300,121,ENG,Rosyth,Edinburgh,nearest_large_city,35
+vp,407,122,ENG,,Cardiff,nearest_large_city,57
+vp,271,125,ENG,,Ipswich,nearest_large_city,41
+vp,322,125,ENG,,Norwich,nearest_large_city,21
+vp,3501,127,ENG,,Southend-on-Sea,nearest_large_city,22
+vp,9458,127,ENG,,Reading,nearest_large_city,57
+vp,6237,129,ENG,,Sheffield,nearest_large_city,43
+vp,11279,129,ENG,,Birmingham,nearest_large_city,47
+vp,11297,130,ENG,Hull,Kingston upon Hull,geonames_match,0
+vp,351,131,ENG,Newcastle,Newcastle upon Tyne,geonames_match,0
+vp,7394,135,IRE,,Cork,nearest_large_city,12
+vp,6313,135,IRE,,Limerick,nearest_large_city,11
+vp,200,136,ENG,,Aberdeen,nearest_large_city,48
+vp,3150,136,ENG,,Dundee,nearest_large_city,19
+vp,3686,137,SOV,,Sevastopol,nearest_large_city,25
+vp,9680,137,SOV,,Kerch,nearest_large_city,51
+vp,6704,137,SOV,,Simferopol,nearest_large_city,3
+vp,705,137,SOV,,Simferopol,nearest_large_city,60
+vp,9279,138,SWE,,Copenhagen,nearest_large_city,50
+vp,6345,138,SWE,,Copenhagen,nearest_large_city,49
+vp,383,140,SWE,Göteborg,Gothenburg,geonames_match,0
+vp,6050,141,SWE,,Stockholm,nearest_large_city,20
+vp,9149,141,SWE,,Stockholm,nearest_large_city,44
+vp,6141,149,FIN,,Jyväskylä,nearest_large_city,20
+vp,11141,150,FIN,,Kuopio,nearest_large_city,38
+vp,3125,150,FIN,,Kuopio,nearest_large_city,59
+vp,6720,155,HUN,,Bratislava,nearest_large_city,50
+vp,6780,158,ITA,Torino,Turin,geonames_match,0
+vp,3780,159,ITA,,Milan,nearest_large_city,25
+vp,773,159,ITA,,Brescia,nearest_large_city,29
+vp,11506,16,FRA,,Paris,nearest_large_city,2
+vp,11584,160,ITA,,Padua,nearest_large_city,22
+vp,3604,160,ITA,,Verona,nearest_large_city,40
+vp,603,160,ITA,,Verona,nearest_large_city,17
+vp,6606,161,ITA,,Bologna,nearest_large_city,21
+vp,6793,161,ITA,,Bologna,nearest_large_city,56
+vp,9752,161,ITA,,Parma,nearest_large_city,18
+vp,6927,165,SPR,Gerona,Girona,geonames_match,0
+vp,758,171,SPR,La Coruña,A Coruña,geonames_match,0
+vp,9793,177,SPR,Palma de Mallorca,Palma,geonames_match,0
+vp,9787,181,POR,,Coimbra,nearest_large_city,49
+vp,6996,181,POR,,Coimbra,nearest_large_city,55
+vp,9940,182,GRE,Heraklion,Irákleion,geonames_match,0
+vp,11905,184,GRE,Alexandroupolis,Alexandroupoli,geonames_match,0
+vp,7211,186,GRE,Patras,Pátra,geonames_match,0
+vp,8435,187,GRE,Mitilini,Mytilene,geonames_match,0
+vp,3288,188,LIT,,Klaipėda,nearest_large_city,48
+vp,11670,192,UKR,Odessa,Odesa,geonames_match,0
+vp,3568,193,UKR,Chernigov,Chernihiv,geonames_match,0
+vp,6232,194,BLR,Mozyr,Mazyr,geonames_match,0
+vp,3151,195,SOV,Leningrad,Saint Petersburg,geonames_match,0
+vp,11683,197,UKR,Mykolaiv,Mykolayiv,geonames_match,0
+vp,476,198,UKR,Vinnytsia,Vinnytsya,geonames_match,0
+vp,13413,2,ITA,Ostia,Lido di Ostia,geonames_match,0
+vp,11405,200,UKR,,Zaporizhzhya,nearest_large_city,28
+vp,525,202,UKR,Kiev,Kyiv,geonames_match,0
+vp,9289,206,BLR,Mogilev,Mahilyow,geonames_match,0
+vp,9783,211,BUL,,Varna,nearest_large_city,45
+vp,9902,211,BUL,,Burgas,nearest_large_city,54
+vp,6967,211,BUL,,Stara Zagora,nearest_large_city,43
+vp,9888,211,BUL,,Edirne,nearest_large_city,36
+vp,6923,212,BUL,,Plovdiv,nearest_large_city,31
+vp,6814,212,BUL,,Stara Zagora,nearest_large_city,41
+vp,3338,214,SOV,Archangelsk,Arkhangel’sk,geonames_match,0
+vp,11159,216,SOV,,Petrozavodsk,nearest_large_city,40
+vp,3529,217,SOV,,Volgograd,nearest_large_city,22
+vp,9417,218,SOV,Rostov,Rostov-on-Don,geonames_match,0
+vp,418,221,UKR,Kharkov,Kharkiv,geonames_match,0
+vp,11437,226,UKR,Dnipropetrovsk,Dnipro,geonames_match,0
+vp,11561,226,UKR,Kryvyi Rih,Kryvyy Rih,geonames_match,0
+vp,6474,227,SOV,Stalino,Donetsk,geonames_match,0
+vp,9461,228,SOV,Voroshilovgrad,Luhansk,geonames_match,0
+vp,7624,232,SOV,,Derbent,nearest_large_city,15
+vp,719,234,SOV,Novorossysk,Novorossiysk,nearest_large_city,52
+vp,9288,241,BLR,Gomel,Homyel',geonames_match,0
+vp,6245,247,SOV,Kalinin,Tver,geonames_match,0
+vp,11225,251,SOV,,Samara,nearest_large_city,17
+vp,11375,252,SOV,Gorky,Nizhniy Novgorod,geonames_match,0
+vp,117,263,SOV,Novgorod,Velikiy Novgorod,geonames_match,0
+vp,10837,266,PER,,Qarchak,nearest_large_city,42
+vp,7602,266,PER,,Gonbad-e Kāvūs,nearest_large_city,32
+vp,5068,269,SOM,Hargeisa,Hargeysa,geonames_match,0
+vp,8036,271,ETH,Asella,Āsela,geonames_match,0
+vp,10862,274,GHA,,Accra,nearest_large_city,37
+vp,12787,274,GHA,,Kumasi,nearest_large_city,47
+vp,3778,276,CAN,,Ottawa,nearest_large_city,53
+vp,3775,276,CAN,,Toronto,nearest_large_city,13
+vp,2008,277,MEX,León,León de los Aldama,geonames_match,0
+vp,7911,283,PRC,,Tianshui,nearest_large_city,34
+vp,2022,283,PRC,,Lanzhou,nearest_large_city,9
+vp,12204,286,VIN,,Phan Thiết,nearest_large_city,34
+vp,4202,288,BRM,,Yenangyaung,nearest_large_city,39
+vp,575,29,FRA,Dunkerque,Dunkirk,geonames_match,0
+vp,7994,291,IRQ,,Qal‘at Sukkar,nearest_large_city,36
+vp,3795,291,IRQ,,Al Fallūjah,nearest_large_city,59
+vp,10840,293,YEM,Sana'a,Sanaa,geonames_match,0
+vp,10760,294,OMA,,Rustaq,nearest_large_city,53
+vp,13365,295,COG,,Matadi,nearest_large_city,53
+vp,12960,299,ENG,Port Stanley,Stanley,geonames_match,0
+vp,7630,304,PAN,Panamá,Panama City,geonames_match,0
+vp,4611,304,PAN,San José de David,David,geonames_match,0
+vp,10886,313,GUA,Guatemala,Guatemala City,geonames_match,0
+vp,10149,320,RAJ,,Puducherry,nearest_large_city,29
+vp,1273,321,RAJ,Goa,Mormugao,geonames_match,0
+vp,4501,325,PRC,,Kaiyuan,nearest_large_city,37
+vp,12262,325,PRC,,Jianshui,nearest_large_city,52
+vp,10265,327,PHI,,Paranaque City,nearest_large_city,57
+vp,1221,327,PHI,,San Pablo,nearest_large_city,56
+vp,4572,328,PRC,Hsinking,Changchun,geonames_match,0
+vp,4801,330,MON,Ulaanbaatar,Ulan Bator,geonames_match,0
+vp,10297,336,MAL,,Kuala Lumpur,nearest_large_city,55
+vp,4412,336,MAL,,Malacca,nearest_large_city,46
+vp,3516,34,BEL,,Brussels,nearest_large_city,34
+vp,11519,34,BEL,,Brussels,nearest_large_city,59
+vp,9536,34,BEL,,Brussels,nearest_large_city,45
+vp,9878,343,TUR,Afyon,Afyonkarahisar,geonames_match,0
+vp,9823,350,TUR,Urfa,Şanlıurfa,geonames_match,0
+vp,7530,352,TUR,Cizîr,Cizre,nearest_large_city,50
+vp,10497,352,TUR,Sêrt,Siirt,geonames_match,0
+vp,876,353,TUR,Xarpêt,Bingöl,nearest_large_city,45
+vp,9868,353,TUR,Erzîngan,Erzincan,geonames_match,0
+vp,3878,358,USA,New York,New York City,geonames_match,0
+vp,10412,362,USA,Richmond,Port Richmond,geonames_match,0
+vp,1843,366,USA,Miami,Orlando,nearest_large_city,36
+vp,4569,373,USA,Saint Louis,St. Louis,geonames_match,0
+vp,4799,379,USA,,Las Vegas,nearest_large_city,11
+vp,7315,386,USA,,Seattle,nearest_large_city,3
+vp,11598,39,ITA,,Trento,nearest_large_city,19
+vp,6710,393,USA,,Detroit,nearest_large_city,31
+vp,7597,404,KAZ,Kzyl-Orda,Kyzylorda,geonames_match,0
+vp,10488,405,UZB,Kokand,Qo‘qon,geonames_match,0
+vp,3618,406,KAZ,Guryev,Atyrau,geonames_match,0
+vp,11537,407,KAZ,Ural'sk,Oral,geonames_match,0
+vp,7982,412,PER,Bandar e'Abbas,Bandar Abbas,geonames_match,0
+vp,8040,417,PER,Hamedan,Hamadān,geonames_match,0
+vp,11435,42,GER,,Trier,nearest_large_city,24
+vp,9575,42,GER,,Saarbrücken,nearest_large_city,30
+vp,11531,42,GER,,Saarbrücken,nearest_large_city,8
+vp,10246,423,RAJ,,Tiruchirappalli,nearest_large_city,50
+vp,10278,423,RAJ,,Chennai,nearest_large_city,56
+vp,8011,425,RAJ,Bangalore,Bengaluru,geonames_match,0
+vp,4315,425,RAJ,Mysore City,Mysuru,nearest_large_city,47
+vp,7244,425,RAJ,Mangalore,Mangaluru,geonames_match,0
+vp,8087,427,RAJ,Hyderabad City,Hyderabad,nearest_large_city,46
+vp,10118,428,RAJ,,Rājkot,nearest_large_city,49
+vp,9975,428,RAJ,Ahmadabad,Ahmedabad,geonames_match,0
+vp,1349,429,RAJ,,Mumbai,nearest_large_city,20
+vp,11929,430,BAN,Dacca,Dhaka,geonames_match,0
+vp,4245,431,RAJ,,Kolkata,nearest_large_city,19
+vp,12338,431,RAJ,,Siliguri,nearest_large_city,45
+vp,12366,432,RAJ,Dispur,Shillong,nearest_large_city,53
+vp,11954,450,LBA,Bengasi,Benghazi,geonames_match,0
+vp,4161,453,EGY,El-Arīsh,Arīsh,geonames_match,0
+vp,1086,454,ISR,,Jerusalem,nearest_large_city,33
+vp,4206,454,ISR,,Tel Aviv,nearest_large_city,26
+vp,1065,454,ISR,,Haifa,nearest_large_city,15
+vp,11974,456,EGY,,Assiut,nearest_large_city,22
+vp,7069,461,MOR,,Casablanca,nearest_large_city,19
+vp,10070,461,MOR,,Rabat,nearest_large_city,35
+vp,4108,462,MOR,,Marrakesh,nearest_large_city,55
+vp,3973,47,GRE,Larissa,Lárisa,geonames_match,0
+vp,7127,47,GRE,Chalcis,Chalkída,geonames_match,0
+vp,1900,475,MEX,Tuxtla Gutiérrez,Tuxtla,geonames_match,0
+vp,5015,479,MEX,Matamoros,Heroica Matamoros,geonames_match,0
+vp,949,48,BUL,,Sofia,nearest_large_city,30
+vp,7921,481,MEX,Durango,Victoria de Durango,geonames_match,0
+vp,8097,482,MEX,Juárez,Ciudad Juárez,geonames_match,0
+vp,10730,485,MEX,Acapulco,Acapulco de Juárez,geonames_match,0
+vp,6375,5,POL,,Olsztyn,nearest_large_city,36
+vp,9517,50,GER,,Stuttgart,nearest_large_city,13
+vp,11499,50,GER,,Ulm,nearest_large_city,9
+vp,8216,508,ARG,Tucumán,San Miguel de Tucumán,geonames_match,0
+vp,6469,51,GER,,Köln,nearest_large_city,41
+vp,587,51,GER,,Köln,nearest_large_city,36
+vp,692,52,GER,,Munich,nearest_large_city,25
+vp,708,52,GER,,Augsburg,nearest_large_city,32
+vp,1092,529,JAP,,Miyazaki,nearest_large_city,30
+vp,11985,529,JAP,,Kagoshima,nearest_large_city,57
+vp,9515,53,GER,,Regensburg,nearest_large_city,43
+vp,1136,531,JAP,,Tokushima,nearest_large_city,27
+vp,10125,532,JAP,,Ise,nearest_large_city,51
+vp,6994,533,JAP,,Akita,nearest_large_city,60
+vp,1063,533,JAP,,Yamagata,nearest_large_city,47
+vp,9807,533,JAP,,Ishinomaki,nearest_large_city,54
+vp,1117,534,JAP,,Takasaki,nearest_large_city,38
+vp,10128,534,JAP,,Tajimi,nearest_large_city,52
+vp,10015,534,JAP,,Nagoya,nearest_large_city,60
+vp,10032,535,JAP,,Nagoya,nearest_large_city,60
+vp,10444,536,SOV,,Asahikawa,nearest_large_city,59
+vp,3962,536,SOV,,Hakodate,nearest_large_city,52
+vp,11544,54,GER,,Nuremberg,nearest_large_city,10
+vp,6421,54,GER,,Erlangen,nearest_large_city,58
+vp,9557,54,GER,,Würzburg,nearest_large_city,36
+vp,8245,544,MZB,Lourenco Marques,Maputo,geonames_match,0
+vp,10929,545,ZIM,Salisbury,Harare,geonames_match,0
+vp,6488,55,GER,,Frankfurt am Main,nearest_large_city,5
+vp,564,55,GER,,Kassel,nearest_large_city,16
+vp,6444,55,GER,,Frankfurt am Main,nearest_large_city,58
+vp,11560,55,GER,,Mannheim,nearest_large_city,30
+vp,12766,550,ERI,,Asmara,nearest_large_city,28
+vp,4111,554,SYR,,Damascus,nearest_large_city,25
+vp,4486,554,SYR,,Zarqa,nearest_large_city,54
+vp,12991,559,SOM,Mogadiscio,Mogadishu,geonames_match,0
+vp,241,56,GER,,Oldenburg,nearest_large_city,40
+vp,11360,56,GER,,Groningen,nearest_large_city,54
+vp,11388,56,GER,,Bielefeld,nearest_large_city,48
+vp,495,57,GER,,Köln,nearest_large_city,55
+vp,6389,58,GER,,Kiel,nearest_large_city,9
+vp,9347,58,GER,,Hamburg,nearest_large_city,5
+vp,1659,580,SOV,Khanty-Mansysk,Khanty-Mansiysk,geonames_match,0
+vp,10256,582,SOV,,Magnitogorsk,nearest_large_city,51
+vp,4311,582,SOV,,Magnitogorsk,nearest_large_city,49
+vp,12333,584,TMS,Ashkhabad,Ashgabat,geonames_match,0
+vp,1554,585,UZB,Navoi,Navoiy,geonames_match,0
+vp,1591,586,KAZ,Alma-Ata,Almaty,geonames_match,0
+vp,1517,587,KAZ,Mangystau,Zhanaozen,nearest_large_city,3
+vp,1668,589,KAZ,Ayaguz,Ayagoz,geonames_match,0
+vp,3326,59,GER,,Bremen,nearest_large_city,16
+vp,374,59,GER,,Bremen,nearest_large_city,58
+vp,6298,59,GER,,Hamburg,nearest_large_city,59
+vp,6377,59,GER,,Hannover,nearest_large_city,3
+vp,4333,590,KAZ,Akmolinsk,Astana,geonames_match,0
+vp,1070,591,PRC,,Wenchang,nearest_large_city,36
+vp,994,591,PRC,,Sanya,nearest_large_city,50
+vp,1047,592,PRC,,Guangzhou,nearest_large_city,36
+vp,12077,592,PRC,,Yangjiang,nearest_large_city,44
+vp,7108,593,PRC,,Shenzhen,nearest_large_city,3
+vp,9970,593,PRC,,Shaoguan,nearest_large_city,55
+vp,7137,594,PRC,,Nanning,nearest_large_city,52
+vp,7174,596,PRC,,Shanwei,nearest_large_city,7
+vp,1104,597,PRC,,Zhu Cheng City,nearest_large_city,39
+vp,4001,598,PRC,,Jianchang,nearest_large_city,31
+vp,10404,599,PRC,,Guilin,nearest_large_city,39
+vp,6560,6,BEL,Ghent,Gent,geonames_match,0
+vp,3561,60,GER,,Erfurt,nearest_large_city,57
+vp,425,60,GER,,Halle (Saale),nearest_large_city,56
+vp,538,60,GER,,Leipzig,nearest_large_city,55
+vp,7199,600,PRC,,Shijie,nearest_large_city,57
+vp,7097,602,PRC,,Hengyang,nearest_large_city,45
+vp,12350,602,PRC,,Chenzhou,nearest_large_city,39
+vp,11865,605,PRC,,Wanzhou,nearest_large_city,11
+vp,7222,606,PRC,,Ji’an,nearest_large_city,17
+vp,1083,606,PRC,,Shaoguan,nearest_large_city,60
+vp,9958,607,PRC,,Nanyang,nearest_large_city,29
+vp,7656,607,PRC,,Zaoyang,nearest_large_city,58
+vp,9843,608,PRC,,Beijing,nearest_large_city,29
+vp,10068,608,PRC,,Tianjin,nearest_large_city,40
+vp,11822,609,PRC,,Sanhe,nearest_large_city,32
+vp,1052,609,PRC,,Tangshan,nearest_large_city,42
+vp,321,61,GER,,Rostock,nearest_large_city,7
+vp,11305,61,GER,,Lübeck,nearest_large_city,39
+vp,11801,610,PRC,,Chengde,nearest_large_city,39
+vp,934,610,PRC,,Chaoyang,nearest_large_city,16
+vp,4190,614,PRC,,Shijiazhuang,nearest_large_city,36
+vp,4174,615,PRC,,Taiyuan,nearest_large_city,29
+vp,12432,615,PRC,,Datong,nearest_large_city,13
+vp,1180,615,PRC,,Luoyang,nearest_large_city,13
+vp,4682,617,PRC,,Aral,nearest_large_city,42
+vp,12601,617,PRC,,Huocheng,nearest_large_city,7
+vp,4823,618,PRC,Altay,Jinshanlu,geonames_match,0
+vp,9388,62,GER,,Rostock,nearest_large_city,59
+vp,4130,620,PRC,,Heshan,nearest_large_city,25
+vp,1612,620,PRC,,Zhicheng,nearest_large_city,58
+vp,7158,621,PRC,,Ulanqab,nearest_large_city,38
+vp,7631,621,PRC,,Hohhot,nearest_large_city,35
+vp,12213,623,PHI,,Bayambang,nearest_large_city,57
+vp,4241,627,PHI,,Davao,nearest_large_city,17
+vp,12118,628,PHI,Cebu,Cebu City,geonames_match,0
+vp,6282,63,POL,,Szczecin,nearest_large_city,11
+vp,11372,63,POL,,Koszalin,nearest_large_city,56
+vp,6521,64,GER,,Berlin,nearest_large_city,12
+vp,3522,64,GER,,Magdeburg,nearest_large_city,9
+vp,9496,64,GER,,Marzahn,nearest_large_city,58
+vp,1492,640,BRM,,Mandalay,nearest_large_city,20
+vp,514,65,GER,,Dresden,nearest_large_city,31
+vp,3535,65,GER,,Leipzig,nearest_large_city,27
+vp,9471,65,GER,,Dresden,nearest_large_city,53
+vp,1821,653,SOV,Sverdlovsk,Yekaterinburg,geonames_match,0
+vp,8085,656,KUW,,Al Aḩmadī,nearest_large_city,16
+vp,9570,66,POL,,Wrocław,nearest_large_city,19
+vp,552,66,POL,,Wrocław,nearest_large_city,57
+vp,6573,664,SLO,,Košice,nearest_large_city,10
+vp,4468,669,INS,,Sorong,nearest_large_city,18
+vp,11467,67,POL,,Katowice,nearest_large_city,42
+vp,9511,67,POL,,Opole,nearest_large_city,18
+vp,4075,671,VIN,,Hanoi,nearest_large_city,11
+vp,9948,671,VIN,,Chongzuo,nearest_large_city,38
+vp,12319,671,VIN,,Lào Cai,nearest_large_city,31
+vp,4119,671,VIN,,Haiphong,nearest_large_city,17
+vp,4361,672,INS,Tanjung Karang Teluk Betung,Bandar Lampung,nearest_large_city,17
+vp,12758,679,SAU,Medina,Madinah,geonames_match,0
+vp,3473,68,POL,,Zielona Góra,nearest_large_city,58
+vp,3942,680,SYR,Deir az-Zur,Ar Raqqah,nearest_large_city,40
+vp,1549,680,SYR,Qamishli,Al Qāmishlī,nearest_large_city,14
+vp,3585,69,CZE,Carlsbad,Karlovy Vary,geonames_match,0
+vp,11432,69,CZE,Aussig,Ústí nad Labem,geonames_match,0
+vp,6470,69,CZE,Falknov,Sokolov,geonames_match,0
+vp,153,695,HOL,,Willemstad,nearest_large_city,53
+vp,9692,70,SLO,,Vienna,nearest_large_city,45
+vp,3581,71,SLO,,Košice,nearest_large_city,50
+vp,12485,714,PRC,,Qiqihar,nearest_large_city,43
+vp,11771,716,PRC,Mukden,Shenyang,geonames_match,0
+vp,10463,717,PRC,,Shuangyashan,nearest_large_city,60
+vp,4696,719,SAF,Port Elizabeth,Gqeberha,geonames_match,0
+vp,12190,721,TML,,Dili,nearest_large_city,46
+vp,11981,728,PRC,,Zhanjiang,nearest_large_city,29
+vp,3548,73,UKR,,Satu Mare,nearest_large_city,57
+vp,6571,73,UKR,,Baia Mare,nearest_large_city,55
+vp,11691,73,UKR,,Uzhhorod,nearest_large_city,22
+vp,12583,732,KYR,Frunze,Bishkek,geonames_match,0
+vp,12251,733,RAJ,,Port Blair,nearest_large_city,42
+vp,9909,735,FRA,,Nice,nearest_large_city,20
+vp,3583,74,CZE,,Ostrava,nearest_large_city,13
+vp,3414,74,CZE,,Ostrava,nearest_large_city,50
+vp,4302,741,CAM,,Siem Reap,nearest_large_city,32
+vp,1384,742,TAJ,Stalinabad,Dushanbe,geonames_match,0
+vp,10000,743,PRC,,Huai'an,nearest_large_city,25
+vp,7301,744,PRC,,Xi’an,nearest_large_city,53
+vp,1150,745,PRC,,Yantai,nearest_large_city,60
+vp,3427,746,PRC,,Ordos,nearest_large_city,12
+vp,7965,747,PRC,,Dali,nearest_large_city,52
+vp,10863,747,PRC,,Tengyue,nearest_large_city,22
+vp,10841,751,PRC,,Ya'an,nearest_large_city,32
+vp,12732,754,PRC,,Xining,nearest_large_city,57
+vp,6711,76,ROM,Cluj,Cluj-Napoca,geonames_match,0
+vp,9670,76,ROM,Déda,Târgu Mureş,nearest_large_city,46
+vp,4704,760,PRC,,Hami,nearest_large_city,38
+vp,10612,761,PRC,,Jalai Nur,nearest_large_city,30
+vp,13150,761,PRC,,Yakeshi,nearest_large_city,37
+vp,6464,762,POL,,Katowice,nearest_large_city,13
+vp,6332,763,SOV,,Kaliningrad,nearest_large_city,37
+vp,8051,765,QAT,,Ar Rayyān,nearest_large_city,58
+vp,6727,766,UKR,Cetatea Albă,Bilhorod-Dnistrovskyi,geonames_match,0
+vp,5199,771,ZAM,,Lusaka,nearest_large_city,44
+vp,5221,771,ZAM,,Chipata,nearest_large_city,44
+vp,8193,772,RCG,,Kinshasa,nearest_large_city,54
+vp,3320,784,LIT,Vilna,Vilnius,geonames_match,0
+vp,919,798,TUR,,Tokat,nearest_large_city,56
+vp,6583,8,LUX,,Metz,nearest_large_city,43
+vp,577,80,ROM,Cernăuti,Chernivtsi,geonames_match,0
+vp,12376,800,TUR,Qerekose,Ağrı,geonames_match,0
+vp,9612,801,BUL,,Ruse,nearest_large_city,38
+vp,6940,802,KOS,Prishtina,Pristina,geonames_match,0
+vp,9263,807,POL,,Gdańsk,nearest_large_city,19
+vp,3295,807,POL,,Toruń,nearest_large_city,39
+vp,279,807,POL,,Bydgoszcz,nearest_large_city,4
+vp,6222,809,LAT,,Riga,nearest_large_city,42
+vp,7588,816,USA,Charleston,Lorain,geonames_match,0
+vp,105,825,SOV,Naryan Mar,Nar'yan-Mar,geonames_match,0
+vp,11617,826,GEO,Sukhumi,Sokhumi,geonames_match,0
+vp,9628,828,SOV,Ordzhonikidze,Vladikavkaz,geonames_match,0
+vp,9432,829,SOV,Marksshtadt,Marks,geonames_match,0
+vp,12465,831,UZB,Khiva,Xiva,geonames_match,0
+vp,1493,832,TMS,Tashauz,Daşoguz,geonames_match,0
+vp,13246,837,ETH,Irgalem,Yirga ‘Alem,geonames_match,0
+vp,13244,838,ETH,Gambella,Gambēla,geonames_match,0
+vp,7912,838,ETH,Jiren,Jimma,nearest_large_city,46
+vp,13243,839,ETH,Saio,Dembī Dolo,geonames_match,0
+vp,1984,841,ETH,Gondar,Gonder,geonames_match,0
+vp,2072,842,ETH,Macalle,Mek'ele,geonames_match,0
+vp,12941,844,SOM,Kismaayo,Kismayo,geonames_match,0
+vp,6666,845,SWI,Genève,Geneva,geonames_match,0
+vp,9784,849,ITA,,Bari,nearest_large_city,30
+vp,11998,849,ITA,,Taranto,nearest_large_city,43
+vp,11837,849,ITA,,Bari,nearest_large_city,58
+vp,883,849,ITA,,Foggia,nearest_large_city,20
+vp,362,85,POL,,Gdańsk,nearest_large_city,45
+vp,9598,850,ITA,,Verona,nearest_large_city,36
+vp,911,851,FRA,,Marseille,nearest_large_city,51
+vp,11564,852,CRO,,Ljubljana,nearest_large_city,56
+vp,5037,856,SAU,Mecca,Makkah,geonames_match,0
+vp,6558,86,POL,,Poznań,nearest_large_city,15
+vp,7531,869,SIA,,Lampang,nearest_large_city,43
+vp,2024,888,COG,,Kananga,nearest_large_city,26
+vp,191,889,COG,,Chingola,nearest_large_city,48
+vp,11411,89,UKR,,Ivano-Frankivsk,nearest_large_city,12
+vp,10966,892,ANG,Nova Lisboa,Huambo,geonames_match,0
+vp,6418,9,CZE,Plzen,Pilsen,geonames_match,0
+vp,8034,900,NGA,,Aba,nearest_large_city,33
+vp,1891,902,NGA,,Birnin Kebbi,nearest_large_city,57
+vp,1068,907,EGY,Beni Suef,Banī Suwayf,geonames_match,0
+vp,317,909,GER,,Kiel,nearest_large_city,44
+vp,11479,91,UKR,Lwów,Lviv,geonames_match,0
+vp,3083,926,FIN,,Turku,nearest_large_city,11
+vp,3137,927,FIN,,Tampere,nearest_large_city,24
+vp,67,927,FIN,,Lahti,nearest_large_city,9
+vp,9167,927,FIN,,Lahti,nearest_large_city,57
+vp,158,929,FIN,,Oulu,nearest_large_city,14
+vp,6557,93,UKR,Równe,Rivne,geonames_match,0
+vp,422,93,UKR,Kowel,Kovel,geonames_match,0
+vp,3392,94,BLR,Brest-Litovsk,Brest,geonames_match,0
+vp,9304,95,BLR,Baranowicze,Baranovichi,geonames_match,0
+vp,3393,95,BLR,Grodno,Hrodna,geonames_match,0
+vp,5163,956,ARG,Santa Fe de la Vera Cruz,Santa Fe,geonames_match,0
+vp,12942,958,ARG,,Córdoba,nearest_large_city,25
+vp,3700,975,AUS,Eisenstadt,Vienna,nearest_large_city,41
+vp,3673,976,AUS,Klagenfurt,Klagenfurt am Wörthersee,geonames_match,0
+vp,3530,978,GER,,Stuttgart,nearest_large_city,36
+vp,11640,978,GER,,Freiburg,nearest_large_city,31
+vp,6712,978,GER,,Strasbourg,nearest_large_city,38
+vp,1321,982,RAJ,Kochin,Kochi,geonames_match,0
+vp,12295,983,RAJ,,Sāngli,nearest_large_city,17
+vp,4435,985,RAJ,,Gangtok,nearest_large_city,30
+vp,2076,986,RAJ,Dharamshala,Dharamsala,geonames_match,0
+vp,5105,988,PAK,,Quetta,nearest_large_city,30
+vp,6364,99,DEN,Aarhus,Århus,geonames_match,0
+vp,7909,993,BRM,,Kēng Tung,nearest_large_city,24
+vp,1403,994,BRM,,Mawlamyine,nearest_large_city,37
+vp,1330,995,BRM,,Yangon,nearest_large_city,23
+vp,10344,995,BRM,,Pyay,nearest_large_city,28
+vp,7254,996,BRM,,Pathein,nearest_large_city,42
+vp,12090,997,BRM,,Sittwe,nearest_large_city,32
+state,310,310,FRA,,Guyane française,naturalearth_admin1,0
+state,1,1,FRA,,Haute-Corse,naturalearth_admin1,0
+state,851,851,FRA,,Var,naturalearth_admin1,0
+state,32,32,FRA,,Isère,naturalearth_admin1,0
+state,806,806,FRA,,Pyrénées-Atlantiques,naturalearth_admin1,0
+state,29,29,FRA,,Pas-de-Calais,naturalearth_admin1,0
+state,19,19,FRA,,Gironde,naturalearth_admin1,0
+state,28,28,FRA,,Moselle,naturalearth_admin1,0
+state,635,635,FRA,,Sud,naturalearth_admin1,0
+state,735,735,FRA,,Savoie,naturalearth_admin1,0
+state,785,785,FRA,,Aisne,naturalearth_admin1,0
+state,27,27,FRA,,Côte-d'Or,naturalearth_admin1,0
+state,21,21,FRA,,Vaucluse,naturalearth_admin1,0
+state,30,30,FRA,,Maine-et-Loire,naturalearth_admin1,0
+state,26,26,FRA,,Allier,naturalearth_admin1,0
+state,33,33,FRA,,Indre,naturalearth_admin1,0
+state,24,24,FRA,,Loir-et-Cher,naturalearth_admin1,0
+state,16,16,FRA,,Seien-et-Marne,naturalearth_admin1,0
+state,694,694,FRA,,St. Martin,naturalearth_admin1,0
+state,25,25,FRA,,Dordogne,naturalearth_admin1,0
+state,23,23,FRA,,Charente-Maritime,naturalearth_admin1,0
+state,17,17,FRA,,Vosges,naturalearth_admin1,0
+state,14,14,FRA,,Morbihan,naturalearth_admin1,0
+state,22,22,FRA,,Gard,naturalearth_admin1,0
+state,15,15,FRA,,Manche,naturalearth_admin1,0
+state,18,18,FRA,,Marne,naturalearth_admin1,0
+state,20,20,FRA,,Ardèche,naturalearth_admin1,0
+state,31,31,FRA,,Haute-Garonne,naturalearth_admin1,0
+state,5,5,POL,,Warmian-Masurian,naturalearth_admin1,0
+state,97,97,POL,,Podlachian,naturalearth_admin1,0
+state,92,92,POL,,Lublin,naturalearth_admin1,0
+state,86,86,POL,,Greater Poland,naturalearth_admin1,0
+state,762,762,POL,,Silesian,naturalearth_admin1,0
+state,85,85,POL,,Pomeranian,naturalearth_admin1,0
+state,10,10,POL,,Masovian,naturalearth_admin1,0
+state,68,68,POL,,Lubusz,naturalearth_admin1,0
+state,66,66,POL,,Lower Silesian,naturalearth_admin1,0
+state,67,67,POL,,Opole,naturalearth_admin1,0
+state,87,87,POL,,Łódź,naturalearth_admin1,0
+state,807,807,POL,,Kuyavian-Pomeranian,naturalearth_admin1,0
+state,63,63,POL,,West Pomeranian,naturalearth_admin1,0
+state,88,88,POL,,Lesser Poland,naturalearth_admin1,0
+state,90,90,POL,,Świętokrzyskie,naturalearth_admin1,0
+state,98,98,POL,,Masovian (Płock),naturalearth_admin1,0
+state,100,100,ICE,,Suðurland,naturalearth_admin1,0
+state,416,416,PER,,Razavi Khorasan,naturalearth_admin1,0
+state,419,419,PER,,West Azarbaijan,naturalearth_admin1,0
+state,414,414,PER,,Kerman,naturalearth_admin1,0
+state,1002,1002,PER,,Yazd,naturalearth_admin1,0
+state,411,411,PER,,Esfahan,naturalearth_admin1,0
+state,413,413,PER,,Khuzestan,naturalearth_admin1,0
+state,418,418,PER,,Semnan,naturalearth_admin1,0
+state,410,410,PER,,Sistan and Baluchestan,naturalearth_admin1,0
+state,1003,1003,PER,,South Khorasan,naturalearth_admin1,0
+state,1000,1000,PER,,East Azarbaijan,naturalearth_admin1,0
+state,412,412,PER,,Fars,naturalearth_admin1,0
+state,1001,1001,PER,,Kordestan,naturalearth_admin1,0
+state,417,417,PER,,Qom,naturalearth_admin1,0
+state,266,266,PER,,Mazandaran,naturalearth_admin1,0
+state,1004,1004,PER,,North Khorasan,naturalearth_admin1,0
+state,421,421,PER,,Lorestan,naturalearth_admin1,0
+state,420,420,PER,,Ardebil,naturalearth_admin1,0
+state,415,415,AFG,,Hirat,naturalearth_admin1,0
+state,1006,1006,AFG,,Paktya,naturalearth_admin1,0
+state,1009,1009,AFG,,Nimroz,naturalearth_admin1,0
+state,1008,1008,AFG,,Kandahar,naturalearth_admin1,0
+state,1007,1007,AFG,,Sari Pul,naturalearth_admin1,0
+state,1005,1005,AFG,,Northern Areas,naturalearth_admin1,0
+state,267,267,AFG,,Wardak,naturalearth_admin1,0
+state,911,911,DEN,,Syddanmark,naturalearth_admin1,0
+state,37,37,DEN,,Sjaælland,naturalearth_admin1,0
+state,910,910,DEN,,Hovedstaden,naturalearth_admin1,0
+state,99,99,DEN,,Midtjylland,naturalearth_admin1,0
+state,101,101,DEN,,Qaasuitsup Kommunia,naturalearth_admin1,0
+state,912,912,DEN,,Syddanmark (Sønderborg),naturalearth_admin1,0
+state,1010,1010,IRQ,,Al-Anbar,naturalearth_admin1,0
+state,675,675,IRQ,,Al-Muthannia,naturalearth_admin1,0
+state,676,676,IRQ,,Ninawa,naturalearth_admin1,0
+state,1011,1011,IRQ,,Maysan,naturalearth_admin1,0
+state,291,291,IRQ,,Wasit,naturalearth_admin1,0
+state,444,444,PAK,,Baluchistan,naturalearth_admin1,0
+state,442,442,PAK,,K.P.,naturalearth_admin1,0
+state,440,440,PAK,,Punjab,naturalearth_admin1,0
+state,443,443,PAK,,Sind,naturalearth_admin1,0
+state,989,989,PAK,,Rajasthan,naturalearth_admin1,0
+state,787,787,PAK,,Xinjiang,naturalearth_admin1,0
+state,1012,1012,PAK,,Baluchistan (1012),naturalearth_admin1,0
+state,445,445,PAK,,Punjab (445),naturalearth_admin1,0
+state,987,987,PAK,,K.P. (987),naturalearth_admin1,0
+state,988,988,PAK,,Baluchistan (Quetta),naturalearth_admin1,0
+state,1016,1016,OMA,,Dhofar,naturalearth_admin1,0
+state,1013,1013,OMA,,Umm Al Qaywayn,naturalearth_admin1,0
+state,1015,1015,OMA,,Al Wusta,naturalearth_admin1,0
+state,294,294,OMA,,Ash Sharqiyah North,naturalearth_admin1,0
+state,1017,1017,VIN,,Thanh Hóa,naturalearth_admin1,0
+state,286,286,VIN,,Đắk Lắk,naturalearth_admin1,0
+state,1066,1066,VIN,,Kiên Giang,naturalearth_admin1,0
+state,671,671,VIN,,Lạng Sơn,naturalearth_admin1,0
+state,532,532,JAP,,Mie,naturalearth_admin1,0
+state,531,531,JAP,,Tokushima,naturalearth_admin1,0
+state,529,529,JAP,,Miyazaki,naturalearth_admin1,0
+state,533,533,JAP,,Iwate,naturalearth_admin1,0
+state,1019,1019,JAP,,Tochigi,naturalearth_admin1,0
+state,534,534,JAP,,Nagano,naturalearth_admin1,0
+state,282,282,JAP,,Shizuoka,naturalearth_admin1,0
+state,1020,1020,JAP,,Kōchi,naturalearth_admin1,0
+state,535,535,JAP,,Shiga,naturalearth_admin1,0
+state,853,853,SLV,,Mirna Pec,naturalearth_admin1,0
+state,736,736,SLV,,Trieste,naturalearth_admin1,0
+state,102,102,SLV,,Mislinja,naturalearth_admin1,0
+state,1050,1050,INS,,Aceh,naturalearth_admin1,0
+state,1057,1057,INS,,Papua,naturalearth_admin1,0
+state,1053,1053,INS,,Nusa Tenggara Timur,naturalearth_admin1,0
+state,1047,1047,INS,,Bangka-Belitung,naturalearth_admin1,0
+state,1052,1052,INS,,Bali,naturalearth_admin1,0
+state,667,667,INS,,Nusa Tenggara Barat,naturalearth_admin1,0
+state,334,334,INS,,Kalimantan Barat,naturalearth_admin1,0
+state,1058,1058,INS,,DKI Jakarta-Banten,naturalearth_admin1,0
+state,1055,1055,INS,,Kalimantan Timur,naturalearth_admin1,0
+state,668,668,INS,,Maluku Utara,naturalearth_admin1,0
+state,673,673,INS,,Sulawesi Selatan,naturalearth_admin1,0
+state,1051,1051,INS,,Jawa Tengah-Timur,naturalearth_admin1,0
+state,672,672,INS,,Sumatera Selatan,naturalearth_admin1,0
+state,1049,1049,INS,,Riau,naturalearth_admin1,0
+state,1048,1048,INS,,Sumatera Barat,naturalearth_admin1,0
+state,1022,1022,INS,,Kalimantan Tengah,naturalearth_admin1,0
+state,1056,1056,INS,,Sulawesi Tengah,naturalearth_admin1,0
+state,669,669,INS,,Papua Barat Daya,naturalearth_admin1,0
+state,335,335,INS,,Jawa Barat,naturalearth_admin1,0
+state,1054,1054,INS,,Nusa Tenggara Timur (Kupang),naturalearth_admin1,0
+state,1023,1023,BRN,,Sarawak,naturalearth_admin1,0
+state,1059,1059,MAL,,Sarawak,naturalearth_admin1,0
+state,1065,1065,MAL,,Kedah,naturalearth_admin1,0
+state,1024,1024,MAL,,Sabah,naturalearth_admin1,0
+state,1063,1063,MAL,,Pahang,naturalearth_admin1,0
+state,1060,1060,MAL,,Johor,naturalearth_admin1,0
+state,336,336,MAL,,Negeri Sembilan,naturalearth_admin1,0
+state,1064,1064,MAL,,Perak,naturalearth_admin1,0
+state,1062,1062,MAL,,Terengganu,naturalearth_admin1,0
+state,333,333,MAL,,Kalimantan Barat,naturalearth_admin1,0
+state,1061,1061,MAL,,Kedah (Sungai Petani),naturalearth_admin1,0
+state,626,626,PHI,,Palawan,naturalearth_admin1,0
+state,1025,1025,PHI,,Zamboanga del Sur,naturalearth_admin1,0
+state,624,624,PHI,,Masbate,naturalearth_admin1,0
+state,1027,1027,PHI,,Bataan,naturalearth_admin1,0
+state,623,623,PHI,,Zambales,naturalearth_admin1,0
+state,625,625,PHI,,Southern Leyte,naturalearth_admin1,0
+state,327,327,PHI,,Cavite,naturalearth_admin1,0
+state,1026,1026,PHI,,Agusan del Sur,naturalearth_admin1,0
+state,628,628,PHI,,Negros Oriental,naturalearth_admin1,0
+state,627,627,PHI,,Sultan Kudarat,naturalearth_admin1,0
+state,527,527,NKO,,Chagang-do,naturalearth_admin1,0
+state,1028,1028,NKO,,P'yŏngan-namdo,naturalearth_admin1,0
+state,1029,1029,KOR,,South Jeolla,naturalearth_admin1,0
+state,163,163,CRO,,Zadarska,naturalearth_admin1,0
+state,852,852,CRO,,Istarska,naturalearth_admin1,0
+state,103,103,CRO,,Splitsko-Dalmatinska,naturalearth_admin1,0
+state,109,109,CRO,,Sremski,naturalearth_admin1,0
+state,716,716,PRC,,Liaoning,naturalearth_admin1,0
+state,594,594,PRC,,Guangxi,naturalearth_admin1,0
+state,618,618,PRC,,Xinjiang,naturalearth_admin1,0
+state,612,612,PRC,,Inner Mongol,naturalearth_admin1,0
+state,744,744,PRC,,Shaanxi,naturalearth_admin1,0
+state,755,755,PRC,,Qinghai,naturalearth_admin1,0
+state,747,747,PRC,,Yunnan,naturalearth_admin1,0
+state,593,593,PRC,,Guangdong,naturalearth_admin1,0
+state,1041,1041,PRC,,Sichuan,naturalearth_admin1,0
+state,601,601,PRC,,Xizang,naturalearth_admin1,0
+state,1034,1034,PRC,,Fujian,naturalearth_admin1,0
+state,1044,1044,PRC,,Gansu,naturalearth_admin1,0
+state,591,591,PRC,,Hainan,naturalearth_admin1,0
+state,1039,1039,PRC,,Hebei,naturalearth_admin1,0
+state,1035,1035,PRC,,Jiangxi,naturalearth_admin1,0
+state,748,748,PRC,,Guizhou,naturalearth_admin1,0
+state,1036,1036,PRC,,Hunan,naturalearth_admin1,0
+state,743,743,PRC,,Jiangsu,naturalearth_admin1,0
+state,729,729,PRC,,Macau,naturalearth_admin1,0
+state,326,326,PRC,,Hong Kong,naturalearth_admin1,0
+state,615,615,PRC,,Shanxi,naturalearth_admin1,0
+state,714,714,PRC,,Heilongjiang,naturalearth_admin1,0
+state,328,328,PRC,,Jilin,naturalearth_admin1,0
+state,607,607,PRC,,Hubei,naturalearth_admin1,0
+state,605,605,PRC,,Chongqing,naturalearth_admin1,0
+state,616,616,PRC,,Ningxia,naturalearth_admin1,0
+state,1038,1038,PRC,,Shandong,naturalearth_admin1,0
+state,608,608,PRC,,Beijing,naturalearth_admin1,0
+state,597,597,PRC,,Anhui,naturalearth_admin1,0
+state,614,614,PRC,,Henan,naturalearth_admin1,0
+state,1032,1032,PRC,,Shaanxi (1032),naturalearth_admin1,0
+state,1033,1033,PRC,,Guangxi (Qinzhou),naturalearth_admin1,0
+state,1037,1037,PRC,,Guizhou (Banan),naturalearth_admin1,0
+state,1040,1040,PRC,,Inner Mongol (1040),naturalearth_admin1,0
+state,1042,1042,PRC,,Xinjiang (1042),naturalearth_admin1,0
+state,1043,1043,PRC,,Inner Mongol (1043),naturalearth_admin1,0
+state,1045,1045,PRC,,Gansu (Guyuan),naturalearth_admin1,0
+state,1046,1046,PRC,,Shaanxi (Yulinshi),naturalearth_admin1,0
+state,283,283,PRC,,Gansu (Lanzhou),naturalearth_admin1,0
+state,287,287,PRC,,Xinjiang (287),naturalearth_admin1,0
+state,322,322,PRC,,Xizang (322),naturalearth_admin1,0
+state,325,325,PRC,,Yunnan (325),naturalearth_admin1,0
+state,592,592,PRC,,Guangdong (Guangzhou),naturalearth_admin1,0
+state,596,596,PRC,,Fujian (596),naturalearth_admin1,0
+state,598,598,PRC,,Jiangxi (598),naturalearth_admin1,0
+state,599,599,PRC,,Guangxi (Guilin),naturalearth_admin1,0
+state,600,600,PRC,,Guangdong (600),naturalearth_admin1,0
+state,602,602,PRC,,Hunan (Hengyang),naturalearth_admin1,0
+state,603,603,PRC,,Guizhou (Guiyang),naturalearth_admin1,0
+state,604,604,PRC,,Qinghai (604),naturalearth_admin1,0
+state,606,606,PRC,,Jiangxi (Ji’an),naturalearth_admin1,0
+state,609,609,PRC,,Hebei (Sanhe),naturalearth_admin1,0
+state,610,610,PRC,,Inner Mongol (Chengde),naturalearth_admin1,0
+state,611,611,PRC,,Inner Mongol (611),naturalearth_admin1,0
+state,613,613,PRC,,Fujian (613),naturalearth_admin1,0
+state,617,617,PRC,,Xinjiang (617),naturalearth_admin1,0
+state,619,619,PRC,,Xinjiang (619),naturalearth_admin1,0
+state,620,620,PRC,,Hubei (Heshan),naturalearth_admin1,0
+state,621,621,PRC,,Inner Mongol (Ulanqab),naturalearth_admin1,0
+state,622,622,PRC,,Shaanxi (Wayaobu),naturalearth_admin1,0
+state,715,715,PRC,,Inner Mongol (715),naturalearth_admin1,0
+state,717,717,PRC,,Heilongjiang (Shuangyashan),naturalearth_admin1,0
+state,728,728,PRC,,Guangdong (Zhanjiang),naturalearth_admin1,0
+state,746,746,PRC,,Inner Mongol (Ordos),naturalearth_admin1,0
+state,749,749,PRC,,Guangdong (Huizhou),naturalearth_admin1,0
+state,750,750,PRC,,Hunan (Changde),naturalearth_admin1,0
+state,751,751,PRC,,Sichuan (Ya'an),naturalearth_admin1,0
+state,752,752,PRC,,Sichuan (752),naturalearth_admin1,0
+state,753,753,PRC,,Sichuan (753),naturalearth_admin1,0
+state,754,754,PRC,,Qinghai (Xining),naturalearth_admin1,0
+state,756,756,PRC,,Gansu (756),naturalearth_admin1,0
+state,757,757,PRC,,Xizang (Lhasa),naturalearth_admin1,0
+state,758,758,PRC,,Xizang (758),naturalearth_admin1,0
+state,759,759,PRC,,Xinjiang (759),naturalearth_admin1,0
+state,760,760,PRC,,Xinjiang (Hami),naturalearth_admin1,0
+state,761,761,PRC,,Inner Mongol (Jalai Nur),naturalearth_admin1,0
+state,804,804,BOS,,Herzegovina-Neretva,naturalearth_admin1,0
+state,104,104,BOS,,Banja Luka,naturalearth_admin1,0
+state,105,105,MNT,,Šavnik,naturalearth_admin1,0
+state,970,970,MAC,,Tetovo,naturalearth_admin1,0
+state,106,106,MAC,,Čair,naturalearth_admin1,0
+state,1067,1067,CAM,,Siemréab,naturalearth_admin1,0
+state,741,741,CAM,,Stœng Trêng,naturalearth_admin1,0
+state,1069,1069,LAO,,Nan,naturalearth_admin1,0
+state,1068,1068,LAO,,Champasak,naturalearth_admin1,0
+state,670,670,LAO,,Louangphrabang,naturalearth_admin1,0
+state,764,764,SER,,Južno-Banatski,naturalearth_admin1,0
+state,45,45,SER,,Zapadno-Backi,naturalearth_admin1,0
+state,803,803,SER,,Pirotski,naturalearth_admin1,0
+state,107,107,SER,,Šumadijski,naturalearth_admin1,0
+state,108,108,SER,,Toplicki,naturalearth_admin1,0
+state,737,737,PNG,,West New Britain,naturalearth_admin1,0
+state,979,979,PNG,,Morobe,naturalearth_admin1,0
+state,523,523,PNG,,Western,naturalearth_admin1,0
+state,1073,1073,PNG,,Gulf,naturalearth_admin1,0
+state,520,520,AST,,Northern Territory,naturalearth_admin1,0
+state,522,522,AST,,Western Australia,naturalearth_admin1,0
+state,521,521,AST,,Queensland,naturalearth_admin1,0
+state,519,519,AST,,South Australia,naturalearth_admin1,0
+state,285,285,AST,,New South Wales,naturalearth_admin1,0
+state,517,517,AST,,Victoria,naturalearth_admin1,0
+state,1074,1074,AST,,Western Australia (1074),naturalearth_admin1,0
+state,1075,1075,AST,,South Australia (1075),naturalearth_admin1,0
+state,674,674,AST,,Northern Territory (674),naturalearth_admin1,0
+state,870,870,AST,,Western Australia (870),naturalearth_admin1,0
+state,871,871,AST,,Western Australia (871),naturalearth_admin1,0
+state,872,872,AST,,Queensland (872),naturalearth_admin1,0
+state,873,873,AST,,Queensland (873),naturalearth_admin1,0
+state,1078,1078,SIA,,Chachoengsao,naturalearth_admin1,0
+state,869,869,SIA,,Chiang Mai,naturalearth_admin1,0
+state,1076,1076,SIA,,Ratchaburi,naturalearth_admin1,0
+state,289,289,SIA,,Kanchanaburi,naturalearth_admin1,0
+state,724,724,SIA,,Surat Thani,naturalearth_admin1,0
+state,868,868,SIA,,Nakhon Ratchasima,naturalearth_admin1,0
+state,1077,1077,SIA,,Uttaradit,naturalearth_admin1,0
+state,1082,1082,LES,,Thaba-Tseka,naturalearth_admin1,0
+state,1083,1083,SWZ,,Shiselweni,naturalearth_admin1,0
+state,1084,1084,PAL,,West Bank,naturalearth_admin1,0
+state,11,11,LIT,,Kauno,naturalearth_admin1,0
+state,814,814,LIT,,Marijampoles,naturalearth_admin1,0
+state,784,784,LIT,,Vilniaus,naturalearth_admin1,0
+state,815,815,LIT,,Šiauliai,naturalearth_admin1,0
+state,189,189,LIT,,Taurages,naturalearth_admin1,0
+state,925,925,NOR,,Finnmark,naturalearth_admin1,0
+state,924,924,NOR,,Troms,naturalearth_admin1,0
+state,144,144,NOR,,Nordland,naturalearth_admin1,0
+state,920,920,NOR,,Hedmark,naturalearth_admin1,0
+state,921,921,NOR,,Telemark,naturalearth_admin1,0
+state,922,922,NOR,,Aust-Agder,naturalearth_admin1,0
+state,110,110,NOR,,Østfold,naturalearth_admin1,0
+state,143,143,NOR,,Sør-Trøndelag,naturalearth_admin1,0
+state,142,142,NOR,,Sogn og Fjordane,naturalearth_admin1,0
+state,923,923,NOR,,Nord-Trøndelag,naturalearth_admin1,0
+state,111,111,FIN,,Uusimaa,naturalearth_admin1,0
+state,148,148,FIN,,Lapland,naturalearth_admin1,0
+state,926,926,FIN,,Satakunta,naturalearth_admin1,0
+state,929,929,FIN,,Northern Ostrobothnia,naturalearth_admin1,0
+state,930,930,FIN,,Southern Savonia,naturalearth_admin1,0
+state,927,927,FIN,,Tavastia Proper,naturalearth_admin1,0
+state,928,928,FIN,,Kymenlaakso,naturalearth_admin1,0
+state,150,150,FIN,,Northern Savonia,naturalearth_admin1,0
+state,149,149,FIN,,Southern Ostrobothnia,naturalearth_admin1,0
+state,147,147,FIN,,Murmansk,naturalearth_admin1,0
+state,697,697,POR,,Madeira,naturalearth_admin1,0
+state,179,179,POR,,Beja,naturalearth_admin1,0
+state,795,795,POR,,Évora,naturalearth_admin1,0
+state,180,180,POR,,Bragança,naturalearth_admin1,0
+state,181,181,POR,,Viseu,naturalearth_admin1,0
+state,112,112,POR,,Santarém,naturalearth_admin1,0
+state,135,135,IRE,,Cork,naturalearth_admin1,0
+state,134,134,IRE,,Mayo,naturalearth_admin1,0
+state,113,113,IRE,,Meath,naturalearth_admin1,0
+state,850,850,ITA,,Trento,naturalearth_admin1,0
+state,156,156,ITA,,Cosenza,naturalearth_admin1,0
+state,39,39,ITA,,Bozen,naturalearth_admin1,0
+state,849,849,ITA,,Foggia,naturalearth_admin1,0
+state,160,160,ITA,,Udine,naturalearth_admin1,0
+state,117,117,ITA,,Potenza,naturalearth_admin1,0
+state,2,2,ITA,,Roma,naturalearth_admin1,0
+state,162,162,ITA,,Firenze,naturalearth_admin1,0
+state,114,114,ITA,,Olbia-Tempio,naturalearth_admin1,0
+state,161,161,ITA,,Piacenza,naturalearth_admin1,0
+state,159,159,ITA,,Sondrio,naturalearth_admin1,0
+state,115,115,ITA,,Palermo,naturalearth_admin1,0
+state,158,158,ITA,,Turin,naturalearth_admin1,0
+state,157,157,ITA,,Teramo,naturalearth_admin1,0
+state,116,116,MLT,,Valletta,naturalearth_admin1,0
+state,932,932,ENG,,Isle of Man,naturalearth_admin1,0
+state,696,696,ENG,,Pembroke,naturalearth_admin1,0
+state,299,299,ENG,,Falkland Islands,naturalearth_admin1,0
+state,118,118,ENG,,Cádiz,naturalearth_admin1,0
+state,120,120,ENG,,Highland,naturalearth_admin1,0
+state,931,931,ENG,,Cumbria,naturalearth_admin1,0
+state,123,123,ENG,,Devon,naturalearth_admin1,0
+state,130,130,ENG,,North Yorkshire,naturalearth_admin1,0
+state,136,136,ENG,,Aberdeenshire,naturalearth_admin1,0
+state,129,129,ENG,,Lincolnshire,naturalearth_admin1,0
+state,125,125,ENG,,Norfolk,naturalearth_admin1,0
+state,133,133,ENG,,Dumfries and Galloway,naturalearth_admin1,0
+state,338,338,ENG,,Somerset,naturalearth_admin1,0
+state,127,127,ENG,,Kent,naturalearth_admin1,0
+state,131,131,ENG,,Northumberland,naturalearth_admin1,0
+state,128,128,ENG,,Shropshire,naturalearth_admin1,0
+state,122,122,ENG,,Powys,naturalearth_admin1,0
+state,132,132,ENG,,Manchester,naturalearth_admin1,0
+state,126,126,ENG,,Westminster,naturalearth_admin1,0
+state,121,121,ENG,,Scottish Borders,naturalearth_admin1,0
+state,119,119,ENG,,Omagh,naturalearth_admin1,0
+state,190,190,LAT,,Ventspils,naturalearth_admin1,0
+state,808,808,LAT,,Sejas,naturalearth_admin1,0
+state,810,810,LAT,,Rezeknes,naturalearth_admin1,0
+state,12,12,LAT,,Strencu,naturalearth_admin1,0
+state,809,809,LAT,,Tukums,naturalearth_admin1,0
+state,140,140,SWE,,Västra Götaland,naturalearth_admin1,0
+state,124,124,SWE,,Gotland,naturalearth_admin1,0
+state,917,917,SWE,,Jämtland,naturalearth_admin1,0
+state,919,919,SWE,,Värmland,naturalearth_admin1,0
+state,666,666,SWE,,Norrbotten,naturalearth_admin1,0
+state,916,916,SWE,,Dalarna,naturalearth_admin1,0
+state,913,913,SWE,,Östergötland,naturalearth_admin1,0
+state,138,138,SWE,,Skåne,naturalearth_admin1,0
+state,918,918,SWE,,Västerbotten,naturalearth_admin1,0
+state,38,38,SWE,,Gävleborg,naturalearth_admin1,0
+state,139,139,SWE,,Kalmar,naturalearth_admin1,0
+state,141,141,SWE,,Orebro,naturalearth_admin1,0
+state,915,915,SWE,,Västra Götaland (Uddevalla),naturalearth_admin1,0
+state,811,811,EST,,Saare,naturalearth_admin1,0
+state,812,812,EST,,Harju,naturalearth_admin1,0
+state,13,13,EST,,Pärnu,naturalearth_admin1,0
+state,191,191,EST,,Võru,naturalearth_admin1,0
+state,813,813,EST,,Lääne-Viru,naturalearth_admin1,0
+state,213,213,SOV,,Murmansk,naturalearth_admin1,0
+state,409,409,SOV,,Khabarovsk,naturalearth_admin1,0
+state,576,576,SOV,,Krasnoyarsk,naturalearth_admin1,0
+state,574,574,SOV,,Sakha (Yakutia),naturalearth_admin1,0
+state,653,653,SOV,,Sverdlovsk,naturalearth_admin1,0
+state,580,580,SOV,,Khanty-Mansiy,naturalearth_admin1,0
+state,401,401,SOV,,Saratov,naturalearth_admin1,0
+state,224,224,SOV,,Bryansk,naturalearth_admin1,0
+state,570,570,SOV,,Novosibirsk,naturalearth_admin1,0
+state,242,242,SOV,,Smolensk,naturalearth_admin1,0
+state,217,217,SOV,,Volgograd,naturalearth_admin1,0
+state,263,263,SOV,,Novgorod,naturalearth_admin1,0
+state,223,223,SOV,,Tula,naturalearth_admin1,0
+state,220,220,SOV,,Kursk,naturalearth_admin1,0
+state,214,214,SOV,,Arkhangel'sk,naturalearth_admin1,0
+state,240,240,SOV,,Belgorod,naturalearth_admin1,0
+state,258,258,SOV,,Lipetsk,naturalearth_admin1,0
+state,209,209,SOV,,Pskov,naturalearth_admin1,0
+state,208,208,SOV,,Leningrad,naturalearth_admin1,0
+state,566,566,SOV,,Irkutsk,naturalearth_admin1,0
+state,228,228,SOV,,Luhans'k,naturalearth_admin1,0
+state,227,227,SOV,,Donets'k,naturalearth_admin1,0
+state,824,824,SOV,,Yamal-Nenets,naturalearth_admin1,0
+state,262,262,SOV,,Komi,naturalearth_admin1,0
+state,137,137,SOV,,Crimea,naturalearth_admin1,0
+state,218,218,SOV,,Rostov,naturalearth_admin1,0
+state,827,827,SOV,,Kabardin-Balkar,naturalearth_admin1,0
+state,655,655,SOV,,Sakhalin,naturalearth_admin1,0
+state,536,536,SOV,,Hokkaidō,naturalearth_admin1,0
+state,215,215,SOV,,Karelia,naturalearth_admin1,0
+state,260,260,SOV,,Voronezh,naturalearth_admin1,0
+state,235,235,SOV,,Stavropol',naturalearth_admin1,0
+state,257,257,SOV,,Tambov,naturalearth_admin1,0
+state,247,247,SOV,,Tver',naturalearth_admin1,0
+state,399,399,SOV,,Udmurt,naturalearth_admin1,0
+state,205,205,SOV,,Kaluga,naturalearth_admin1,0
+state,236,236,SOV,,Astrakhan',naturalearth_admin1,0
+state,222,222,SOV,,Orel,naturalearth_admin1,0
+state,40,40,SOV,,Altay,naturalearth_admin1,0
+state,571,571,SOV,,Omsk,naturalearth_admin1,0
+state,651,651,SOV,,Bashkortostan,naturalearth_admin1,0
+state,578,578,SOV,,Tomsk,naturalearth_admin1,0
+state,563,563,SOV,,Chita,naturalearth_admin1,0
+state,403,403,SOV,,Tyumen',naturalearth_admin1,0
+state,251,251,SOV,,Samara,naturalearth_admin1,0
+state,249,249,SOV,,Tatarstan,naturalearth_admin1,0
+state,252,252,SOV,,Nizhegorod,naturalearth_admin1,0
+state,825,825,SOV,,Nenets,naturalearth_admin1,0
+state,234,234,SOV,,Krasnodar,naturalearth_admin1,0
+state,564,564,SOV,,Buryat,naturalearth_admin1,0
+state,219,219,SOV,,Moskovskaya,naturalearth_admin1,0
+state,398,398,SOV,,Perm',naturalearth_admin1,0
+state,408,408,SOV,,Primor'ye,naturalearth_admin1,0
+state,329,329,SOV,,Tuva,naturalearth_admin1,0
+state,232,232,SOV,,Dagestan,naturalearth_admin1,0
+state,833,833,SOV,,Mariy-El,naturalearth_admin1,0
+state,652,652,SOV,,Orenburg,naturalearth_admin1,0
+state,654,654,SOV,,Gorno-Altay,naturalearth_admin1,0
+state,254,254,SOV,,Ryazan',naturalearth_admin1,0
+state,248,248,SOV,,Yaroslavl',naturalearth_admin1,0
+state,256,256,SOV,,Chuvash,naturalearth_admin1,0
+state,237,237,SOV,,Kalmyk,naturalearth_admin1,0
+state,250,250,SOV,,Ul'yanovsk,naturalearth_admin1,0
+state,569,569,SOV,,Kemerovo,naturalearth_admin1,0
+state,255,255,SOV,,Penza,naturalearth_admin1,0
+state,351,351,SOV,,Vologda,naturalearth_admin1,0
+state,763,763,SOV,,Kaliningrad,naturalearth_admin1,0
+state,874,874,SOV,,Maga Buryatdan,naturalearth_admin1,0
+state,400,400,SOV,,Kirov,naturalearth_admin1,0
+state,561,561,SOV,,Amur,naturalearth_admin1,0
+state,253,253,SOV,,Ivanovo,naturalearth_admin1,0
+state,572,572,SOV,,Kurgan,naturalearth_admin1,0
+state,821,821,SOV,,Chechnya,naturalearth_admin1,0
+state,637,637,SOV,,Kamchatka,naturalearth_admin1,0
+state,233,233,SOV,,Karachay-Cherkess,naturalearth_admin1,0
+state,828,828,SOV,,North Ossetia,naturalearth_admin1,0
+state,582,582,SOV,,Chelyabinsk,naturalearth_admin1,0
+state,195,195,SOV,,City of St. Petersburg,naturalearth_admin1,0
+state,657,657,SOV,,Yevrey,naturalearth_admin1,0
+state,568,568,SOV,,Khakass,naturalearth_admin1,0
+state,146,146,SOV,,Karelia (146),naturalearth_admin1,0
+state,210,210,SOV,,Pskov (Velikiye Luki),naturalearth_admin1,0
+state,216,216,SOV,,Karelia (Petrozavodsk),naturalearth_admin1,0
+state,238,238,SOV,,Rostov (238),naturalearth_admin1,0
+state,239,239,SOV,,Saratov (Saratov),naturalearth_admin1,0
+state,243,243,SOV,,Smolensk (Roslavl),naturalearth_admin1,0
+state,244,244,SOV,,Leningrad (244),naturalearth_admin1,0
+state,245,245,SOV,,Rostov (245),naturalearth_admin1,0
+state,246,246,SOV,,Tver' (Rzhev),naturalearth_admin1,0
+state,264,264,SOV,,Leningrad (Tikhvin),naturalearth_admin1,0
+state,265,265,SOV,,Volgograd (Mikhaylovka),naturalearth_admin1,0
+state,397,397,SOV,,Komi (Syktyvkar),naturalearth_admin1,0
+state,516,516,SOV,,Krasnoyarsk (Dudinka),naturalearth_admin1,0
+state,537,537,SOV,,Sakhalin (537),naturalearth_admin1,0
+state,555,555,SOV,,Sakhalin (555),naturalearth_admin1,0
+state,560,560,SOV,,Khabarovsk (560),naturalearth_admin1,0
+state,562,562,SOV,,Sakha (Yakutia) (562),naturalearth_admin1,0
+state,565,565,SOV,,Irkutsk (565),naturalearth_admin1,0
+state,567,567,SOV,,Irkutsk (567),naturalearth_admin1,0
+state,573,573,SOV,,Perm' (Zlatoust),naturalearth_admin1,0
+state,575,575,SOV,,Irkutsk (575),naturalearth_admin1,0
+state,577,577,SOV,,Khanty-Mansiy (577),naturalearth_admin1,0
+state,579,579,SOV,,Yamal-Nenets (Salekhard),naturalearth_admin1,0
+state,581,581,SOV,,Komi (581),naturalearth_admin1,0
+state,644,644,SOV,,Sakha (Yakutia) (Srednekolymsk),naturalearth_admin1,0
+state,722,722,SOV,,Murmansk (722),naturalearth_admin1,0
+state,829,829,SOV,,Volgograd (Engels),naturalearth_admin1,0
+state,876,876,SOV,,Sakha (Yakutia) (876),naturalearth_admin1,0
+state,877,877,SOV,,Sakha (Yakutia) (Verkhoyansk),naturalearth_admin1,0
+state,878,878,SOV,,Krasnoyarsk (878),naturalearth_admin1,0
+state,879,879,SOV,,Arkhangel'sk (Kargopol),naturalearth_admin1,0
+state,880,880,SOV,,Arkhangel'sk (Kotlas),naturalearth_admin1,0
+state,846,846,SWI,,Ticino,naturalearth_admin1,0
+state,847,847,SWI,,Valais,naturalearth_admin1,0
+state,151,151,SWI,,Graubünden,naturalearth_admin1,0
+state,845,845,SWI,,Vaud,naturalearth_admin1,0
+state,3,3,SWI,,Zürich,naturalearth_admin1,0
+state,4,4,AUS,,Niederösterreich,naturalearth_admin1,0
+state,153,153,AUS,,Tirol,naturalearth_admin1,0
+state,152,152,AUS,,Oberösterreich,naturalearth_admin1,0
+state,975,975,AUS,,Burgenland,naturalearth_admin1,0
+state,976,976,AUS,,Steiermark,naturalearth_admin1,0
+state,848,848,AUS,,Vorarlberg,naturalearth_admin1,0
+state,973,973,HUN,,Bács-Kiskun,naturalearth_admin1,0
+state,43,43,HUN,,Borsod-Abaúj-Zemplén,naturalearth_admin1,0
+state,974,974,HUN,,Somogy,naturalearth_admin1,0
+state,155,155,HUN,,Veszprém,naturalearth_admin1,0
+state,154,154,HUN,,Szabolcs-Szatmár-Bereg,naturalearth_admin1,0
+state,182,182,GRE,,Kriti,naturalearth_admin1,0
+state,184,184,GRE,,Anatoliki Makedonia kai Thraki,naturalearth_admin1,0
+state,187,187,GRE,,Voreio Aigaio,naturalearth_admin1,0
+state,164,164,GRE,,Notio Aigaio,naturalearth_admin1,0
+state,731,731,GRE,,Kentriki Makedonia,naturalearth_admin1,0
+state,186,186,GRE,,Peloponnisos,naturalearth_admin1,0
+state,47,47,GRE,,Thessalia,naturalearth_admin1,0
+state,185,185,GRE,,Ipeiros,naturalearth_admin1,0
+state,788,788,SPR,,Salamanca,naturalearth_admin1,0
+state,172,172,SPR,,Navarra,naturalearth_admin1,0
+state,177,177,SPR,,Baleares,naturalearth_admin1,0
+state,178,178,SPR,,Santa Cruz de Tenerife,naturalearth_admin1,0
+state,175,175,SPR,,Ciudad Real,naturalearth_admin1,0
+state,790,790,SPR,,Asturias,naturalearth_admin1,0
+state,173,173,SPR,,Granada,naturalearth_admin1,0
+state,168,168,SPR,,Albacete,naturalearth_admin1,0
+state,166,166,SPR,,Zaragoza,naturalearth_admin1,0
+state,174,174,SPR,,Zamora,naturalearth_admin1,0
+state,170,170,SPR,,Badajoz,naturalearth_admin1,0
+state,794,794,SPR,,Huesca,naturalearth_admin1,0
+state,793,793,SPR,,Cuenca,naturalearth_admin1,0
+state,789,789,SPR,,Jaén,naturalearth_admin1,0
+state,167,167,SPR,,Valencia,naturalearth_admin1,0
+state,792,792,SPR,,Álava,naturalearth_admin1,0
+state,176,176,SPR,,Burgos,naturalearth_admin1,0
+state,41,41,SPR,,Toledo,naturalearth_admin1,0
+state,791,791,SPR,,Palencia,naturalearth_admin1,0
+state,171,171,SPR,,Lugo,naturalearth_admin1,0
+state,169,169,SPR,,Sevilla,naturalearth_admin1,0
+state,165,165,SPR,,Lérida,naturalearth_admin1,0
+state,183,183,CYP,,Northern Cyprus,naturalearth_admin1,0
+state,226,226,UKR,,Dnipropetrovs'k,naturalearth_admin1,0
+state,225,225,UKR,,Sumy,naturalearth_admin1,0
+state,221,221,UKR,,Kharkiv,naturalearth_admin1,0
+state,200,200,UKR,,Zaporizhzhya,naturalearth_admin1,0
+state,196,196,UKR,,Kherson,naturalearth_admin1,0
+state,199,199,UKR,,Khmel'nyts'kyy,naturalearth_admin1,0
+state,198,198,UKR,,Vinnytsya,naturalearth_admin1,0
+state,73,73,UKR,,Transcarpathia,naturalearth_admin1,0
+state,193,193,UKR,,Chernihiv,naturalearth_admin1,0
+state,259,259,UKR,,Poltava,naturalearth_admin1,0
+state,201,201,UKR,,Zhytomyr,naturalearth_admin1,0
+state,202,202,UKR,,Kiev,naturalearth_admin1,0
+state,834,834,UKR,,Odessa,naturalearth_admin1,0
+state,197,197,UKR,,Mykolayiv,naturalearth_admin1,0
+state,203,203,UKR,,Cherkasy,naturalearth_admin1,0
+state,89,89,UKR,,Ivano-Frankivs'k,naturalearth_admin1,0
+state,93,93,UKR,,Volyn,naturalearth_admin1,0
+state,91,91,UKR,,Ternopil',naturalearth_admin1,0
+state,766,766,UKR,,Ștefan Vodă,naturalearth_admin1,0
+state,192,192,UKR,,Mykolayiv (Odesa),naturalearth_admin1,0
+state,207,207,BLR,,Vitebsk,naturalearth_admin1,0
+state,194,194,BLR,,Gomel,naturalearth_admin1,0
+state,95,95,BLR,,Grodno,naturalearth_admin1,0
+state,241,241,BLR,,Mogilev,naturalearth_admin1,0
+state,94,94,BLR,,Brest,naturalearth_admin1,0
+state,206,206,BLR,,Minsk,naturalearth_admin1,0
+state,204,204,BLR,,Mogilev (Bobruysk),naturalearth_admin1,0
+state,96,96,BLR,,Vitebsk (Mołodeczno),naturalearth_admin1,0
+state,77,77,BUL,,Silistra,naturalearth_admin1,0
+state,48,48,BUL,,Sofia,naturalearth_admin1,0
+state,801,801,BUL,,Veliko Tarnovo,naturalearth_admin1,0
+state,211,211,BUL,,Sliven,naturalearth_admin1,0
+state,212,212,BUL,,Smolyan,naturalearth_admin1,0
+state,229,229,AZR,,Şəki,naturalearth_admin1,0
+state,230,230,ARM,,Şərur,naturalearth_admin1,0
+state,826,826,GEO,,Abkhazia,naturalearth_admin1,0
+state,231,231,GEO,,Kakheti,naturalearth_admin1,0
+state,378,378,USA,,California,naturalearth_admin1,0
+state,395,395,USA,,Illinois,naturalearth_admin1,0
+state,393,393,USA,,Michigan,naturalearth_admin1,0
+state,261,261,USA,,Ohio,naturalearth_admin1,0
+state,385,385,USA,,Oregon,naturalearth_admin1,0
+state,396,396,USA,,Indiana,naturalearth_admin1,0
+state,382,382,USA,,Colorado,naturalearth_admin1,0
+state,392,392,USA,,Iowa,naturalearth_admin1,0
+state,383,383,USA,,Kansas,naturalearth_admin1,0
+state,376,376,USA,,New Mexico,naturalearth_admin1,0
+state,379,379,USA,,Nevada,naturalearth_admin1,0
+state,377,377,USA,,Arizona,naturalearth_admin1,0
+state,370,370,USA,,Mississippi,naturalearth_admin1,0
+state,387,387,USA,,Idaho,naturalearth_admin1,0
+state,384,384,USA,,Nebraska,naturalearth_admin1,0
+state,381,381,USA,,Wyoming,naturalearth_admin1,0
+state,380,380,USA,,Utah,naturalearth_admin1,0
+state,371,371,USA,,Louisiana,naturalearth_admin1,0
+state,390,390,USA,,South Dakota,naturalearth_admin1,0
+state,389,389,USA,,North Dakota,naturalearth_admin1,0
+state,463,463,USA,,Alaska,naturalearth_admin1,0
+state,359,359,USA,,New Jersey,naturalearth_admin1,0
+state,629,629,USA,,Hawaii,naturalearth_admin1,0
+state,686,686,USA,,Puerto Rico,naturalearth_admin1,0
+state,638,638,USA,,Guam,naturalearth_admin1,0
+state,375,375,USA,,Texas,naturalearth_admin1,0
+state,388,388,USA,,Montana,naturalearth_admin1,0
+state,394,394,USA,,Wisconsin,naturalearth_admin1,0
+state,360,360,USA,,Pennsylvania,naturalearth_admin1,0
+state,374,374,USA,,Oklahoma,naturalearth_admin1,0
+state,367,367,USA,,Alabama,naturalearth_admin1,0
+state,391,391,USA,,Minnesota,naturalearth_admin1,0
+state,386,386,USA,,Washington,naturalearth_admin1,0
+state,358,358,USA,,New York,naturalearth_admin1,0
+state,373,373,USA,,Missouri,naturalearth_admin1,0
+state,372,372,USA,,Arkansas,naturalearth_admin1,0
+state,365,365,USA,,Georgia,naturalearth_admin1,0
+state,368,368,USA,,Tennessee,naturalearth_admin1,0
+state,369,369,USA,,Kentucky,naturalearth_admin1,0
+state,363,363,USA,,Virginia,naturalearth_admin1,0
+state,646,646,USA,,Saipan,naturalearth_admin1,0
+state,364,364,USA,,North Carolina,naturalearth_admin1,0
+state,357,357,USA,,Maine,naturalearth_admin1,0
+state,366,366,USA,,Florida,naturalearth_admin1,0
+state,361,361,USA,,Maryland,naturalearth_admin1,0
+state,362,362,USA,,West Virginia,naturalearth_admin1,0
+state,816,816,USA,,Ohio (Lorain),naturalearth_admin1,0
+state,268,268,DJI,,Djibouti,naturalearth_admin1,0
+state,269,269,SOM,,Somaliland,naturalearth_admin1,0
+state,844,844,SOM,,Jubbada Hoose,naturalearth_admin1,0
+state,559,559,SOM,,Shabeellaha Hoose,naturalearth_admin1,0
+state,908,908,ETH,,Afar,naturalearth_admin1,0
+state,842,842,ETH,,Tigray,naturalearth_admin1,0
+state,841,841,ETH,,Amhara,naturalearth_admin1,0
+state,839,839,ETH,,Oromiya,naturalearth_admin1,0
+state,836,836,ETH,,Somali,naturalearth_admin1,0
+state,837,837,ETH,,"Southern Nations, Nationalities and Peoples",naturalearth_admin1,0
+state,840,840,ETH,,Benshangul-Gumaz,naturalearth_admin1,0
+state,838,838,ETH,,Gambela Peoples,naturalearth_admin1,0
+state,271,271,ETH,,Addis Ababa,naturalearth_admin1,0
+state,835,835,ETH,,Harari People,naturalearth_admin1,0
+state,843,843,ETH,,Amhara (Dessie),naturalearth_admin1,0
+state,272,272,SEN,,Matam,naturalearth_admin1,0
+state,450,450,LBA,,Benghazi,naturalearth_admin1,0
+state,662,662,LBA,,Ajdabiya,naturalearth_admin1,0
+state,449,449,LBA,,Surt,naturalearth_admin1,0
+state,451,451,LBA,,Al Butnan,naturalearth_admin1,0
+state,661,661,LBA,,Mizdah,naturalearth_admin1,0
+state,448,448,LBA,,Misratah,naturalearth_admin1,0
+state,663,663,LBA,,Al Qubbah,naturalearth_admin1,0
+state,273,273,LBA,,Al Kufrah,naturalearth_admin1,0
+state,274,274,GHA,,Western,naturalearth_admin1,0
+state,719,719,SAF,,Eastern Cape,naturalearth_admin1,0
+state,681,681,SAF,,Northern Cape,naturalearth_admin1,0
+state,275,275,SAF,,Limpopo,naturalearth_admin1,0
+state,682,682,CAN,,Ontario,naturalearth_admin1,0
+state,473,473,CAN,,British Columbia,naturalearth_admin1,0
+state,470,470,CAN,,Alberta,naturalearth_admin1,0
+state,469,469,CAN,,Saskatchewan,naturalearth_admin1,0
+state,862,862,CAN,,Québec,naturalearth_admin1,0
+state,465,465,CAN,,New Brunswick,naturalearth_admin1,0
+state,331,331,CAN,,Newfoundland and Labrador,naturalearth_admin1,0
+state,864,864,CAN,,Yukon,naturalearth_admin1,0
+state,683,683,CAN,,Nunavut,naturalearth_admin1,0
+state,472,472,CAN,,Northwest Territories,naturalearth_admin1,0
+state,464,464,CAN,,Nova Scotia,naturalearth_admin1,0
+state,467,467,CAN,,Manitoba,naturalearth_admin1,0
+state,468,468,CAN,,Vermont,naturalearth_admin1,0
+state,276,276,CAN,,New York,naturalearth_admin1,0
+state,332,332,CAN,,Québec (332),naturalearth_admin1,0
+state,466,466,CAN,,Québec (466),naturalearth_admin1,0
+state,471,471,CAN,,British Columbia (471),naturalearth_admin1,0
+state,739,739,CAN,,British Columbia (739),naturalearth_admin1,0
+state,740,740,CAN,,British Columbia (Victoria),naturalearth_admin1,0
+state,860,860,CAN,,Québec (860),naturalearth_admin1,0
+state,861,861,CAN,,Québec (861),naturalearth_admin1,0
+state,863,863,CAN,,Québec (Saguenay),naturalearth_admin1,0
+state,865,865,CAN,,Saskatchewan (865),naturalearth_admin1,0
+state,866,866,CAN,,Ontario (866),naturalearth_admin1,0
+state,867,867,CAN,,Manitoba (867),naturalearth_admin1,0
+state,482,482,MEX,,Chihuahua,naturalearth_admin1,0
+state,483,483,MEX,,Sonora,naturalearth_admin1,0
+state,478,478,MEX,,Jalisco,naturalearth_admin1,0
+state,484,484,MEX,,Baja California,naturalearth_admin1,0
+state,477,477,MEX,,Veracruz,naturalearth_admin1,0
+state,476,476,MEX,,Oaxaca,naturalearth_admin1,0
+state,475,475,MEX,,Chiapas,naturalearth_admin1,0
+state,481,481,MEX,,Durango,naturalearth_admin1,0
+state,479,479,MEX,,Tamaulipas,naturalearth_admin1,0
+state,480,480,MEX,,Coahuila,naturalearth_admin1,0
+state,485,485,MEX,,Michoacán,naturalearth_admin1,0
+state,474,474,MEX,,Yucatán,naturalearth_admin1,0
+state,277,277,MEX,,Querétaro,naturalearth_admin1,0
+state,953,953,ARG,,Tierra del Fuego,naturalearth_admin1,0
+state,278,278,ARG,,Buenos Aires,naturalearth_admin1,0
+state,959,959,ARG,,Salta,naturalearth_admin1,0
+state,956,956,ARG,,Santa Fe,naturalearth_admin1,0
+state,957,957,ARG,,Formosa,naturalearth_admin1,0
+state,511,511,ARG,,Mendoza,naturalearth_admin1,0
+state,955,955,ARG,,Chubut,naturalearth_admin1,0
+state,510,510,ARG,,Entre Ríos,naturalearth_admin1,0
+state,960,960,ARG,,Catamarca,naturalearth_admin1,0
+state,508,508,ARG,,Tucumán,naturalearth_admin1,0
+state,954,954,ARG,,Santa Cruz,naturalearth_admin1,0
+state,512,512,ARG,,Neuquén,naturalearth_admin1,0
+state,509,509,ARG,,Santiago del Estero,naturalearth_admin1,0
+state,958,958,ARG,,San Luis,naturalearth_admin1,0
+state,506,506,CHL,,Antofagasta,naturalearth_admin1,0
+state,952,952,CHL,,Atacama,naturalearth_admin1,0
+state,951,951,CHL,,Tarapacá,naturalearth_admin1,0
+state,949,949,CHL,,Aisén del General Carlos Ibáñez del Campo,naturalearth_admin1,0
+state,950,950,CHL,,Los Lagos,naturalearth_admin1,0
+state,507,507,CHL,,Santa Cruz,naturalearth_admin1,0
+state,279,279,CHL,,Valparaíso,naturalearth_admin1,0
+state,501,501,BRA,,São Paulo,naturalearth_admin1,0
+state,944,944,BRA,,Paraná,naturalearth_admin1,0
+state,938,938,BRA,,Pará,naturalearth_admin1,0
+state,964,964,BRA,,Amazonas,naturalearth_admin1,0
+state,935,935,BRA,,Ceará,naturalearth_admin1,0
+state,500,500,BRA,,Rio de Janeiro,naturalearth_admin1,0
+state,969,969,BRA,,Roraima,naturalearth_admin1,0
+state,504,504,BRA,,Mato Grosso do Sul,naturalearth_admin1,0
+state,943,943,BRA,,Espírito Santo,naturalearth_admin1,0
+state,939,939,BRA,,Amapá,naturalearth_admin1,0
+state,499,499,BRA,,Bahia,naturalearth_admin1,0
+state,502,502,BRA,,Rio Grande do Sul,naturalearth_admin1,0
+state,496,496,BRA,,Minas Gerais,naturalearth_admin1,0
+state,497,497,BRA,,Maranhão,naturalearth_admin1,0
+state,505,505,BRA,,Goiás,naturalearth_admin1,0
+state,942,942,BRA,,Rondônia,naturalearth_admin1,0
+state,940,940,BRA,,Acre,naturalearth_admin1,0
+state,503,503,BRA,,Santa Catarina,naturalearth_admin1,0
+state,498,498,BRA,,Rio Grande do Norte,naturalearth_admin1,0
+state,280,280,BRA,,Mato Grosso,naturalearth_admin1,0
+state,937,937,BRA,,Piauí,naturalearth_admin1,0
+state,936,936,BRA,,Pernambuco,naturalearth_admin1,0
+state,941,941,BRA,,Tocantins,naturalearth_admin1,0
+state,495,495,BRA,,Amazonas (Manaus),naturalearth_admin1,0
+state,961,961,BRA,,Amazonas (961),naturalearth_admin1,0
+state,962,962,BRA,,Amazonas (962),naturalearth_admin1,0
+state,963,963,BRA,,Amazonas (963),naturalearth_admin1,0
+state,965,965,BRA,,Mato Grosso (965),naturalearth_admin1,0
+state,966,966,BRA,,Pará (966),naturalearth_admin1,0
+state,967,967,BRA,,Amazonas (967),naturalearth_admin1,0
+state,968,968,BRA,,Amazonas (968),naturalearth_admin1,0
+state,281,281,MLD,,Malé,naturalearth_admin1,0
+state,996,996,BRM,,Ayeyarwady,naturalearth_admin1,0
+state,993,993,BRM,,Shan,naturalearth_admin1,0
+state,640,640,BRM,,Mandalay,naturalearth_admin1,0
+state,998,998,BRM,,Sagaing,naturalearth_admin1,0
+state,997,997,BRM,,Rakhine,naturalearth_admin1,0
+state,995,995,BRM,,Bago,naturalearth_admin1,0
+state,288,288,BRM,,Magway,naturalearth_admin1,0
+state,994,994,BRM,,Tanintharyi,naturalearth_admin1,0
+state,999,999,BRM,,Kayah,naturalearth_admin1,0
+state,783,783,MOR,,Souss - Massa - Draâ,naturalearth_admin1,0
+state,290,290,MOR,,Tanger - Tétouan,naturalearth_admin1,0
+state,699,699,MOR,,Laâyoune - Boujdour - Sakia El Hamra,naturalearth_admin1,0
+state,462,462,MOR,,Guelmim - Es-Semara,naturalearth_admin1,0
+state,461,461,MOR,,Taza - Al Hoceima - Taounate,naturalearth_admin1,0
+state,678,678,SAU,,Ash Sharqiyah,naturalearth_admin1,0
+state,679,679,SAU,,Al Madinah,naturalearth_admin1,0
+state,292,292,SAU,,Ar Riyad,naturalearth_admin1,0
+state,855,855,SAU,,Tabuk,naturalearth_admin1,0
+state,854,854,SAU,,Al Jawf,naturalearth_admin1,0
+state,856,856,SAU,,Makkah,naturalearth_admin1,0
+state,858,858,SAU,,Najran,naturalearth_admin1,0
+state,857,857,SAU,,Ha'il,naturalearth_admin1,0
+state,859,859,SAU,,Ash Sharqiyah (Dammam),naturalearth_admin1,0
+state,659,659,YEM,,Hadramawt,naturalearth_admin1,0
+state,992,992,YEM,,Lahij,naturalearth_admin1,0
+state,293,293,YEM,,Sa`dah,naturalearth_admin1,0
+state,718,718,COG,,Orientale,naturalearth_admin1,0
+state,889,889,COG,,Katanga,naturalearth_admin1,0
+state,538,538,COG,,Équateur,naturalearth_admin1,0
+state,295,295,COG,,Bandundu,naturalearth_admin1,0
+state,888,888,COG,,Kasaï-Occidental,naturalearth_admin1,0
+state,890,890,COG,,Nord-Kivu,naturalearth_admin1,0
+state,296,296,GNB,,Quinara,naturalearth_admin1,0
+state,297,297,EQG,,Litoral,naturalearth_admin1,0
+state,298,298,LIB,,Montserrado,naturalearth_admin1,0
+state,946,946,URG,,Paysandú,naturalearth_admin1,0
+state,945,945,URG,,Treinta y Tres,naturalearth_admin1,0
+state,300,300,URG,,Soriano,naturalearth_admin1,0
+state,688,688,PAR,,Boquerón,naturalearth_admin1,0
+state,301,301,PAR,,Ñeembucú,naturalearth_admin1,0
+state,487,487,BOL,,Santa Cruz,naturalearth_admin1,0
+state,302,302,BOL,,La Paz,naturalearth_admin1,0
+state,491,491,PRU,,Loreto,naturalearth_admin1,0
+state,947,947,PRU,,Tacna,naturalearth_admin1,0
+state,492,492,PRU,,Arequipa,naturalearth_admin1,0
+state,494,494,PRU,,Ucayali,naturalearth_admin1,0
+state,303,303,PRU,,Áncash,naturalearth_admin1,0
+state,685,685,PAN,,Matanzas,naturalearth_admin1,0
+state,304,304,PAN,,Panama,naturalearth_admin1,0
+state,490,490,ECU,,Loreto,naturalearth_admin1,0
+state,305,305,ECU,,Sucumbios,naturalearth_admin1,0
+state,493,493,COL,,Antioquia,naturalearth_admin1,0
+state,486,486,COL,,Amazonas,naturalearth_admin1,0
+state,306,306,COL,,Quindío,naturalearth_admin1,0
+state,488,488,VEN,,Bolívar,naturalearth_admin1,0
+state,489,489,VEN,,Zulia,naturalearth_admin1,0
+state,307,307,VEN,,Apure,naturalearth_admin1,0
+state,308,308,BAS,,Saint Andrew,naturalearth_admin1,0
+state,692,692,BAS,,Saint Michael,naturalearth_admin1,0
+state,309,309,SUR,,Sipaliwini,naturalearth_admin1,0
+state,311,311,BLZ,,Cayo,naturalearth_admin1,0
+state,312,312,HON,,Lempira,naturalearth_admin1,0
+state,313,313,GUA,,Petén,naturalearth_admin1,0
+state,314,314,ELS,,San Salvador,naturalearth_admin1,0
+state,315,315,CUB,,Pinar del Río,naturalearth_admin1,0
+state,316,316,COS,,San José,naturalearth_admin1,0
+state,317,317,NIC,,Rio San Juan,naturalearth_admin1,0
+state,318,318,HAI,,Nippes,naturalearth_admin1,0
+state,319,319,DOM,,San Juan,naturalearth_admin1,0
+state,425,425,RAJ,,Karnataka,naturalearth_admin1,0
+state,434,434,RAJ,,Arunachal Pradesh,naturalearth_admin1,0
+state,733,733,RAJ,,Andaman and Nicobar,naturalearth_admin1,0
+state,985,985,RAJ,,Sikkim,naturalearth_admin1,0
+state,321,321,RAJ,,Goa,naturalearth_admin1,0
+state,423,423,RAJ,,Tamil Nadu,naturalearth_admin1,0
+state,428,428,RAJ,,Gujarat,naturalearth_admin1,0
+state,424,424,RAJ,,Andhra Pradesh,naturalearth_admin1,0
+state,437,437,RAJ,,Madhya Pradesh,naturalearth_admin1,0
+state,426,426,RAJ,,Odisha,naturalearth_admin1,0
+state,433,433,RAJ,,Rajasthan,naturalearth_admin1,0
+state,429,429,RAJ,,Maharashtra,naturalearth_admin1,0
+state,431,431,RAJ,,West Bengal,naturalearth_admin1,0
+state,990,990,RAJ,,Assam,naturalearth_admin1,0
+state,984,984,RAJ,,Chhattisgarh,naturalearth_admin1,0
+state,438,438,RAJ,,Uttar Pradesh,naturalearth_admin1,0
+state,986,986,RAJ,,Himachal Pradesh,naturalearth_admin1,0
+state,427,427,RAJ,,Telangana,naturalearth_admin1,0
+state,441,441,RAJ,,Ladakh,naturalearth_admin1,0
+state,435,435,RAJ,,Bihar,naturalearth_admin1,0
+state,982,982,RAJ,,Kerala,naturalearth_admin1,0
+state,432,432,RAJ,,Mizoram,naturalearth_admin1,0
+state,439,439,RAJ,,Punjab,naturalearth_admin1,0
+state,436,436,RAJ,,Chhattisgarh (Nagpur),naturalearth_admin1,0
+state,983,983,RAJ,,Karnataka (Sāngli),naturalearth_admin1,0
+state,991,991,RAJ,,Madhya Pradesh (991),naturalearth_admin1,0
+state,323,323,NEP,,Bhojpur,naturalearth_admin1,0
+state,324,324,BHU,,Punakha,naturalearth_admin1,0
+state,820,820,MON,,Hövsgöl,naturalearth_admin1,0
+state,819,819,MON,,Dornod,naturalearth_admin1,0
+state,818,818,MON,,Hovd,naturalearth_admin1,0
+state,817,817,MON,,Dornogovi,naturalearth_admin1,0
+state,330,330,MON,,Arhangay,naturalearth_admin1,0
+state,799,799,TUR,,Hatay,naturalearth_admin1,0
+state,798,798,TUR,,Yozgat,naturalearth_admin1,0
+state,349,349,TUR,,Sivas,naturalearth_admin1,0
+state,49,49,TUR,,Ankara,naturalearth_admin1,0
+state,346,346,TUR,,Konya,naturalearth_admin1,0
+state,340,340,TUR,,Bursa,naturalearth_admin1,0
+state,341,341,TUR,,Edirne,naturalearth_admin1,0
+state,797,797,TUR,,Kocaeli,naturalearth_admin1,0
+state,348,348,TUR,,Kayseri,naturalearth_admin1,0
+state,352,352,TUR,,Siirt,naturalearth_admin1,0
+state,345,345,TUR,,Mersin,naturalearth_admin1,0
+state,339,339,TUR,,Manisa,naturalearth_admin1,0
+state,342,342,TUR,,Antalya,naturalearth_admin1,0
+state,800,800,TUR,,Bitlis,naturalearth_admin1,0
+state,350,350,TUR,,Sanliurfa,naturalearth_admin1,0
+state,344,344,TUR,,Gaziantep,naturalearth_admin1,0
+state,353,353,TUR,,Tunceli,naturalearth_admin1,0
+state,356,356,TUR,,Çorum,naturalearth_admin1,0
+state,343,343,TUR,,Kütahya,naturalearth_admin1,0
+state,354,354,TUR,,Erzurum,naturalearth_admin1,0
+state,347,347,TUR,,Sakarya,naturalearth_admin1,0
+state,355,355,TUR,,Samsun,naturalearth_admin1,0
+state,980,980,BEL,,Luxembourg,naturalearth_admin1,0
+state,977,977,BEL,,Antwerp,naturalearth_admin1,0
+state,6,6,BEL,,West Flanders,naturalearth_admin1,0
+state,34,34,BEL,,Walloon Brabant,naturalearth_admin1,0
+state,35,35,HOL,,Noord-Brabant,naturalearth_admin1,0
+state,7,7,HOL,,Noord-Holland,naturalearth_admin1,0
+state,36,36,HOL,,Overijssel,naturalearth_admin1,0
+state,406,406,KAZ,,Atyrau,naturalearth_admin1,0
+state,407,407,KAZ,,West Kazakhstan,naturalearth_admin1,0
+state,587,587,KAZ,,Mangghystau,naturalearth_admin1,0
+state,583,583,KAZ,,Qostanay,naturalearth_admin1,0
+state,881,881,KAZ,,Qaraghandy,naturalearth_admin1,0
+state,402,402,KAZ,,Aqtöbe,naturalearth_admin1,0
+state,588,588,KAZ,,East Kazakhstan,naturalearth_admin1,0
+state,882,882,KAZ,,Pavlodar,naturalearth_admin1,0
+state,404,404,KAZ,,Qyzylorda,naturalearth_admin1,0
+state,590,590,KAZ,,Aqmola,naturalearth_admin1,0
+state,586,586,KAZ,,Zhambyl,naturalearth_admin1,0
+state,589,589,KAZ,,Almaty,naturalearth_admin1,0
+state,823,823,UZB,,Karakalpakstan,naturalearth_admin1,0
+state,585,585,UZB,,Navoi,naturalearth_admin1,0
+state,830,830,UZB,,Bukhoro,naturalearth_admin1,0
+state,405,405,UZB,,Jizzakh,naturalearth_admin1,0
+state,831,831,UZB,,Khorezm,naturalearth_admin1,0
+state,52,52,GER,,Bayern,naturalearth_admin1,0
+state,61,61,GER,,Mecklenburg-Vorpommern,naturalearth_admin1,0
+state,909,909,GER,,Schleswig-Holstein,naturalearth_admin1,0
+state,50,50,GER,,Baden-Württemberg,naturalearth_admin1,0
+state,57,57,GER,,Nordrhein-Westfalen,naturalearth_admin1,0
+state,59,59,GER,,Niedersachsen,naturalearth_admin1,0
+state,65,65,GER,,Sachsen,naturalearth_admin1,0
+state,55,55,GER,,Hessen,naturalearth_admin1,0
+state,60,60,GER,,Thüringen,naturalearth_admin1,0
+state,42,42,GER,,Rheinland-Pfalz,naturalearth_admin1,0
+state,64,64,GER,,Brandenburg,naturalearth_admin1,0
+state,58,58,GER,,Hamburg,naturalearth_admin1,0
+state,978,978,GER,,Zürich,naturalearth_admin1,0
+state,51,51,GER,,Limburg,naturalearth_admin1,0
+state,53,53,GER,,Bayern (Regensburg),naturalearth_admin1,0
+state,54,54,GER,,Bayern (Nuremberg),naturalearth_admin1,0
+state,56,56,GER,,Niedersachsen (Oldenburg),naturalearth_admin1,0
+state,62,62,GER,,Mecklenburg-Vorpommern (Rostock),naturalearth_admin1,0
+state,422,422,SRL,,Trikuṇāmalaya,naturalearth_admin1,0
+state,430,430,BAN,,Dhaka,naturalearth_admin1,0
+state,934,934,ALB,,Shkodër,naturalearth_admin1,0
+state,805,805,ALB,,Korçë,naturalearth_admin1,0
+state,44,44,ALB,,Vlorë,naturalearth_admin1,0
+state,452,452,EGY,,Matruh,naturalearth_admin1,0
+state,457,457,EGY,,Al Bahr al Ahmar,naturalearth_admin1,0
+state,552,552,EGY,,Al Wadi at Jadid,naturalearth_admin1,0
+state,453,453,EGY,,Shamal Sina',naturalearth_admin1,0
+state,446,446,EGY,,Bur Sa`id,naturalearth_admin1,0
+state,907,907,EGY,,Bani Suwayf,naturalearth_admin1,0
+state,447,447,EGY,,Kafr ash Shaykh,naturalearth_admin1,0
+state,456,456,EGY,,Aswan,naturalearth_admin1,0
+state,454,454,ISR,,HaDarom,naturalearth_admin1,0
+state,455,455,JOR,,Ma`an,naturalearth_admin1,0
+state,665,665,TUN,,Tataouine,naturalearth_admin1,0
+state,458,458,TUN,,Sfax,naturalearth_admin1,0
+state,514,514,ALG,,Ouargla,naturalearth_admin1,0
+state,460,460,ALG,,Sétif,naturalearth_admin1,0
+state,513,513,ALG,,M'Sila,naturalearth_admin1,0
+state,459,459,ALG,,Tlemcen,naturalearth_admin1,0
+state,83,83,ROM,,Arad,naturalearth_admin1,0
+state,971,971,ROM,,Tulcea,naturalearth_admin1,0
+state,82,82,ROM,,Timis,naturalearth_admin1,0
+state,80,80,ROM,,Suceava,naturalearth_admin1,0
+state,84,84,ROM,,Brasov,naturalearth_admin1,0
+state,81,81,ROM,,Vâlcea,naturalearth_admin1,0
+state,79,79,ROM,,Galati,naturalearth_admin1,0
+state,76,76,ROM,,Harghita,naturalearth_admin1,0
+state,46,46,ROM,,Prahova,naturalearth_admin1,0
+state,781,781,NGR,,Tillabéri,naturalearth_admin1,0
+state,515,515,NGR,,Agadez,naturalearth_admin1,0
+state,539,539,GAB,,Wouleu-Ntem,naturalearth_admin1,0
+state,796,796,ANG,,Cabinda,naturalearth_admin1,0
+state,891,891,ANG,,Moxico,naturalearth_admin1,0
+state,892,892,ANG,,Huíla,naturalearth_admin1,0
+state,540,540,ANG,,Malanje,naturalearth_admin1,0
+state,893,893,NMB,,Karas,naturalearth_admin1,0
+state,895,895,NMB,,Oshana,naturalearth_admin1,0
+state,894,894,NMB,,Otjozondjupa,naturalearth_admin1,0
+state,541,541,NMB,,Omaheke,naturalearth_admin1,0
+state,542,542,BOT,,Central,naturalearth_admin1,0
+state,543,543,MAD,,Atsimo-Andrefana,naturalearth_admin1,0
+state,896,896,MZB,,Tete,naturalearth_admin1,0
+state,897,897,MZB,,Zambezia,naturalearth_admin1,0
+state,544,544,MZB,,Maputo,naturalearth_admin1,0
+state,545,545,ZIM,,Matabeleland North,naturalearth_admin1,0
+state,546,546,TZN,,Ruvuma,naturalearth_admin1,0
+state,904,904,KEN,,Rift Valley,naturalearth_admin1,0
+state,903,903,KEN,,North-Eastern,naturalearth_admin1,0
+state,547,547,KEN,,Eastern,naturalearth_admin1,0
+state,905,905,KEN,,Coast,naturalearth_admin1,0
+state,548,548,UGA,,Orientale,naturalearth_admin1,0
+state,883,883,SUD,,Red Sea,naturalearth_admin1,0
+state,767,767,SUD,,Northern,naturalearth_admin1,0
+state,549,549,SUD,,South Kordufan,naturalearth_admin1,0
+state,886,886,SUD,,Gedarif,naturalearth_admin1,0
+state,887,887,SUD,,Western Darfur,naturalearth_admin1,0
+state,551,551,SUD,,River Nile,naturalearth_admin1,0
+state,550,550,ERI,,Semenawi Keyih Bahri,naturalearth_admin1,0
+state,553,553,LEB,,North Lebanon,naturalearth_admin1,0
+state,554,554,SYR,,Rif Dimashq,naturalearth_admin1,0
+state,680,680,SYR,,Homs (Hims),naturalearth_admin1,0
+state,677,677,SYR,,Aleppo,naturalearth_admin1,0
+state,899,899,MLI,,Kayes,naturalearth_admin1,0
+state,898,898,MLI,,Timbuktu,naturalearth_admin1,0
+state,782,782,MLI,,Kidal,naturalearth_admin1,0
+state,556,556,MLI,,Ségou,naturalearth_admin1,0
+state,786,786,MRT,,Tiris Zemmour,naturalearth_admin1,0
+state,557,557,MRT,,Trarza,naturalearth_admin1,0
+state,901,901,NGA,,Plateau,naturalearth_admin1,0
+state,558,558,NGA,,Ogun,naturalearth_admin1,0
+state,900,900,NGA,,Taraba,naturalearth_admin1,0
+state,902,902,NGA,,Sokoto,naturalearth_admin1,0
+state,832,832,TMS,,Tashauz,naturalearth_admin1,0
+state,584,584,TMS,,Chardzhou,naturalearth_admin1,0
+state,656,656,KUW,,Al Jahrah,naturalearth_admin1,0
+state,658,658,UAE,,Abu Dhabi,naturalearth_admin1,0
+state,660,660,CAR,,Mbomou,naturalearth_admin1,0
+state,71,71,SLO,,Prešov,naturalearth_admin1,0
+state,664,664,SLO,,Košický,naturalearth_admin1,0
+state,70,70,SLO,,Trnavský,naturalearth_admin1,0
+state,687,687,GYA,,Upper Demerara-Berbice,naturalearth_admin1,0
+state,689,689,JAM,,Kingston,naturalearth_admin1,0
+state,972,972,CZE,,Jihočeský,naturalearth_admin1,0
+state,74,74,CZE,,Olomoucký,naturalearth_admin1,0
+state,72,72,CZE,,Žilinský,naturalearth_admin1,0
+state,9,9,CZE,,Středočeský,naturalearth_admin1,0
+state,75,75,CZE,,Zlínský,naturalearth_admin1,0
+state,69,69,CZE,,Ústecký,naturalearth_admin1,0
+state,690,690,BAH,,West Grand Bahama,naturalearth_admin1,0
+state,691,691,TRI,,Port of Spain,naturalearth_admin1,0
+state,700,700,SIE,,Western,naturalearth_admin1,0
+state,701,701,GAM,,Sédhiou,naturalearth_admin1,0
+state,721,721,TML,,Nusa Tenggara Timur,naturalearth_admin1,0
+state,732,732,KYR,,Naryn,naturalearth_admin1,0
+state,742,742,TAJ,,Leninabad,naturalearth_admin1,0
+state,765,765,QAT,,Ar Rayyān,naturalearth_admin1,0
+state,768,768,RWA,,Western,naturalearth_admin1,0
+state,769,769,BRD,,Makamba,naturalearth_admin1,0
+state,770,770,MLW,,Mzimba,naturalearth_admin1,0
+state,981,981,ZAM,,Western,naturalearth_admin1,0
+state,771,771,ZAM,,Northern,naturalearth_admin1,0
+state,772,772,RCG,,Plateaux,naturalearth_admin1,0
+state,773,773,CMR,,Centre,naturalearth_admin1,0
+state,775,775,CHA,,Ennedi,naturalearth_admin1,0
+state,774,774,CHA,,Ville de N'Djamena,naturalearth_admin1,0
+state,776,776,DAH,,Ouémé,naturalearth_admin1,0
+state,777,777,TOG,,Plateaux,naturalearth_admin1,0
+state,778,778,VOL,,Séno,naturalearth_admin1,0
+state,779,779,IVO,,Zanzan,naturalearth_admin1,0
+state,78,78,MOL,,Stîngă Nistrului,naturalearth_admin1,0
+state,780,780,GNA,,Lofa,naturalearth_admin1,0
+state,8,8,LUX,,Luxembourg,naturalearth_admin1,0
+state,802,802,KOS,,Priština,naturalearth_admin1,0
+state,885,885,SSU,,Western Equatoria,naturalearth_admin1,0
+state,884,884,SSU,,Jonglei,naturalearth_admin1,0

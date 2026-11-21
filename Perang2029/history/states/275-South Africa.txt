@@ -1,12 +1,13 @@
 state = {
 	id = 275
 	name = "STATE_275"
-	manpower = 26572451
-	state_category = megalopolis
+	manpower = 23971780
+	state_category = large_city
 	resources = {
-		steel = 11
-		chromium = 53
-		coal = 14
+		steel = 90
+		aluminium = 27
+		chromium = 197
+		coal = 184
 	}
 	history = {
 		owner = SAF
@@ -14,8 +15,7 @@ state = {
 		victory_points = { 10400 10 }
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 10
-			arms_factory = 2
+			industrial_complex = 7
 			air_base = 3
 		}
 	}

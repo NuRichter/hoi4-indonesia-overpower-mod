@@ -1,18 +1,16 @@
 state = {
 	id = 996
 	name = "STATE_996"
-	manpower = 10589274
-	state_category = town
+	manpower = 11096004
+	state_category = rural
 	history = {
 		owner = BRM
 		add_core_of = BRM
 		victory_points = { 7254 1 }
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			industrial_complex = 1
-			arms_factory = 1
 			dockyard = 1
-			air_base = 10
 		}
 	}
 	provinces = {

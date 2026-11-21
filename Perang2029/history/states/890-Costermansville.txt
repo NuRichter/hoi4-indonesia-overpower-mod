@@ -1,18 +1,17 @@
 state = {
 	id = 890
 	name = "STATE_890"
-	manpower = 10461324
+	manpower = 10779182
 	state_category = pastoral
 	resources = {
-		rubber = 3
+		oil = 2
 	}
 	history = {
 		owner = COG
 		add_core_of = COG
 		victory_points = { 4941 1 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
+			infrastructure = 2
 		}
 	}
 	provinces = {

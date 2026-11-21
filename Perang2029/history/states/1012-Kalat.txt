@@ -1,16 +1,18 @@
 state = {
 	id = 1012
 	name = "STATE_1012"
-	manpower = 4099364
+	manpower = 4056981
 	state_category = town
+	resources = {
+		coal = 1
+	}
 	history = {
 		owner = PAK
 		add_core_of = PAK
 		victory_points = { 8098 1 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 2
+			industrial_complex = 2
 		}
 	}
 	provinces = {

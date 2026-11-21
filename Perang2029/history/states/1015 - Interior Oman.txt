@@ -1,18 +1,21 @@
 state = {
 	id = 1015
 	name = "STATE_1015"
-	manpower = 1108822
-	state_category = pastoral
+	manpower = 816342
+	state_category = rural
 	resources = {
-		oil = 2
+		oil = 512
+		steel = 15
+		aluminium = 10
 	}
 	history = {
 		owner = OMA
 		add_core_of = OMA
 		victory_points = { 5049 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 3
 			industrial_complex = 1
+			arms_factory = 1
 		}
 	}
 	provinces = {

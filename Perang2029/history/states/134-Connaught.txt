@@ -1,7 +1,7 @@
 state = {
 	id = 134
 	name = "STATE_134"
-	manpower = 1192013
+	manpower = 1177047
 	state_category = town
 	history = {
 		owner = IRE
@@ -10,7 +10,7 @@ state = {
 		victory_points = { 11371 1 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 2
+			industrial_complex = 3
 		}
 	}
 	provinces = {

@@ -1,9 +1,12 @@
 state = {
 	id = 1073
 	name = "STATE_1073"
-	manpower = 3724324
+	manpower = 3609782
 	impassable = yes
 	state_category = pastoral
+	resources = {
+		oil = 8
+	}
 	history = {
 		owner = PNG
 		add_core_of = PNG

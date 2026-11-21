@@ -1,11 +1,10 @@
 state = {
 	id = 185
 	name = "STATE_185"
-	manpower = 1227046
+	manpower = 1246237
 	state_category = rural
 	resources = {
-		chromium = 14
-		steel = 14
+		steel = 23
 	}
 	history = {
 		owner = GRE
@@ -14,9 +13,9 @@ state = {
 		victory_points = { 3914 3 }
 		victory_points = { 1205 1 }
 		buildings = {
-			infrastructure = 5
+			infrastructure = 4
 			industrial_complex = 1
-			air_base = 10
+			air_base = 3
 			9805 = { naval_base = 1 }
 		}
 	}

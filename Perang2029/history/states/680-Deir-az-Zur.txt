@@ -1,8 +1,11 @@
 state = {
 	id = 680
 	name = "STATE_680"
-	manpower = 3687256
-	state_category = pastoral
+	manpower = 3519917
+	state_category = wasteland
+	resources = {
+		oil = 22
+	}
 	history = {
 		owner = SYR
 		add_core_of = SYR
@@ -11,7 +14,6 @@ state = {
 		victory_points = { 6883 1 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
 		}
 	}
 	provinces = {

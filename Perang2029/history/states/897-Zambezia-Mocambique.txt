@@ -1,13 +1,17 @@
 state = {
 	id = 897
 	name = "STATE_897"
-	manpower = 15185668
+	manpower = 14226306
 	state_category = pastoral
+	resources = {
+		aluminium = 22
+		coal = 6
+	}
 	history = {
 		owner = MZB
 		add_core_of = MZB
 		buildings = {
-			infrastructure = 3
+			infrastructure = 1
 			industrial_complex = 1
 			2123 = { naval_base = 1 }
 		}

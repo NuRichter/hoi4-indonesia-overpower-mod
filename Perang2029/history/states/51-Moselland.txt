@@ -1,11 +1,11 @@
 state = {
 	id = 51
 	name = "STATE_51"
-	manpower = 9332944
+	manpower = 9346177
 	state_category = megalopolis
 	resources = {
-		steel = 35
-		coal = 60
+		steel = 177
+		coal = 50
 	}
 	history = {
 		owner = GER
@@ -16,7 +16,7 @@ state = {
 			infrastructure = 5
 			industrial_complex = 10
 			arms_factory = 2
-			air_base = 10
+			air_base = 6
 			radar_station = 1
 			3444 = { bunker = 2 }
 			3547 = { bunker = 2 }

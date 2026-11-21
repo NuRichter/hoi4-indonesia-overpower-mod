@@ -1,14 +1,18 @@
 state = {
 	id = 406
 	name = "STATE_406"
-	manpower = 452407
-	state_category = wasteland
+	manpower = 444940
+	state_category = pastoral
+	resources = {
+		oil = 60
+	}
 	history = {
 		owner = KAZ
 		add_core_of = KAZ
 		victory_points = { 3618 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 1
+			industrial_complex = 1
 		}
 	}
 	provinces = {

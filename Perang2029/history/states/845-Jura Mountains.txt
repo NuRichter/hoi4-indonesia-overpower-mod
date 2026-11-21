@@ -1,11 +1,10 @@
 state = {
 	id = 845
 	name = "STATE_845"
-	manpower = 4357834
+	manpower = 4338529
 	state_category = large_city
 	resources = {
-		aluminium = 18
-		coal = 1
+		steel = 8
 	}
 	history = {
 		owner = SWI
@@ -16,6 +15,7 @@ state = {
 			infrastructure = 5
 			industrial_complex = 6
 			arms_factory = 1
+			air_base = 10
 		}
 	}
 	provinces = {

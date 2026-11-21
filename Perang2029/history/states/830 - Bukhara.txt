@@ -1,8 +1,13 @@
 state = {
 	id = 830
 	name = "STATE_830"
-	manpower = 11083467
+	manpower = 10939860
 	state_category = town
+	resources = {
+		oil = 8
+		steel = 6
+		coal = 1
+	}
 	history = {
 		owner = UZB
 		add_core_of = UZB

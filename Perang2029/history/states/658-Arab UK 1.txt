@@ -1,19 +1,21 @@
 state = {
 	id = 658
 	name = "STATE_658"
-	manpower = 11000000
-	state_category = megalopolis
+	manpower = 10032213
+	state_category = p29_hub_24
 	resources = {
-		oil = 5
+		oil = 4010
+		steel = 76
+		aluminium = 270
 	}
 	history = {
 		owner = UAE
 		add_core_of = UAE
 		victory_points = { 7960 1 }
 		buildings = {
-			infrastructure = 5
-			industrial_complex = 6
-			arms_factory = 4
+			infrastructure = 1
+			industrial_complex = 16
+			arms_factory = 5
 			dockyard = 2
 			air_base = 10
 			7960 = { naval_base = 3 }

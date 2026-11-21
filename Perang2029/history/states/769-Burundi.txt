@@ -1,16 +1,16 @@
 state = {
 	id = 769
 	name = "STATE_769"
-	manpower = 14400000
+	manpower = 13590102
 	state_category = pastoral
 	history = {
 		owner = BRD
 		add_core_of = BRD
 		victory_points = { 2220 1 }
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			industrial_complex = 1
-			air_base = 6
+			air_base = 10
 		}
 	}
 	provinces = {

@@ -1,13 +1,17 @@
 state = {
 	id = 662
 	name = "STATE_662"
-	manpower = 137635
+	manpower = 135089
 	state_category = wasteland
+	resources = {
+		oil = 83
+		steel = 1
+	}
 	history = {
 		owner = LBA
 		add_core_of = LBA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 1
 		}
 	}
 	provinces = {

@@ -1,7 +1,7 @@
 state = {
 	id = 752
 	name = "STATE_752"
-	manpower = 886283
+	manpower = 890716
 	state_category = rural
 	history = {
 		owner = PRC
@@ -9,9 +9,8 @@ state = {
 		victory_points = { 4999 1 }
 		victory_points = { 12724 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 3
+			industrial_complex = 2
 		}
 	}
 	provinces = {

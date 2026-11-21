@@ -1,18 +1,22 @@
 state = {
 	id = 306
 	name = "STATE_306"
-	manpower = 32842728
-	state_category = megalopolis
+	manpower = 30728621
+	state_category = p29_hub_16
+	resources = {
+		steel = 14
+		rubber = 1
+	}
 	history = {
 		owner = COL
 		add_core_of = COL
 		victory_points = { 10747 10 }
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 9
-			arms_factory = 2
+			industrial_complex = 11
+			arms_factory = 3
 			dockyard = 1
-			air_base = 2
+			air_base = 10
 		}
 	}
 	provinces = {

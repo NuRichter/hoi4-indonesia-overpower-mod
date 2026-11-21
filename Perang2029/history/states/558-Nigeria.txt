@@ -1,21 +1,23 @@
 state = {
 	id = 558
 	name = "STATE_558"
-	manpower = 213994112
-	state_category = megalopolis
+	manpower = 218372810
+	state_category = p29_hub_32
 	resources = {
-		rubber = 2
+		oil = 1057
+		steel = 16
+		rubber = 15
 	}
 	history = {
 		owner = NGA
 		add_core_of = NGA
 		victory_points = { 2050 5 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 9
-			arms_factory = 2
+			infrastructure = 4
+			industrial_complex = 28
+			arms_factory = 1
 			dockyard = 1
-			air_base = 6
+			air_base = 10
 			2050 = { naval_base = 3 }
 		}
 	}

@@ -1,8 +1,12 @@
 state = {
 	id = 545
 	name = "STATE_545"
-	manpower = 16900000
+	manpower = 17150352
 	state_category = town
+	resources = {
+		chromium = 22
+		coal = 8
+	}
 	history = {
 		owner = ZIM
 		add_core_of = ZIM
@@ -10,7 +14,8 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 3
-			air_base = 6
+			arms_factory = 1
+			air_base = 10
 		}
 	}
 	provinces = {

@@ -1,8 +1,13 @@
 state = {
 	id = 1014
 	name = "STATE_1014"
-	manpower = 1600000
+	manpower = 1566888
 	state_category = rural
+	resources = {
+		oil = 66
+		steel = 24
+		aluminium = 160
+	}
 	history = {
 		owner = BHR
 		add_core_of = BHR
@@ -10,7 +15,7 @@ state = {
 		buildings = {
 			infrastructure = 5
 			industrial_complex = 2
-			air_base = 6
+			air_base = 10
 			13313 = { naval_base = 2 }
 		}
 	}

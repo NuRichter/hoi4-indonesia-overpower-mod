@@ -1,13 +1,13 @@
 state = {
 	id = 894
 	name = "STATE_894"
-	manpower = 465000
+	manpower = 420549
 	state_category = wasteland
 	history = {
 		owner = NMB
 		add_core_of = NMB
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 	}
 	provinces = {

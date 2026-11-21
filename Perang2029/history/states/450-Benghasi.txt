@@ -1,14 +1,18 @@
 state = {
 	id = 450
 	name = "STATE_450"
-	manpower = 859738
+	manpower = 843834
 	state_category = pastoral
+	resources = {
+		oil = 208
+		steel = 3
+	}
 	history = {
 		owner = LBA
 		add_core_of = LBA
 		victory_points = { 11954 3 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 1
 			industrial_complex = 1
 			air_base = 1
 			11954 = { naval_base = 1 }

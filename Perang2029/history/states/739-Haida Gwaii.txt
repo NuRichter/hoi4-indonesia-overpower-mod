@@ -1,13 +1,13 @@
 state = {
 	id = 739
 	name = "STATE_739"
-	manpower = 48512
+	manpower = 46933
 	state_category = "small_island"
 	history = {
 		owner = CAN
 		add_core_of = CAN
 		buildings = {
-			infrastructure = 5
+			infrastructure = 1
 			industrial_complex = 1
 			1869 = { naval_base = 1 }
 		}

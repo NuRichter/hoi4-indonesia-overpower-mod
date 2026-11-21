@@ -1,16 +1,15 @@
 state = {
 	id = 1040
 	name = "STATE_1040"
-	manpower = 1329424
-	state_category = rural
+	manpower = 1336074
+	state_category = town
 	history = {
 		owner = PRC
 		add_core_of = PRC
 		victory_points = { 4783 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
-			arms_factory = 1
+			infrastructure = 3
+			industrial_complex = 3
 		}
 	}
 	provinces = {

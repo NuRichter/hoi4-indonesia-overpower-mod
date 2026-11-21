@@ -2,7 +2,7 @@
 p29_INS_2029_buildings = {
 	1022 = {
 		add_extra_state_shared_building_slots = 50
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
 		add_building_construction = { type = industrial_complex level = 20 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 14 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -15,8 +15,8 @@ p29_INS_2029_buildings = {
 	}
 	1047 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 19 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 20 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -36,8 +36,8 @@ p29_INS_2029_buildings = {
 	}
 	1048 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -57,8 +57,8 @@ p29_INS_2029_buildings = {
 	}
 	1049 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -78,8 +78,8 @@ p29_INS_2029_buildings = {
 	}
 	1050 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -100,7 +100,7 @@ p29_INS_2029_buildings = {
 	1051 = {
 		add_extra_state_shared_building_slots = 64
 		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 9 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 17 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -120,8 +120,8 @@ p29_INS_2029_buildings = {
 	}
 	1052 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 20 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -141,8 +141,8 @@ p29_INS_2029_buildings = {
 	}
 	1053 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -162,8 +162,8 @@ p29_INS_2029_buildings = {
 	}
 	1054 = {
 		add_extra_state_shared_building_slots = 56
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 19 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 14 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -183,8 +183,8 @@ p29_INS_2029_buildings = {
 	}
 	1055 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
 		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
@@ -203,8 +203,8 @@ p29_INS_2029_buildings = {
 	}
 	1056 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -224,7 +224,7 @@ p29_INS_2029_buildings = {
 	}
 	1057 = {
 		add_extra_state_shared_building_slots = 56
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
 		add_building_construction = { type = industrial_complex level = 19 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 14 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
@@ -245,8 +245,8 @@ p29_INS_2029_buildings = {
 	}
 	1058 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -264,8 +264,8 @@ p29_INS_2029_buildings = {
 	}
 	334 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 20 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -286,7 +286,7 @@ p29_INS_2029_buildings = {
 	335 = {
 		add_extra_state_shared_building_slots = 64
 		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 13 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 10 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 18 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -306,8 +306,8 @@ p29_INS_2029_buildings = {
 	}
 	667 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 20 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -327,7 +327,7 @@ p29_INS_2029_buildings = {
 	}
 	668 = {
 		add_extra_state_shared_building_slots = 62
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
 		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 20 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
@@ -348,8 +348,8 @@ p29_INS_2029_buildings = {
 	}
 	669 = {
 		add_extra_state_shared_building_slots = 56
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 19 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 14 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -369,8 +369,8 @@ p29_INS_2029_buildings = {
 	}
 	672 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -390,8 +390,8 @@ p29_INS_2029_buildings = {
 	}
 	673 = {
 		add_extra_state_shared_building_slots = 64
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 19 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }
@@ -411,8 +411,8 @@ p29_INS_2029_buildings = {
 	}
 	738 = {
 		add_extra_state_shared_building_slots = 56
-		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
-		add_building_construction = { type = industrial_complex level = 20 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+		add_building_construction = { type = industrial_complex level = 19 instant_build = yes }
 		add_building_construction = { type = arms_factory level = 14 instant_build = yes }
 		add_building_construction = { type = air_base level = 7 instant_build = yes }
 		add_building_construction = { type = radar_station level = 6 instant_build = yes }

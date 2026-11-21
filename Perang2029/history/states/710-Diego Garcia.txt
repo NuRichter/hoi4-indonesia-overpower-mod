@@ -1,13 +1,16 @@
 state = {
 	id = 710
 	name = "STATE_710"
-	manpower = 3274
+	manpower = 3225
 	state_category = tiny_island
+	resources = {
+		oil = 1
+	}
 	history = {
 		owner = ENG
 		add_core_of = ENG
 		buildings = {
-			infrastructure = 5
+			infrastructure = 4
 			13019 = { naval_base = 1 }
 		}
 	}

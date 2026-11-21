@@ -1,10 +1,10 @@
 state = {
 	id = 1059
 	name = "STATE_1059"
-	manpower = 684942
+	manpower = 659468
 	state_category = rural
 	resources = {
-		oil = 1
+		oil = 267
 		coal = 2
 	}
 	history = {
@@ -12,7 +12,8 @@ state = {
 		add_core_of = MAL
 		victory_points = { 13378 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 3
+			industrial_complex = 1
 		}
 	}
 	provinces = {

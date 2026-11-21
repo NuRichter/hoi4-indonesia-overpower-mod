@@ -1,8 +1,12 @@
 state = {
 	id = 1031
 	name = "STATE_1031"
-	manpower = 11544174
-	state_category = megalopolis
+	manpower = 11651964
+	state_category = p29_hub_32
+	resources = {
+		steel = 304
+		coal = 4
+	}
 	history = {
 		owner = KOR
 		add_core_of = KOR
@@ -13,10 +17,9 @@ state = {
 		victory_points = { 10110 1 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 4
-			arms_factory = 4
-			dockyard = 4
-			air_base = 10
+			industrial_complex = 15
+			arms_factory = 3
+			dockyard = 12
 			7175 = { naval_base = 3 }
 		}
 	}

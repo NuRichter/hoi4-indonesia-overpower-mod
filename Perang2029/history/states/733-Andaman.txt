@@ -1,7 +1,7 @@
 state = {
 	id = 733
 	name = "STATE_733"
-	manpower = 152817
+	manpower = 147189
 	state_category = small_island
 	history = {
 		owner = RAJ

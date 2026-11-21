@@ -1,14 +1,17 @@
 state = {
 	id = 404
 	name = "STATE_404"
-	manpower = 1380501
+	manpower = 1357717
 	state_category = pastoral
+	resources = {
+		oil = 106
+	}
 	history = {
 		owner = KAZ
 		add_core_of = KAZ
 		victory_points = { 7597 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 1
 			industrial_complex = 1
 		}
 	}

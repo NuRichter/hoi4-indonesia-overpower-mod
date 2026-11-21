@@ -1,14 +1,18 @@
 state = {
 	id = 964
 	name = "STATE_964"
-	manpower = 65286
+	manpower = 67765
 	impassable = yes
-	state_category = wasteland
+	state_category = pastoral
+	resources = {
+		oil = 16
+	}
 	history = {
 		owner = BRA
 		add_core_of = BRA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
+			industrial_complex = 1
 		}
 	}
 	provinces = {

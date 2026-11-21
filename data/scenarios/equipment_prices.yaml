@@ -1,0 +1,34 @@
+# Equipment price anchors (rule M1: 1 IC = US$1 million, 2026 USD). Factors are applied to vanilla build_cost_ic so that the
+# mod's standard modern designs land near the target unit price. Deviations are documented (shared hulls/modules
+# make exact pricing per class impossible).
+meta: {money_year: 2026, confidence: order_of_magnitude}
+
+archetype_targets:        # archetype: [target_usd_millions_per_unit, price_basis]
+  infantry_equipment:       [0.003, "assault rifle + share of crew weapons/optics per soldier (1 unit = 1 weapon after need patch)"]
+  support_equipment:        [0.5, "radio/engineering/medical kit set"]
+  artillery_equipment:      [1.5, "towed 155 mm howitzer / heavy mortar mix"]
+  rocket_artillery_equipment: [5.0, "MLRS launcher (HIMARS ~US$5 M)"]
+  motorized_rocket_equipment: [5.0, "truck-mounted MLRS"]
+  anti_air_equipment:       [2.5, "SHORAD launcher/gun"]
+  anti_tank_equipment:      [0.25, "ATGM team set (Javelin CLU + missiles)"]
+  motorized_equipment:      [0.15, "military truck"]
+  mechanized_equipment:     [3.0, "IFV/APC (Bradley/BMP class)"]
+  amphibious_mechanized_equipment: [3.5, "amphibious IFV"]
+  armored_car_equipment:    [1.5, "wheeled armoured car"]
+  helicopter_equipment:     [25.0, "utility/attack helicopter average"]
+  ballistic_missile_equipment: [8.0, "SRBM/IRBM/conventional ICBM average"]
+  guided_missile_equipment: [2.0, "cruise / anti-ship missile"]
+  sam_missile_equipment:    [1.5, "SAM interceptor (PAC-3 ~US$4 M, short-range ~US$0.5 M)"]
+  nuclear_missile_equipment: [60.0, "ICBM incl. warhead (Minuteman III class)"]
+  convoy:                   [40.0, "merchant ship"]
+  train_equipment:          [5.0, "locomotive + wagons set"]
+  transport_plane_equipment: [75.0, "C-130J"]
+
+group_factors:            # applied to hull/airframe/chassis AND their modules
+  naval: {factor: 0.587, basis: "Arleigh Burke-class ~US$2.2 bn vs vanilla 3,750 IC modern DDG design",
+          resulting: {DDG: 2200, FFG: 1320, FS: 1206, SS: 528, CV: 6730, LHA: 3810},
+          known_deviation: "corvettes priced like frigates; submarines average SSK/SSN low"}
+  air:   {factor: 2.0, basis: "F-35A ~US$80 M vs vanilla 40.5 IC modern fighter design",
+          resulting: {FIGHTER: 81, CAS: 55, TAC: 122, STRAT: 208, PATROL: 152},
+          known_deviation: "strategic bombers under-priced (B-21 ~US$700 M)"}
+  tank:  {factor: 0.30, basis: "modern MBT ~US$9 M vs vanilla 30 IC design"}

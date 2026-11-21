@@ -1,10 +1,11 @@
 state = {
 	id = 108
 	name = "STATE_108"
-	manpower = 1288891
+	manpower = 1299087
 	state_category = town
 	resources = {
-		steel = 3
+		oil = 2
+		steel = 28
 	}
 	history = {
 		owner = SER

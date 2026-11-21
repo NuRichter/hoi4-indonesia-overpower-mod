@@ -1,10 +1,10 @@
 state = {
 	id = 534
 	name = "STATE_534"
-	manpower = 3654954
-	state_category = metropolis
+	manpower = 3826868
+	state_category = large_city
 	resources = {
-		oil = 3
+		oil = 1
 	}
 	history = {
 		owner = JAP
@@ -16,7 +16,7 @@ state = {
 			infrastructure = 5
 			industrial_complex = 6
 			arms_factory = 1
-			dockyard = 2
+			dockyard = 1
 		}
 	}
 	provinces = {

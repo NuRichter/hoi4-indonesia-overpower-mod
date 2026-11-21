@@ -1,7 +1,7 @@
 state = {
 	id = 10
 	name = "STATE_10"
-	manpower = 4113084
+	manpower = 4193864
 	state_category = large_city
 	history = {
 		owner = POL
@@ -11,7 +11,7 @@ state = {
 		buildings = {
 			infrastructure = 5
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 10
 			anti_air_building = 2
 		}

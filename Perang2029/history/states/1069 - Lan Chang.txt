@@ -1,8 +1,12 @@
 state = {
 	id = 1069
 	name = "STATE_1069"
-	manpower = 1035483
+	manpower = 1055869
 	state_category = pastoral
+	resources = {
+		rubber = 7
+		coal = 4
+	}
 	history = {
 		owner = LAO
 		add_core_of = LAO

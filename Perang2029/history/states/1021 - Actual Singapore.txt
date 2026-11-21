@@ -1,22 +1,17 @@
 state = {
 	id = 1021
 	name = "STATE_1021"
-	manpower = 6000000
-	state_category = megalopolis
-	resources = {
-		steel = 10
-		tungsten = 29
-		aluminium = 5
-	}
+	manpower = 6028459
+	state_category = p29_hub_24
 	history = {
 		owner = SNG
 		add_core_of = SNG
 		victory_points = { 12299 10 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 6
-			arms_factory = 2
-			dockyard = 4
+			industrial_complex = 18
+			arms_factory = 4
+			dockyard = 2
 			air_base = 10
 			12299 = { naval_base = 8 coastal_bunker = 3 naval_supply_hub = 1 }
 		}

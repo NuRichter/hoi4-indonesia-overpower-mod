@@ -1,19 +1,19 @@
 state = {
 	id = 426
 	name = "STATE_426"
-	manpower = 44239235
-	state_category = megalopolis
+	manpower = 42610224
+	state_category = p29_hub_24
 	resources = {
-		steel = 25
-		chromium = 20
-		aluminium = 1
+		steel = 1309
+		aluminium = 84
+		chromium = 37
 	}
 	history = {
 		owner = RAJ
 		add_core_of = RAJ
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 8
+			infrastructure = 5
+			industrial_complex = 13
 			arms_factory = 2
 			dockyard = 2
 		}

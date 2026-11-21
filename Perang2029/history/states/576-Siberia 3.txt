@@ -1,14 +1,15 @@
 state = {
 	id = 576
 	name = "STATE_576"
-	manpower = 148154
-	state_category = wasteland
+	manpower = 141150
+	state_category = pastoral
 	history = {
 		owner = SOV
 		add_core_of = SOV
 		victory_points = { 7805 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 1
+			industrial_complex = 1
 		}
 	}
 	provinces = {

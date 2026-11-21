@@ -1,14 +1,18 @@
 state = {
 	id = 901
 	name = "STATE_901"
-	manpower = 1800596
-	state_category = pastoral
+	manpower = 1837439
+	state_category = rural
+	resources = {
+		oil = 97
+		steel = 2
+	}
 	history = {
 		owner = NGA
 		add_core_of = NGA
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
+			infrastructure = 2
+			industrial_complex = 2
 		}
 	}
 	provinces = {

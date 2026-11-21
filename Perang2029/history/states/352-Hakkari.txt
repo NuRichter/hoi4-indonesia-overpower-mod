@@ -1,8 +1,11 @@
 state = {
 	id = 352
 	name = "STATE_352"
-	manpower = 1382656
-	state_category = town
+	manpower = 1336878
+	state_category = rural
+	resources = {
+		oil = 3
+	}
 	history = {
 		owner = TUR
 		add_core_of = TUR
@@ -10,9 +13,8 @@ state = {
 		victory_points = { 7530 1 }
 		victory_points = { 10497 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			industrial_complex = 2
-			arms_factory = 1
 		}
 	}
 	provinces = {

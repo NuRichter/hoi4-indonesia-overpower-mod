@@ -1,19 +1,19 @@
 state = {
 	id = 432
 	name = "STATE_432"
-	manpower = 46503517
-	state_category = metropolis
+	manpower = 44791129
+	state_category = p29_hub_16
 	resources = {
-		oil = 5
-		coal = 1
+		oil = 256
+		coal = 39
 	}
 	history = {
 		owner = RAJ
 		add_core_of = RAJ
 		victory_points = { 12366 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 8
+			infrastructure = 5
+			industrial_complex = 13
 			arms_factory = 2
 		}
 	}

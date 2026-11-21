@@ -1,14 +1,14 @@
 state = {
 	id = 782
 	name = "STATE_782"
-	manpower = 581979
+	manpower = 511923
 	impassable = yes
 	state_category = wasteland
 	history = {
 		owner = MLI
 		add_core_of = MLI
 		buildings = {
-			infrastructure = 3
+			infrastructure = 1
 		}
 	}
 	provinces = {

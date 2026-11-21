@@ -303,7 +303,7 @@ COUNTRIES = {
 }
 
 # Leftover owners from 1939 that must not exist in 2026 (their states are reassigned above).
-DEAD_TAGS = {"CHI", "MAN", "MEN", "SIK", "TIB", "XSM", "YUN", "GXC", "SHX", "TAN", "PAL"}
+DEAD_TAGS = {"CHI", "MAN", "MEN", "SIK", "TIB", "XSM", "YUN", "GXC", "SHX", "TAN"}  # PAL revived (West Bank, map_modern_fixes.yaml)
 
 CAPITALS = {"INS": 1058, "PRC": 608, "KOR": 525, "NKO": 527, "FOR": 524, "TML": 721, "SNG": 1021,
             "BRN": 1023, "VIN": 671, "CAM": 741, "LAO": 670, "UKR": 202, "BLR": 206, "KAZ": 590,

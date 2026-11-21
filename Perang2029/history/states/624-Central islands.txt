@@ -1,18 +1,17 @@
 state = {
 	id = 624
 	name = "STATE_624"
-	manpower = 9762813
+	manpower = 9954456
 	state_category = town
 	resources = {
-		steel = 7
+		steel = 36
 	}
 	history = {
 		owner = PHI
 		add_core_of = PHI
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			air_base = 10
+			industrial_complex = 3
 		}
 	}
 	provinces = {

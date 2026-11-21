@@ -1,17 +1,14 @@
 state = {
 	id = 318
 	name = "STATE_318"
-	manpower = 11900000
+	manpower = 11898812
 	state_category = town
-	resources = {
-		chromium = 2
-	}
 	history = {
 		owner = HAI
 		add_core_of = HAI
 		victory_points = { 4641 5 }
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			industrial_complex = 1
 			air_base = 1
 			4641 = { naval_base = 3 }

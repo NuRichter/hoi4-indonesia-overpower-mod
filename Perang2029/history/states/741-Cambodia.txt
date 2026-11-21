@@ -1,8 +1,11 @@
 state = {
 	id = 741
 	name = "STATE_741"
-	manpower = 14078814
+	manpower = 13496417
 	state_category = town
+	resources = {
+		rubber = 26
+	}
 	history = {
 		owner = CAM
 		add_core_of = CAM
@@ -10,9 +13,8 @@ state = {
 		victory_points = { 7432 1 }
 		victory_points = { 4302 2 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 3
-			arms_factory = 1
+			infrastructure = 4
+			industrial_complex = 2
 			air_base = 6
 			7432 = { naval_base = 1 }
 		}

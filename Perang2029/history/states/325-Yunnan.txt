@@ -1,10 +1,11 @@
 state = {
 	id = 325
 	name = "STATE_325"
-	manpower = 32480796
-	state_category = megalopolis
+	manpower = 32643275
+	state_category = p29_hub_24
 	resources = {
-		tungsten = 2
+		tungsten = 3
+		rubber = 2
 	}
 	history = {
 		owner = PRC
@@ -14,9 +15,9 @@ state = {
 		victory_points = { 12262 1 }
 		victory_points = { 5072 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 7
-			arms_factory = 4
+			infrastructure = 5
+			industrial_complex = 16
+			arms_factory = 2
 		}
 	}
 	provinces = {

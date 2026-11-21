@@ -1,7 +1,7 @@
 state = {
 	id = 271
 	name = "STATE_271"
-	manpower = 22715105
+	manpower = 20400624
 	state_category = town
 	history = {
 		owner = ETH
@@ -9,10 +9,10 @@ state = {
 		victory_points = { 5010 5 }
 		victory_points = { 8036 1 }
 		buildings = {
-			infrastructure = 3
+			infrastructure = 4
 			industrial_complex = 1
 			arms_factory = 1
-			air_base = 6
+			air_base = 10
 		}
 	}
 	provinces = {

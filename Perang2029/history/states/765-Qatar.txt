@@ -1,17 +1,23 @@
 state = {
 	id = 765
 	name = "STATE_765"
-	manpower = 3100000
-	state_category = large_city
+	manpower = 2552088
+	state_category = metropolis
+	resources = {
+		oil = 1275
+		steel = 34
+		aluminium = 64
+	}
 	history = {
 		owner = QAT
 		add_core_of = QAT
 		victory_points = { 8051 1 }
 		buildings = {
-			infrastructure = 5
+			infrastructure = 4
 			industrial_complex = 6
-			arms_factory = 1
-			air_base = 6
+			arms_factory = 3
+			dockyard = 1
+			air_base = 10
 			8051 = { naval_base = 2 }
 		}
 	}

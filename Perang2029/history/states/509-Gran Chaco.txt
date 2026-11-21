@@ -1,18 +1,18 @@
 state = {
 	id = 509
 	name = "STATE_509"
-	manpower = 1916062
+	manpower = 1961746
 	state_category = rural
 	resources = {
-		tungsten = 30
-		steel = 4
+		steel = 53
+		aluminium = 2
 	}
 	history = {
 		owner = ARG
 		add_core_of = ARG
 		victory_points = { 2106 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			industrial_complex = 2
 		}
 	}

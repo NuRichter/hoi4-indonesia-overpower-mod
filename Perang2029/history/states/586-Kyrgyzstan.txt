@@ -1,21 +1,21 @@
 state = {
 	id = 586
 	name = "STATE_586"
-	manpower = 7916388
+	manpower = 7785732
 	state_category = city
 	resources = {
-		steel = 20
-		chromium = 12
-		tungsten = 4
-		aluminium = 10
+		oil = 253
+		steel = 86
+		aluminium = 26
+		chromium = 36
 	}
 	history = {
 		owner = KAZ
 		add_core_of = KAZ
 		victory_points = { 1591 3 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 3
+			infrastructure = 2
+			industrial_complex = 4
 			arms_factory = 1
 		}
 	}

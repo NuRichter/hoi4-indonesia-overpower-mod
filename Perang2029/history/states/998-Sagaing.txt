@@ -1,7 +1,7 @@
 state = {
 	id = 998
 	name = "STATE_998"
-	manpower = 6158070
+	manpower = 6452753
 	state_category = rural
 	history = {
 		owner = BRM
@@ -10,7 +10,6 @@ state = {
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
-			air_base = 10
 		}
 	}
 	provinces = {

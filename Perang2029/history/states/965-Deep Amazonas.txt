@@ -1,14 +1,17 @@
 state = {
 	id = 965
 	name = "STATE_965"
-	manpower = 106007
+	manpower = 110033
 	impassable = yes
 	state_category = pastoral
+	resources = {
+		oil = 21
+	}
 	history = {
 		owner = BRA
 		add_core_of = BRA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			industrial_complex = 1
 		}
 	}

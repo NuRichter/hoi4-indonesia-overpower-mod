@@ -1,16 +1,19 @@
 state = {
 	id = 193
 	name = "STATE_193"
-	manpower = 1432137
+	manpower = 1547655
 	state_category = city
+	resources = {
+		coal = 1
+	}
 	history = {
 		owner = UKR
 		add_core_of = UKR
 		victory_points = { 3568 3 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 3
 			industrial_complex = 1
-			arms_factory = 1
+			arms_factory = 3
 			air_base = 8
 		}
 	}

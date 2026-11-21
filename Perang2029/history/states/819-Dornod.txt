@@ -1,15 +1,18 @@
 state = {
 	id = 819
 	name = "STATE_819"
-	manpower = 400097
+	manpower = 375139
 	state_category = pastoral
+	resources = {
+		oil = 2
+		coal = 14
+	}
 	history = {
 		owner = MON
 		add_core_of = MON
 		victory_points = { 12557 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
+			infrastructure = 2
 		}
 	}
 	provinces = {

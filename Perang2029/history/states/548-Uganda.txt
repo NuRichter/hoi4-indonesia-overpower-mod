@@ -1,18 +1,16 @@
 state = {
 	id = 548
 	name = "STATE_548"
-	manpower = 51000000
+	manpower = 49283041
 	state_category = town
-	resources = {
-		rubber = 3
-	}
 	history = {
 		owner = UGA
 		add_core_of = UGA
 		victory_points = { 12989 1 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 4
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
 			air_base = 6
 		}
 	}

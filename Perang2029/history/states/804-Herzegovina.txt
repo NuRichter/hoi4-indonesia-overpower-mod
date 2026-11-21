@@ -1,18 +1,17 @@
 state = {
 	id = 804
 	name = "STATE_804"
-	manpower = 690290
+	manpower = 845866
 	state_category = town
 	resources = {
-		aluminium = 7
+		aluminium = 2
 	}
 	history = {
 		owner = BOS
 		add_core_of = BOS
 		victory_points = { 9894 3 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
+			infrastructure = 3
 		}
 	}
 	provinces = {

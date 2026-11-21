@@ -1,7 +1,7 @@
 state = {
 	id = 842
 	name = "STATE_842"
-	manpower = 12619502
+	manpower = 11333680
 	state_category = pastoral
 	history = {
 		owner = ETH

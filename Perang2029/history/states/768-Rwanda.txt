@@ -1,19 +1,19 @@
 state = {
 	id = 768
 	name = "STATE_768"
-	manpower = 14600000
-	state_category = rural
+	manpower = 13623302
+	state_category = pastoral
 	resources = {
-		tungsten = 3
+		tungsten = 2
 	}
 	history = {
 		owner = RWA
 		add_core_of = RWA
 		victory_points = { 9962 1 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
-			air_base = 6
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 10
 		}
 	}
 	provinces = {

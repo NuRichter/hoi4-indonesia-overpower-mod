@@ -1,14 +1,17 @@
 state = {
 	id = 689
 	name = "STATE_689"
-	manpower = 2800000
+	manpower = 2938503
 	state_category = town
+	resources = {
+		oil = 3
+	}
 	history = {
 		owner = JAM
 		add_core_of = JAM
 		victory_points = { 12304 1 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			industrial_complex = 1
 			air_base = 6
 			12304 = { naval_base = 1 }

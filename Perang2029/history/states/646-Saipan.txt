@@ -1,16 +1,15 @@
 state = {
 	id = 646
 	name = "STATE_646"
-	manpower = 59298
-	state_category = rural
+	manpower = 59291
+	state_category = small_island
 	history = {
 		owner = USA
 		add_core_of = USA
 		victory_points = { 3995 1 }
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			industrial_complex = 1
-			dockyard = 1
 			air_base = 3
 			3995 = { naval_base = 1 }
 			13023 = { naval_base = 1 }

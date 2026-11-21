@@ -121,6 +121,11 @@ SHIP = {
         "fixed_ship_torpedo_slot": ["ship_torpedo"], "fixed_ship_engine_slot": ["light_ship_engine"],
         "front_1_custom_slot": ["ship_depth_charge"], "mid_1_custom_slot": ["ship_depth_charge"],
         "mid_2_custom_slot": ["ship_depth_charge"], "rear_1_custom_slot": ["ship_mine_layer", "ship_depth_charge"]}),
+    "PV": ("ship_hull_light_2", "destroyer", {   # patrol / mine-warfare vessels (GFP categories), 1:1 hulls
+        "fixed_ship_battery_slot": ["ship_light_battery"], "fixed_ship_anti_air_slot": ["ship_anti_air"],
+        "fixed_ship_engine_slot": ["light_ship_engine"], "fixed_ship_torpedo_slot": ["=empty"],
+        "front_1_custom_slot": ["ship_depth_charge"], "mid_1_custom_slot": ["ship_mine_layer", "ship_depth_charge"],
+        "rear_1_custom_slot": ["ship_anti_air"]}),
     "SS": ("ship_hull_submarine_4", "submarine", {
         "fixed_ship_torpedo_slot": ["ship_torpedo_sub"], "fixed_ship_engine_slot": ["sub_ship_engine"],
         "front_1_custom_slot": ["ship_torpedo_sub"], "mid_1_custom_slot": ["ship_sub_snorkel"],

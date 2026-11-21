@@ -1,10 +1,10 @@
 state = {
 	id = 227
 	name = "STATE_227"
-	manpower = 4762540
-	state_category = city
+	manpower = 4537415
+	state_category = metropolis
 	resources = {
-		coal = 82
+		coal = 254
 	}
 	history = {
 		owner = SOV
@@ -12,10 +12,10 @@ state = {
 		add_core_of = UKR
 		victory_points = { 6474 10 }
 		buildings = {
-			infrastructure = 4
+			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 2
-			dockyard = 2
+			dockyard = 6
 			air_base = 10
 		}
 	}

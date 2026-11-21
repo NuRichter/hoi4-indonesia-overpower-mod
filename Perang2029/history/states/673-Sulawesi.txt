@@ -1,10 +1,10 @@
 state = {
 	id = 673
 	name = "STATE_673"
-	manpower = 14660499
-	state_category = city
+	manpower = 14433029
+	state_category = large_city
 	resources = {
-		rubber = 44
+		rubber = 14
 	}
 	history = {
 		owner = INS
@@ -12,8 +12,8 @@ state = {
 		victory_points = { 10263 2 }
 		victory_points = { 4564 1 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 4
+			infrastructure = 3
+			industrial_complex = 6
 			arms_factory = 1
 			dockyard = 1
 			air_base = 3

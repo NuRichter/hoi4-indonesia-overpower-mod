@@ -1,16 +1,18 @@
 state = {
 	id = 1013
 	name = "STATE_1013"
-	manpower = 288809
+	manpower = 212628
 	state_category = pastoral
 	resources = {
-		oil = 1
+		oil = 256
+		steel = 8
+		aluminium = 5
 	}
 	history = {
 		owner = OMA
 		add_core_of = OMA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 3
 			13369 = { naval_base = 1 }
 		}
 	}

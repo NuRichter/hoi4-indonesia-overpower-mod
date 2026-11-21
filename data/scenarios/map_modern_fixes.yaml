@@ -1,0 +1,29 @@
+# Modern-border corrections on the vanilla province mesh (ADR-004). Evidence: data/normalized/geo/province_geo.csv
+# (province -> Natural Earth 1:50m de-facto country), audit in docs/testing/BASELINE_REPORT.md §7.
+# Applied by tools/build_world.py before population/industry distribution.
+meta: {source: "geo engine audit 2026-11-22", method: "province centroid point-in-polygon (LOO error median 40 km)"}
+
+owner_overrides:            # whole vanilla states that belong to another modern country
+  309: {owner: SUR, reason: "Suriname independent since 1975 (3/3 provinces SUR)"}
+  884: {owner: SSU, reason: "South Sudan independent since 2011 (4/4 provinces SDS)"}
+  885: {owner: SSU, reason: "South Sudan (4/4 provinces SDS)"}
+  536: {owner: SOV, reason: "Southern Sakhalin/Kurils administered by Russia since 1945 (6/6 provinces RUS)", claims: [JAP]}
+
+new_states:                 # split provinces out of a vanilla state into a new state id (> 1081)
+  1082: {name: "Lesotho", owner: LES, from_state: 719, provinces: auto_LSO, category: rural, reason: "Lesotho enclave (1 province)"}
+  1083: {name: "Eswatini", owner: SWZ, from_state: 719, provinces: auto_SWZ, category: rural, reason: "Eswatini (1 province)"}
+  1084: {name: "Tepi Barat", owner: PAL, from_state: [454, 455], provinces: auto_PSX, category: town,
+         reason: "West Bank: State of Palestine (UN observer), partly occupied; was split between ISR and JOR", claims: [ISR]}
+
+province_moves_by_model:    # move provinces to an adjacent state of the modern owner where the model says so
+  - {from_owner: PRC, modern: NKO, to_state: 527, reason: "Korean side of Yalu/Tumen"}
+  - {from_owner: NKO, modern: KOR, to_state: 525, reason: "south of the DMZ"}
+
+state_name_overrides:       # curated where one HOI4 state spans several admin-1 regions (reviewed by hand)
+  1058: "DKI Jakarta-Banten"
+  335: "Jawa Barat"
+  1051: "Jawa Tengah-Timur"
+  1022: "Kalimantan Tengah"
+  1057: "Papua"
+  669: "Papua Barat Daya"
+  326: "Hong Kong"

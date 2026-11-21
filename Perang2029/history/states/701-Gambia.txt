@@ -1,14 +1,14 @@
 state = {
 	id = 701
 	name = "STATE_701"
-	manpower = 2800000
+	manpower = 2523327
 	state_category = pastoral
 	history = {
 		owner = GAM
 		add_core_of = GAM
 		victory_points = { 4989 1 }
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			industrial_complex = 1
 			air_base = 6
 			4989 = { naval_base = 1 }

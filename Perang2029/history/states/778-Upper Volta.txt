@@ -1,15 +1,16 @@
 state = {
 	id = 778
 	name = "STATE_778"
-	manpower = 24000000
-	state_category = rural
+	manpower = 23042199
+	state_category = town
 	history = {
 		owner = VOL
 		add_core_of = VOL
 		victory_points = { 10836 1 }
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
 			air_base = 6
 		}
 	}

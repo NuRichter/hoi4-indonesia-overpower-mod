@@ -1,17 +1,19 @@
 state = {
 	id = 584
 	name = "STATE_584"
-	manpower = 6562502
-	state_category = town
+	manpower = 5026134
+	state_category = rural
+	resources = {
+		oil = 139
+	}
 	history = {
 		owner = TMS
 		add_core_of = TMS
 		victory_points = { 12333 2 }
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 1
-			air_base = 6
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 10
 		}
 	}
 	provinces = {

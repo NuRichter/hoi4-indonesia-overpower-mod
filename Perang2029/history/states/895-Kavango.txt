@@ -1,14 +1,13 @@
 state = {
 	id = 895
 	name = "STATE_895"
-	manpower = 620000
+	manpower = 560732
 	state_category = pastoral
 	history = {
 		owner = NMB
 		add_core_of = NMB
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
+			infrastructure = 2
 		}
 	}
 	provinces = {

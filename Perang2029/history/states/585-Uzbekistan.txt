@@ -1,8 +1,13 @@
 state = {
 	id = 585
 	name = "STATE_585"
-	manpower = 2354654
+	manpower = 2324144
 	state_category = rural
+	resources = {
+		oil = 4
+		steel = 2
+		coal = 1
+	}
 	history = {
 		owner = UZB
 		add_core_of = UZB
@@ -10,6 +15,7 @@ state = {
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 1
+			arms_factory = 1
 		}
 	}
 	provinces = {

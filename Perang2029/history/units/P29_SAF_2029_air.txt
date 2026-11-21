@@ -1,5 +1,0 @@
-air_wings = {
-	719 = {
-		small_plane_airframe_4 = { owner = "SAF" amount = 2 version_name = "Modern FIGHTER" }
-	}
-}

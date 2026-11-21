@@ -1,12 +1,11 @@
 state = {
 	id = 132
 	name = "STATE_132"
-	manpower = 8801395
+	manpower = 8669571
 	state_category = metropolis
 	resources = {
-		steel = 31
-		aluminium = 2
-		coal = 33
+		oil = 49
+		steel = 7
 	}
 	history = {
 		owner = ENG
@@ -16,9 +15,9 @@ state = {
 		buildings = {
 			infrastructure = 5
 			industrial_complex = 7
-			arms_factory = 2
+			arms_factory = 1
 			dockyard = 1
-			air_base = 10
+			air_base = 3
 			6384 = { naval_base = 5 }
 		}
 	}

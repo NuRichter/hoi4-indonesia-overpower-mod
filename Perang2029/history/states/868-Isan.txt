@@ -1,8 +1,12 @@
 state = {
 	id = 868
 	name = "STATE_868"
-	manpower = 23628001
-	state_category = large_city
+	manpower = 23073930
+	state_category = metropolis
+	resources = {
+		oil = 40
+		steel = 22
+	}
 	history = {
 		owner = SIA
 		add_core_of = SIA
@@ -11,9 +15,8 @@ state = {
 		victory_points = { 10425 1 }
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 7
+			industrial_complex = 8
 			arms_factory = 1
-			air_base = 10
 		}
 	}
 	provinces = {
