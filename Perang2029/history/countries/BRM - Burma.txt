@@ -15,7 +15,7 @@ add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 272500 produ
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 13166 producer = BRM }
 add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 7976 producer = BRM }
 add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 1521 producer = BRM }
-add_equipment_to_stockpile = { type = rocket_artillery_equipment_3 amount = 1208 producer = BRM }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 1208 producer = BRM }
 add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 95 producer = BRM }
 if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 440 producer = BRM variant_name = "Modern MBT" } }
 set_variable = { p29_energy_mod = -0.945 }   # E1 electricity mix

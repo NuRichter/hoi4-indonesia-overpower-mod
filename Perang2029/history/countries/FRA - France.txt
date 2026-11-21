@@ -13,7 +13,7 @@ p29_special_projects_standard = yes
 p29_special_projects_advanced = yes
 p29_special_projects_nuclear = yes
 set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
-add_nuclear_bombs = 290   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
+add_nuclear_bombs = 289   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
 set_variable = { p29_warheads_total = 290 }
 p29_create_modern_designs = yes
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 361166 producer = FRA }

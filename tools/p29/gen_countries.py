@@ -243,11 +243,11 @@ def stock_lines(tag, t, dep, base=None):
     totals = {"infantry_equipment_3": v(t, "small_arms"), "motorized_equipment_1": v(t, "trucks"),
               "mechanized_equipment_3": v(t, "armored_vehicles"),
               "artillery_equipment_3": v(t, "towed_artillery") + v(t, "sp_artillery"),
-              "rocket_artillery_equipment_3": v(t, "mlrs"), "helicopter_equipment_1": v(t, "helicopters") + v(t, "attack_helicopters"),
+              "rocket_artillery_equipment_2": v(t, "mlrs"), "helicopter_equipment_1": v(t, "helicopters") + v(t, "attack_helicopters"),
               "modern_tank_chassis_1": v(t, "tanks")}
     depmap = {"infantry_equipment_3": dep["infantry_equipment"], "motorized_equipment_1": dep["motorized_equipment"],
               "mechanized_equipment_3": dep["mechanized_equipment"], "artillery_equipment_3": dep["artillery_equipment"],
-              "rocket_artillery_equipment_3": dep["rocket_artillery_equipment"], "helicopter_equipment_1": 0,
+              "rocket_artillery_equipment_2": dep["rocket_artillery_equipment"], "helicopter_equipment_1": 0,
               "modern_tank_chassis_1": dep["modern_tank_chassis"]}
     L, rec = [], {}
     for eq, tot in totals.items():
@@ -283,7 +283,8 @@ def country_file(tag, t26, t29, files26, files29, stock26, stock29):
     nk = v(t26, "nuclear_warheads")
     if nk:
         L += ["p29_special_projects_nuclear = yes", "set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }",
-              f"add_nuclear_bombs = {min(nk, 999)}   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999",
+              # completing sp_nuclear_bomb already grants 1 bomb (measured in game 2026-11-22) -> add n-1
+              f"add_nuclear_bombs = {max(0, min(nk, 999) - 1)}   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999",
               f"set_variable = {{ p29_warheads_total = {nk} }}"]
         if nk > 999:
             L.append(f"set_variable = {{ p29_warhead_reserve = {nk - 999} }}   # refills the 999 cap on each drop (p29_realscale_on_actions.txt)")

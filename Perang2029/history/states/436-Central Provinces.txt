@@ -2,7 +2,7 @@ state = {
 	id = 436
 	name = "STATE_436"
 	manpower = 89765557
-	state_category = p29_hub_24
+	state_category = megalopolis
 	resources = {
 		chromium = 7
 		coal = 273
@@ -13,7 +13,7 @@ state = {
 		victory_points = { 4950 5 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 19
+			industrial_complex = 10
 			arms_factory = 2
 		}
 	}

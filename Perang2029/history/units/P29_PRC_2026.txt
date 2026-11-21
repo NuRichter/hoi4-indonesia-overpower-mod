@@ -204,7 +204,7 @@ units = {
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 24 }
-		location = 887
+		location = 800
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}
@@ -672,7 +672,7 @@ units = {
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 102 }
-		location = 887
+		location = 800
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}

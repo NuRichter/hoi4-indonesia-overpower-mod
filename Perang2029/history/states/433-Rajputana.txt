@@ -2,14 +2,14 @@ state = {
 	id = 433
 	name = "STATE_433"
 	manpower = 58806101
-	state_category = p29_hub_24
+	state_category = megalopolis
 	history = {
 		owner = RAJ
 		add_core_of = RAJ
 		victory_points = { 1908 5 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 15
+			industrial_complex = 10
 			arms_factory = 2
 		}
 	}

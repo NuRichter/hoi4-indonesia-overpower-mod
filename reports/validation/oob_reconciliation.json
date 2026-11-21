@@ -34,7 +34,7 @@
      "stockpile": 0,
      "shortage": 144
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 144,
      "stockpile": 0,
@@ -88,7 +88,7 @@
      "stockpile": 0,
      "shortage": 168
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 168,
      "stockpile": 0,
@@ -144,7 +144,7 @@
      "stockpile": 0,
      "shortage": 14
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 270,
      "deployed": 24,
      "stockpile": 246,
@@ -198,7 +198,7 @@
      "stockpile": 0,
      "shortage": 14
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 270,
      "deployed": 24,
      "stockpile": 246,
@@ -254,7 +254,7 @@
      "stockpile": 491,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 188,
      "deployed": 192,
      "stockpile": 0,
@@ -308,7 +308,7 @@
      "stockpile": 491,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 188,
      "deployed": 192,
      "stockpile": 0,
@@ -364,7 +364,7 @@
      "stockpile": 384,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 116,
      "deployed": 192,
      "stockpile": 0,
@@ -418,7 +418,7 @@
      "stockpile": 384,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 116,
      "deployed": 192,
      "stockpile": 0,
@@ -474,7 +474,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 27,
      "deployed": 144,
      "stockpile": 0,
@@ -528,7 +528,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 27,
      "deployed": 144,
      "stockpile": 0,
@@ -584,7 +584,7 @@
      "stockpile": 177,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 100,
      "deployed": 120,
      "stockpile": 0,
@@ -638,7 +638,7 @@
      "stockpile": 153,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 100,
      "deployed": 144,
      "stockpile": 0,
@@ -694,7 +694,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 8,
      "deployed": 48,
      "stockpile": 0,
@@ -748,7 +748,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 8,
      "deployed": 48,
      "stockpile": 0,
@@ -804,7 +804,7 @@
      "stockpile": 0,
      "shortage": 18
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -858,7 +858,7 @@
      "stockpile": 0,
      "shortage": 18
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -914,7 +914,7 @@
      "stockpile": 546,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 696,
      "deployed": 192,
      "stockpile": 504,
@@ -968,7 +968,7 @@
      "stockpile": 546,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 696,
      "deployed": 192,
      "stockpile": 504,
@@ -1024,7 +1024,7 @@
      "stockpile": 0,
      "shortage": 33
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1078,7 +1078,7 @@
      "stockpile": 0,
      "shortage": 33
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1134,7 +1134,7 @@
      "stockpile": 163,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 103,
      "deployed": 336,
      "stockpile": 0,
@@ -1188,7 +1188,7 @@
      "stockpile": 163,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 103,
      "deployed": 336,
      "stockpile": 0,
@@ -1244,7 +1244,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1298,7 +1298,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1354,7 +1354,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -1408,7 +1408,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -1464,7 +1464,7 @@
      "stockpile": 40,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 18,
      "deployed": 24,
      "stockpile": 0,
@@ -1518,7 +1518,7 @@
      "stockpile": 40,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 18,
      "deployed": 24,
      "stockpile": 0,
@@ -1574,7 +1574,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1628,7 +1628,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1684,7 +1684,7 @@
      "stockpile": 427,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 206,
      "deployed": 96,
      "stockpile": 110,
@@ -1738,7 +1738,7 @@
      "stockpile": 427,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 206,
      "deployed": 96,
      "stockpile": 110,
@@ -1794,7 +1794,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1848,7 +1848,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -1904,7 +1904,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -1958,7 +1958,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -2014,7 +2014,7 @@
      "stockpile": 276,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 24,
      "stockpile": 0,
@@ -2068,7 +2068,7 @@
      "stockpile": 276,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 24,
      "stockpile": 0,
@@ -2124,7 +2124,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 20,
      "deployed": 24,
      "stockpile": 0,
@@ -2178,7 +2178,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 20,
      "deployed": 24,
      "stockpile": 0,
@@ -2234,7 +2234,7 @@
      "stockpile": 105,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 82,
      "deployed": 432,
      "stockpile": 0,
@@ -2288,7 +2288,7 @@
      "stockpile": 81,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 82,
      "deployed": 456,
      "stockpile": 0,
@@ -2344,7 +2344,7 @@
      "stockpile": 12,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 24,
      "stockpile": 0,
@@ -2398,7 +2398,7 @@
      "stockpile": 12,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 24,
      "stockpile": 0,
@@ -2454,7 +2454,7 @@
      "stockpile": 1521,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1520,
      "deployed": 312,
      "stockpile": 1208,
@@ -2508,7 +2508,7 @@
      "stockpile": 1521,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1520,
      "deployed": 312,
      "stockpile": 1208,
@@ -2564,7 +2564,7 @@
      "stockpile": 0,
      "shortage": 10
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2,
      "deployed": 0,
      "stockpile": 2,
@@ -2618,7 +2618,7 @@
      "stockpile": 0,
      "shortage": 10
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2,
      "deployed": 0,
      "stockpile": 2,
@@ -2674,7 +2674,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 48,
      "stockpile": 0,
@@ -2728,7 +2728,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 48,
      "stockpile": 0,
@@ -2784,7 +2784,7 @@
      "stockpile": 291,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 521,
      "deployed": 216,
      "stockpile": 305,
@@ -2838,7 +2838,7 @@
      "stockpile": 291,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 521,
      "deployed": 216,
      "stockpile": 305,
@@ -2894,7 +2894,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -2948,7 +2948,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -3004,7 +3004,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -3058,7 +3058,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -3114,7 +3114,7 @@
      "stockpile": 0,
      "shortage": 34
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -3168,7 +3168,7 @@
      "stockpile": 0,
      "shortage": 34
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -3224,7 +3224,7 @@
      "stockpile": 0,
      "shortage": 49
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 72,
      "stockpile": 0,
@@ -3278,7 +3278,7 @@
      "stockpile": 0,
      "shortage": 49
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 72,
      "stockpile": 0,
@@ -3334,7 +3334,7 @@
      "stockpile": 201,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 96,
      "stockpile": 0,
@@ -3388,7 +3388,7 @@
      "stockpile": 201,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 96,
      "stockpile": 0,
@@ -3444,7 +3444,7 @@
      "stockpile": 0,
      "shortage": 2
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 20,
      "deployed": 72,
      "stockpile": 0,
@@ -3498,7 +3498,7 @@
      "stockpile": 0,
      "shortage": 2
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 20,
      "deployed": 72,
      "stockpile": 0,
@@ -3554,7 +3554,7 @@
      "stockpile": 0,
      "shortage": 195
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 81,
      "deployed": 312,
      "stockpile": 0,
@@ -3608,7 +3608,7 @@
      "stockpile": 0,
      "shortage": 219
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 81,
      "deployed": 336,
      "stockpile": 0,
@@ -3664,7 +3664,7 @@
      "stockpile": 0,
      "shortage": 700
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 816,
      "stockpile": 0,
@@ -3718,7 +3718,7 @@
      "stockpile": 0,
      "shortage": 700
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 816,
      "stockpile": 0,
@@ -3774,7 +3774,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -3828,7 +3828,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -3884,7 +3884,7 @@
      "stockpile": 43,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 42,
      "deployed": 24,
      "stockpile": 18,
@@ -3938,7 +3938,7 @@
      "stockpile": 43,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 42,
      "deployed": 24,
      "stockpile": 18,
@@ -3994,7 +3994,7 @@
      "stockpile": 408,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 200,
      "deployed": 96,
      "stockpile": 104,
@@ -4048,7 +4048,7 @@
      "stockpile": 408,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 200,
      "deployed": 96,
      "stockpile": 104,
@@ -4104,7 +4104,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 0,
      "stockpile": 4,
@@ -4158,7 +4158,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 0,
      "stockpile": 4,
@@ -4214,7 +4214,7 @@
      "stockpile": 5,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 48,
      "stockpile": 0,
@@ -4268,7 +4268,7 @@
      "stockpile": 0,
      "shortage": 19
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 72,
      "stockpile": 0,
@@ -4324,7 +4324,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -4378,7 +4378,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -4434,7 +4434,7 @@
      "stockpile": 0,
      "shortage": 5
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 8,
      "deployed": 24,
      "stockpile": 0,
@@ -4488,7 +4488,7 @@
      "stockpile": 0,
      "shortage": 5
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 8,
      "deployed": 24,
      "stockpile": 0,
@@ -4544,7 +4544,7 @@
      "stockpile": 0,
      "shortage": 7
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -4598,7 +4598,7 @@
      "stockpile": 0,
      "shortage": 7
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -4654,7 +4654,7 @@
      "stockpile": 0,
      "shortage": 130
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -4708,7 +4708,7 @@
      "stockpile": 0,
      "shortage": 130
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -4764,7 +4764,7 @@
      "stockpile": 63,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 48,
      "stockpile": 0,
@@ -4818,7 +4818,7 @@
      "stockpile": 63,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 48,
      "stockpile": 0,
@@ -4874,7 +4874,7 @@
      "stockpile": 1274,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 648,
      "deployed": 600,
      "stockpile": 48,
@@ -4928,7 +4928,7 @@
      "stockpile": 1274,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 648,
      "deployed": 600,
      "stockpile": 48,
@@ -4984,7 +4984,7 @@
      "stockpile": 28,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -5038,7 +5038,7 @@
      "stockpile": 28,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -5094,7 +5094,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 43,
      "deployed": 120,
      "stockpile": 0,
@@ -5148,7 +5148,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 43,
      "deployed": 144,
      "stockpile": 0,
@@ -5204,7 +5204,7 @@
      "stockpile": 0,
      "shortage": 32
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -5258,7 +5258,7 @@
      "stockpile": 0,
      "shortage": 32
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -5314,7 +5314,7 @@
      "stockpile": 0,
      "shortage": 586
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 44,
      "deployed": 96,
      "stockpile": 0,
@@ -5368,7 +5368,7 @@
      "stockpile": 0,
      "shortage": 610
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 44,
      "deployed": 96,
      "stockpile": 0,
@@ -5424,7 +5424,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -5478,7 +5478,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -5534,7 +5534,7 @@
      "stockpile": 0,
      "shortage": 421
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 79,
      "deployed": 840,
      "stockpile": 0,
@@ -5588,7 +5588,7 @@
      "stockpile": 0,
      "shortage": 445
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 79,
      "deployed": 864,
      "stockpile": 0,
@@ -5644,7 +5644,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -5698,7 +5698,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -5754,7 +5754,7 @@
      "stockpile": 768,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 76,
      "deployed": 24,
      "stockpile": 52,
@@ -5808,7 +5808,7 @@
      "stockpile": 768,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 76,
      "deployed": 24,
      "stockpile": 52,
@@ -5864,7 +5864,7 @@
      "stockpile": 1656,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 223,
      "deployed": 168,
      "stockpile": 55,
@@ -5918,7 +5918,7 @@
      "stockpile": 1656,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 223,
      "deployed": 168,
      "stockpile": 55,
@@ -5974,7 +5974,7 @@
      "stockpile": 0,
      "shortage": 310
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 336,
      "stockpile": 0,
@@ -6028,7 +6028,7 @@
      "stockpile": 0,
      "shortage": 310
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 336,
      "stockpile": 0,
@@ -6084,7 +6084,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -6138,7 +6138,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -6194,7 +6194,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 28,
      "deployed": 24,
      "stockpile": 4,
@@ -6248,7 +6248,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 28,
      "deployed": 24,
      "stockpile": 4,
@@ -6304,7 +6304,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -6358,7 +6358,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -6414,7 +6414,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 42,
      "deployed": 72,
      "stockpile": 0,
@@ -6468,7 +6468,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 42,
      "deployed": 72,
      "stockpile": 0,
@@ -6524,7 +6524,7 @@
      "stockpile": 0,
      "shortage": 178
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 33,
      "deployed": 288,
      "stockpile": 0,
@@ -6578,7 +6578,7 @@
      "stockpile": 0,
      "shortage": 178
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 33,
      "deployed": 288,
      "stockpile": 0,
@@ -6634,7 +6634,7 @@
      "stockpile": 0,
      "shortage": 18
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -6688,7 +6688,7 @@
      "stockpile": 0,
      "shortage": 18
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -6744,7 +6744,7 @@
      "stockpile": 0,
      "shortage": 5
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -6798,7 +6798,7 @@
      "stockpile": 0,
      "shortage": 5
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -6854,7 +6854,7 @@
      "stockpile": 0,
      "shortage": 27
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -6908,7 +6908,7 @@
      "stockpile": 0,
      "shortage": 27
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -6964,7 +6964,7 @@
      "stockpile": 1143,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 152,
      "deployed": 120,
      "stockpile": 32,
@@ -7018,7 +7018,7 @@
      "stockpile": 1143,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 152,
      "deployed": 120,
      "stockpile": 32,
@@ -7074,7 +7074,7 @@
      "stockpile": 0,
      "shortage": 106
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 216,
      "stockpile": 0,
@@ -7128,7 +7128,7 @@
      "stockpile": 0,
      "shortage": 106
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 216,
      "stockpile": 0,
@@ -7184,7 +7184,7 @@
      "stockpile": 0,
      "shortage": 29
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -7238,7 +7238,7 @@
      "stockpile": 0,
      "shortage": 29
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -7294,7 +7294,7 @@
      "stockpile": 0,
      "shortage": 35
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -7348,7 +7348,7 @@
      "stockpile": 0,
      "shortage": 35
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -7404,7 +7404,7 @@
      "stockpile": 0,
      "shortage": 2
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 48,
      "stockpile": 0,
@@ -7458,7 +7458,7 @@
      "stockpile": 0,
      "shortage": 2
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 48,
      "stockpile": 0,
@@ -7514,7 +7514,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -7568,7 +7568,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -7624,7 +7624,7 @@
      "stockpile": 247,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -7678,7 +7678,7 @@
      "stockpile": 247,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -7734,7 +7734,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -7788,7 +7788,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -7844,7 +7844,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -7898,7 +7898,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -7954,7 +7954,7 @@
      "stockpile": 636,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 572,
      "deployed": 336,
      "stockpile": 236,
@@ -8008,7 +8008,7 @@
      "stockpile": 636,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 572,
      "deployed": 336,
      "stockpile": 236,
@@ -8064,7 +8064,7 @@
      "stockpile": 350,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 228,
      "deployed": 120,
      "stockpile": 108,
@@ -8118,7 +8118,7 @@
      "stockpile": 350,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 228,
      "deployed": 120,
      "stockpile": 108,
@@ -8174,7 +8174,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 21,
      "deployed": 168,
      "stockpile": 0,
@@ -8228,7 +8228,7 @@
      "stockpile": 0,
      "shortage": 44
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 21,
      "deployed": 192,
      "stockpile": 0,
@@ -8284,7 +8284,7 @@
      "stockpile": 0,
      "shortage": 44
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 48,
      "stockpile": 0,
@@ -8338,7 +8338,7 @@
      "stockpile": 0,
      "shortage": 44
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 48,
      "stockpile": 0,
@@ -8394,7 +8394,7 @@
      "stockpile": 0,
      "shortage": 12
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2,
      "deployed": 0,
      "stockpile": 2,
@@ -8448,7 +8448,7 @@
      "stockpile": 0,
      "shortage": 12
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2,
      "deployed": 0,
      "stockpile": 2,
@@ -8504,7 +8504,7 @@
      "stockpile": 337,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 99,
      "deployed": 288,
      "stockpile": 0,
@@ -8558,7 +8558,7 @@
      "stockpile": 337,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 99,
      "deployed": 288,
      "stockpile": 0,
@@ -8614,7 +8614,7 @@
      "stockpile": 342,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 84,
      "deployed": 192,
      "stockpile": 0,
@@ -8668,7 +8668,7 @@
      "stockpile": 342,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 84,
      "deployed": 192,
      "stockpile": 0,
@@ -8724,7 +8724,7 @@
      "stockpile": 104,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 287,
      "deployed": 192,
      "stockpile": 95,
@@ -8778,7 +8778,7 @@
      "stockpile": 104,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 287,
      "deployed": 192,
      "stockpile": 95,
@@ -8834,7 +8834,7 @@
      "stockpile": 0,
      "shortage": 25
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -8888,7 +8888,7 @@
      "stockpile": 0,
      "shortage": 25
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -8944,7 +8944,7 @@
      "stockpile": 7884,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 525,
      "deployed": 576,
      "stockpile": 0,
@@ -8998,7 +8998,7 @@
      "stockpile": 7884,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 525,
      "deployed": 576,
      "stockpile": 0,
@@ -9054,7 +9054,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -9108,7 +9108,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -9164,7 +9164,7 @@
      "stockpile": 0,
      "shortage": 93
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 27,
      "deployed": 120,
      "stockpile": 0,
@@ -9218,7 +9218,7 @@
      "stockpile": 0,
      "shortage": 117
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 27,
      "deployed": 144,
      "stockpile": 0,
@@ -9274,7 +9274,7 @@
      "stockpile": 156,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 21,
      "deployed": 48,
      "stockpile": 0,
@@ -9328,7 +9328,7 @@
      "stockpile": 156,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 21,
      "deployed": 48,
      "stockpile": 0,
@@ -9384,7 +9384,7 @@
      "stockpile": 0,
      "shortage": 69
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 64,
      "deployed": 216,
      "stockpile": 0,
@@ -9438,7 +9438,7 @@
      "stockpile": 0,
      "shortage": 69
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 64,
      "deployed": 216,
      "stockpile": 0,
@@ -9494,7 +9494,7 @@
      "stockpile": 0,
      "shortage": 1
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -9548,7 +9548,7 @@
      "stockpile": 0,
      "shortage": 1
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -9604,7 +9604,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 25,
      "deployed": 48,
      "stockpile": 0,
@@ -9658,7 +9658,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 25,
      "deployed": 48,
      "stockpile": 0,
@@ -9714,7 +9714,7 @@
      "stockpile": 194,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 11,
      "deployed": 144,
      "stockpile": 0,
@@ -9768,7 +9768,7 @@
      "stockpile": 194,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 11,
      "deployed": 144,
      "stockpile": 0,
@@ -9784,116 +9784,6 @@
      "total": 334,
      "deployed": 200,
      "stockpile": 134,
-     "shortage": 0
-    }
-   }
-  }
- },
- "LES": {
-  "2026": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 0,
-    "Divisi Bermotor Modern": 0,
-    "Divisi Infanteri Modern": 1
-   },
-   "ships": 0,
-   "planes": 0,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 3000,
-     "deployed": 6500,
-     "stockpile": 0,
-     "shortage": 3500
-    },
-    "motorized_equipment_1": {
-     "total": 120,
-     "deployed": 10,
-     "stockpile": 110,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 30,
-     "deployed": 0,
-     "stockpile": 30,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 4,
-     "deployed": 36,
-     "stockpile": 0,
-     "shortage": 32
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
-     "shortage": 0
-    },
-    "helicopter_equipment_1": {
-     "total": 2,
-     "deployed": 0,
-     "stockpile": 2,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
-     "shortage": 0
-    }
-   }
-  },
-  "2029": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 0,
-    "Divisi Bermotor Modern": 0,
-    "Divisi Infanteri Modern": 1
-   },
-   "ships": 0,
-   "planes": 0,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 3000,
-     "deployed": 6500,
-     "stockpile": 0,
-     "shortage": 3500
-    },
-    "motorized_equipment_1": {
-     "total": 120,
-     "deployed": 10,
-     "stockpile": 110,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 30,
-     "deployed": 0,
-     "stockpile": 30,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 4,
-     "deployed": 36,
-     "stockpile": 0,
-     "shortage": 32
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
-     "shortage": 0
-    },
-    "helicopter_equipment_1": {
-     "total": 2,
-     "deployed": 0,
-     "stockpile": 2,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
      "shortage": 0
     }
    }
@@ -9934,7 +9824,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -9988,7 +9878,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -10044,7 +9934,7 @@
      "stockpile": 22,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -10098,7 +9988,7 @@
      "stockpile": 22,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -10154,7 +10044,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -10208,7 +10098,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -10264,7 +10154,7 @@
      "stockpile": 132,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 18,
      "deployed": 24,
      "stockpile": 0,
@@ -10318,7 +10208,7 @@
      "stockpile": 132,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 18,
      "deployed": 24,
      "stockpile": 0,
@@ -10374,7 +10264,7 @@
      "stockpile": 0,
      "shortage": 7
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -10428,7 +10318,7 @@
      "stockpile": 0,
      "shortage": 7
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -10484,7 +10374,7 @@
      "stockpile": 28,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 36,
      "deployed": 168,
      "stockpile": 0,
@@ -10538,7 +10428,7 @@
      "stockpile": 28,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 36,
      "deployed": 168,
      "stockpile": 0,
@@ -10594,7 +10484,7 @@
      "stockpile": 0,
      "shortage": 541
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 576,
      "stockpile": 0,
@@ -10648,7 +10538,7 @@
      "stockpile": 0,
      "shortage": 541
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 576,
      "stockpile": 0,
@@ -10704,7 +10594,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -10758,7 +10648,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -10814,7 +10704,7 @@
      "stockpile": 0,
      "shortage": 22
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 72,
      "stockpile": 0,
@@ -10868,7 +10758,7 @@
      "stockpile": 0,
      "shortage": 46
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 96,
      "stockpile": 0,
@@ -10924,7 +10814,7 @@
      "stockpile": 0,
      "shortage": 33
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -10978,7 +10868,7 @@
      "stockpile": 0,
      "shortage": 33
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -11034,7 +10924,7 @@
      "stockpile": 0,
      "shortage": 3
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -11088,7 +10978,7 @@
      "stockpile": 0,
      "shortage": 3
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 3,
      "deployed": 0,
      "stockpile": 3,
@@ -11144,7 +11034,7 @@
      "stockpile": 0,
      "shortage": 12
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 24,
      "stockpile": 0,
@@ -11198,7 +11088,7 @@
      "stockpile": 0,
      "shortage": 12
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 24,
      "stockpile": 0,
@@ -11254,7 +11144,7 @@
      "stockpile": 47,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 11,
      "deployed": 24,
      "stockpile": 0,
@@ -11308,7 +11198,7 @@
      "stockpile": 47,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 11,
      "deployed": 24,
      "stockpile": 0,
@@ -11364,7 +11254,7 @@
      "stockpile": 428,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 130,
      "deployed": 72,
      "stockpile": 58,
@@ -11418,7 +11308,7 @@
      "stockpile": 428,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 130,
      "deployed": 72,
      "stockpile": 58,
@@ -11474,7 +11364,7 @@
      "stockpile": 0,
      "shortage": 84
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 185,
      "deployed": 672,
      "stockpile": 0,
@@ -11528,7 +11418,7 @@
      "stockpile": 0,
      "shortage": 108
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 185,
      "deployed": 696,
      "stockpile": 0,
@@ -11584,7 +11474,7 @@
      "stockpile": 3,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -11638,7 +11528,7 @@
      "stockpile": 3,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -11694,7 +11584,7 @@
      "stockpile": 80,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 24,
      "stockpile": 0,
@@ -11748,7 +11638,7 @@
      "stockpile": 80,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 24,
      "stockpile": 0,
@@ -11804,7 +11694,7 @@
      "stockpile": 0,
      "shortage": 202
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -11858,7 +11748,7 @@
      "stockpile": 0,
      "shortage": 202
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 96,
      "stockpile": 0,
@@ -11914,7 +11804,7 @@
      "stockpile": 0,
      "shortage": 53
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 37,
      "deployed": 408,
      "stockpile": 0,
@@ -11968,7 +11858,7 @@
      "stockpile": 0,
      "shortage": 77
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 37,
      "deployed": 432,
      "stockpile": 0,
@@ -12024,7 +11914,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -12078,7 +11968,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -12134,7 +12024,7 @@
      "stockpile": 251,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 151,
      "deployed": 96,
      "stockpile": 55,
@@ -12188,7 +12078,7 @@
      "stockpile": 251,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 151,
      "deployed": 96,
      "stockpile": 55,
@@ -12244,7 +12134,7 @@
      "stockpile": 0,
      "shortage": 520
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1500,
      "deployed": 2016,
      "stockpile": 0,
@@ -12298,7 +12188,7 @@
      "stockpile": 0,
      "shortage": 544
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1500,
      "deployed": 2040,
      "stockpile": 0,
@@ -12354,7 +12244,7 @@
      "stockpile": 26,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 55,
      "deployed": 24,
      "stockpile": 31,
@@ -12408,7 +12298,7 @@
      "stockpile": 26,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 55,
      "deployed": 24,
      "stockpile": 31,
@@ -12464,7 +12354,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -12518,7 +12408,7 @@
      "stockpile": 0,
      "shortage": 20
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -12574,7 +12464,7 @@
      "stockpile": 7,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -12628,7 +12518,7 @@
      "stockpile": 7,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -12684,7 +12574,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 168,
      "stockpile": 0,
@@ -12738,7 +12628,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 168,
      "stockpile": 0,
@@ -12794,7 +12684,7 @@
      "stockpile": 2139,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 652,
      "deployed": 936,
      "stockpile": 0,
@@ -12848,7 +12738,7 @@
      "stockpile": 2139,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 652,
      "deployed": 936,
      "stockpile": 0,
@@ -12864,116 +12754,6 @@
      "total": 2800,
      "deployed": 1800,
      "stockpile": 1000,
-     "shortage": 0
-    }
-   }
-  }
- },
- "PAL": {
-  "2026": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 1,
-    "Divisi Bermotor Modern": 1,
-    "Divisi Infanteri Modern": 0
-   },
-   "ships": 14,
-   "planes": 22,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 42000,
-     "deployed": 13000,
-     "stockpile": 29000,
-     "shortage": 0
-    },
-    "motorized_equipment_1": {
-     "total": 1680,
-     "deployed": 398,
-     "stockpile": 1282,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 420,
-     "deployed": 240,
-     "stockpile": 180,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 56,
-     "deployed": 48,
-     "stockpile": 8,
-     "shortage": 0
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 8,
-     "deployed": 24,
-     "stockpile": 0,
-     "shortage": 16
-    },
-    "helicopter_equipment_1": {
-     "total": 28,
-     "deployed": 0,
-     "stockpile": 28,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 14,
-     "deployed": 0,
-     "stockpile": 14,
-     "shortage": 0
-    }
-   }
-  },
-  "2029": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 1,
-    "Divisi Bermotor Modern": 1,
-    "Divisi Infanteri Modern": 0
-   },
-   "ships": 14,
-   "planes": 22,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 42000,
-     "deployed": 13000,
-     "stockpile": 29000,
-     "shortage": 0
-    },
-    "motorized_equipment_1": {
-     "total": 1680,
-     "deployed": 398,
-     "stockpile": 1282,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 432,
-     "deployed": 240,
-     "stockpile": 192,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 56,
-     "deployed": 48,
-     "stockpile": 8,
-     "shortage": 0
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 8,
-     "deployed": 24,
-     "stockpile": 0,
-     "shortage": 16
-    },
-    "helicopter_equipment_1": {
-     "total": 29,
-     "deployed": 0,
-     "stockpile": 29,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 14,
-     "deployed": 0,
-     "stockpile": 14,
      "shortage": 0
     }
    }
@@ -13014,7 +12794,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13068,7 +12848,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13124,7 +12904,7 @@
      "stockpile": 32,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13178,7 +12958,7 @@
      "stockpile": 32,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13234,7 +13014,7 @@
      "stockpile": 1027,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1550,
      "deployed": 960,
      "stockpile": 590,
@@ -13288,7 +13068,7 @@
      "stockpile": 1003,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1550,
      "deployed": 984,
      "stockpile": 566,
@@ -13344,7 +13124,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 192,
      "stockpile": 0,
@@ -13398,7 +13178,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 192,
      "stockpile": 0,
@@ -13454,7 +13234,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -13508,7 +13288,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -13564,7 +13344,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -13618,7 +13398,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -13674,7 +13454,7 @@
      "stockpile": 113,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 298,
      "deployed": 408,
      "stockpile": 0,
@@ -13728,7 +13508,7 @@
      "stockpile": 89,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 298,
      "deployed": 408,
      "stockpile": 0,
@@ -13784,7 +13564,7 @@
      "stockpile": 53,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13838,7 +13618,7 @@
      "stockpile": 53,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -13894,7 +13674,7 @@
      "stockpile": 1628,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2770,
      "deployed": 2184,
      "stockpile": 586,
@@ -13948,7 +13728,7 @@
      "stockpile": 1580,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2770,
      "deployed": 2208,
      "stockpile": 562,
@@ -14004,7 +13784,7 @@
      "stockpile": 134,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 61,
      "deployed": 144,
      "stockpile": 0,
@@ -14058,7 +13838,7 @@
      "stockpile": 110,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 61,
      "deployed": 168,
      "stockpile": 0,
@@ -14114,7 +13894,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 48,
      "stockpile": 0,
@@ -14168,7 +13948,7 @@
      "stockpile": 10,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 16,
      "deployed": 48,
      "stockpile": 0,
@@ -14224,7 +14004,7 @@
      "stockpile": 3580,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 300,
      "deployed": 1728,
      "stockpile": 0,
@@ -14278,7 +14058,7 @@
      "stockpile": 3532,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 300,
      "deployed": 1776,
      "stockpile": 0,
@@ -14334,7 +14114,7 @@
      "stockpile": 17,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 24,
      "stockpile": 6,
@@ -14388,7 +14168,7 @@
      "stockpile": 17,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 24,
      "stockpile": 6,
@@ -14444,7 +14224,7 @@
      "stockpile": 576,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 243,
      "deployed": 120,
      "stockpile": 123,
@@ -14498,7 +14278,7 @@
      "stockpile": 552,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 243,
      "deployed": 144,
      "stockpile": 99,
@@ -14554,7 +14334,7 @@
      "stockpile": 18,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 10,
      "deployed": 48,
      "stockpile": 0,
@@ -14608,7 +14388,7 @@
      "stockpile": 18,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 10,
      "deployed": 48,
      "stockpile": 0,
@@ -14664,7 +14444,7 @@
      "stockpile": 390,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 201,
      "deployed": 96,
      "stockpile": 105,
@@ -14718,7 +14498,7 @@
      "stockpile": 390,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 201,
      "deployed": 96,
      "stockpile": 105,
@@ -14774,7 +14554,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -14828,7 +14608,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -14884,7 +14664,7 @@
      "stockpile": 505,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 327,
      "deployed": 360,
      "stockpile": 0,
@@ -14938,7 +14718,7 @@
      "stockpile": 481,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 327,
      "deployed": 384,
      "stockpile": 0,
@@ -14994,7 +14774,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -15048,7 +14828,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 6,
      "deployed": 24,
      "stockpile": 0,
@@ -15104,7 +14884,7 @@
      "stockpile": 198,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 73,
      "deployed": 48,
      "stockpile": 25,
@@ -15158,7 +14938,7 @@
      "stockpile": 198,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 73,
      "deployed": 48,
      "stockpile": 25,
@@ -15214,7 +14994,7 @@
      "stockpile": 126,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 17,
      "deployed": 456,
      "stockpile": 0,
@@ -15268,7 +15048,7 @@
      "stockpile": 102,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 17,
      "deployed": 480,
      "stockpile": 0,
@@ -15324,7 +15104,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -15378,7 +15158,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -15434,7 +15214,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 25,
      "deployed": 48,
      "stockpile": 0,
@@ -15488,7 +15268,7 @@
      "stockpile": 0,
      "shortage": 4
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 25,
      "deployed": 48,
      "stockpile": 0,
@@ -15544,7 +15324,7 @@
      "stockpile": 11,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -15598,7 +15378,7 @@
      "stockpile": 11,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -15654,7 +15434,7 @@
      "stockpile": 65,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 72,
      "stockpile": 0,
@@ -15708,7 +15488,7 @@
      "stockpile": 65,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 72,
      "stockpile": 0,
@@ -15764,7 +15544,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -15818,7 +15598,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -15874,7 +15654,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -15928,7 +15708,7 @@
      "stockpile": 0,
      "shortage": 72
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 72,
      "stockpile": 0,
@@ -15984,7 +15764,7 @@
      "stockpile": 7435,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2486,
      "deployed": 1680,
      "stockpile": 806,
@@ -16038,7 +15818,7 @@
      "stockpile": 7411,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 2486,
      "deployed": 1704,
      "stockpile": 782,
@@ -16094,7 +15874,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 144,
      "stockpile": 0,
@@ -16148,7 +15928,7 @@
      "stockpile": 116,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 144,
      "stockpile": 0,
@@ -16204,7 +15984,7 @@
      "stockpile": 0,
      "shortage": 504
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 28,
      "deployed": 600,
      "stockpile": 0,
@@ -16258,7 +16038,7 @@
      "stockpile": 0,
      "shortage": 528
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 28,
      "deployed": 624,
      "stockpile": 0,
@@ -16314,7 +16094,7 @@
      "stockpile": 0,
      "shortage": 360
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 15,
      "deployed": 240,
      "stockpile": 0,
@@ -16368,7 +16148,7 @@
      "stockpile": 0,
      "shortage": 360
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 15,
      "deployed": 240,
      "stockpile": 0,
@@ -16424,7 +16204,7 @@
      "stockpile": 626,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 800,
      "deployed": 504,
      "stockpile": 296,
@@ -16478,7 +16258,7 @@
      "stockpile": 626,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 800,
      "deployed": 504,
      "stockpile": 296,
@@ -16534,7 +16314,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -16588,7 +16368,7 @@
      "stockpile": 0,
      "shortage": 24
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -16644,7 +16424,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -16698,7 +16478,7 @@
      "stockpile": 0,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 24,
      "stockpile": 0,
@@ -16754,7 +16534,7 @@
      "stockpile": 0,
      "shortage": 155
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 288,
      "stockpile": 0,
@@ -16808,7 +16588,7 @@
      "stockpile": 0,
      "shortage": 155
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 288,
      "stockpile": 0,
@@ -16824,116 +16604,6 @@
      "total": 134,
      "deployed": 0,
      "stockpile": 134,
-     "shortage": 0
-    }
-   }
-  }
- },
- "SWZ": {
-  "2026": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 0,
-    "Divisi Bermotor Modern": 0,
-    "Divisi Infanteri Modern": 1
-   },
-   "ships": 0,
-   "planes": 0,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 4500,
-     "deployed": 6500,
-     "stockpile": 0,
-     "shortage": 2000
-    },
-    "motorized_equipment_1": {
-     "total": 180,
-     "deployed": 10,
-     "stockpile": 170,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 45,
-     "deployed": 0,
-     "stockpile": 45,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 6,
-     "deployed": 36,
-     "stockpile": 0,
-     "shortage": 30
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
-     "shortage": 0
-    },
-    "helicopter_equipment_1": {
-     "total": 3,
-     "deployed": 0,
-     "stockpile": 3,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 2,
-     "deployed": 0,
-     "stockpile": 2,
-     "shortage": 0
-    }
-   }
-  },
-  "2029": {
-   "divisions": {
-    "Divisi Lapis Baja Modern": 0,
-    "Divisi Mekanis Modern": 0,
-    "Divisi Bermotor Modern": 0,
-    "Divisi Infanteri Modern": 1
-   },
-   "ships": 0,
-   "planes": 0,
-   "equipment": {
-    "infantry_equipment_3": {
-     "total": 4500,
-     "deployed": 6500,
-     "stockpile": 0,
-     "shortage": 2000
-    },
-    "motorized_equipment_1": {
-     "total": 180,
-     "deployed": 10,
-     "stockpile": 170,
-     "shortage": 0
-    },
-    "mechanized_equipment_3": {
-     "total": 46,
-     "deployed": 0,
-     "stockpile": 46,
-     "shortage": 0
-    },
-    "artillery_equipment_3": {
-     "total": 6,
-     "deployed": 36,
-     "stockpile": 0,
-     "shortage": 30
-    },
-    "rocket_artillery_equipment_3": {
-     "total": 1,
-     "deployed": 0,
-     "stockpile": 1,
-     "shortage": 0
-    },
-    "helicopter_equipment_1": {
-     "total": 3,
-     "deployed": 0,
-     "stockpile": 3,
-     "shortage": 0
-    },
-    "modern_tank_chassis_1": {
-     "total": 2,
-     "deployed": 0,
-     "stockpile": 2,
      "shortage": 0
     }
    }
@@ -16974,7 +16644,7 @@
      "stockpile": 0,
      "shortage": 132
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 192,
      "stockpile": 0,
@@ -17028,7 +16698,7 @@
      "stockpile": 0,
      "shortage": 132
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 192,
      "stockpile": 0,
@@ -17084,7 +16754,7 @@
      "stockpile": 0,
      "shortage": 296
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 312,
      "stockpile": 0,
@@ -17138,7 +16808,7 @@
      "stockpile": 0,
      "shortage": 296
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 24,
      "deployed": 312,
      "stockpile": 0,
@@ -17194,7 +16864,7 @@
      "stockpile": 0,
      "shortage": 32
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -17248,7 +16918,7 @@
      "stockpile": 0,
      "shortage": 32
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -17304,7 +16974,7 @@
      "stockpile": 458,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 164,
      "deployed": 72,
      "stockpile": 92,
@@ -17358,7 +17028,7 @@
      "stockpile": 458,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 164,
      "deployed": 72,
      "stockpile": 92,
@@ -17414,7 +17084,7 @@
      "stockpile": 4,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 0,
      "stockpile": 4,
@@ -17468,7 +17138,7 @@
      "stockpile": 4,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 0,
      "stockpile": 4,
@@ -17524,7 +17194,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -17578,7 +17248,7 @@
      "stockpile": 0,
      "shortage": 28
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1,
      "deployed": 0,
      "stockpile": 1,
@@ -17634,7 +17304,7 @@
      "stockpile": 0,
      "shortage": 63
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 168,
      "stockpile": 0,
@@ -17688,7 +17358,7 @@
      "stockpile": 0,
      "shortage": 63
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 168,
      "stockpile": 0,
@@ -17744,7 +17414,7 @@
      "stockpile": 960,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 237,
      "deployed": 576,
      "stockpile": 0,
@@ -17798,7 +17468,7 @@
      "stockpile": 960,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 237,
      "deployed": 576,
      "stockpile": 0,
@@ -17854,7 +17524,7 @@
      "stockpile": 157,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 70,
      "deployed": 48,
      "stockpile": 22,
@@ -17908,7 +17578,7 @@
      "stockpile": 157,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 70,
      "deployed": 48,
      "stockpile": 22,
@@ -17964,7 +17634,7 @@
      "stockpile": 144,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 49,
      "deployed": 96,
      "stockpile": 0,
@@ -18018,7 +17688,7 @@
      "stockpile": 144,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 49,
      "deployed": 96,
      "stockpile": 0,
@@ -18074,7 +17744,7 @@
      "stockpile": 0,
      "shortage": 64
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 96,
      "stockpile": 0,
@@ -18128,7 +17798,7 @@
      "stockpile": 0,
      "shortage": 64
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 12,
      "deployed": 96,
      "stockpile": 0,
@@ -18184,7 +17854,7 @@
      "stockpile": 0,
      "shortage": 565
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 288,
      "deployed": 1752,
      "stockpile": 0,
@@ -18238,7 +17908,7 @@
      "stockpile": 0,
      "shortage": 589
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 288,
      "deployed": 1752,
      "stockpile": 0,
@@ -18294,7 +17964,7 @@
      "stockpile": 75,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 24,
      "stockpile": 0,
@@ -18348,7 +18018,7 @@
      "stockpile": 75,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 4,
      "deployed": 24,
      "stockpile": 0,
@@ -18404,7 +18074,7 @@
      "stockpile": 2247,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1731,
      "deployed": 936,
      "stockpile": 795,
@@ -18458,7 +18128,7 @@
      "stockpile": 2223,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 1731,
      "deployed": 960,
      "stockpile": 771,
@@ -18514,7 +18184,7 @@
      "stockpile": 197,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 108,
      "deployed": 192,
      "stockpile": 0,
@@ -18568,7 +18238,7 @@
      "stockpile": 173,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 108,
      "deployed": 192,
      "stockpile": 0,
@@ -18624,7 +18294,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -18678,7 +18348,7 @@
      "stockpile": 0,
      "shortage": 36
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 0,
      "stockpile": 0,
@@ -18734,7 +18404,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 56,
      "deployed": 144,
      "stockpile": 0,
@@ -18788,7 +18458,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 56,
      "deployed": 144,
      "stockpile": 0,
@@ -18844,7 +18514,7 @@
      "stockpile": 2488,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 774,
      "deployed": 648,
      "stockpile": 126,
@@ -18898,7 +18568,7 @@
      "stockpile": 2464,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 774,
      "deployed": 672,
      "stockpile": 102,
@@ -18954,7 +18624,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 24,
      "stockpile": 0,
@@ -19008,7 +18678,7 @@
      "stockpile": 0,
      "shortage": 16
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 9,
      "deployed": 24,
      "stockpile": 0,
@@ -19064,7 +18734,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 48,
      "stockpile": 0,
@@ -19118,7 +18788,7 @@
      "stockpile": 24,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 30,
      "deployed": 48,
      "stockpile": 0,
@@ -19174,7 +18844,7 @@
      "stockpile": 48,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 50,
      "deployed": 24,
      "stockpile": 26,
@@ -19228,7 +18898,7 @@
      "stockpile": 48,
      "shortage": 0
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 50,
      "deployed": 24,
      "stockpile": 26,
@@ -19284,7 +18954,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,
@@ -19338,7 +19008,7 @@
      "stockpile": 0,
      "shortage": 48
     },
-    "rocket_artillery_equipment_3": {
+    "rocket_artillery_equipment_2": {
      "total": 0,
      "deployed": 48,
      "stockpile": 0,

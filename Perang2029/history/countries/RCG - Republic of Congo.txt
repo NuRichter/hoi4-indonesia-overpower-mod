@@ -15,7 +15,7 @@ add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 8500 produce
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 488 producer = RCG }
 add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 564 producer = RCG }
 add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 17 producer = RCG }
-add_equipment_to_stockpile = { type = rocket_artillery_equipment_3 amount = 6 producer = RCG }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 6 producer = RCG }
 add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 9 producer = RCG }
 if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 61 producer = RCG variant_name = "Modern MBT" } }
 set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix

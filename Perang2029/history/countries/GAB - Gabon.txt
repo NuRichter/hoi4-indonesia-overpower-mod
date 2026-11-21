@@ -14,7 +14,7 @@ p29_create_modern_designs = yes
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1000 producer = GAB }
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 188 producer = GAB }
 add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 184 producer = GAB }
-add_equipment_to_stockpile = { type = rocket_artillery_equipment_3 amount = 4 producer = GAB }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 4 producer = GAB }
 add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 16 producer = GAB }
 set_variable = { p29_energy_mod = -0.95 }   # E1 electricity mix
 add_dynamic_modifier = { modifier = p29_energy_mix }

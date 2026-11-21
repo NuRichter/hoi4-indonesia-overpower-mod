@@ -2,7 +2,7 @@ state = {
 	id = 717
 	name = "STATE_717"
 	manpower = 15510860
-	state_category = p29_hub_16
+	state_category = megalopolis
 	resources = {
 		rubber = 1
 	}
@@ -12,12 +12,12 @@ state = {
 		victory_points = { 10463 1 }
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 11
+			industrial_complex = 10
 			arms_factory = 2
 		}
 	}
 	provinces = {
-		783 944 973 1571 3791 4551 6806 6811 6863 6964 7569 7670 9623 9766 9798 9897 10215 10376 10463 10503 10519 10521 11893 11906 12342 12355 12443 12482 12500
+		783 944 973 1571 3791 3944 4551 6806 6811 6863 6964 7569 7670 9623 9766 9798 9897 10215 10376 10463 10503 10519 10521 11893 11906 12342 12355 12443 12482 12500
 	}
 	local_supplies = 0.0
 	buildings_max_level_factor = 1.000

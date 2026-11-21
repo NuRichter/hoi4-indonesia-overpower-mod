@@ -245,6 +245,8 @@ def gen_defines():
          "-- Fuel: oil resource is in real units (1 = 1,000 bbl/day); gain per excess unit reduced so totals stay in engine range",
          "NDefines.NCountry.BASE_FUEL_GAIN_PER_OIL = 0.05",
          "NDefines.NCountry.BASE_FUEL_CAPACITY = 250000",
+         "-- Real factory counts need more than 25 shared building slots per state (industrial hub categories up to 320)",
+         "NDefines.NBuildings.MAX_SHARED_SLOTS = 400",
          "-- Larger real air forces: max wing size already 1000; airbase capacity per level kept vanilla (200)",
          "-- Energy: real coal units (1 = 1 Mt/yr); electricity mix applied per country through p29_energy_mix dynamic modifier"]
     open(os.path.join(MOD, "common", "defines", "zz_p29_realscale_defines.lua"), "w", encoding="utf-8").write("\n".join(L) + "\n")

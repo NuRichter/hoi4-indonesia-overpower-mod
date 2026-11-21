@@ -14,7 +14,7 @@ p29_special_projects_advanced = yes
 p29_special_projects_superpower = yes
 p29_special_projects_nuclear = yes
 set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
-add_nuclear_bombs = 620   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
+add_nuclear_bombs = 619   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
 set_variable = { p29_warheads_total = 620 }
 p29_create_modern_designs = yes
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = PRC }
@@ -23,7 +23,7 @@ add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 127000 produ
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 141056 producer = PRC }
 add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 126680 producer = PRC }
 add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 1628 producer = PRC }
-add_equipment_to_stockpile = { type = rocket_artillery_equipment_3 amount = 586 producer = PRC }
+add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 586 producer = PRC }
 add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 1288 producer = PRC }
 if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 1470 producer = PRC variant_name = "Modern MBT" } }
 set_variable = { p29_energy_mod = -0.454 }   # E1 electricity mix

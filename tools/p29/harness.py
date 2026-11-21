@@ -137,6 +137,16 @@ def _classify_errors():
 
 def run_case(case: Case):
     os.makedirs(case.out_dir, exist_ok=True)
+    # archive previous evidence of the same case instead of overwriting it
+    prev = os.path.join(case.out_dir, f"{case.name}.json")
+    if os.path.exists(prev):
+        arch = os.path.join(case.out_dir, "history")
+        os.makedirs(arch, exist_ok=True)
+        stamp = time.strftime("%Y%m%d_%H%M%S", time.localtime(os.path.getmtime(prev)))
+        for suffix in (".json", "_error.log", "_game.log", "_setup.log"):
+            src = os.path.join(case.out_dir, case.name + suffix)
+            if os.path.exists(src):
+                shutil.move(src, os.path.join(arch, f"{case.name}_{stamp}{suffix}"))
     kill()
     for f in os.listdir(LOGS) if os.path.exists(LOGS) else []:
         try:
