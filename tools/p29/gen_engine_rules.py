@@ -333,6 +333,7 @@ def gen_on_actions():
         "\t\t\t}",
         "\t\t\tsubtract_from_variable = { p29_warheads_total = 1 }",
         "\t\t\tadd_to_variable = { global.p29_nukes_dropped = 1 }",
+        "\t\t\tadd_to_variable = { p29_nukes_fired = 1 }",
         "\t\t}",
         "\t}",
         "}",

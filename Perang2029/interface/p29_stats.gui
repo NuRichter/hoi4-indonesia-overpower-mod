@@ -3,133 +3,449 @@
 guiTypes = {
 	containerWindowType = {
 		name = "p29_stats_window"
-		position = { x = 8 y = 120 }
-		size = { width = 520 height = 330 }
+		orientation = UPPER_RIGHT
+		position = { x = -540 y = 70 }
+		size = { width = 530 height = 314 }
 		moveable = yes
 		background = { name = "p29_stats_bg" quadTextureSprite = "GFX_tiled_generic_bg_1" }
 		instantTextBoxType = {
-			name = "p29_stats_0"
-			position = { x = 14 y = 10 }
+			name = "p29_stats_title"
+			position = { x = 10 y = 6 }
 			font = "hoi_18mbs"
 			text = "P29_STATS_TITLE"
-			maxWidth = 500
+			maxWidth = 510
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_1"
-			position = { x = 14 y = 31 }
+			name = "p29_stats_h_name"
+			position = { x = 10 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L1"
-			maxWidth = 500
+			text = "P29_STATS_H_name"
+			maxWidth = 136
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_2"
-			position = { x = 14 y = 52 }
+			name = "p29_stats_h_army"
+			position = { x = 150 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L2"
-			maxWidth = 500
+			text = "P29_STATS_H_army"
+			maxWidth = 96
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_3"
-			position = { x = 14 y = 73 }
+			name = "p29_stats_h_air"
+			position = { x = 250 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L3"
-			maxWidth = 500
+			text = "P29_STATS_H_air"
+			maxWidth = 66
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_4"
-			position = { x = 14 y = 94 }
+			name = "p29_stats_h_navy"
+			position = { x = 320 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L4"
-			maxWidth = 500
+			text = "P29_STATS_H_navy"
+			maxWidth = 61
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_5"
-			position = { x = 14 y = 115 }
+			name = "p29_stats_h_fuel"
+			position = { x = 385 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L5"
-			maxWidth = 500
+			text = "P29_STATS_H_fuel"
+			maxWidth = 51
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_6"
-			position = { x = 14 y = 136 }
+			name = "p29_stats_h_nukes"
+			position = { x = 440 y = 30 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L6"
-			maxWidth = 500
+			text = "P29_STATS_H_nukes"
+			maxWidth = 81
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_7"
-			position = { x = 14 y = 157 }
+			name = "p29_stats_INS_name"
+			position = { x = 10 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L7"
-			maxWidth = 500
+			text = "P29_STATS_INS_name"
+			maxWidth = 136
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_8"
-			position = { x = 14 y = 178 }
+			name = "p29_stats_INS_army"
+			position = { x = 150 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L8"
-			maxWidth = 500
+			text = "P29_STATS_INS_army"
+			maxWidth = 96
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_9"
-			position = { x = 14 y = 199 }
+			name = "p29_stats_INS_air"
+			position = { x = 250 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L9"
-			maxWidth = 500
+			text = "P29_STATS_INS_air"
+			maxWidth = 66
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_10"
-			position = { x = 14 y = 220 }
+			name = "p29_stats_INS_navy"
+			position = { x = 320 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L10"
-			maxWidth = 500
+			text = "P29_STATS_INS_navy"
+			maxWidth = 61
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_11"
-			position = { x = 14 y = 241 }
+			name = "p29_stats_INS_fuel"
+			position = { x = 385 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L11"
-			maxWidth = 500
+			text = "P29_STATS_INS_fuel"
+			maxWidth = 51
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_12"
-			position = { x = 14 y = 262 }
+			name = "p29_stats_INS_nukes"
+			position = { x = 440 y = 50 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L12"
-			maxWidth = 500
+			text = "P29_STATS_INS_nukes"
+			maxWidth = 81
 			maxHeight = 20
 			format = left
 		}
 		instantTextBoxType = {
-			name = "p29_stats_13"
-			position = { x = 14 y = 283 }
+			name = "p29_stats_USA_name"
+			position = { x = 10 y = 70 }
 			font = "hoi_16mbs"
-			text = "P29_STATS_L13"
-			maxWidth = 500
+			text = "P29_STATS_USA_name"
+			maxWidth = 136
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_USA_army"
+			position = { x = 150 y = 70 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_USA_army"
+			maxWidth = 96
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_USA_air"
+			position = { x = 250 y = 70 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_USA_air"
+			maxWidth = 66
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_USA_navy"
+			position = { x = 320 y = 70 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_USA_navy"
+			maxWidth = 61
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_USA_fuel"
+			position = { x = 385 y = 70 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_USA_fuel"
+			maxWidth = 51
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_USA_nukes"
+			position = { x = 440 y = 70 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_USA_nukes"
+			maxWidth = 81
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_name"
+			position = { x = 10 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_name"
+			maxWidth = 136
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_army"
+			position = { x = 150 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_army"
+			maxWidth = 96
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_air"
+			position = { x = 250 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_air"
+			maxWidth = 66
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_navy"
+			position = { x = 320 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_navy"
+			maxWidth = 61
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_fuel"
+			position = { x = 385 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_fuel"
+			maxWidth = 51
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_PRC_nukes"
+			position = { x = 440 y = 90 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_PRC_nukes"
+			maxWidth = 81
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_name"
+			position = { x = 10 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_name"
+			maxWidth = 136
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_army"
+			position = { x = 150 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_army"
+			maxWidth = 96
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_air"
+			position = { x = 250 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_air"
+			maxWidth = 66
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_navy"
+			position = { x = 320 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_navy"
+			maxWidth = 61
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_fuel"
+			position = { x = 385 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_fuel"
+			maxWidth = 51
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_SOV_nukes"
+			position = { x = 440 y = 110 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_SOV_nukes"
+			maxWidth = 81
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_name"
+			position = { x = 10 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_name"
+			maxWidth = 136
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_army"
+			position = { x = 150 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_army"
+			maxWidth = 96
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_air"
+			position = { x = 250 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_air"
+			maxWidth = 66
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_navy"
+			position = { x = 320 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_navy"
+			maxWidth = 61
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_fuel"
+			position = { x = 385 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_fuel"
+			maxWidth = 51
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_RAJ_nukes"
+			position = { x = 440 y = 130 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_RAJ_nukes"
+			maxWidth = 81
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_name"
+			position = { x = 10 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_name"
+			maxWidth = 136
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_army"
+			position = { x = 150 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_army"
+			maxWidth = 96
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_air"
+			position = { x = 250 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_air"
+			maxWidth = 66
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_navy"
+			position = { x = 320 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_navy"
+			maxWidth = 61
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_fuel"
+			position = { x = 385 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_fuel"
+			maxWidth = 51
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_JAP_nukes"
+			position = { x = 440 y = 150 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_JAP_nukes"
+			maxWidth = 81
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_0"
+			position = { x = 10 y = 178 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L0"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_1"
+			position = { x = 10 y = 198 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L1"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_2"
+			position = { x = 10 y = 218 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L2"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_3"
+			position = { x = 10 y = 238 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L3"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_4"
+			position = { x = 10 y = 258 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L4"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_5"
+			position = { x = 10 y = 278 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L5"
+			maxWidth = 510
 			maxHeight = 20
 			format = left
 		}

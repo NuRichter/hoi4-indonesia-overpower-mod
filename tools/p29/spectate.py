@@ -74,6 +74,7 @@ def main():
             pass
     dlc_backup = open(H.DLC_LOAD, encoding="utf-8").read()
     rec = None
+    mp4 = rec_start = None
     try:
         H.write_overlay(case)
         dl = json.loads(dlc_backup)
@@ -92,6 +93,7 @@ def main():
                 rec = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "gdigrab", "-framerate", "2",
                                         "-i", "title=Hearts of Iron IV", "-vf", "scale=1280:-2", "-c:v", "libx264",
                                         "-preset", "veryfast", "-pix_fmt", "yuv420p", mp4], stdin=subprocess.PIPE)
+                rec_start = time.strftime("%H:%M:%S")
                 print("Merekam timelapse ke", mp4)
         t0 = time.time()
         while proc.poll() is None:
@@ -104,6 +106,14 @@ def main():
                 rec.communicate(b"q", timeout=30)
             except Exception:
                 rec.kill()
+            # post-production: charts from this session's probes (timelapse_compose.py)
+            gl = os.path.join(LOGS, "game.log")
+            if os.path.exists(gl):
+                keep = mp4.replace(".mp4", "_game.log")
+                import shutil
+                shutil.copy(gl, keep)
+                subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "timelapse_compose.py"),
+                                mp4, keep, rec_start])
         if a.minutes:
             H.kill()
         open(H.DLC_LOAD, "w", encoding="utf-8").write(dlc_backup)

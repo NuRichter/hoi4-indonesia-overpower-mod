@@ -12,7 +12,7 @@ p29_INS_war_economy_tick = {
 	if = {
 		limit = { NOT = { has_dynamic_modifier = { modifier = p29_INS_war_economy } } }
 		add_dynamic_modifier = { modifier = p29_INS_war_economy }
-		set_variable = { p29_prod_doctrine = 0 }
+		if = { limit = { NOT = { has_country_flag = p29_doctrine_locked } } set_variable = { p29_prod_doctrine = 0 } }
 	}
 	# ---------- 1. cakupan konflik ----------
 	set_variable = { p29_war_scale = 0 }

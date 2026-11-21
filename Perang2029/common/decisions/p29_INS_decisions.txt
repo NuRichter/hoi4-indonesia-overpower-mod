@@ -95,7 +95,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_seimbang = {
 		icon = GFX_decision_generic_construction
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 0 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 0 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
@@ -110,7 +110,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_laut = {
 		icon = GFX_decision_generic_army_support
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 1 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 1 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
@@ -125,7 +125,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_udara_antariksa = {
 		icon = GFX_decision_generic_army_support
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 2 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 2 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
@@ -140,7 +140,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_darat = {
 		icon = GFX_decision_generic_army_support
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 3 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 3 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
@@ -155,7 +155,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_atrisi = {
 		icon = GFX_decision_generic_nationalism
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 4 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 4 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
@@ -170,7 +170,7 @@ p29_INS_ekonomi_perang = {
 	p29_INS_prod_doctrine_mobilisasi_total = {
 		icon = GFX_decision_generic_nationalism
 		allowed = { original_tag = INS }
-		visible = { NOT = { check_variable = { p29_prod_doctrine = 5 } } }
+		visible = { NOT = { check_variable = { p29_prod_doctrine = 5 } } NOT = { has_country_flag = p29_doctrine_locked } }
 		available = { has_war = yes NOT = { has_country_flag = p29_doctrine_cooldown } }
 		cost = 25
 		fire_only_once = no
