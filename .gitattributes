@@ -1,0 +1,12 @@
+* text=auto
+*.dds binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ogg binary
+*.mp3 binary
+*.wav binary
+*.zip binary
+*.tga binary
+*.bmp binary
+data/raw/** -text
