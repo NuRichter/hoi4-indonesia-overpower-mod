@@ -20,6 +20,7 @@
 | [016](#adr-016-concurrent-fronts-operasi-pemberangkatan-sealift-and-enemy-targeting-2026-11-22-user-request) | Concurrent fronts, sealift, enemy targeting | Accepted |
 | [017](#adr-017-hands-off-host-back-to-haiti-supersedes-the-host-part-of-adr-011-2026-11-22-measured) | Hands-off host back to Haiti (hosting INS disabled its AI) | Accepted |
 | [018](#adr-018-automation-must-never-touch-the-users-other-applications-2026-11-22-incident) | Automation never touches the user's other applications | Accepted |
+| [019](#adr-019-user-decision-full-mothership-deployment-exception-to-addendum-03-32-2026-11-22) | User decision: full mothership deployment (exception to Add. 03 §3.2) | Accepted |
 
 ## ADR-001 Tests use an overlay mod
 **Context** The old harness rewrote `Perang2029/common/bookmarks/p29_bookmarks.txt` and wrote a hook into
@@ -196,3 +197,14 @@ the first; the user was told to check the browser for stray text.
 window (`verify_spectator.game_window_box`). `spectate.send_console` re-checks before every key group that the
 foreground window belongs to `hoi4.exe`, otherwise it stops and reports which commands were not sent.
 Automated runs that need the screen are not started while the user is active, unless the user asks for them.
+
+## ADR-019 User decision: full mothership deployment (exception to Addendum 03 §3.2) (2026-11-22)
+**Context** Eight fixed-coalition runs (W04 a-h) showed native HOI4 AI ships ~100-300 divisions overseas per year and
+reaches ~10-25 % Australian surrender progress; scripted mothership landings (BT1) produced a Philippine capitulation.
+The user was asked and chose "Mothership penuh (seperti BT1)".
+**Decision** Landings re-enabled (10-20 sorties/month shared by active fronts, 6 divisions each, 50 % equipment,
+manpower taken from the pool), Korps Ekspedisi forward spawning 60 %, corps raised abroad while fighting overseas, and
+an owner-safe sealift: Indonesia's own divisions in an overcrowded home state are counted with `divisions_in_state`
+(country trigger, own units only), removed with `delete_unit = { state = X }` in Indonesia's scope (own units only),
+6 garrison divisions re-raised at home, the rest re-raised at the fronts (70 % equipment). Capacity remains bounded
+by the motherships (canon 5, more when launched in war). Recorded as a deliberate exception to Addendum 03 §3.2.

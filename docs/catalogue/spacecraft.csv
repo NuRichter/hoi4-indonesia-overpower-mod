@@ -1,0 +1,41 @@
+equipment_id,name,domain,category,family,block,configuration,generation,introduction_year,technology_horizon_years,production_category,runtime,is_buildable,upgrade_from,technology_prerequisites
+INS_SPC_LINTAN,Wahana Lintang,spacecraft,strategic_orbital_transport,LINTANG,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G2
+INS_SPC_WINDU,Wahana Windu,spacecraft,strategic_orbital_transport,WINDU,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G3
+INS_SPC_KARTIK,Wahana Kartika,spacecraft,strategic_orbital_transport,KARTIKA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_BIMASA,Wahana Bimasakti,spacecraft,strategic_orbital_transport,BIMASAKTI,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_WULUH,Wahana Wuluh,spacecraft,strategic_orbital_transport,WULUH,,,4,2036,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_WALUKU,Wahana Waluku,spacecraft,military_transport,WALUKU,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G2
+INS_SPC_GUBUGP,Wahana Gubug Penceng,spacecraft,military_transport,GUBUG-PENCENG,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G3
+INS_SPC_KALAJE,Wahana Kalajengking Langit,spacecraft,military_transport,KALAJENGKING-LANGIT,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_TIMURL,Wahana Timur Lintang,spacecraft,military_transport,TIMUR-LINTANG,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_LUKU,Wahana Luku,spacecraft,military_transport,LUKU,,,4,2036,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_SAPTAR,Wahana Saptarsi,spacecraft,crew_transport,SAPTARSI,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G2
+INS_SPC_ARUNDA,Wahana Arundati,spacecraft,crew_transport,ARUNDATI,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G3
+INS_SPC_ROHINI,Wahana Rohini,spacecraft,crew_transport,ROHINI,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_ASWINI,Wahana Aswini,spacecraft,crew_transport,ASWINI,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4
+INS_SPC_REWATI,Wahana Rewati,spacecraft,orbital_cargo,REWATI,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_SATABI,Wahana Satabisa,spacecraft,orbital_cargo,SATABISA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_PUSYA,Wahana Pusya,spacecraft,orbital_cargo,PUSYA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_HASTA,Wahana Hasta,spacecraft,orbital_cargo,HASTA,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_CITRA,Wahana Citra,spacecraft,space_station,CITRA,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_SWATI,Wahana Swati,spacecraft,space_station,SWATI,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_ANURAD,Wahana Anurada,spacecraft,space_station,ANURADA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_JESTA,Wahana Jesta,spacecraft,space_station,JESTA,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_MULA,Wahana Mula,spacecraft,space_command,MULA,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_SRAWAN,Wahana Srawana,spacecraft,space_command,SRAWANA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_DANIST,Wahana Danista,spacecraft,space_command,DANISTA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_BARANI,Wahana Barani,spacecraft,space_command,BARANI,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_MRIGAS,Wahana Mrigasira,spacecraft,space_logistics,MRIGASIRA,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_ARDRA,Wahana Ardra,spacecraft,space_logistics,ARDRA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_MAGA,Wahana Maga,spacecraft,space_logistics,MAGA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_PURWAP,Wahana Purwapalguni,spacecraft,space_logistics,PURWAPALGUNI,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_SURYA,Wahana Surya,spacecraft,autonomous_service,SURYA,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_CANDRR,Wahana Candra,spacecraft,autonomous_service,CANDRA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_ANGGAR,Wahana Anggara,spacecraft,autonomous_service,ANGGARA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_BUDA,Wahana Buda,spacecraft,autonomous_service,BUDA,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_WRASPA,Wahana Wraspati,spacecraft,strategic_space_fleet,WRASPATI,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_SUKRA,Wahana Sukra,spacecraft,strategic_space_fleet,SUKRA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+INS_SPC_SANISC,Wahana Saniscara,spacecraft,strategic_space_fleet,SANISCARA,,,4,2032,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_RAHU,Wahana Rahu,spacecraft,strategic_space_fleet,RAHU,,,4,2034,30,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4
+INS_SPC_KETU,Wahana Ketu,spacecraft,exploration,KETU,,,2,2028,10,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+INS_SPC_SANGKL,Wahana Sangkala,spacecraft,exploration,SANGKALA,,,3,2030,20,space,catalogue_grouped:space system variables (Milestone G),True,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3

@@ -111,7 +111,7 @@ CASES["V3_native_full_1y"] = Case("V3_native_full_1y", bookmark="PERANG", days=3
 FIXED_COALITION = "".join(
     f"\n\t\t\t\t{t} = {{ declare_war_on = {{ target = INS type = topple_government }} }}" for t in ("USA", "AST", "JAP", "KOR", "PHI", "NZL", "FOR")
 ) + '\n\t\t\t\tlog = "P29_TEST hook: fixed Indo-Pacific coalition declared war on INS"\n'
-for _r in ("a", "b", "c", "d", "e", "f", "g", "h"):   # a/b = before the invasion-gate defines, c/d = after, e/f = + home-defence weights, no buffers, more marines
+for _r in ("a", "b", "c", "d", "e", "f", "g", "h", "i", "j"):   # i/j = full mothership (ADR-019)   # a/b = before the invasion-gate defines, c/d = after, e/f = + home-defence weights, no buffers, more marines
     CASES[f"W04_fixed_coalition_1y_{_r}"] = Case(f"W04_fixed_coalition_1y_{_r}", bookmark="PERANG", days=365, timeout=4000,
                                                  hook=FIXED_COALITION, backend=True)
 CASES["BT2_extreme_1y"] = Case("BT2_extreme_1y", bookmark="PERANG", days=365, timeout=5000, hook=_WAR,

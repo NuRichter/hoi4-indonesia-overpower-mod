@@ -28,12 +28,6 @@ P29_CMP_front_pasifik_barat = {
 	ai_strategy = { type = invade id = PLU value = 200 }
 	ai_strategy = { type = invade id = FSM value = 200 }
 	ai_strategy = { type = invade id = FOR value = 200 }
-	ai_strategy = { type = naval_dominance id = 80 value = 100 }
-	ai_strategy = { type = naval_dominance id = 83 value = 100 }
-	ai_strategy = { type = naval_dominance id = 84 value = 100 }
-	ai_strategy = { type = naval_dominance id = 91 value = 100 }
-	ai_strategy = { type = naval_dominance id = 94 value = 100 }
-	ai_strategy = { type = naval_dominance id = 76 value = 100 }
 }
 P29_CMP_front_jepang_korea = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_jepang_korea = 1 } }
@@ -45,12 +39,6 @@ P29_CMP_front_jepang_korea = {
 	ai_strategy = { type = invade id = JAP value = 200 }
 	ai_strategy = { type = invade id = KOR value = 200 }
 	ai_strategy = { type = invade id = NKO value = 200 }
-	ai_strategy = { type = naval_dominance id = 76 value = 100 }
-	ai_strategy = { type = naval_dominance id = 77 value = 100 }
-	ai_strategy = { type = naval_dominance id = 94 value = 100 }
-	ai_strategy = { type = naval_dominance id = 91 value = 100 }
-	ai_strategy = { type = naval_dominance id = 80 value = 100 }
-	ai_strategy = { type = naval_dominance id = 93 value = 100 }
 }
 P29_CMP_front_pasifik_tengah = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_pasifik_tengah = 1 } }
@@ -62,12 +50,6 @@ P29_CMP_front_pasifik_tengah = {
 	ai_strategy = { type = invade id = FIJ value = 200 }
 	ai_strategy = { type = invade id = VAN value = 200 }
 	ai_strategy = { type = invade id = SAM value = 200 }
-	ai_strategy = { type = naval_dominance id = 172 value = 100 }
-	ai_strategy = { type = naval_dominance id = 179 value = 100 }
-	ai_strategy = { type = naval_dominance id = 105 value = 100 }
-	ai_strategy = { type = naval_dominance id = 91 value = 100 }
-	ai_strategy = { type = naval_dominance id = 83 value = 100 }
-	ai_strategy = { type = naval_dominance id = 84 value = 100 }
 }
 P29_CMP_front_samudera_hindia = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_samudera_hindia = 1 } }
@@ -79,12 +61,6 @@ P29_CMP_front_samudera_hindia = {
 	ai_strategy = { type = invade id = MAD value = 200 }
 	ai_strategy = { type = invade id = SRL value = 200 }
 	ai_strategy = { type = invade id = MLD value = 200 }
-	ai_strategy = { type = naval_dominance id = 97 value = 100 }
-	ai_strategy = { type = naval_dominance id = 72 value = 100 }
-	ai_strategy = { type = naval_dominance id = 73 value = 100 }
-	ai_strategy = { type = naval_dominance id = 60 value = 100 }
-	ai_strategy = { type = naval_dominance id = 85 value = 100 }
-	ai_strategy = { type = naval_dominance id = 71 value = 100 }
 }
 P29_CMP_front_australia = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_australia = 1 } }
@@ -95,12 +71,6 @@ P29_CMP_front_australia = {
 	ai_strategy = { type = front_control state = 284 state = 285 state = 517 state = 518 state = 519 state = 520 state = 521 state = 522 state = 635 state = 674 state = 723 state = 870 state = 871 state = 872 state = 873 state = 1074 state = 1075 state = 1079 state = 1080 state = 1081 ratio = 0 priority = 100 ordertype = front execution_type = rush execute_order = yes }
 	ai_strategy = { type = invade id = AST value = 200 }
 	ai_strategy = { type = invade id = NZL value = 200 }
-	ai_strategy = { type = naval_dominance id = 91 value = 100 }
-	ai_strategy = { type = naval_dominance id = 82 value = 100 }
-	ai_strategy = { type = naval_dominance id = 83 value = 100 }
-	ai_strategy = { type = naval_dominance id = 99 value = 100 }
-	ai_strategy = { type = naval_dominance id = 93 value = 100 }
-	ai_strategy = { type = naval_dominance id = 84 value = 100 }
 }
 P29_CMP_front_asia_tenggara = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_asia_tenggara = 1 } }
@@ -117,12 +87,6 @@ P29_CMP_front_asia_tenggara = {
 	ai_strategy = { type = invade id = CAM value = 200 }
 	ai_strategy = { type = invade id = LAO value = 200 }
 	ai_strategy = { type = invade id = BRM value = 200 }
-	ai_strategy = { type = naval_dominance id = 72 value = 100 }
-	ai_strategy = { type = naval_dominance id = 97 value = 100 }
-	ai_strategy = { type = naval_dominance id = 73 value = 100 }
-	ai_strategy = { type = naval_dominance id = 80 value = 100 }
-	ai_strategy = { type = naval_dominance id = 93 value = 100 }
-	ai_strategy = { type = naval_dominance id = 71 value = 100 }
 }
 P29_CMP_front_asia = {
 	enable = { original_tag = INS has_war = yes check_variable = { p29_cmp_act_asia = 1 } }
@@ -131,10 +95,4 @@ P29_CMP_front_asia = {
 	ai_strategy = { type = front_unit_request state = 40 state = 267 state = 283 state = 287 state = 320 state = 321 state = 322 state = 323 state = 324 state = 325 state = 326 state = 328 state = 329 state = 330 state = 403 state = 404 state = 405 state = 408 state = 409 state = 415 state = 423 state = 424 state = 425 state = 426 state = 427 state = 428 state = 429 state = 430 state = 431 state = 432 state = 433 state = 434 state = 435 state = 436 state = 437 state = 438 state = 439 state = 440 state = 441 state = 442 state = 443 state = 444 state = 445 state = 536 state = 537 state = 560 state = 561 state = 562 state = 563 state = 564 state = 565 state = 566 state = 567 state = 568 state = 569 state = 570 state = 571 state = 572 state = 578 state = 583 state = 585 state = 586 state = 588 state = 589 state = 590 state = 591 state = 592 state = 593 state = 594 state = 595 state = 596 state = 597 state = 598 state = 599 state = 600 state = 601 state = 602 state = 603 state = 604 state = 605 state = 606 state = 607 state = 608 state = 609 state = 610 state = 611 state = 612 state = 613 state = 614 state = 615 state = 616 state = 617 state = 618 state = 619 state = 620 state = 621 state = 622 state = 653 state = 654 state = 655 state = 657 state = 714 state = 715 state = 716 state = 717 state = 728 state = 729 state = 732 state = 742 state = 743 state = 744 state = 745 state = 746 state = 747 state = 748 state = 749 state = 750 state = 751 state = 752 state = 753 state = 754 state = 755 state = 756 state = 757 state = 758 state = 759 state = 760 state = 761 state = 787 state = 817 state = 818 state = 819 state = 820 state = 830 state = 881 state = 882 state = 982 state = 983 state = 984 state = 985 state = 986 state = 987 state = 988 state = 989 state = 990 state = 991 state = 1005 state = 1006 state = 1007 state = 1008 state = 1009 state = 1012 state = 1032 state = 1033 state = 1034 state = 1035 state = 1036 state = 1037 state = 1038 state = 1039 state = 1040 state = 1041 state = 1042 state = 1043 state = 1044 state = 1045 state = 1046 value = 30 }
 	ai_strategy = { type = front_control state = 40 state = 267 state = 283 state = 287 state = 320 state = 321 state = 322 state = 323 state = 324 state = 325 state = 326 state = 328 state = 329 state = 330 state = 403 state = 404 state = 405 state = 408 state = 409 state = 415 state = 423 state = 424 state = 425 state = 426 state = 427 state = 428 state = 429 state = 430 state = 431 state = 432 state = 433 state = 434 state = 435 state = 436 state = 437 state = 438 state = 439 state = 440 state = 441 state = 442 state = 443 state = 444 state = 445 state = 536 state = 537 state = 560 state = 561 state = 562 state = 563 state = 564 state = 565 state = 566 state = 567 state = 568 state = 569 state = 570 state = 571 state = 572 state = 578 state = 583 state = 585 state = 586 state = 588 state = 589 state = 590 state = 591 state = 592 state = 593 state = 594 state = 595 state = 596 state = 597 state = 598 state = 599 state = 600 state = 601 state = 602 state = 603 state = 604 state = 605 state = 606 state = 607 state = 608 state = 609 state = 610 state = 611 state = 612 state = 613 state = 614 state = 615 state = 616 state = 617 state = 618 state = 619 state = 620 state = 621 state = 622 state = 653 state = 654 state = 655 state = 657 state = 714 state = 715 state = 716 state = 717 state = 728 state = 729 state = 732 state = 742 state = 743 state = 744 state = 745 state = 746 state = 747 state = 748 state = 749 state = 750 state = 751 state = 752 state = 753 state = 754 state = 755 state = 756 state = 757 state = 758 state = 759 state = 760 state = 761 state = 787 state = 817 state = 818 state = 819 state = 820 state = 830 state = 881 state = 882 state = 982 state = 983 state = 984 state = 985 state = 986 state = 987 state = 988 state = 989 state = 990 state = 991 state = 1005 state = 1006 state = 1007 state = 1008 state = 1009 state = 1012 state = 1032 state = 1033 state = 1034 state = 1035 state = 1036 state = 1037 state = 1038 state = 1039 state = 1040 state = 1041 state = 1042 state = 1043 state = 1044 state = 1045 state = 1046 ratio = 0 priority = 100 ordertype = invasion execution_type = rush execute_order = yes }
 	ai_strategy = { type = front_control state = 40 state = 267 state = 283 state = 287 state = 320 state = 321 state = 322 state = 323 state = 324 state = 325 state = 326 state = 328 state = 329 state = 330 state = 403 state = 404 state = 405 state = 408 state = 409 state = 415 state = 423 state = 424 state = 425 state = 426 state = 427 state = 428 state = 429 state = 430 state = 431 state = 432 state = 433 state = 434 state = 435 state = 436 state = 437 state = 438 state = 439 state = 440 state = 441 state = 442 state = 443 state = 444 state = 445 state = 536 state = 537 state = 560 state = 561 state = 562 state = 563 state = 564 state = 565 state = 566 state = 567 state = 568 state = 569 state = 570 state = 571 state = 572 state = 578 state = 583 state = 585 state = 586 state = 588 state = 589 state = 590 state = 591 state = 592 state = 593 state = 594 state = 595 state = 596 state = 597 state = 598 state = 599 state = 600 state = 601 state = 602 state = 603 state = 604 state = 605 state = 606 state = 607 state = 608 state = 609 state = 610 state = 611 state = 612 state = 613 state = 614 state = 615 state = 616 state = 617 state = 618 state = 619 state = 620 state = 621 state = 622 state = 653 state = 654 state = 655 state = 657 state = 714 state = 715 state = 716 state = 717 state = 728 state = 729 state = 732 state = 742 state = 743 state = 744 state = 745 state = 746 state = 747 state = 748 state = 749 state = 750 state = 751 state = 752 state = 753 state = 754 state = 755 state = 756 state = 757 state = 758 state = 759 state = 760 state = 761 state = 787 state = 817 state = 818 state = 819 state = 820 state = 830 state = 881 state = 882 state = 982 state = 983 state = 984 state = 985 state = 986 state = 987 state = 988 state = 989 state = 990 state = 991 state = 1005 state = 1006 state = 1007 state = 1008 state = 1009 state = 1012 state = 1032 state = 1033 state = 1034 state = 1035 state = 1036 state = 1037 state = 1038 state = 1039 state = 1040 state = 1041 state = 1042 state = 1043 state = 1044 state = 1045 state = 1046 ratio = 0 priority = 100 ordertype = front execution_type = rush execute_order = yes }
-	ai_strategy = { type = naval_dominance id = 97 value = 100 }
-	ai_strategy = { type = naval_dominance id = 95 value = 100 }
-	ai_strategy = { type = naval_dominance id = 77 value = 100 }
-	ai_strategy = { type = naval_dominance id = 76 value = 100 }
-	ai_strategy = { type = naval_dominance id = 72 value = 100 }
-	ai_strategy = { type = naval_dominance id = 96 value = 100 }
 }

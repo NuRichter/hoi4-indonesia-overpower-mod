@@ -43,6 +43,126 @@ p29_campaign_monthly = {
 	if = { limit = { check_variable = { p29_cmp_act_asia = 0 } has_country_flag = p29_cmp_open_asia } clr_country_flag = p29_cmp_open_asia log = "P29_FRONT [GetDateText] SELESAI: Front Asia Selatan & Timur" }
 	if = { limit = { check_variable = { p29_cmp_act_dunia = 1 } NOT = { has_country_flag = p29_cmp_open_dunia } } set_country_flag = p29_cmp_open_dunia log = "P29_FRONT [GetDateText] DIBUKA: Front Global" }
 	if = { limit = { check_variable = { p29_cmp_act_dunia = 0 } has_country_flag = p29_cmp_open_dunia } clr_country_flag = p29_cmp_open_dunia log = "P29_FRONT [GetDateText] SELESAI: Front Global" }
+	if = {
+		limit = { check_variable = { p29_cmp_fronts > 0 } check_variable = { p29_mob_tier > 1 } num_divisions < 2000 }
+		set_temp_variable = { p29_lnd = 0 }
+		if = { limit = { has_variable = p29_motherships_built } set_temp_variable = { p29_lnd = p29_motherships_built } }
+		multiply_temp_variable = { p29_lnd = 2 }
+		clamp_temp_variable = { var = p29_lnd min = 10 max = 20 }
+		for_loop_effect = {
+			end = p29_lnd
+			random_list = {
+				1000 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_tanah_air = 0 } }
+					random_state = { limit = { p29_cmp_in_tanah_air = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Pembebasan Tanah Air: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				30 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_pasifik_barat = 0 } }
+					random_state = { limit = { p29_cmp_in_pasifik_barat = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Pasifik Barat: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				25 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_jepang_korea = 0 } }
+					random_state = { limit = { p29_cmp_in_jepang_korea = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Invasi Jepang & Korea: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				15 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_pasifik_tengah = 0 } }
+					random_state = { limit = { p29_cmp_in_pasifik_tengah = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Pasifik Tengah (mothership): state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				15 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_samudera_hindia = 0 } }
+					random_state = { limit = { p29_cmp_in_samudera_hindia = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Kepulauan Samudera Hindia: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				30 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_australia = 0 } }
+					random_state = { limit = { p29_cmp_in_australia = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Invasi Australia & Oseania: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				20 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_asia_tenggara = 0 } }
+					random_state = { limit = { p29_cmp_in_asia_tenggara = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Asia Tenggara Daratan: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				10 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_asia = 0 } }
+					random_state = { limit = { p29_cmp_in_asia = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Asia Selatan & Timur: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				5 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_dunia = 0 } }
+					random_state = { limit = { p29_cmp_in_dunia = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Global: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+			}
+		}
+	}
 	every_country = { limit = { has_war_with = ROOT NOT = { has_country_flag = p29_cmp_conquer_set } }
 		set_country_flag = p29_cmp_conquer_set
 		ROOT = { add_ai_strategy = { type = conquer id = PREV value = 250 } add_ai_strategy = { type = antagonize id = PREV value = 100 } }
@@ -51,6 +171,349 @@ p29_campaign_monthly = {
 	every_country = { limit = { has_country_flag = p29_cmp_conquer_set NOT = { has_war_with = ROOT } }
 		clr_country_flag = p29_cmp_conquer_set
 		ROOT = { add_ai_strategy = { type = conquer id = PREV value = -250 } add_ai_strategy = { type = antagonize id = PREV value = -100 } }
+	}
+	if = {
+		limit = { check_variable = { p29_cmp_phase > 1 } OR = { any_controlled_state = { NOT = { is_owned_by = ROOT } } any_state = { p29_cmp_in_active_phase = yes is_coastal = yes controller = { has_war_with = ROOT } } } }
+		set_variable = { p29_sealift_n = 0 }
+		if = { limit = { divisions_in_state = { state = 334 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 334 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 334 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 334 disband = no }
+			334 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 335 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 335 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 335 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 335 disband = no }
+			335 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 667 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 667 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 667 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 667 disband = no }
+			667 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 668 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 668 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 668 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 668 disband = no }
+			668 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 669 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 669 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 669 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 669 disband = no }
+			669 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 672 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 672 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 672 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 672 disband = no }
+			672 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 673 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 673 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 673 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 673 disband = no }
+			673 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 738 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 738 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 738 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 738 disband = no }
+			738 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1022 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1022 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1022 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1022 disband = no }
+			1022 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1047 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1047 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1047 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1047 disband = no }
+			1047 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1048 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1048 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1048 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1048 disband = no }
+			1048 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1049 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1049 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1049 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1049 disband = no }
+			1049 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1050 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1050 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1050 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1050 disband = no }
+			1050 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1051 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1051 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1051 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1051 disband = no }
+			1051 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1052 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1052 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1052 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1052 disband = no }
+			1052 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1053 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1053 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1053 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1053 disband = no }
+			1053 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1054 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1054 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1054 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1054 disband = no }
+			1054 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1055 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1055 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1055 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1055 disband = no }
+			1055 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1056 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1056 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1056 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1056 disband = no }
+			1056 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1057 size > 20 } }
+			set_temp_variable = { p29_sl_n = 20 }
+			if = { limit = { divisions_in_state = { state = 1057 size > 30 } } set_temp_variable = { p29_sl_n = 30 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 40 } } set_temp_variable = { p29_sl_n = 40 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1057 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1057 disband = no }
+			1057 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { divisions_in_state = { state = 1058 size > 40 } }
+			set_temp_variable = { p29_sl_n = 40 }
+			if = { limit = { divisions_in_state = { state = 1058 size > 60 } } set_temp_variable = { p29_sl_n = 60 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 80 } } set_temp_variable = { p29_sl_n = 80 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 100 } } set_temp_variable = { p29_sl_n = 100 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 150 } } set_temp_variable = { p29_sl_n = 150 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 200 } } set_temp_variable = { p29_sl_n = 200 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 300 } } set_temp_variable = { p29_sl_n = 300 } }
+			if = { limit = { divisions_in_state = { state = 1058 size > 400 } } set_temp_variable = { p29_sl_n = 400 } }
+			delete_unit = { state = 1058 disband = no }
+			1058 = { create_unit = { division = "name = \"Garnisun Tanah Air\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.8" owner = INS count = 6 } }
+			subtract_from_temp_variable = { p29_sl_n = 6 }
+			add_to_variable = { p29_sealift_n = p29_sl_n }
+		}
+		if = { limit = { check_variable = { p29_sealift_n > 0 } }
+			for_loop_effect = { end = p29_sealift_n p29_cmp_spawn_sealift = yes }
+			add_to_variable = { p29_sealift_total = p29_sealift_n }
+			log = "P29_SEALIFT [GetDateText] [?p29_sealift_n] divisi diangkut mothership ke front luar negeri (total [?p29_sealift_total])"
+		}
 	}
 	set_variable = { p29_div_home = 0 }
 	every_controlled_state = { limit = { is_core_of = ROOT } every_state_division = { ROOT = { add_to_variable = { p29_div_home = 1 } } } }
@@ -99,48 +562,40 @@ p29_cmp_spawn_sealift = {
 
 p29_cmp_spawn_corps = {
 	set_temp_variable = { p29_sp_ok = 0 }
-	random_list = {
-		30 = { modifier = { factor = 0 check_variable = { p29_cmp_act_pasifik_barat = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_pasifik_barat = 1 } 669 = { is_controlled_by = ROOT } }
-				669 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
+	if = { limit = { any_controlled_state = { NOT = { is_owned_by = ROOT } p29_cmp_in_active_phase = yes } }
+		random_controlled_state = { limit = { NOT = { is_owned_by = ROOT } p29_cmp_in_active_phase = yes }
+			random_list = {
+				40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
 			}
 		}
-		25 = { modifier = { factor = 0 check_variable = { p29_cmp_act_jepang_korea = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_jepang_korea = 1 } 668 = { is_controlled_by = ROOT } }
-				668 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1574 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
+		set_temp_variable = { p29_sp_ok = 1 }
+	}
+	else_if = { limit = { any_controlled_state = { NOT = { is_owned_by = ROOT } } }
+		random_controlled_state = { limit = { NOT = { is_owned_by = ROOT } }
+			random_list = {
+				40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
+				4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS } } }
 			}
 		}
-		15 = { modifier = { factor = 0 check_variable = { p29_cmp_act_pasifik_tengah = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_pasifik_tengah = 1 } 669 = { is_controlled_by = ROOT } }
-				669 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12371 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
+		set_temp_variable = { p29_sp_ok = 1 }
+	}
+	else_if = { limit = { any_state = { p29_cmp_in_active_phase = yes is_coastal = yes controller = { has_war_with = ROOT } } }
+		random_state = { limit = { p29_cmp_in_active_phase = yes is_coastal = yes controller = { has_war_with = ROOT } }
+			random_list = {
+				40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } }
+				15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } }
+				35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } }
+				6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } }
+				4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS allow_spawning_on_enemy_provs = yes } } }
 			}
 		}
-		15 = { modifier = { factor = 0 check_variable = { p29_cmp_act_samudera_hindia = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_samudera_hindia = 1 } 1050 = { is_controlled_by = ROOT } }
-				1050 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
-			}
-		}
-		30 = { modifier = { factor = 0 check_variable = { p29_cmp_act_australia = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_australia = 1 } 738 = { is_controlled_by = ROOT } }
-				738 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 4579 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
-			}
-		}
-		20 = { modifier = { factor = 0 check_variable = { p29_cmp_act_asia_tenggara = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_asia_tenggara = 1 } 1050 = { is_controlled_by = ROOT } }
-				1050 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
-			}
-		}
-		10 = { modifier = { factor = 0 check_variable = { p29_cmp_act_asia = 0 } }
-			if = { limit = { check_variable = { p29_cmp_act_asia = 1 } 1050 = { is_controlled_by = ROOT } }
-				1050 = { random_list = { 40 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 15 = { if = { limit = { ROOT = { has_template = "Divisi Kostrad Pegunungan" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 35 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 6 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } 4 = { if = { limit = { ROOT = { has_template = "Divisi Lintas Udara" } } create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } else = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 13398 } } } } }
-				set_temp_variable = { p29_sp_ok = 1 }
-			}
-		}
+		set_temp_variable = { p29_sp_ok = 1 }
 	}
 }

@@ -1,0 +1,185 @@
+equipment_id,name,domain,category,family,block,configuration,generation,introduction_year,technology_horizon_years,production_category,runtime,is_buildable,upgrade_from,technology_prerequisites
+P29_TECH_NAVAL_HULL_G1,Maritim: Lambung Modular Generasi 1,technology,naval_technology,hull,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_HULL_G2,Maritim: Lambung Modular Generasi 2,technology,naval_technology,hull,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_HULL_G1
+P29_TECH_NAVAL_HULL_G3,Maritim: Lambung Modular Generasi 3,technology,naval_technology,hull,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_HULL_G2
+P29_TECH_NAVAL_HULL_G4,Maritim: Lambung Modular Generasi 4,technology,naval_technology,hull,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_HULL_G3
+P29_TECH_NAVAL_PROPULSION_G1,Maritim: Propulsi Generasi 1,technology,naval_technology,propulsion,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_PROPULSION_G2,Maritim: Propulsi Generasi 2,technology,naval_technology,propulsion,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_PROPULSION_G1
+P29_TECH_NAVAL_PROPULSION_G3,Maritim: Propulsi Generasi 3,technology,naval_technology,propulsion,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_PROPULSION_G2
+P29_TECH_NAVAL_PROPULSION_G4,Maritim: Propulsi Generasi 4,technology,naval_technology,propulsion,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_PROPULSION_G3
+P29_TECH_NAVAL_SENSORS_G1,Maritim: Fusi Sensor Generasi 1,technology,naval_technology,sensors,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_SENSORS_G2,Maritim: Fusi Sensor Generasi 2,technology,naval_technology,sensors,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_SENSORS_G1
+P29_TECH_NAVAL_SENSORS_G3,Maritim: Fusi Sensor Generasi 3,technology,naval_technology,sensors,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_SENSORS_G2
+P29_TECH_NAVAL_SENSORS_G4,Maritim: Fusi Sensor Generasi 4,technology,naval_technology,sensors,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_SENSORS_G3
+P29_TECH_NAVAL_AUTONOMY_G1,Maritim: Otonomi Generasi 1,technology,naval_technology,autonomy,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_AUTONOMY_G2,Maritim: Otonomi Generasi 2,technology,naval_technology,autonomy,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_AUTONOMY_G1
+P29_TECH_NAVAL_AUTONOMY_G3,Maritim: Otonomi Generasi 3,technology,naval_technology,autonomy,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_AUTONOMY_G2
+P29_TECH_NAVAL_AUTONOMY_G4,Maritim: Otonomi Generasi 4,technology,naval_technology,autonomy,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_AUTONOMY_G3
+P29_TECH_NAVAL_AVIATION_INTEGRATION_G1,Maritim: Integrasi Penerbangan Generasi 1,technology,naval_technology,aviation_integration,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_AVIATION_INTEGRATION_G2,Maritim: Integrasi Penerbangan Generasi 2,technology,naval_technology,aviation_integration,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_AVIATION_INTEGRATION_G1
+P29_TECH_NAVAL_AVIATION_INTEGRATION_G3,Maritim: Integrasi Penerbangan Generasi 3,technology,naval_technology,aviation_integration,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_AVIATION_INTEGRATION_G2
+P29_TECH_NAVAL_AVIATION_INTEGRATION_G4,Maritim: Integrasi Penerbangan Generasi 4,technology,naval_technology,aviation_integration,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_AVIATION_INTEGRATION_G3
+P29_TECH_NAVAL_LOGISTICS_G1,Maritim: Logistik Generasi 1,technology,naval_technology,logistics,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_LOGISTICS_G2,Maritim: Logistik Generasi 2,technology,naval_technology,logistics,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_LOGISTICS_G1
+P29_TECH_NAVAL_LOGISTICS_G3,Maritim: Logistik Generasi 3,technology,naval_technology,logistics,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_LOGISTICS_G2
+P29_TECH_NAVAL_LOGISTICS_G4,Maritim: Logistik Generasi 4,technology,naval_technology,logistics,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_LOGISTICS_G3
+P29_TECH_NAVAL_UNDERSEA_G1,Maritim: Bawah Laut Generasi 1,technology,naval_technology,undersea,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_NAVAL_UNDERSEA_G2,Maritim: Bawah Laut Generasi 2,technology,naval_technology,undersea,,,2,,10,,planned_runtime_technology,False,,P29_TECH_NAVAL_UNDERSEA_G1
+P29_TECH_NAVAL_UNDERSEA_G3,Maritim: Bawah Laut Generasi 3,technology,naval_technology,undersea,,,3,,20,,planned_runtime_technology,False,,P29_TECH_NAVAL_UNDERSEA_G2
+P29_TECH_NAVAL_UNDERSEA_G4,Maritim: Bawah Laut Generasi 4,technology,naval_technology,undersea,,,4,,30,,planned_runtime_technology,False,,P29_TECH_NAVAL_UNDERSEA_G3
+P29_TECH_LAND_PROTECTION_G1,Darat: Perlindungan Generasi 1,technology,land_technology,protection,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_PROTECTION_G2,Darat: Perlindungan Generasi 2,technology,land_technology,protection,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_PROTECTION_G1
+P29_TECH_LAND_PROTECTION_G3,Darat: Perlindungan Generasi 3,technology,land_technology,protection,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_PROTECTION_G2
+P29_TECH_LAND_PROTECTION_G4,Darat: Perlindungan Generasi 4,technology,land_technology,protection,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_PROTECTION_G3
+P29_TECH_LAND_MOBILITY_G1,Darat: Mobilitas Generasi 1,technology,land_technology,mobility,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_MOBILITY_G2,Darat: Mobilitas Generasi 2,technology,land_technology,mobility,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_MOBILITY_G1
+P29_TECH_LAND_MOBILITY_G3,Darat: Mobilitas Generasi 3,technology,land_technology,mobility,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_MOBILITY_G2
+P29_TECH_LAND_MOBILITY_G4,Darat: Mobilitas Generasi 4,technology,land_technology,mobility,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_MOBILITY_G3
+P29_TECH_LAND_FIREPOWER_G1,Darat: Daya Tembak Generasi 1,technology,land_technology,firepower,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_FIREPOWER_G2,Darat: Daya Tembak Generasi 2,technology,land_technology,firepower,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_FIREPOWER_G1
+P29_TECH_LAND_FIREPOWER_G3,Darat: Daya Tembak Generasi 3,technology,land_technology,firepower,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_FIREPOWER_G2
+P29_TECH_LAND_FIREPOWER_G4,Darat: Daya Tembak Generasi 4,technology,land_technology,firepower,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_FIREPOWER_G3
+P29_TECH_LAND_SENSORS_G1,Darat: Fusi Sensor Generasi 1,technology,land_technology,sensors,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_SENSORS_G2,Darat: Fusi Sensor Generasi 2,technology,land_technology,sensors,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_SENSORS_G1
+P29_TECH_LAND_SENSORS_G3,Darat: Fusi Sensor Generasi 3,technology,land_technology,sensors,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_SENSORS_G2
+P29_TECH_LAND_SENSORS_G4,Darat: Fusi Sensor Generasi 4,technology,land_technology,sensors,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_SENSORS_G3
+P29_TECH_LAND_AUTONOMY_G1,Darat: Otonomi Generasi 1,technology,land_technology,autonomy,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_AUTONOMY_G2,Darat: Otonomi Generasi 2,technology,land_technology,autonomy,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_AUTONOMY_G1
+P29_TECH_LAND_AUTONOMY_G3,Darat: Otonomi Generasi 3,technology,land_technology,autonomy,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_AUTONOMY_G2
+P29_TECH_LAND_AUTONOMY_G4,Darat: Otonomi Generasi 4,technology,land_technology,autonomy,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_AUTONOMY_G3
+P29_TECH_LAND_LOGISTICS_G1,Darat: Logistik Generasi 1,technology,land_technology,logistics,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_LAND_LOGISTICS_G2,Darat: Logistik Generasi 2,technology,land_technology,logistics,,,2,,10,,planned_runtime_technology,False,,P29_TECH_LAND_LOGISTICS_G1
+P29_TECH_LAND_LOGISTICS_G3,Darat: Logistik Generasi 3,technology,land_technology,logistics,,,3,,20,,planned_runtime_technology,False,,P29_TECH_LAND_LOGISTICS_G2
+P29_TECH_LAND_LOGISTICS_G4,Darat: Logistik Generasi 4,technology,land_technology,logistics,,,4,,30,,planned_runtime_technology,False,,P29_TECH_LAND_LOGISTICS_G3
+P29_TECH_AIR_AIRFRAME_G1,Dirgantara: Rangka Pesawat Generasi 1,technology,air_technology,airframe,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_AIRFRAME_G2,Dirgantara: Rangka Pesawat Generasi 2,technology,air_technology,airframe,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_AIRFRAME_G1
+P29_TECH_AIR_AIRFRAME_G3,Dirgantara: Rangka Pesawat Generasi 3,technology,air_technology,airframe,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_AIRFRAME_G2
+P29_TECH_AIR_AIRFRAME_G4,Dirgantara: Rangka Pesawat Generasi 4,technology,air_technology,airframe,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_AIRFRAME_G3
+P29_TECH_AIR_PROPULSION_G1,Dirgantara: Propulsi Generasi 1,technology,air_technology,propulsion,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_PROPULSION_G2,Dirgantara: Propulsi Generasi 2,technology,air_technology,propulsion,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_PROPULSION_G1
+P29_TECH_AIR_PROPULSION_G3,Dirgantara: Propulsi Generasi 3,technology,air_technology,propulsion,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_PROPULSION_G2
+P29_TECH_AIR_PROPULSION_G4,Dirgantara: Propulsi Generasi 4,technology,air_technology,propulsion,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_PROPULSION_G3
+P29_TECH_AIR_AVIONICS_G1,Dirgantara: Avionik Generasi 1,technology,air_technology,avionics,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_AVIONICS_G2,Dirgantara: Avionik Generasi 2,technology,air_technology,avionics,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_AVIONICS_G1
+P29_TECH_AIR_AVIONICS_G3,Dirgantara: Avionik Generasi 3,technology,air_technology,avionics,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_AVIONICS_G2
+P29_TECH_AIR_AVIONICS_G4,Dirgantara: Avionik Generasi 4,technology,air_technology,avionics,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_AVIONICS_G3
+P29_TECH_AIR_AUTONOMY_G1,Dirgantara: Otonomi Generasi 1,technology,air_technology,autonomy,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_AUTONOMY_G2,Dirgantara: Otonomi Generasi 2,technology,air_technology,autonomy,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_AUTONOMY_G1
+P29_TECH_AIR_AUTONOMY_G3,Dirgantara: Otonomi Generasi 3,technology,air_technology,autonomy,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_AUTONOMY_G2
+P29_TECH_AIR_AUTONOMY_G4,Dirgantara: Otonomi Generasi 4,technology,air_technology,autonomy,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_AUTONOMY_G3
+P29_TECH_AIR_ROTARY_G1,Dirgantara: Sayap Putar Generasi 1,technology,air_technology,rotary,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_ROTARY_G2,Dirgantara: Sayap Putar Generasi 2,technology,air_technology,rotary,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_ROTARY_G1
+P29_TECH_AIR_ROTARY_G3,Dirgantara: Sayap Putar Generasi 3,technology,air_technology,rotary,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_ROTARY_G2
+P29_TECH_AIR_ROTARY_G4,Dirgantara: Sayap Putar Generasi 4,technology,air_technology,rotary,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_ROTARY_G3
+P29_TECH_AIR_STRATEGIC_G1,Dirgantara: Strategis Generasi 1,technology,air_technology,strategic,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_AIR_STRATEGIC_G2,Dirgantara: Strategis Generasi 2,technology,air_technology,strategic,,,2,,10,,planned_runtime_technology,False,,P29_TECH_AIR_STRATEGIC_G1
+P29_TECH_AIR_STRATEGIC_G3,Dirgantara: Strategis Generasi 3,technology,air_technology,strategic,,,3,,20,,planned_runtime_technology,False,,P29_TECH_AIR_STRATEGIC_G2
+P29_TECH_AIR_STRATEGIC_G4,Dirgantara: Strategis Generasi 4,technology,air_technology,strategic,,,4,,30,,planned_runtime_technology,False,,P29_TECH_AIR_STRATEGIC_G3
+P29_TECH_WEAPON_SMALL_ARMS_G1,Persenjataan: Senjata Ringan Generasi 1,technology,weapon_technology,small_arms,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_WEAPON_SMALL_ARMS_G2,Persenjataan: Senjata Ringan Generasi 2,technology,weapon_technology,small_arms,,,2,,10,,planned_runtime_technology,False,,P29_TECH_WEAPON_SMALL_ARMS_G1
+P29_TECH_WEAPON_SMALL_ARMS_G3,Persenjataan: Senjata Ringan Generasi 3,technology,weapon_technology,small_arms,,,3,,20,,planned_runtime_technology,False,,P29_TECH_WEAPON_SMALL_ARMS_G2
+P29_TECH_WEAPON_SMALL_ARMS_G4,Persenjataan: Senjata Ringan Generasi 4,technology,weapon_technology,small_arms,,,4,,30,,planned_runtime_technology,False,,P29_TECH_WEAPON_SMALL_ARMS_G3
+P29_TECH_WEAPON_SUPPORT_G1,Persenjataan: Senjata Bantu Generasi 1,technology,weapon_technology,support,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_WEAPON_SUPPORT_G2,Persenjataan: Senjata Bantu Generasi 2,technology,weapon_technology,support,,,2,,10,,planned_runtime_technology,False,,P29_TECH_WEAPON_SUPPORT_G1
+P29_TECH_WEAPON_SUPPORT_G3,Persenjataan: Senjata Bantu Generasi 3,technology,weapon_technology,support,,,3,,20,,planned_runtime_technology,False,,P29_TECH_WEAPON_SUPPORT_G2
+P29_TECH_WEAPON_SUPPORT_G4,Persenjataan: Senjata Bantu Generasi 4,technology,weapon_technology,support,,,4,,30,,planned_runtime_technology,False,,P29_TECH_WEAPON_SUPPORT_G3
+P29_TECH_WEAPON_ARTILLERY_G1,Persenjataan: Artileri Generasi 1,technology,weapon_technology,artillery,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_WEAPON_ARTILLERY_G2,Persenjataan: Artileri Generasi 2,technology,weapon_technology,artillery,,,2,,10,,planned_runtime_technology,False,,P29_TECH_WEAPON_ARTILLERY_G1
+P29_TECH_WEAPON_ARTILLERY_G3,Persenjataan: Artileri Generasi 3,technology,weapon_technology,artillery,,,3,,20,,planned_runtime_technology,False,,P29_TECH_WEAPON_ARTILLERY_G2
+P29_TECH_WEAPON_ARTILLERY_G4,Persenjataan: Artileri Generasi 4,technology,weapon_technology,artillery,,,4,,30,,planned_runtime_technology,False,,P29_TECH_WEAPON_ARTILLERY_G3
+P29_TECH_WEAPON_AIR_DEFENCE_G1,Persenjataan: Pertahanan Udara Generasi 1,technology,weapon_technology,air_defence,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_WEAPON_AIR_DEFENCE_G2,Persenjataan: Pertahanan Udara Generasi 2,technology,weapon_technology,air_defence,,,2,,10,,planned_runtime_technology,False,,P29_TECH_WEAPON_AIR_DEFENCE_G1
+P29_TECH_WEAPON_AIR_DEFENCE_G3,Persenjataan: Pertahanan Udara Generasi 3,technology,weapon_technology,air_defence,,,3,,20,,planned_runtime_technology,False,,P29_TECH_WEAPON_AIR_DEFENCE_G2
+P29_TECH_WEAPON_AIR_DEFENCE_G4,Persenjataan: Pertahanan Udara Generasi 4,technology,weapon_technology,air_defence,,,4,,30,,planned_runtime_technology,False,,P29_TECH_WEAPON_AIR_DEFENCE_G3
+P29_TECH_WEAPON_AUTONOMY_G1,Persenjataan: Otonomi Generasi 1,technology,weapon_technology,autonomy,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_WEAPON_AUTONOMY_G2,Persenjataan: Otonomi Generasi 2,technology,weapon_technology,autonomy,,,2,,10,,planned_runtime_technology,False,,P29_TECH_WEAPON_AUTONOMY_G1
+P29_TECH_WEAPON_AUTONOMY_G3,Persenjataan: Otonomi Generasi 3,technology,weapon_technology,autonomy,,,3,,20,,planned_runtime_technology,False,,P29_TECH_WEAPON_AUTONOMY_G2
+P29_TECH_WEAPON_AUTONOMY_G4,Persenjataan: Otonomi Generasi 4,technology,weapon_technology,autonomy,,,4,,30,,planned_runtime_technology,False,,P29_TECH_WEAPON_AUTONOMY_G3
+P29_TECH_MISSILE_PROPULSION_G1,Rudal: Propulsi Generasi 1,technology,missile_technology,propulsion,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_MISSILE_PROPULSION_G2,Rudal: Propulsi Generasi 2,technology,missile_technology,propulsion,,,2,,10,,planned_runtime_technology,False,,P29_TECH_MISSILE_PROPULSION_G1
+P29_TECH_MISSILE_PROPULSION_G3,Rudal: Propulsi Generasi 3,technology,missile_technology,propulsion,,,3,,20,,planned_runtime_technology,False,,P29_TECH_MISSILE_PROPULSION_G2
+P29_TECH_MISSILE_PROPULSION_G4,Rudal: Propulsi Generasi 4,technology,missile_technology,propulsion,,,4,,30,,planned_runtime_technology,False,,P29_TECH_MISSILE_PROPULSION_G3
+P29_TECH_MISSILE_TARGETING_NETWORKS_G1,Rudal: Jaringan Penjejakan Generasi 1,technology,missile_technology,targeting_networks,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_MISSILE_TARGETING_NETWORKS_G2,Rudal: Jaringan Penjejakan Generasi 2,technology,missile_technology,targeting_networks,,,2,,10,,planned_runtime_technology,False,,P29_TECH_MISSILE_TARGETING_NETWORKS_G1
+P29_TECH_MISSILE_TARGETING_NETWORKS_G3,Rudal: Jaringan Penjejakan Generasi 3,technology,missile_technology,targeting_networks,,,3,,20,,planned_runtime_technology,False,,P29_TECH_MISSILE_TARGETING_NETWORKS_G2
+P29_TECH_MISSILE_TARGETING_NETWORKS_G4,Rudal: Jaringan Penjejakan Generasi 4,technology,missile_technology,targeting_networks,,,4,,30,,planned_runtime_technology,False,,P29_TECH_MISSILE_TARGETING_NETWORKS_G3
+P29_TECH_MISSILE_STRATEGIC_G1,Rudal: Strategis Generasi 1,technology,missile_technology,strategic,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_MISSILE_STRATEGIC_G2,Rudal: Strategis Generasi 2,technology,missile_technology,strategic,,,2,,10,,planned_runtime_technology,False,,P29_TECH_MISSILE_STRATEGIC_G1
+P29_TECH_MISSILE_STRATEGIC_G3,Rudal: Strategis Generasi 3,technology,missile_technology,strategic,,,3,,20,,planned_runtime_technology,False,,P29_TECH_MISSILE_STRATEGIC_G2
+P29_TECH_MISSILE_STRATEGIC_G4,Rudal: Strategis Generasi 4,technology,missile_technology,strategic,,,4,,30,,planned_runtime_technology,False,,P29_TECH_MISSILE_STRATEGIC_G3
+P29_TECH_MISSILE_INTERCEPTION_G1,Rudal: Pencegatan Generasi 1,technology,missile_technology,interception,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_MISSILE_INTERCEPTION_G2,Rudal: Pencegatan Generasi 2,technology,missile_technology,interception,,,2,,10,,planned_runtime_technology,False,,P29_TECH_MISSILE_INTERCEPTION_G1
+P29_TECH_MISSILE_INTERCEPTION_G3,Rudal: Pencegatan Generasi 3,technology,missile_technology,interception,,,3,,20,,planned_runtime_technology,False,,P29_TECH_MISSILE_INTERCEPTION_G2
+P29_TECH_MISSILE_INTERCEPTION_G4,Rudal: Pencegatan Generasi 4,technology,missile_technology,interception,,,4,,30,,planned_runtime_technology,False,,P29_TECH_MISSILE_INTERCEPTION_G3
+P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G1,Antariksa: Infrastruktur Peluncuran Generasi 1,technology,space_technology,launch_infrastructure,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G2,Antariksa: Infrastruktur Peluncuran Generasi 2,technology,space_technology,launch_infrastructure,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G1
+P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G3,Antariksa: Infrastruktur Peluncuran Generasi 3,technology,space_technology,launch_infrastructure,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G2
+P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G4,Antariksa: Infrastruktur Peluncuran Generasi 4,technology,space_technology,launch_infrastructure,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_LAUNCH_INFRASTRUCTURE_G3
+P29_TECH_SPACE_REUSABLE_SPACECRAFT_G1,Antariksa: Wahana Pakai Ulang Generasi 1,technology,space_technology,reusable_spacecraft,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_REUSABLE_SPACECRAFT_G2,Antariksa: Wahana Pakai Ulang Generasi 2,technology,space_technology,reusable_spacecraft,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_REUSABLE_SPACECRAFT_G1
+P29_TECH_SPACE_REUSABLE_SPACECRAFT_G3,Antariksa: Wahana Pakai Ulang Generasi 3,technology,space_technology,reusable_spacecraft,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_REUSABLE_SPACECRAFT_G2
+P29_TECH_SPACE_REUSABLE_SPACECRAFT_G4,Antariksa: Wahana Pakai Ulang Generasi 4,technology,space_technology,reusable_spacecraft,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_REUSABLE_SPACECRAFT_G3
+P29_TECH_SPACE_ORBITAL_LOGISTICS_G1,Antariksa: Logistik Orbit Generasi 1,technology,space_technology,orbital_logistics,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_ORBITAL_LOGISTICS_G2,Antariksa: Logistik Orbit Generasi 2,technology,space_technology,orbital_logistics,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_LOGISTICS_G1
+P29_TECH_SPACE_ORBITAL_LOGISTICS_G3,Antariksa: Logistik Orbit Generasi 3,technology,space_technology,orbital_logistics,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_LOGISTICS_G2
+P29_TECH_SPACE_ORBITAL_LOGISTICS_G4,Antariksa: Logistik Orbit Generasi 4,technology,space_technology,orbital_logistics,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_LOGISTICS_G3
+P29_TECH_SPACE_ORBITAL_SERVICING_G1,Antariksa: Servis Orbit Generasi 1,technology,space_technology,orbital_servicing,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_ORBITAL_SERVICING_G2,Antariksa: Servis Orbit Generasi 2,technology,space_technology,orbital_servicing,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_SERVICING_G1
+P29_TECH_SPACE_ORBITAL_SERVICING_G3,Antariksa: Servis Orbit Generasi 3,technology,space_technology,orbital_servicing,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_SERVICING_G2
+P29_TECH_SPACE_ORBITAL_SERVICING_G4,Antariksa: Servis Orbit Generasi 4,technology,space_technology,orbital_servicing,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_SERVICING_G3
+P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G1,Antariksa: Wahana Otonom Generasi 1,technology,space_technology,autonomous_spacecraft,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G2,Antariksa: Wahana Otonom Generasi 2,technology,space_technology,autonomous_spacecraft,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G1
+P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G3,Antariksa: Wahana Otonom Generasi 3,technology,space_technology,autonomous_spacecraft,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G2
+P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G4,Antariksa: Wahana Otonom Generasi 4,technology,space_technology,autonomous_spacecraft,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_AUTONOMOUS_SPACECRAFT_G3
+P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G1,Antariksa: Sistem Stasiun Antariksa Generasi 1,technology,space_technology,space_station_systems,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G2,Antariksa: Sistem Stasiun Antariksa Generasi 2,technology,space_technology,space_station_systems,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G1
+P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G3,Antariksa: Sistem Stasiun Antariksa Generasi 3,technology,space_technology,space_station_systems,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G2
+P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G4,Antariksa: Sistem Stasiun Antariksa Generasi 4,technology,space_technology,space_station_systems,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_STATION_SYSTEMS_G3
+P29_TECH_SPACE_LONG_DURATION_HABITATION_G1,Antariksa: Hunian Jangka Panjang Generasi 1,technology,space_technology,long_duration_habitation,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_LONG_DURATION_HABITATION_G2,Antariksa: Hunian Jangka Panjang Generasi 2,technology,space_technology,long_duration_habitation,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_LONG_DURATION_HABITATION_G1
+P29_TECH_SPACE_LONG_DURATION_HABITATION_G3,Antariksa: Hunian Jangka Panjang Generasi 3,technology,space_technology,long_duration_habitation,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_LONG_DURATION_HABITATION_G2
+P29_TECH_SPACE_LONG_DURATION_HABITATION_G4,Antariksa: Hunian Jangka Panjang Generasi 4,technology,space_technology,long_duration_habitation,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_LONG_DURATION_HABITATION_G3
+P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G1,Antariksa: Angkutan Kargo Antariksa Generasi 1,technology,space_technology,space_cargo_transport,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G2,Antariksa: Angkutan Kargo Antariksa Generasi 2,technology,space_technology,space_cargo_transport,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G1
+P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G3,Antariksa: Angkutan Kargo Antariksa Generasi 3,technology,space_technology,space_cargo_transport,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G2
+P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G4,Antariksa: Angkutan Kargo Antariksa Generasi 4,technology,space_technology,space_cargo_transport,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_CARGO_TRANSPORT_G3
+P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G1,Antariksa: Wahana Strategis Generasi 1,technology,space_technology,strategic_spacecraft,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G2,Antariksa: Wahana Strategis Generasi 2,technology,space_technology,strategic_spacecraft,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G1
+P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G3,Antariksa: Wahana Strategis Generasi 3,technology,space_technology,strategic_spacecraft,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G2
+P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G4,Antariksa: Wahana Strategis Generasi 4,technology,space_technology,strategic_spacecraft,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_SPACECRAFT_G3
+P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G1,Antariksa: Komando Armada Orbit Generasi 1,technology,space_technology,orbital_fleet_command,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G2,Antariksa: Komando Armada Orbit Generasi 2,technology,space_technology,orbital_fleet_command,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G1
+P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G3,Antariksa: Komando Armada Orbit Generasi 3,technology,space_technology,orbital_fleet_command,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G2
+P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G4,Antariksa: Komando Armada Orbit Generasi 4,technology,space_technology,orbital_fleet_command,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_ORBITAL_FLEET_COMMAND_G3
+P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G1,Antariksa: Observasi Antariksa Lanjut Generasi 1,technology,space_technology,advanced_space_observation,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G2,Antariksa: Observasi Antariksa Lanjut Generasi 2,technology,space_technology,advanced_space_observation,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G1
+P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G3,Antariksa: Observasi Antariksa Lanjut Generasi 3,technology,space_technology,advanced_space_observation,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G2
+P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G4,Antariksa: Observasi Antariksa Lanjut Generasi 4,technology,space_technology,advanced_space_observation,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_ADVANCED_SPACE_OBSERVATION_G3
+P29_TECH_SPACE_SPACE_COMMUNICATION_G1,Antariksa: Komunikasi Antariksa Generasi 1,technology,space_technology,space_communication,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_COMMUNICATION_G2,Antariksa: Komunikasi Antariksa Generasi 2,technology,space_technology,space_communication,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_COMMUNICATION_G1
+P29_TECH_SPACE_SPACE_COMMUNICATION_G3,Antariksa: Komunikasi Antariksa Generasi 3,technology,space_technology,space_communication,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_COMMUNICATION_G2
+P29_TECH_SPACE_SPACE_COMMUNICATION_G4,Antariksa: Komunikasi Antariksa Generasi 4,technology,space_technology,space_communication,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_COMMUNICATION_G3
+P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G1,Antariksa: Industrialisasi Antariksa Generasi 1,technology,space_technology,space_industrialization,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G2,Antariksa: Industrialisasi Antariksa Generasi 2,technology,space_technology,space_industrialization,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G1
+P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G3,Antariksa: Industrialisasi Antariksa Generasi 3,technology,space_technology,space_industrialization,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G2
+P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G4,Antariksa: Industrialisasi Antariksa Generasi 4,technology,space_technology,space_industrialization,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INDUSTRIALIZATION_G3
+P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G1,Antariksa: Infrastruktur Antariksa Generasi 1,technology,space_technology,space_infrastructure,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2,Antariksa: Infrastruktur Antariksa Generasi 2,technology,space_technology,space_infrastructure,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G1
+P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3,Antariksa: Infrastruktur Antariksa Generasi 3,technology,space_technology,space_infrastructure,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G2
+P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G4,Antariksa: Infrastruktur Antariksa Generasi 4,technology,space_technology,space_infrastructure,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_INFRASTRUCTURE_G3
+P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G1,Antariksa: Infrastruktur Bulan Generasi 1,technology,space_technology,lunar_infrastructure,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G2,Antariksa: Infrastruktur Bulan Generasi 2,technology,space_technology,lunar_infrastructure,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G1
+P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G3,Antariksa: Infrastruktur Bulan Generasi 3,technology,space_technology,lunar_infrastructure,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G2
+P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G4,Antariksa: Infrastruktur Bulan Generasi 4,technology,space_technology,lunar_infrastructure,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_LUNAR_INFRASTRUCTURE_G3
+P29_TECH_SPACE_MARS_INFRASTRUCTURE_G1,Antariksa: Infrastruktur Mars Generasi 1,technology,space_technology,mars_infrastructure,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_MARS_INFRASTRUCTURE_G2,Antariksa: Infrastruktur Mars Generasi 2,technology,space_technology,mars_infrastructure,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_MARS_INFRASTRUCTURE_G1
+P29_TECH_SPACE_MARS_INFRASTRUCTURE_G3,Antariksa: Infrastruktur Mars Generasi 3,technology,space_technology,mars_infrastructure,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_MARS_INFRASTRUCTURE_G2
+P29_TECH_SPACE_MARS_INFRASTRUCTURE_G4,Antariksa: Infrastruktur Mars Generasi 4,technology,space_technology,mars_infrastructure,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_MARS_INFRASTRUCTURE_G3
+P29_TECH_SPACE_SPACE_SECURITY_G1,Antariksa: Keamanan Antariksa Generasi 1,technology,space_technology,space_security,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_SPACE_SECURITY_G2,Antariksa: Keamanan Antariksa Generasi 2,technology,space_technology,space_security,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_SECURITY_G1
+P29_TECH_SPACE_SPACE_SECURITY_G3,Antariksa: Keamanan Antariksa Generasi 3,technology,space_technology,space_security,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_SECURITY_G2
+P29_TECH_SPACE_SPACE_SECURITY_G4,Antariksa: Keamanan Antariksa Generasi 4,technology,space_technology,space_security,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_SPACE_SECURITY_G3
+P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G1,Antariksa: Operasi Orbit Strategis Generasi 1,technology,space_technology,strategic_orbital_operations,,,1,,3,,planned_runtime_technology,False,,
+P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G2,Antariksa: Operasi Orbit Strategis Generasi 2,technology,space_technology,strategic_orbital_operations,,,2,,10,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G1
+P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G3,Antariksa: Operasi Orbit Strategis Generasi 3,technology,space_technology,strategic_orbital_operations,,,3,,20,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G2
+P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G4,Antariksa: Operasi Orbit Strategis Generasi 4,technology,space_technology,strategic_orbital_operations,,,4,,30,,planned_runtime_technology,False,,P29_TECH_SPACE_STRATEGIC_ORBITAL_OPERATIONS_G3

@@ -5,7 +5,7 @@
 # shared between active fronts by weight. The AI still fights every battle. Consumed by tools/p29/gen_campaign.py.
 
 landings:
-  enabled: false                 # Addendum 03 §3.2: no unit creation on distant enemy territory (teleport) - kept for reference
+  enabled: true                  # USER DECISION 2026-11-22 'Mothership penuh (seperti BT1)': exception to Addendum 03 §3.2 (ADR-019)
   min_tier: 2                    # regional war or worse (mobilisation engine tier)
   base_per_month: 10             # canon 5 motherships x 2 sorties per month
   max_per_month: 20              # p29_motherships_built (motherships launched during war) x 2, capped
@@ -68,11 +68,12 @@ fronts:
 # the division is removed at home (destroy_unit) and re-raised abroad (occupied enemy state of the active phase,
 # else any occupied foreign state, else a beachhead) with most of its equipment; the rest refills 1:1 from stockpile.
 sealift:
-  enabled: false                 # Addendum 03 §3.2: destroy-at-home / re-raise-abroad is teleportation - replaced by staging + native invasions. Also unsafe: the engine has no owner trigger in division (UNIT) scope, `tag = INS` is invalid there (error.log 2026-11-22)
+  enabled: true                  # USER DECISION 2026-11-22 (ADR-019); owner-safe: divisions_in_state + delete_unit (country scope), no UNIT-scope owner check
   min_phase: 2
   pile_threshold: 20            # divisions in one home state before the sealift takes the excess
   capital_threshold: 40         # capital state keeps a larger garrison
-  per_state_per_month: 10
+  keep_garrison: 6               # divisions re-raised at home in a lifted state
+  garrison_template: "Divisi Infanteri Mekanis"
   start_equipment_factor: 0.7
   start_experience_factor: 0.3
 
@@ -84,7 +85,7 @@ enemy_targeting:
 
 # Addendum 03 (2026-11-22): native-mechanics expeditionary warfare (replaces landings/sealift above)
 expeditionary:
-  staging: true                  # corps divisions are raised at the home port facing an active front (then move by native transport)
+  staging: false                 # corps divisions are raised at the home port facing an active front (then move by native transport)
   buffer_share: 0.0              # share of all armies the AI keeps buffered at the staging ports of active fronts (put_unit_buffers)
   invasion_dominance_weight: 150   # W04 g/h: naval supremacy along invasion paths (was 30)
   naval_dominance_value: 100       # naval_dominance on the 6 sea regions nearest to each active front and its staging port

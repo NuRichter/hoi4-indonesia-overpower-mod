@@ -36,6 +36,8 @@ STEPS = [
     ("neutralize_vanilla_events.py", "vanilla event guards"),
     ("build_media.py", "event pictures"),
     ("build_music.py", "music station"),
+    ("p29/catalogue/generate.py", "Garuda equipment catalogue Layer A (Addendum 04)"),
+    ("p29/catalogue/validate.py", "catalogue validation N01-T01 + integrity"),
     ("p29/gen_campaign.py", "Rencana Kampanye: staged theatres, mothership landings, phase AI strategies"),
     ("p29/gen_neo_nusantara.py", "Penyatuan Neo Nusantara (MAL, BRN, PHI, TML, PNG)"),
     ("p29/gen_ui_modern.py", "modern loading screens / bookmark pictures (public-domain photos)"),

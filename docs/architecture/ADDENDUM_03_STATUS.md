@@ -71,6 +71,14 @@ fixed Indo-Pacific coalition hook (W04) and repeats.
 Native HOI4 AI ships roughly 100-300 divisions overseas per year whatever the army size. For comparison the
 (now disabled, Addendum 03 §3.2) scripted landings reached a Philippine capitulation within a year (BT1).
 
+### User decision: full mothership deployment (ADR-019) - W04 i/j
+| Runs | Divisions abroad (avg share) | Capitulated within 1 year | Australia | USA | Speed |
+|---|---|---|---|---|---|
+| c/d native | 28-29 % (243-289) | none | 11-14 % | 0 % | 65-66 |
+| i/j mothership (108 landings, 550-820 divisions sealifted) | 79 % (1,174-1,244) | Japan, Korea, Philippines in both runs; Australia in run i | 100 % / 12.5 % | 6.6 % / 5.6 % | 56-62 |
+Known issue: 7 `create_unit ... Province is Impassible` in run i (target state with impassable provinces; those
+divisions are not raised).
+
 ## Compliance decisions taken immediately
 | Requirement | Previous implementation | Decision |
 |---|---|---|

@@ -1,0 +1,1001 @@
+equipment_id,name,domain,category,family,block,configuration,generation,introduction_year,technology_horizon_years,production_category,runtime,is_buildable,upgrade_from,technology_prerequisites
+INS_WPN_PANAH_I_STD,Panah PANA-1S Standar,weapon,individual_weapon,PANAH,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_I_CARBINE,Panah PANA-1C Karabin,weapon,individual_weapon,PANAH,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_I_MARKSMAN,Panah PANA-1M Penembak Jitu,weapon,individual_weapon,PANAH,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_I_CQB,Panah PANA-1C Jarak Dekat,weapon,individual_weapon,PANAH,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_I_TRAINING,Panah PANA-1T Latihan,weapon,individual_weapon,PANAH,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_II_STD,Panah PANA-2S Standar,weapon,individual_weapon,PANAH,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANAH_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_II_CARBINE,Panah PANA-2C Karabin,weapon,individual_weapon,PANAH,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANAH_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_II_MARKSMAN,Panah PANA-2M Penembak Jitu,weapon,individual_weapon,PANAH,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANAH_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_II_CQB,Panah PANA-2C Jarak Dekat,weapon,individual_weapon,PANAH,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANAH_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PANAH_II_TRAINING,Panah PANA-2T Latihan,weapon,individual_weapon,PANAH,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANAH_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_I_STD,Gendewa GEND-1S Standar,weapon,individual_weapon,GENDEWA,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_I_CARBINE,Gendewa GEND-1C Karabin,weapon,individual_weapon,GENDEWA,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_I_MARKSMAN,Gendewa GEND-1M Penembak Jitu,weapon,individual_weapon,GENDEWA,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_I_CQB,Gendewa GEND-1C Jarak Dekat,weapon,individual_weapon,GENDEWA,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_I_TRAINING,Gendewa GEND-1T Latihan,weapon,individual_weapon,GENDEWA,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_II_STD,Gendewa GEND-2S Standar,weapon,individual_weapon,GENDEWA,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GENDEW_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_II_CARBINE,Gendewa GEND-2C Karabin,weapon,individual_weapon,GENDEWA,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GENDEW_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_II_MARKSMAN,Gendewa GEND-2M Penembak Jitu,weapon,individual_weapon,GENDEWA,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GENDEW_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_II_CQB,Gendewa GEND-2C Jarak Dekat,weapon,individual_weapon,GENDEWA,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GENDEW_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GENDEW_II_TRAINING,Gendewa GEND-2T Latihan,weapon,individual_weapon,GENDEWA,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GENDEW_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_I_STD,Sumpit SUMP-1S Standar,weapon,individual_weapon,SUMPIT,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_I_CARBINE,Sumpit SUMP-1C Karabin,weapon,individual_weapon,SUMPIT,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_I_MARKSMAN,Sumpit SUMP-1M Penembak Jitu,weapon,individual_weapon,SUMPIT,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_I_CQB,Sumpit SUMP-1C Jarak Dekat,weapon,individual_weapon,SUMPIT,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_I_TRAINING,Sumpit SUMP-1T Latihan,weapon,individual_weapon,SUMPIT,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_II_STD,Sumpit SUMP-2S Standar,weapon,individual_weapon,SUMPIT,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SUMPIT_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_II_CARBINE,Sumpit SUMP-2C Karabin,weapon,individual_weapon,SUMPIT,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SUMPIT_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_II_MARKSMAN,Sumpit SUMP-2M Penembak Jitu,weapon,individual_weapon,SUMPIT,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SUMPIT_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_II_CQB,Sumpit SUMP-2C Jarak Dekat,weapon,individual_weapon,SUMPIT,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SUMPIT_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SUMPIT_II_TRAINING,Sumpit SUMP-2T Latihan,weapon,individual_weapon,SUMPIT,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SUMPIT_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_I_STD,Tulup TULU-1S Standar,weapon,individual_weapon,TULUP,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_I_CARBINE,Tulup TULU-1C Karabin,weapon,individual_weapon,TULUP,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_I_MARKSMAN,Tulup TULU-1M Penembak Jitu,weapon,individual_weapon,TULUP,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_I_CQB,Tulup TULU-1C Jarak Dekat,weapon,individual_weapon,TULUP,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_I_TRAINING,Tulup TULU-1T Latihan,weapon,individual_weapon,TULUP,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_II_STD,Tulup TULU-2S Standar,weapon,individual_weapon,TULUP,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TULUP_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_II_CARBINE,Tulup TULU-2C Karabin,weapon,individual_weapon,TULUP,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TULUP_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_II_MARKSMAN,Tulup TULU-2M Penembak Jitu,weapon,individual_weapon,TULUP,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TULUP_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_II_CQB,Tulup TULU-2C Jarak Dekat,weapon,individual_weapon,TULUP,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TULUP_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TULUP_II_TRAINING,Tulup TULU-2T Latihan,weapon,individual_weapon,TULUP,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TULUP_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_I_STD,Pisau Belati PISA-1S Standar,weapon,individual_weapon,PISAU-BELATI,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_I_CARBINE,Pisau Belati PISA-1C Karabin,weapon,individual_weapon,PISAU-BELATI,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_I_MARKSMAN,Pisau Belati PISA-1M Penembak Jitu,weapon,individual_weapon,PISAU-BELATI,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_I_CQB,Pisau Belati PISA-1C Jarak Dekat,weapon,individual_weapon,PISAU-BELATI,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_I_TRAINING,Pisau Belati PISA-1T Latihan,weapon,individual_weapon,PISAU-BELATI,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_II_STD,Pisau Belati PISA-2S Standar,weapon,individual_weapon,PISAU-BELATI,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PISAUB_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_II_CARBINE,Pisau Belati PISA-2C Karabin,weapon,individual_weapon,PISAU-BELATI,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PISAUB_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_II_MARKSMAN,Pisau Belati PISA-2M Penembak Jitu,weapon,individual_weapon,PISAU-BELATI,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PISAUB_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_II_CQB,Pisau Belati PISA-2C Jarak Dekat,weapon,individual_weapon,PISAU-BELATI,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PISAUB_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PISAUB_II_TRAINING,Pisau Belati PISA-2T Latihan,weapon,individual_weapon,PISAU-BELATI,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PISAUB_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_I_STD,Bayonet Nusa BAYO-1S Standar,weapon,individual_weapon,BAYONET-NUSA,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_I_CARBINE,Bayonet Nusa BAYO-1C Karabin,weapon,individual_weapon,BAYONET-NUSA,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_I_MARKSMAN,Bayonet Nusa BAYO-1M Penembak Jitu,weapon,individual_weapon,BAYONET-NUSA,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_I_CQB,Bayonet Nusa BAYO-1C Jarak Dekat,weapon,individual_weapon,BAYONET-NUSA,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_I_TRAINING,Bayonet Nusa BAYO-1T Latihan,weapon,individual_weapon,BAYONET-NUSA,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_II_STD,Bayonet Nusa BAYO-2S Standar,weapon,individual_weapon,BAYONET-NUSA,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAYONE_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_II_CARBINE,Bayonet Nusa BAYO-2C Karabin,weapon,individual_weapon,BAYONET-NUSA,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAYONE_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_II_MARKSMAN,Bayonet Nusa BAYO-2M Penembak Jitu,weapon,individual_weapon,BAYONET-NUSA,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAYONE_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_II_CQB,Bayonet Nusa BAYO-2C Jarak Dekat,weapon,individual_weapon,BAYONET-NUSA,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAYONE_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAYONE_II_TRAINING,Bayonet Nusa BAYO-2T Latihan,weapon,individual_weapon,BAYONET-NUSA,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAYONE_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_I_STD,Senjata Satria SENJ-1S Standar,weapon,individual_weapon,SENJATA-SATRIA,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_I_CARBINE,Senjata Satria SENJ-1C Karabin,weapon,individual_weapon,SENJATA-SATRIA,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_I_MARKSMAN,Senjata Satria SENJ-1M Penembak Jitu,weapon,individual_weapon,SENJATA-SATRIA,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_I_CQB,Senjata Satria SENJ-1C Jarak Dekat,weapon,individual_weapon,SENJATA-SATRIA,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_I_TRAINING,Senjata Satria SENJ-1T Latihan,weapon,individual_weapon,SENJATA-SATRIA,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_II_STD,Senjata Satria SENJ-2S Standar,weapon,individual_weapon,SENJATA-SATRIA,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENJAT_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_II_CARBINE,Senjata Satria SENJ-2C Karabin,weapon,individual_weapon,SENJATA-SATRIA,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENJAT_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_II_MARKSMAN,Senjata Satria SENJ-2M Penembak Jitu,weapon,individual_weapon,SENJATA-SATRIA,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENJAT_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_II_CQB,Senjata Satria SENJ-2C Jarak Dekat,weapon,individual_weapon,SENJATA-SATRIA,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENJAT_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENJAT_II_TRAINING,Senjata Satria SENJ-2T Latihan,weapon,individual_weapon,SENJATA-SATRIA,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENJAT_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_I_STD,Perisai PERI-1S Standar,weapon,individual_weapon,PERISAI,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_I_CARBINE,Perisai PERI-1C Karabin,weapon,individual_weapon,PERISAI,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_I_MARKSMAN,Perisai PERI-1M Penembak Jitu,weapon,individual_weapon,PERISAI,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_I_CQB,Perisai PERI-1C Jarak Dekat,weapon,individual_weapon,PERISAI,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_I_TRAINING,Perisai PERI-1T Latihan,weapon,individual_weapon,PERISAI,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_II_STD,Perisai PERI-2S Standar,weapon,individual_weapon,PERISAI,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PERISA_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_II_CARBINE,Perisai PERI-2C Karabin,weapon,individual_weapon,PERISAI,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PERISA_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_II_MARKSMAN,Perisai PERI-2M Penembak Jitu,weapon,individual_weapon,PERISAI,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PERISA_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_II_CQB,Perisai PERI-2C Jarak Dekat,weapon,individual_weapon,PERISAI,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PERISA_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PERISA_II_TRAINING,Perisai PERI-2T Latihan,weapon,individual_weapon,PERISAI,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PERISA_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_I_STD,Tameng TAME-1S Standar,weapon,individual_weapon,TAMENG,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_I_CARBINE,Tameng TAME-1C Karabin,weapon,individual_weapon,TAMENG,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_I_MARKSMAN,Tameng TAME-1M Penembak Jitu,weapon,individual_weapon,TAMENG,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_I_CQB,Tameng TAME-1C Jarak Dekat,weapon,individual_weapon,TAMENG,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_I_TRAINING,Tameng TAME-1T Latihan,weapon,individual_weapon,TAMENG,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_II_STD,Tameng TAME-2S Standar,weapon,individual_weapon,TAMENG,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMENG_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_II_CARBINE,Tameng TAME-2C Karabin,weapon,individual_weapon,TAMENG,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMENG_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_II_MARKSMAN,Tameng TAME-2M Penembak Jitu,weapon,individual_weapon,TAMENG,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMENG_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_II_CQB,Tameng TAME-2C Jarak Dekat,weapon,individual_weapon,TAMENG,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMENG_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMENG_II_TRAINING,Tameng TAME-2T Latihan,weapon,individual_weapon,TAMENG,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMENG_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_I_STD,Zirah ZIRA-1S Standar,weapon,individual_weapon,ZIRAH,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_I_CARBINE,Zirah ZIRA-1C Karabin,weapon,individual_weapon,ZIRAH,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_I_MARKSMAN,Zirah ZIRA-1M Penembak Jitu,weapon,individual_weapon,ZIRAH,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_I_CQB,Zirah ZIRA-1C Jarak Dekat,weapon,individual_weapon,ZIRAH,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_I_TRAINING,Zirah ZIRA-1T Latihan,weapon,individual_weapon,ZIRAH,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_II_STD,Zirah ZIRA-2S Standar,weapon,individual_weapon,ZIRAH,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ZIRAH_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_II_CARBINE,Zirah ZIRA-2C Karabin,weapon,individual_weapon,ZIRAH,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ZIRAH_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_II_MARKSMAN,Zirah ZIRA-2M Penembak Jitu,weapon,individual_weapon,ZIRAH,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ZIRAH_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_II_CQB,Zirah ZIRA-2C Jarak Dekat,weapon,individual_weapon,ZIRAH,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ZIRAH_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ZIRAH_II_TRAINING,Zirah ZIRA-2T Latihan,weapon,individual_weapon,ZIRAH,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ZIRAH_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_I_STD,Wiratama WIRA-1S Standar,weapon,individual_weapon,WIRATAMA,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_I_CARBINE,Wiratama WIRA-1C Karabin,weapon,individual_weapon,WIRATAMA,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_I_MARKSMAN,Wiratama WIRA-1M Penembak Jitu,weapon,individual_weapon,WIRATAMA,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_I_CQB,Wiratama WIRA-1C Jarak Dekat,weapon,individual_weapon,WIRATAMA,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_I_TRAINING,Wiratama WIRA-1T Latihan,weapon,individual_weapon,WIRATAMA,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_II_STD,Wiratama WIRA-2S Standar,weapon,individual_weapon,WIRATAMA,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIRATA_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_II_CARBINE,Wiratama WIRA-2C Karabin,weapon,individual_weapon,WIRATAMA,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIRATA_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_II_MARKSMAN,Wiratama WIRA-2M Penembak Jitu,weapon,individual_weapon,WIRATAMA,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIRATA_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_II_CQB,Wiratama WIRA-2C Jarak Dekat,weapon,individual_weapon,WIRATAMA,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIRATA_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIRATA_II_TRAINING,Wiratama WIRA-2T Latihan,weapon,individual_weapon,WIRATAMA,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIRATA_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_I_STD,Satria SATR-1S Standar,weapon,individual_weapon,SATRIA,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_I_CARBINE,Satria SATR-1C Karabin,weapon,individual_weapon,SATRIA,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_I_MARKSMAN,Satria SATR-1M Penembak Jitu,weapon,individual_weapon,SATRIA,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_I_CQB,Satria SATR-1C Jarak Dekat,weapon,individual_weapon,SATRIA,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_I_TRAINING,Satria SATR-1T Latihan,weapon,individual_weapon,SATRIA,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_II_STD,Satria SATR-2S Standar,weapon,individual_weapon,SATRIA,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SATRIA_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_II_CARBINE,Satria SATR-2C Karabin,weapon,individual_weapon,SATRIA,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SATRIA_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_II_MARKSMAN,Satria SATR-2M Penembak Jitu,weapon,individual_weapon,SATRIA,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SATRIA_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_II_CQB,Satria SATR-2C Jarak Dekat,weapon,individual_weapon,SATRIA,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SATRIA_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SATRIA_II_TRAINING,Satria SATR-2T Latihan,weapon,individual_weapon,SATRIA,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SATRIA_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_I_STD,Prajurit PRAJ-1S Standar,weapon,individual_weapon,PRAJURIT,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_I_CARBINE,Prajurit PRAJ-1C Karabin,weapon,individual_weapon,PRAJURIT,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_I_MARKSMAN,Prajurit PRAJ-1M Penembak Jitu,weapon,individual_weapon,PRAJURIT,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_I_CQB,Prajurit PRAJ-1C Jarak Dekat,weapon,individual_weapon,PRAJURIT,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_I_TRAINING,Prajurit PRAJ-1T Latihan,weapon,individual_weapon,PRAJURIT,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_II_STD,Prajurit PRAJ-2S Standar,weapon,individual_weapon,PRAJURIT,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PRAJUR_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_II_CARBINE,Prajurit PRAJ-2C Karabin,weapon,individual_weapon,PRAJURIT,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PRAJUR_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_II_MARKSMAN,Prajurit PRAJ-2M Penembak Jitu,weapon,individual_weapon,PRAJURIT,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PRAJUR_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_II_CQB,Prajurit PRAJ-2C Jarak Dekat,weapon,individual_weapon,PRAJURIT,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PRAJUR_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PRAJUR_II_TRAINING,Prajurit PRAJ-2T Latihan,weapon,individual_weapon,PRAJURIT,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PRAJUR_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_I_STD,Pendekar PEND-1S Standar,weapon,individual_weapon,PENDEKAR,I,Standar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_I_CARBINE,Pendekar PEND-1C Karabin,weapon,individual_weapon,PENDEKAR,I,Karabin,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_I_MARKSMAN,Pendekar PEND-1M Penembak Jitu,weapon,individual_weapon,PENDEKAR,I,Penembak Jitu,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_I_CQB,Pendekar PEND-1C Jarak Dekat,weapon,individual_weapon,PENDEKAR,I,Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_I_TRAINING,Pendekar PEND-1T Latihan,weapon,individual_weapon,PENDEKAR,I,Latihan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_II_STD,Pendekar PEND-2S Standar,weapon,individual_weapon,PENDEKAR,II,Standar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENDEK_I_STD,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_II_CARBINE,Pendekar PEND-2C Karabin,weapon,individual_weapon,PENDEKAR,II,Karabin,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENDEK_I_CARBINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_II_MARKSMAN,Pendekar PEND-2M Penembak Jitu,weapon,individual_weapon,PENDEKAR,II,Penembak Jitu,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENDEK_I_MARKSMAN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_II_CQB,Pendekar PEND-2C Jarak Dekat,weapon,individual_weapon,PENDEKAR,II,Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENDEK_I_CQB,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENDEK_II_TRAINING,Pendekar PEND-2T Latihan,weapon,individual_weapon,PENDEKAR,II,Latihan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENDEK_I_TRAINING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_I_LIGHT,Hulubalang HULU-1L Ringan,weapon,support_weapon,HULUBALANG,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_I_MEDIUM,Hulubalang HULU-1M Sedang,weapon,support_weapon,HULUBALANG,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_I_HEAVY,Hulubalang HULU-1H Berat,weapon,support_weapon,HULUBALANG,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_I_VEHICLE,Hulubalang HULU-1V Ranpur,weapon,support_weapon,HULUBALANG,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_I_REMOTE,Hulubalang HULU-1R Kendali Jarak Jauh,weapon,support_weapon,HULUBALANG,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_II_LIGHT,Hulubalang HULU-2L Ringan,weapon,support_weapon,HULUBALANG,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HULUBA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_II_MEDIUM,Hulubalang HULU-2M Sedang,weapon,support_weapon,HULUBALANG,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HULUBA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_II_HEAVY,Hulubalang HULU-2H Berat,weapon,support_weapon,HULUBALANG,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HULUBA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_II_VEHICLE,Hulubalang HULU-2V Ranpur,weapon,support_weapon,HULUBALANG,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HULUBA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_HULUBA_II_REMOTE,Hulubalang HULU-2R Kendali Jarak Jauh,weapon,support_weapon,HULUBALANG,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HULUBA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_I_LIGHT,Kesatria KESA-1L Ringan,weapon,support_weapon,KESATRIA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_I_MEDIUM,Kesatria KESA-1M Sedang,weapon,support_weapon,KESATRIA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_I_HEAVY,Kesatria KESA-1H Berat,weapon,support_weapon,KESATRIA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_I_VEHICLE,Kesatria KESA-1V Ranpur,weapon,support_weapon,KESATRIA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_I_REMOTE,Kesatria KESA-1R Kendali Jarak Jauh,weapon,support_weapon,KESATRIA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_II_LIGHT,Kesatria KESA-2L Ringan,weapon,support_weapon,KESATRIA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KESATR_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_II_MEDIUM,Kesatria KESA-2M Sedang,weapon,support_weapon,KESATRIA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KESATR_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_II_HEAVY,Kesatria KESA-2H Berat,weapon,support_weapon,KESATRIA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KESATR_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_II_VEHICLE,Kesatria KESA-2V Ranpur,weapon,support_weapon,KESATRIA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KESATR_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KESATR_II_REMOTE,Kesatria KESA-2R Kendali Jarak Jauh,weapon,support_weapon,KESATRIA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KESATR_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_I_LIGHT,Bhayangkara BHAY-1L Ringan,weapon,support_weapon,BHAYANGKARA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_I_MEDIUM,Bhayangkara BHAY-1M Sedang,weapon,support_weapon,BHAYANGKARA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_I_HEAVY,Bhayangkara BHAY-1H Berat,weapon,support_weapon,BHAYANGKARA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_I_VEHICLE,Bhayangkara BHAY-1V Ranpur,weapon,support_weapon,BHAYANGKARA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_I_REMOTE,Bhayangkara BHAY-1R Kendali Jarak Jauh,weapon,support_weapon,BHAYANGKARA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_II_LIGHT,Bhayangkara BHAY-2L Ringan,weapon,support_weapon,BHAYANGKARA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BHAYAN_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_II_MEDIUM,Bhayangkara BHAY-2M Sedang,weapon,support_weapon,BHAYANGKARA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BHAYAN_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_II_HEAVY,Bhayangkara BHAY-2H Berat,weapon,support_weapon,BHAYANGKARA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BHAYAN_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_II_VEHICLE,Bhayangkara BHAY-2V Ranpur,weapon,support_weapon,BHAYANGKARA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BHAYAN_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BHAYAN_II_REMOTE,Bhayangkara BHAY-2R Kendali Jarak Jauh,weapon,support_weapon,BHAYANGKARA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BHAYAN_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_I_LIGHT,Sapta Marga SAPT-1L Ringan,weapon,support_weapon,SAPTA-MARGA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_I_MEDIUM,Sapta Marga SAPT-1M Sedang,weapon,support_weapon,SAPTA-MARGA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_I_HEAVY,Sapta Marga SAPT-1H Berat,weapon,support_weapon,SAPTA-MARGA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_I_VEHICLE,Sapta Marga SAPT-1V Ranpur,weapon,support_weapon,SAPTA-MARGA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_I_REMOTE,Sapta Marga SAPT-1R Kendali Jarak Jauh,weapon,support_weapon,SAPTA-MARGA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_II_LIGHT,Sapta Marga SAPT-2L Ringan,weapon,support_weapon,SAPTA-MARGA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAPTAM_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_II_MEDIUM,Sapta Marga SAPT-2M Sedang,weapon,support_weapon,SAPTA-MARGA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAPTAM_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_II_HEAVY,Sapta Marga SAPT-2H Berat,weapon,support_weapon,SAPTA-MARGA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAPTAM_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_II_VEHICLE,Sapta Marga SAPT-2V Ranpur,weapon,support_weapon,SAPTA-MARGA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAPTAM_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SAPTAM_II_REMOTE,Sapta Marga SAPT-2R Kendali Jarak Jauh,weapon,support_weapon,SAPTA-MARGA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAPTAM_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_I_LIGHT,Braja BRAJ-1L Ringan,weapon,support_weapon,BRAJA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_I_MEDIUM,Braja BRAJ-1M Sedang,weapon,support_weapon,BRAJA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_I_HEAVY,Braja BRAJ-1H Berat,weapon,support_weapon,BRAJA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_I_VEHICLE,Braja BRAJ-1V Ranpur,weapon,support_weapon,BRAJA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_I_REMOTE,Braja BRAJ-1R Kendali Jarak Jauh,weapon,support_weapon,BRAJA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_II_LIGHT,Braja BRAJ-2L Ringan,weapon,support_weapon,BRAJA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAJA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_II_MEDIUM,Braja BRAJ-2M Sedang,weapon,support_weapon,BRAJA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAJA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_II_HEAVY,Braja BRAJ-2H Berat,weapon,support_weapon,BRAJA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAJA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_II_VEHICLE,Braja BRAJ-2V Ranpur,weapon,support_weapon,BRAJA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAJA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAJA_II_REMOTE,Braja BRAJ-2R Kendali Jarak Jauh,weapon,support_weapon,BRAJA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAJA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_I_LIGHT,Bajra BAJR-1L Ringan,weapon,support_weapon,BAJRA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_I_MEDIUM,Bajra BAJR-1M Sedang,weapon,support_weapon,BAJRA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_I_HEAVY,Bajra BAJR-1H Berat,weapon,support_weapon,BAJRA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_I_VEHICLE,Bajra BAJR-1V Ranpur,weapon,support_weapon,BAJRA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_I_REMOTE,Bajra BAJR-1R Kendali Jarak Jauh,weapon,support_weapon,BAJRA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_II_LIGHT,Bajra BAJR-2L Ringan,weapon,support_weapon,BAJRA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_II_MEDIUM,Bajra BAJR-2M Sedang,weapon,support_weapon,BAJRA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_II_HEAVY,Bajra BAJR-2H Berat,weapon,support_weapon,BAJRA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_II_VEHICLE,Bajra BAJR-2V Ranpur,weapon,support_weapon,BAJRA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRA_II_REMOTE,Bajra BAJR-2R Kendali Jarak Jauh,weapon,support_weapon,BAJRA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_I_LIGHT,Bajramusti BAJI-1L Ringan,weapon,support_weapon,BAJRAMUSTI,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_I_MEDIUM,Bajramusti BAJI-1M Sedang,weapon,support_weapon,BAJRAMUSTI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_I_HEAVY,Bajramusti BAJI-1H Berat,weapon,support_weapon,BAJRAMUSTI,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_I_VEHICLE,Bajramusti BAJI-1V Ranpur,weapon,support_weapon,BAJRAMUSTI,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_I_REMOTE,Bajramusti BAJI-1R Kendali Jarak Jauh,weapon,support_weapon,BAJRAMUSTI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_II_LIGHT,Bajramusti BAJI-2L Ringan,weapon,support_weapon,BAJRAMUSTI,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRAM_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_II_MEDIUM,Bajramusti BAJI-2M Sedang,weapon,support_weapon,BAJRAMUSTI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRAM_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_II_HEAVY,Bajramusti BAJI-2H Berat,weapon,support_weapon,BAJRAMUSTI,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRAM_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_II_VEHICLE,Bajramusti BAJI-2V Ranpur,weapon,support_weapon,BAJRAMUSTI,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRAM_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAJRAM_II_REMOTE,Bajramusti BAJI-2R Kendali Jarak Jauh,weapon,support_weapon,BAJRAMUSTI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAJRAM_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_I_LIGHT,Gada GADA-1L Ringan,weapon,support_weapon,GADA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_I_MEDIUM,Gada GADA-1M Sedang,weapon,support_weapon,GADA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_I_HEAVY,Gada GADA-1H Berat,weapon,support_weapon,GADA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_I_VEHICLE,Gada GADA-1V Ranpur,weapon,support_weapon,GADA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_I_REMOTE,Gada GADA-1R Kendali Jarak Jauh,weapon,support_weapon,GADA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_II_LIGHT,Gada GADA-2L Ringan,weapon,support_weapon,GADA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GADA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_II_MEDIUM,Gada GADA-2M Sedang,weapon,support_weapon,GADA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GADA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_II_HEAVY,Gada GADA-2H Berat,weapon,support_weapon,GADA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GADA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_II_VEHICLE,Gada GADA-2V Ranpur,weapon,support_weapon,GADA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GADA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GADA_II_REMOTE,Gada GADA-2R Kendali Jarak Jauh,weapon,support_weapon,GADA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GADA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_I_LIGHT,Godam GODA-1L Ringan,weapon,support_weapon,GODAM,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_I_MEDIUM,Godam GODA-1M Sedang,weapon,support_weapon,GODAM,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_I_HEAVY,Godam GODA-1H Berat,weapon,support_weapon,GODAM,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_I_VEHICLE,Godam GODA-1V Ranpur,weapon,support_weapon,GODAM,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_I_REMOTE,Godam GODA-1R Kendali Jarak Jauh,weapon,support_weapon,GODAM,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_II_LIGHT,Godam GODA-2L Ringan,weapon,support_weapon,GODAM,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GODAM_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_II_MEDIUM,Godam GODA-2M Sedang,weapon,support_weapon,GODAM,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GODAM_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_II_HEAVY,Godam GODA-2H Berat,weapon,support_weapon,GODAM,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GODAM_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_II_VEHICLE,Godam GODA-2V Ranpur,weapon,support_weapon,GODAM,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GODAM_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GODAM_II_REMOTE,Godam GODA-2R Kendali Jarak Jauh,weapon,support_weapon,GODAM,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GODAM_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_I_LIGHT,Palu Thor PALU-1L Ringan,weapon,support_weapon,PALU-THOR,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_I_MEDIUM,Palu Thor PALU-1M Sedang,weapon,support_weapon,PALU-THOR,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_I_HEAVY,Palu Thor PALU-1H Berat,weapon,support_weapon,PALU-THOR,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_I_VEHICLE,Palu Thor PALU-1V Ranpur,weapon,support_weapon,PALU-THOR,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_I_REMOTE,Palu Thor PALU-1R Kendali Jarak Jauh,weapon,support_weapon,PALU-THOR,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_II_LIGHT,Palu Thor PALU-2L Ringan,weapon,support_weapon,PALU-THOR,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PALUTH_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_II_MEDIUM,Palu Thor PALU-2M Sedang,weapon,support_weapon,PALU-THOR,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PALUTH_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_II_HEAVY,Palu Thor PALU-2H Berat,weapon,support_weapon,PALU-THOR,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PALUTH_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_II_VEHICLE,Palu Thor PALU-2V Ranpur,weapon,support_weapon,PALU-THOR,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PALUTH_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PALUTH_II_REMOTE,Palu Thor PALU-2R Kendali Jarak Jauh,weapon,support_weapon,PALU-THOR,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PALUTH_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_I_LIGHT,Alugora ALUG-1L Ringan,weapon,anti_armour,ALUGORA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_I_MEDIUM,Alugora ALUG-1M Sedang,weapon,anti_armour,ALUGORA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_I_HEAVY,Alugora ALUG-1H Berat,weapon,anti_armour,ALUGORA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_I_VEHICLE,Alugora ALUG-1V Ranpur,weapon,anti_armour,ALUGORA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_I_REMOTE,Alugora ALUG-1R Kendali Jarak Jauh,weapon,anti_armour,ALUGORA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_II_LIGHT,Alugora ALUG-2L Ringan,weapon,anti_armour,ALUGORA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ALUGOR_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_II_MEDIUM,Alugora ALUG-2M Sedang,weapon,anti_armour,ALUGORA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ALUGOR_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_II_HEAVY,Alugora ALUG-2H Berat,weapon,anti_armour,ALUGORA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ALUGOR_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_II_VEHICLE,Alugora ALUG-2V Ranpur,weapon,anti_armour,ALUGORA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ALUGOR_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ALUGOR_II_REMOTE,Alugora ALUG-2R Kendali Jarak Jauh,weapon,anti_armour,ALUGORA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ALUGOR_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_I_LIGHT,Nanggala NANG-1L Ringan,weapon,anti_armour,NANGGALA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_I_MEDIUM,Nanggala NANG-1M Sedang,weapon,anti_armour,NANGGALA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_I_HEAVY,Nanggala NANG-1H Berat,weapon,anti_armour,NANGGALA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_I_VEHICLE,Nanggala NANG-1V Ranpur,weapon,anti_armour,NANGGALA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_I_REMOTE,Nanggala NANG-1R Kendali Jarak Jauh,weapon,anti_armour,NANGGALA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_II_LIGHT,Nanggala NANG-2L Ringan,weapon,anti_armour,NANGGALA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NANGGA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_II_MEDIUM,Nanggala NANG-2M Sedang,weapon,anti_armour,NANGGALA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NANGGA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_II_HEAVY,Nanggala NANG-2H Berat,weapon,anti_armour,NANGGALA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NANGGA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_II_VEHICLE,Nanggala NANG-2V Ranpur,weapon,anti_armour,NANGGALA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NANGGA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NANGGA_II_REMOTE,Nanggala NANG-2R Kendali Jarak Jauh,weapon,anti_armour,NANGGALA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NANGGA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_I_LIGHT,Nenggala NENG-1L Ringan,weapon,anti_armour,NENGGALA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_I_MEDIUM,Nenggala NENG-1M Sedang,weapon,anti_armour,NENGGALA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_I_HEAVY,Nenggala NENG-1H Berat,weapon,anti_armour,NENGGALA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_I_VEHICLE,Nenggala NENG-1V Ranpur,weapon,anti_armour,NENGGALA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_I_REMOTE,Nenggala NENG-1R Kendali Jarak Jauh,weapon,anti_armour,NENGGALA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_II_LIGHT,Nenggala NENG-2L Ringan,weapon,anti_armour,NENGGALA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NENGGA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_II_MEDIUM,Nenggala NENG-2M Sedang,weapon,anti_armour,NENGGALA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NENGGA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_II_HEAVY,Nenggala NENG-2H Berat,weapon,anti_armour,NENGGALA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NENGGA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_II_VEHICLE,Nenggala NENG-2V Ranpur,weapon,anti_armour,NENGGALA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NENGGA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NENGGA_II_REMOTE,Nenggala NENG-2R Kendali Jarak Jauh,weapon,anti_armour,NENGGALA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NENGGA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_I_LIGHT,Kunta KUNT-1L Ringan,weapon,anti_armour,KUNTA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_I_MEDIUM,Kunta KUNT-1M Sedang,weapon,anti_armour,KUNTA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_I_HEAVY,Kunta KUNT-1H Berat,weapon,anti_armour,KUNTA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_I_VEHICLE,Kunta KUNT-1V Ranpur,weapon,anti_armour,KUNTA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_I_REMOTE,Kunta KUNT-1R Kendali Jarak Jauh,weapon,anti_armour,KUNTA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_II_LIGHT,Kunta KUNT-2L Ringan,weapon,anti_armour,KUNTA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUNTA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_II_MEDIUM,Kunta KUNT-2M Sedang,weapon,anti_armour,KUNTA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUNTA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_II_HEAVY,Kunta KUNT-2H Berat,weapon,anti_armour,KUNTA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUNTA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_II_VEHICLE,Kunta KUNT-2V Ranpur,weapon,anti_armour,KUNTA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUNTA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUNTA_II_REMOTE,Kunta KUNT-2R Kendali Jarak Jauh,weapon,anti_armour,KUNTA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUNTA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_I_LIGHT,Wijaya Danu WIJA-1L Ringan,weapon,anti_armour,WIJAYA-DANU,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_I_MEDIUM,Wijaya Danu WIJA-1M Sedang,weapon,anti_armour,WIJAYA-DANU,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_I_HEAVY,Wijaya Danu WIJA-1H Berat,weapon,anti_armour,WIJAYA-DANU,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_I_VEHICLE,Wijaya Danu WIJA-1V Ranpur,weapon,anti_armour,WIJAYA-DANU,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_I_REMOTE,Wijaya Danu WIJA-1R Kendali Jarak Jauh,weapon,anti_armour,WIJAYA-DANU,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_II_LIGHT,Wijaya Danu WIJA-2L Ringan,weapon,anti_armour,WIJAYA-DANU,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_II_MEDIUM,Wijaya Danu WIJA-2M Sedang,weapon,anti_armour,WIJAYA-DANU,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_II_HEAVY,Wijaya Danu WIJA-2H Berat,weapon,anti_armour,WIJAYA-DANU,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_II_VEHICLE,Wijaya Danu WIJA-2V Ranpur,weapon,anti_armour,WIJAYA-DANU,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYA_II_REMOTE,Wijaya Danu WIJA-2R Kendali Jarak Jauh,weapon,anti_armour,WIJAYA-DANU,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_I_LIGHT,Sarutama SARU-1L Ringan,weapon,anti_armour,SARUTAMA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_I_MEDIUM,Sarutama SARU-1M Sedang,weapon,anti_armour,SARUTAMA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_I_HEAVY,Sarutama SARU-1H Berat,weapon,anti_armour,SARUTAMA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_I_VEHICLE,Sarutama SARU-1V Ranpur,weapon,anti_armour,SARUTAMA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_I_REMOTE,Sarutama SARU-1R Kendali Jarak Jauh,weapon,anti_armour,SARUTAMA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_II_LIGHT,Sarutama SARU-2L Ringan,weapon,anti_armour,SARUTAMA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SARUTA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_II_MEDIUM,Sarutama SARU-2M Sedang,weapon,anti_armour,SARUTAMA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SARUTA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_II_HEAVY,Sarutama SARU-2H Berat,weapon,anti_armour,SARUTAMA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SARUTA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_II_VEHICLE,Sarutama SARU-2V Ranpur,weapon,anti_armour,SARUTAMA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SARUTA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SARUTA_II_REMOTE,Sarutama SARU-2R Kendali Jarak Jauh,weapon,anti_armour,SARUTAMA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SARUTA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_I_LIGHT,Bramastra BRAM-1L Ringan,weapon,anti_armour,BRAMASTRA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_I_MEDIUM,Bramastra BRAM-1M Sedang,weapon,anti_armour,BRAMASTRA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_I_HEAVY,Bramastra BRAM-1H Berat,weapon,anti_armour,BRAMASTRA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_I_VEHICLE,Bramastra BRAM-1V Ranpur,weapon,anti_armour,BRAMASTRA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_I_REMOTE,Bramastra BRAM-1R Kendali Jarak Jauh,weapon,anti_armour,BRAMASTRA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_II_LIGHT,Bramastra BRAM-2L Ringan,weapon,anti_armour,BRAMASTRA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAMAS_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_II_MEDIUM,Bramastra BRAM-2M Sedang,weapon,anti_armour,BRAMASTRA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAMAS_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_II_HEAVY,Bramastra BRAM-2H Berat,weapon,anti_armour,BRAMASTRA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAMAS_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_II_VEHICLE,Bramastra BRAM-2V Ranpur,weapon,anti_armour,BRAMASTRA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAMAS_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BRAMAS_II_REMOTE,Bramastra BRAM-2R Kendali Jarak Jauh,weapon,anti_armour,BRAMASTRA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BRAMAS_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_I_LIGHT,Nagasasra NAGA-1L Ringan,weapon,anti_armour,NAGASASRA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_I_MEDIUM,Nagasasra NAGA-1M Sedang,weapon,anti_armour,NAGASASRA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_I_HEAVY,Nagasasra NAGA-1H Berat,weapon,anti_armour,NAGASASRA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_I_VEHICLE,Nagasasra NAGA-1V Ranpur,weapon,anti_armour,NAGASASRA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_I_REMOTE,Nagasasra NAGA-1R Kendali Jarak Jauh,weapon,anti_armour,NAGASASRA,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_II_LIGHT,Nagasasra NAGA-2L Ringan,weapon,anti_armour,NAGASASRA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NAGASA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_II_MEDIUM,Nagasasra NAGA-2M Sedang,weapon,anti_armour,NAGASASRA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NAGASA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_II_HEAVY,Nagasasra NAGA-2H Berat,weapon,anti_armour,NAGASASRA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NAGASA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_II_VEHICLE,Nagasasra NAGA-2V Ranpur,weapon,anti_armour,NAGASASRA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NAGASA_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NAGASA_II_REMOTE,Nagasasra NAGA-2R Kendali Jarak Jauh,weapon,anti_armour,NAGASASRA,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NAGASA_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_I_LIGHT,Sabuk Inten SABU-1L Ringan,weapon,anti_armour,SABUK-INTEN,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_I_MEDIUM,Sabuk Inten SABU-1M Sedang,weapon,anti_armour,SABUK-INTEN,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_I_HEAVY,Sabuk Inten SABU-1H Berat,weapon,anti_armour,SABUK-INTEN,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_I_VEHICLE,Sabuk Inten SABU-1V Ranpur,weapon,anti_armour,SABUK-INTEN,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_I_REMOTE,Sabuk Inten SABU-1R Kendali Jarak Jauh,weapon,anti_armour,SABUK-INTEN,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_II_LIGHT,Sabuk Inten SABU-2L Ringan,weapon,anti_armour,SABUK-INTEN,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SABUKI_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_II_MEDIUM,Sabuk Inten SABU-2M Sedang,weapon,anti_armour,SABUK-INTEN,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SABUKI_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_II_HEAVY,Sabuk Inten SABU-2H Berat,weapon,anti_armour,SABUK-INTEN,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SABUKI_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_II_VEHICLE,Sabuk Inten SABU-2V Ranpur,weapon,anti_armour,SABUK-INTEN,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SABUKI_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SABUKI_II_REMOTE,Sabuk Inten SABU-2R Kendali Jarak Jauh,weapon,anti_armour,SABUK-INTEN,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SABUKI_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_I_LIGHT,Kyai Plered KYAI-1L Ringan,weapon,anti_armour,KYAI-PLERED,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_I_MEDIUM,Kyai Plered KYAI-1M Sedang,weapon,anti_armour,KYAI-PLERED,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_I_HEAVY,Kyai Plered KYAI-1H Berat,weapon,anti_armour,KYAI-PLERED,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_I_VEHICLE,Kyai Plered KYAI-1V Ranpur,weapon,anti_armour,KYAI-PLERED,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_I_REMOTE,Kyai Plered KYAI-1R Kendali Jarak Jauh,weapon,anti_armour,KYAI-PLERED,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_II_LIGHT,Kyai Plered KYAI-2L Ringan,weapon,anti_armour,KYAI-PLERED,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KYAIPL_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_II_MEDIUM,Kyai Plered KYAI-2M Sedang,weapon,anti_armour,KYAI-PLERED,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KYAIPL_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_II_HEAVY,Kyai Plered KYAI-2H Berat,weapon,anti_armour,KYAI-PLERED,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KYAIPL_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_II_VEHICLE,Kyai Plered KYAI-2V Ranpur,weapon,anti_armour,KYAI-PLERED,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KYAIPL_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KYAIPL_II_REMOTE,Kyai Plered KYAI-2R Kendali Jarak Jauh,weapon,anti_armour,KYAI-PLERED,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KYAIPL_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_I_LIGHT,Setan Kober SETA-1L Ringan,weapon,mortar,SETAN-KOBER,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_I_MEDIUM,Setan Kober SETA-1M Sedang,weapon,mortar,SETAN-KOBER,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_I_HEAVY,Setan Kober SETA-1H Berat,weapon,mortar,SETAN-KOBER,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_I_VEHICLE,Setan Kober SETA-1V Ranpur,weapon,mortar,SETAN-KOBER,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_I_AUTO,Setan Kober SETA-1A Otomatis,weapon,mortar,SETAN-KOBER,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_II_LIGHT,Setan Kober SETA-2L Ringan,weapon,mortar,SETAN-KOBER,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SETANK_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_II_MEDIUM,Setan Kober SETA-2M Sedang,weapon,mortar,SETAN-KOBER,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SETANK_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_II_HEAVY,Setan Kober SETA-2H Berat,weapon,mortar,SETAN-KOBER,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SETANK_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_II_VEHICLE,Setan Kober SETA-2V Ranpur,weapon,mortar,SETAN-KOBER,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SETANK_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SETANK_II_AUTO,Setan Kober SETA-2A Otomatis,weapon,mortar,SETAN-KOBER,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SETANK_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_I_LIGHT,Condong Campur COND-1L Ringan,weapon,mortar,CONDONG-CAMPUR,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_I_MEDIUM,Condong Campur COND-1M Sedang,weapon,mortar,CONDONG-CAMPUR,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_I_HEAVY,Condong Campur COND-1H Berat,weapon,mortar,CONDONG-CAMPUR,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_I_VEHICLE,Condong Campur COND-1V Ranpur,weapon,mortar,CONDONG-CAMPUR,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_I_AUTO,Condong Campur COND-1A Otomatis,weapon,mortar,CONDONG-CAMPUR,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_II_LIGHT,Condong Campur COND-2L Ringan,weapon,mortar,CONDONG-CAMPUR,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CONDON_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_II_MEDIUM,Condong Campur COND-2M Sedang,weapon,mortar,CONDONG-CAMPUR,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CONDON_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_II_HEAVY,Condong Campur COND-2H Berat,weapon,mortar,CONDONG-CAMPUR,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CONDON_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_II_VEHICLE,Condong Campur COND-2V Ranpur,weapon,mortar,CONDONG-CAMPUR,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CONDON_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CONDON_II_AUTO,Condong Campur COND-2A Otomatis,weapon,mortar,CONDONG-CAMPUR,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CONDON_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_I_LIGHT,Sengkelat SENG-1L Ringan,weapon,mortar,SENGKELAT,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_I_MEDIUM,Sengkelat SENG-1M Sedang,weapon,mortar,SENGKELAT,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_I_HEAVY,Sengkelat SENG-1H Berat,weapon,mortar,SENGKELAT,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_I_VEHICLE,Sengkelat SENG-1V Ranpur,weapon,mortar,SENGKELAT,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_I_AUTO,Sengkelat SENG-1A Otomatis,weapon,mortar,SENGKELAT,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_II_LIGHT,Sengkelat SENG-2L Ringan,weapon,mortar,SENGKELAT,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENGKE_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_II_MEDIUM,Sengkelat SENG-2M Sedang,weapon,mortar,SENGKELAT,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENGKE_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_II_HEAVY,Sengkelat SENG-2H Berat,weapon,mortar,SENGKELAT,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENGKE_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_II_VEHICLE,Sengkelat SENG-2V Ranpur,weapon,mortar,SENGKELAT,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENGKE_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENGKE_II_AUTO,Sengkelat SENG-2A Otomatis,weapon,mortar,SENGKELAT,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENGKE_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_I_LIGHT,Taming Sari TAMI-1L Ringan,weapon,mortar,TAMING-SARI,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_I_MEDIUM,Taming Sari TAMI-1M Sedang,weapon,mortar,TAMING-SARI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_I_HEAVY,Taming Sari TAMI-1H Berat,weapon,mortar,TAMING-SARI,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_I_VEHICLE,Taming Sari TAMI-1V Ranpur,weapon,mortar,TAMING-SARI,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_I_AUTO,Taming Sari TAMI-1A Otomatis,weapon,mortar,TAMING-SARI,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_II_LIGHT,Taming Sari TAMI-2L Ringan,weapon,mortar,TAMING-SARI,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMING_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_II_MEDIUM,Taming Sari TAMI-2M Sedang,weapon,mortar,TAMING-SARI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMING_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_II_HEAVY,Taming Sari TAMI-2H Berat,weapon,mortar,TAMING-SARI,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMING_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_II_VEHICLE,Taming Sari TAMI-2V Ranpur,weapon,mortar,TAMING-SARI,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMING_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TAMING_II_AUTO,Taming Sari TAMI-2A Otomatis,weapon,mortar,TAMING-SARI,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TAMING_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_I_LIGHT,Kalamunyeng KALA-1L Ringan,weapon,mortar,KALAMUNYENG,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_I_MEDIUM,Kalamunyeng KALA-1M Sedang,weapon,mortar,KALAMUNYENG,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_I_HEAVY,Kalamunyeng KALA-1H Berat,weapon,mortar,KALAMUNYENG,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_I_VEHICLE,Kalamunyeng KALA-1V Ranpur,weapon,mortar,KALAMUNYENG,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_I_AUTO,Kalamunyeng KALA-1A Otomatis,weapon,mortar,KALAMUNYENG,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_II_LIGHT,Kalamunyeng KALA-2L Ringan,weapon,mortar,KALAMUNYENG,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KALAMU_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_II_MEDIUM,Kalamunyeng KALA-2M Sedang,weapon,mortar,KALAMUNYENG,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KALAMU_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_II_HEAVY,Kalamunyeng KALA-2H Berat,weapon,mortar,KALAMUNYENG,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KALAMU_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_II_VEHICLE,Kalamunyeng KALA-2V Ranpur,weapon,mortar,KALAMUNYENG,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KALAMU_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KALAMU_II_AUTO,Kalamunyeng KALA-2A Otomatis,weapon,mortar,KALAMUNYENG,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KALAMU_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_I_LIGHT,Jakatilar JAKA-1L Ringan,weapon,mortar,JAKATILAR,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_I_MEDIUM,Jakatilar JAKA-1M Sedang,weapon,mortar,JAKATILAR,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_I_HEAVY,Jakatilar JAKA-1H Berat,weapon,mortar,JAKATILAR,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_I_VEHICLE,Jakatilar JAKA-1V Ranpur,weapon,mortar,JAKATILAR,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_I_AUTO,Jakatilar JAKA-1A Otomatis,weapon,mortar,JAKATILAR,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_II_LIGHT,Jakatilar JAKA-2L Ringan,weapon,mortar,JAKATILAR,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JAKATI_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_II_MEDIUM,Jakatilar JAKA-2M Sedang,weapon,mortar,JAKATILAR,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JAKATI_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_II_HEAVY,Jakatilar JAKA-2H Berat,weapon,mortar,JAKATILAR,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JAKATI_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_II_VEHICLE,Jakatilar JAKA-2V Ranpur,weapon,mortar,JAKATILAR,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JAKATI_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JAKATI_II_AUTO,Jakatilar JAKA-2A Otomatis,weapon,mortar,JAKATILAR,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JAKATI_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_I_LIGHT,Melati MELA-1L Ringan,weapon,mortar,MELATI,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_I_MEDIUM,Melati MELA-1M Sedang,weapon,mortar,MELATI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_I_HEAVY,Melati MELA-1H Berat,weapon,mortar,MELATI,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_I_VEHICLE,Melati MELA-1V Ranpur,weapon,mortar,MELATI,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_I_AUTO,Melati MELA-1A Otomatis,weapon,mortar,MELATI,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_II_LIGHT,Melati MELA-2L Ringan,weapon,mortar,MELATI,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MELATI_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_II_MEDIUM,Melati MELA-2M Sedang,weapon,mortar,MELATI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MELATI_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_II_HEAVY,Melati MELA-2H Berat,weapon,mortar,MELATI,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MELATI_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_II_VEHICLE,Melati MELA-2V Ranpur,weapon,mortar,MELATI,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MELATI_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MELATI_II_AUTO,Melati MELA-2A Otomatis,weapon,mortar,MELATI,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MELATI_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_I_LIGHT,Anggrek ANGG-1L Ringan,weapon,mortar,ANGGREK,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_I_MEDIUM,Anggrek ANGG-1M Sedang,weapon,mortar,ANGGREK,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_I_HEAVY,Anggrek ANGG-1H Berat,weapon,mortar,ANGGREK,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_I_VEHICLE,Anggrek ANGG-1V Ranpur,weapon,mortar,ANGGREK,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_I_AUTO,Anggrek ANGG-1A Otomatis,weapon,mortar,ANGGREK,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_II_LIGHT,Anggrek ANGG-2L Ringan,weapon,mortar,ANGGREK,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ANGGRE_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_II_MEDIUM,Anggrek ANGG-2M Sedang,weapon,mortar,ANGGREK,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ANGGRE_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_II_HEAVY,Anggrek ANGG-2H Berat,weapon,mortar,ANGGREK,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ANGGRE_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_II_VEHICLE,Anggrek ANGG-2V Ranpur,weapon,mortar,ANGGREK,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ANGGRE_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ANGGRE_II_AUTO,Anggrek ANGG-2A Otomatis,weapon,mortar,ANGGREK,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ANGGRE_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_I_LIGHT,Kenanga KENA-1L Ringan,weapon,mortar,KENANGA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_I_MEDIUM,Kenanga KENA-1M Sedang,weapon,mortar,KENANGA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_I_HEAVY,Kenanga KENA-1H Berat,weapon,mortar,KENANGA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_I_VEHICLE,Kenanga KENA-1V Ranpur,weapon,mortar,KENANGA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_I_AUTO,Kenanga KENA-1A Otomatis,weapon,mortar,KENANGA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_II_LIGHT,Kenanga KENA-2L Ringan,weapon,mortar,KENANGA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KENANG_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_II_MEDIUM,Kenanga KENA-2M Sedang,weapon,mortar,KENANGA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KENANG_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_II_HEAVY,Kenanga KENA-2H Berat,weapon,mortar,KENANGA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KENANG_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_II_VEHICLE,Kenanga KENA-2V Ranpur,weapon,mortar,KENANGA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KENANG_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KENANG_II_AUTO,Kenanga KENA-2A Otomatis,weapon,mortar,KENANGA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KENANG_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_I_LIGHT,Cempaka CEMP-1L Ringan,weapon,mortar,CEMPAKA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_I_MEDIUM,Cempaka CEMP-1M Sedang,weapon,mortar,CEMPAKA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_I_HEAVY,Cempaka CEMP-1H Berat,weapon,mortar,CEMPAKA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_I_VEHICLE,Cempaka CEMP-1V Ranpur,weapon,mortar,CEMPAKA,I,Ranpur,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_I_AUTO,Cempaka CEMP-1A Otomatis,weapon,mortar,CEMPAKA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_II_LIGHT,Cempaka CEMP-2L Ringan,weapon,mortar,CEMPAKA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEMPAK_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_II_MEDIUM,Cempaka CEMP-2M Sedang,weapon,mortar,CEMPAKA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEMPAK_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_II_HEAVY,Cempaka CEMP-2H Berat,weapon,mortar,CEMPAKA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEMPAK_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_II_VEHICLE,Cempaka CEMP-2V Ranpur,weapon,mortar,CEMPAKA,II,Ranpur,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEMPAK_I_VEHICLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CEMPAK_II_AUTO,Cempaka CEMP-2A Otomatis,weapon,mortar,CEMPAKA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEMPAK_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_I_LIGHT,Teratai TERA-1L Ringan,weapon,towed_artillery,TERATAI,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_I_MEDIUM,Teratai TERA-1M Sedang,weapon,towed_artillery,TERATAI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_I_HEAVY,Teratai TERA-1H Berat,weapon,towed_artillery,TERATAI,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_I_AIR_MOBILE,Teratai TERA-1A Lintas Udara,weapon,towed_artillery,TERATAI,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_I_AUTO,Teratai TERA-1A Otomatis,weapon,towed_artillery,TERATAI,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_II_LIGHT,Teratai TERA-2L Ringan,weapon,towed_artillery,TERATAI,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TERATA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_II_MEDIUM,Teratai TERA-2M Sedang,weapon,towed_artillery,TERATAI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TERATA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_II_HEAVY,Teratai TERA-2H Berat,weapon,towed_artillery,TERATAI,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TERATA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_II_AIR_MOBILE,Teratai TERA-2A Lintas Udara,weapon,towed_artillery,TERATAI,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TERATA_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TERATA_II_AUTO,Teratai TERA-2A Otomatis,weapon,towed_artillery,TERATAI,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TERATA_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_I_LIGHT,Seroja SERO-1L Ringan,weapon,towed_artillery,SEROJA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_I_MEDIUM,Seroja SERO-1M Sedang,weapon,towed_artillery,SEROJA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_I_HEAVY,Seroja SERO-1H Berat,weapon,towed_artillery,SEROJA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_I_AIR_MOBILE,Seroja SERO-1A Lintas Udara,weapon,towed_artillery,SEROJA,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_I_AUTO,Seroja SERO-1A Otomatis,weapon,towed_artillery,SEROJA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_II_LIGHT,Seroja SERO-2L Ringan,weapon,towed_artillery,SEROJA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEROJA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_II_MEDIUM,Seroja SERO-2M Sedang,weapon,towed_artillery,SEROJA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEROJA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_II_HEAVY,Seroja SERO-2H Berat,weapon,towed_artillery,SEROJA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEROJA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_II_AIR_MOBILE,Seroja SERO-2A Lintas Udara,weapon,towed_artillery,SEROJA,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEROJA_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEROJA_II_AUTO,Seroja SERO-2A Otomatis,weapon,towed_artillery,SEROJA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEROJA_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_I_LIGHT,Kamboja KAMB-1L Ringan,weapon,towed_artillery,KAMBOJA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_I_MEDIUM,Kamboja KAMB-1M Sedang,weapon,towed_artillery,KAMBOJA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_I_HEAVY,Kamboja KAMB-1H Berat,weapon,towed_artillery,KAMBOJA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_I_AIR_MOBILE,Kamboja KAMB-1A Lintas Udara,weapon,towed_artillery,KAMBOJA,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_I_AUTO,Kamboja KAMB-1A Otomatis,weapon,towed_artillery,KAMBOJA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_II_LIGHT,Kamboja KAMB-2L Ringan,weapon,towed_artillery,KAMBOJA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAMBOJ_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_II_MEDIUM,Kamboja KAMB-2M Sedang,weapon,towed_artillery,KAMBOJA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAMBOJ_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_II_HEAVY,Kamboja KAMB-2H Berat,weapon,towed_artillery,KAMBOJA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAMBOJ_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_II_AIR_MOBILE,Kamboja KAMB-2A Lintas Udara,weapon,towed_artillery,KAMBOJA,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAMBOJ_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAMBOJ_II_AUTO,Kamboja KAMB-2A Otomatis,weapon,towed_artillery,KAMBOJA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAMBOJ_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_I_LIGHT,Bougenvil BOUG-1L Ringan,weapon,towed_artillery,BOUGENVIL,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_I_MEDIUM,Bougenvil BOUG-1M Sedang,weapon,towed_artillery,BOUGENVIL,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_I_HEAVY,Bougenvil BOUG-1H Berat,weapon,towed_artillery,BOUGENVIL,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_I_AIR_MOBILE,Bougenvil BOUG-1A Lintas Udara,weapon,towed_artillery,BOUGENVIL,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_I_AUTO,Bougenvil BOUG-1A Otomatis,weapon,towed_artillery,BOUGENVIL,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_II_LIGHT,Bougenvil BOUG-2L Ringan,weapon,towed_artillery,BOUGENVIL,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BOUGEN_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_II_MEDIUM,Bougenvil BOUG-2M Sedang,weapon,towed_artillery,BOUGENVIL,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BOUGEN_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_II_HEAVY,Bougenvil BOUG-2H Berat,weapon,towed_artillery,BOUGENVIL,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BOUGEN_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_II_AIR_MOBILE,Bougenvil BOUG-2A Lintas Udara,weapon,towed_artillery,BOUGENVIL,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BOUGEN_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BOUGEN_II_AUTO,Bougenvil BOUG-2A Otomatis,weapon,towed_artillery,BOUGENVIL,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BOUGEN_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_I_LIGHT,Asoka ASOK-1L Ringan,weapon,towed_artillery,ASOKA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_I_MEDIUM,Asoka ASOK-1M Sedang,weapon,towed_artillery,ASOKA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_I_HEAVY,Asoka ASOK-1H Berat,weapon,towed_artillery,ASOKA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_I_AIR_MOBILE,Asoka ASOK-1A Lintas Udara,weapon,towed_artillery,ASOKA,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_I_AUTO,Asoka ASOK-1A Otomatis,weapon,towed_artillery,ASOKA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_II_LIGHT,Asoka ASOK-2L Ringan,weapon,towed_artillery,ASOKA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ASOKA_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_II_MEDIUM,Asoka ASOK-2M Sedang,weapon,towed_artillery,ASOKA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ASOKA_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_II_HEAVY,Asoka ASOK-2H Berat,weapon,towed_artillery,ASOKA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ASOKA_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_II_AIR_MOBILE,Asoka ASOK-2A Lintas Udara,weapon,towed_artillery,ASOKA,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ASOKA_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ASOKA_II_AUTO,Asoka ASOK-2A Otomatis,weapon,towed_artillery,ASOKA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ASOKA_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_I_LIGHT,Wijayakusuma WIJM-1L Ringan,weapon,towed_artillery,WIJAYAKUSUMA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_I_MEDIUM,Wijayakusuma WIJM-1M Sedang,weapon,towed_artillery,WIJAYAKUSUMA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_I_HEAVY,Wijayakusuma WIJM-1H Berat,weapon,towed_artillery,WIJAYAKUSUMA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_I_AIR_MOBILE,Wijayakusuma WIJM-1A Lintas Udara,weapon,towed_artillery,WIJAYAKUSUMA,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_I_AUTO,Wijayakusuma WIJM-1A Otomatis,weapon,towed_artillery,WIJAYAKUSUMA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_II_LIGHT,Wijayakusuma WIJM-2L Ringan,weapon,towed_artillery,WIJAYAKUSUMA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYM_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_II_MEDIUM,Wijayakusuma WIJM-2M Sedang,weapon,towed_artillery,WIJAYAKUSUMA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYM_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_II_HEAVY,Wijayakusuma WIJM-2H Berat,weapon,towed_artillery,WIJAYAKUSUMA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYM_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_II_AIR_MOBILE,Wijayakusuma WIJM-2A Lintas Udara,weapon,towed_artillery,WIJAYAKUSUMA,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYM_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_WIJAYM_II_AUTO,Wijayakusuma WIJM-2A Otomatis,weapon,towed_artillery,WIJAYAKUSUMA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_WIJAYM_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_I_LIGHT,Raflesia RAFL-1L Ringan,weapon,towed_artillery,RAFLESIA,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_I_MEDIUM,Raflesia RAFL-1M Sedang,weapon,towed_artillery,RAFLESIA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_I_HEAVY,Raflesia RAFL-1H Berat,weapon,towed_artillery,RAFLESIA,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_I_AIR_MOBILE,Raflesia RAFL-1A Lintas Udara,weapon,towed_artillery,RAFLESIA,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_I_AUTO,Raflesia RAFL-1A Otomatis,weapon,towed_artillery,RAFLESIA,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_II_LIGHT,Raflesia RAFL-2L Ringan,weapon,towed_artillery,RAFLESIA,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_RAFLES_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_II_MEDIUM,Raflesia RAFL-2M Sedang,weapon,towed_artillery,RAFLESIA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_RAFLES_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_II_HEAVY,Raflesia RAFL-2H Berat,weapon,towed_artillery,RAFLESIA,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_RAFLES_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_II_AIR_MOBILE,Raflesia RAFL-2A Lintas Udara,weapon,towed_artillery,RAFLESIA,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_RAFLES_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_RAFLES_II_AUTO,Raflesia RAFL-2A Otomatis,weapon,towed_artillery,RAFLESIA,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_RAFLES_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_I_LIGHT,Kantong Semar KANT-1L Ringan,weapon,towed_artillery,KANTONG-SEMAR,I,Ringan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_I_MEDIUM,Kantong Semar KANT-1M Sedang,weapon,towed_artillery,KANTONG-SEMAR,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_I_HEAVY,Kantong Semar KANT-1H Berat,weapon,towed_artillery,KANTONG-SEMAR,I,Berat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_I_AIR_MOBILE,Kantong Semar KANT-1A Lintas Udara,weapon,towed_artillery,KANTONG-SEMAR,I,Lintas Udara,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_I_AUTO,Kantong Semar KANT-1A Otomatis,weapon,towed_artillery,KANTONG-SEMAR,I,Otomatis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_II_LIGHT,Kantong Semar KANT-2L Ringan,weapon,towed_artillery,KANTONG-SEMAR,II,Ringan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KANTON_I_LIGHT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_II_MEDIUM,Kantong Semar KANT-2M Sedang,weapon,towed_artillery,KANTONG-SEMAR,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KANTON_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_II_HEAVY,Kantong Semar KANT-2H Berat,weapon,towed_artillery,KANTONG-SEMAR,II,Berat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KANTON_I_HEAVY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_II_AIR_MOBILE,Kantong Semar KANT-2A Lintas Udara,weapon,towed_artillery,KANTONG-SEMAR,II,Lintas Udara,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KANTON_I_AIR_MOBILE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KANTON_II_AUTO,Kantong Semar KANT-2A Otomatis,weapon,towed_artillery,KANTONG-SEMAR,II,Otomatis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KANTON_I_AUTO,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_I_MANPORTABLE,Edelweis EDEL-1M Panggul,weapon,air_defence_system,EDELWEIS,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_I_SHORT,Edelweis EDEL-1S Jarak Pendek,weapon,air_defence_system,EDELWEIS,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_I_MEDIUM,Edelweis EDEL-1M Sedang,weapon,air_defence_system,EDELWEIS,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_I_LONG,Edelweis EDEL-1L Jarak Jauh,weapon,air_defence_system,EDELWEIS,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_I_NAVAL,Edelweis EDEL-1N Kapal,weapon,air_defence_system,EDELWEIS,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_II_MANPORTABLE,Edelweis EDEL-2M Panggul,weapon,air_defence_system,EDELWEIS,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EDELWE_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_II_SHORT,Edelweis EDEL-2S Jarak Pendek,weapon,air_defence_system,EDELWEIS,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EDELWE_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_II_MEDIUM,Edelweis EDEL-2M Sedang,weapon,air_defence_system,EDELWEIS,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EDELWE_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_II_LONG,Edelweis EDEL-2L Jarak Jauh,weapon,air_defence_system,EDELWEIS,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EDELWE_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EDELWE_II_NAVAL,Edelweis EDEL-2N Kapal,weapon,air_defence_system,EDELWEIS,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EDELWE_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_I_MANPORTABLE,Sedap Malam SEDA-1M Panggul,weapon,air_defence_system,SEDAP-MALAM,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_I_SHORT,Sedap Malam SEDA-1S Jarak Pendek,weapon,air_defence_system,SEDAP-MALAM,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_I_MEDIUM,Sedap Malam SEDA-1M Sedang,weapon,air_defence_system,SEDAP-MALAM,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_I_LONG,Sedap Malam SEDA-1L Jarak Jauh,weapon,air_defence_system,SEDAP-MALAM,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_I_NAVAL,Sedap Malam SEDA-1N Kapal,weapon,air_defence_system,SEDAP-MALAM,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_II_MANPORTABLE,Sedap Malam SEDA-2M Panggul,weapon,air_defence_system,SEDAP-MALAM,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEDAPM_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_II_SHORT,Sedap Malam SEDA-2S Jarak Pendek,weapon,air_defence_system,SEDAP-MALAM,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEDAPM_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_II_MEDIUM,Sedap Malam SEDA-2M Sedang,weapon,air_defence_system,SEDAP-MALAM,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEDAPM_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_II_LONG,Sedap Malam SEDA-2L Jarak Jauh,weapon,air_defence_system,SEDAP-MALAM,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEDAPM_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SEDAPM_II_NAVAL,Sedap Malam SEDA-2N Kapal,weapon,air_defence_system,SEDAP-MALAM,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SEDAPM_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_I_MANPORTABLE,Kemuning KEMU-1M Panggul,weapon,air_defence_system,KEMUNING,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_I_SHORT,Kemuning KEMU-1S Jarak Pendek,weapon,air_defence_system,KEMUNING,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_I_MEDIUM,Kemuning KEMU-1M Sedang,weapon,air_defence_system,KEMUNING,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_I_LONG,Kemuning KEMU-1L Jarak Jauh,weapon,air_defence_system,KEMUNING,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_I_NAVAL,Kemuning KEMU-1N Kapal,weapon,air_defence_system,KEMUNING,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_II_MANPORTABLE,Kemuning KEMU-2M Panggul,weapon,air_defence_system,KEMUNING,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEMUNI_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_II_SHORT,Kemuning KEMU-2S Jarak Pendek,weapon,air_defence_system,KEMUNING,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEMUNI_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_II_MEDIUM,Kemuning KEMU-2M Sedang,weapon,air_defence_system,KEMUNING,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEMUNI_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_II_LONG,Kemuning KEMU-2L Jarak Jauh,weapon,air_defence_system,KEMUNING,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEMUNI_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEMUNI_II_NAVAL,Kemuning KEMU-2N Kapal,weapon,air_defence_system,KEMUNING,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEMUNI_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_I_MANPORTABLE,Senduduk SEND-1M Panggul,weapon,air_defence_system,SENDUDUK,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_I_SHORT,Senduduk SEND-1S Jarak Pendek,weapon,air_defence_system,SENDUDUK,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_I_MEDIUM,Senduduk SEND-1M Sedang,weapon,air_defence_system,SENDUDUK,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_I_LONG,Senduduk SEND-1L Jarak Jauh,weapon,air_defence_system,SENDUDUK,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_I_NAVAL,Senduduk SEND-1N Kapal,weapon,air_defence_system,SENDUDUK,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_II_MANPORTABLE,Senduduk SEND-2M Panggul,weapon,air_defence_system,SENDUDUK,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENDUD_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_II_SHORT,Senduduk SEND-2S Jarak Pendek,weapon,air_defence_system,SENDUDUK,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENDUD_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_II_MEDIUM,Senduduk SEND-2M Sedang,weapon,air_defence_system,SENDUDUK,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENDUD_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_II_LONG,Senduduk SEND-2L Jarak Jauh,weapon,air_defence_system,SENDUDUK,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENDUD_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SENDUD_II_NAVAL,Senduduk SEND-2N Kapal,weapon,air_defence_system,SENDUDUK,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SENDUD_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_I_MANPORTABLE,Beringin BERI-1M Panggul,weapon,air_defence_system,BERINGIN,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_I_SHORT,Beringin BERI-1S Jarak Pendek,weapon,air_defence_system,BERINGIN,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_I_MEDIUM,Beringin BERI-1M Sedang,weapon,air_defence_system,BERINGIN,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_I_LONG,Beringin BERI-1L Jarak Jauh,weapon,air_defence_system,BERINGIN,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_I_NAVAL,Beringin BERI-1N Kapal,weapon,air_defence_system,BERINGIN,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_II_MANPORTABLE,Beringin BERI-2M Panggul,weapon,air_defence_system,BERINGIN,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BERING_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_II_SHORT,Beringin BERI-2S Jarak Pendek,weapon,air_defence_system,BERINGIN,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BERING_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_II_MEDIUM,Beringin BERI-2M Sedang,weapon,air_defence_system,BERINGIN,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BERING_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_II_LONG,Beringin BERI-2L Jarak Jauh,weapon,air_defence_system,BERINGIN,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BERING_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BERING_II_NAVAL,Beringin BERI-2N Kapal,weapon,air_defence_system,BERINGIN,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BERING_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_I_MANPORTABLE,Jati JATI-1M Panggul,weapon,air_defence_system,JATI,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_I_SHORT,Jati JATI-1S Jarak Pendek,weapon,air_defence_system,JATI,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_I_MEDIUM,Jati JATI-1M Sedang,weapon,air_defence_system,JATI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_I_LONG,Jati JATI-1L Jarak Jauh,weapon,air_defence_system,JATI,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_I_NAVAL,Jati JATI-1N Kapal,weapon,air_defence_system,JATI,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_II_MANPORTABLE,Jati JATI-2M Panggul,weapon,air_defence_system,JATI,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JATI_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_II_SHORT,Jati JATI-2S Jarak Pendek,weapon,air_defence_system,JATI,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JATI_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_II_MEDIUM,Jati JATI-2M Sedang,weapon,air_defence_system,JATI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JATI_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_II_LONG,Jati JATI-2L Jarak Jauh,weapon,air_defence_system,JATI,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JATI_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JATI_II_NAVAL,Jati JATI-2N Kapal,weapon,air_defence_system,JATI,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JATI_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_I_MANPORTABLE,Meranti MERA-1M Panggul,weapon,air_defence_system,MERANTI,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_I_SHORT,Meranti MERA-1S Jarak Pendek,weapon,air_defence_system,MERANTI,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_I_MEDIUM,Meranti MERA-1M Sedang,weapon,air_defence_system,MERANTI,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_I_LONG,Meranti MERA-1L Jarak Jauh,weapon,air_defence_system,MERANTI,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_I_NAVAL,Meranti MERA-1N Kapal,weapon,air_defence_system,MERANTI,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_II_MANPORTABLE,Meranti MERA-2M Panggul,weapon,air_defence_system,MERANTI,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERANT_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_II_SHORT,Meranti MERA-2S Jarak Pendek,weapon,air_defence_system,MERANTI,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERANT_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_II_MEDIUM,Meranti MERA-2M Sedang,weapon,air_defence_system,MERANTI,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERANT_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_II_LONG,Meranti MERA-2L Jarak Jauh,weapon,air_defence_system,MERANTI,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERANT_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERANT_II_NAVAL,Meranti MERA-2N Kapal,weapon,air_defence_system,MERANTI,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERANT_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_I_MANPORTABLE,Ulin ULIN-1M Panggul,weapon,air_defence_system,ULIN,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_I_SHORT,Ulin ULIN-1S Jarak Pendek,weapon,air_defence_system,ULIN,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_I_MEDIUM,Ulin ULIN-1M Sedang,weapon,air_defence_system,ULIN,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_I_LONG,Ulin ULIN-1L Jarak Jauh,weapon,air_defence_system,ULIN,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_I_NAVAL,Ulin ULIN-1N Kapal,weapon,air_defence_system,ULIN,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_II_MANPORTABLE,Ulin ULIN-2M Panggul,weapon,air_defence_system,ULIN,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ULIN_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_II_SHORT,Ulin ULIN-2S Jarak Pendek,weapon,air_defence_system,ULIN,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ULIN_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_II_MEDIUM,Ulin ULIN-2M Sedang,weapon,air_defence_system,ULIN,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ULIN_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_II_LONG,Ulin ULIN-2L Jarak Jauh,weapon,air_defence_system,ULIN,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ULIN_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ULIN_II_NAVAL,Ulin ULIN-2N Kapal,weapon,air_defence_system,ULIN,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ULIN_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_I_MANPORTABLE,Cendana CEND-1M Panggul,weapon,air_defence_system,CENDANA,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_I_SHORT,Cendana CEND-1S Jarak Pendek,weapon,air_defence_system,CENDANA,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_I_MEDIUM,Cendana CEND-1M Sedang,weapon,air_defence_system,CENDANA,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_I_LONG,Cendana CEND-1L Jarak Jauh,weapon,air_defence_system,CENDANA,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_I_NAVAL,Cendana CEND-1N Kapal,weapon,air_defence_system,CENDANA,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_II_MANPORTABLE,Cendana CEND-2M Panggul,weapon,air_defence_system,CENDANA,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CENDAN_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_II_SHORT,Cendana CEND-2S Jarak Pendek,weapon,air_defence_system,CENDANA,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CENDAN_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_II_MEDIUM,Cendana CEND-2M Sedang,weapon,air_defence_system,CENDANA,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CENDAN_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_II_LONG,Cendana CEND-2L Jarak Jauh,weapon,air_defence_system,CENDANA,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CENDAN_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_CENDAN_II_NAVAL,Cendana CEND-2N Kapal,weapon,air_defence_system,CENDANA,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CENDAN_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_I_MANPORTABLE,Gaharu GAHA-1M Panggul,weapon,air_defence_system,GAHARU,I,Panggul,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_I_SHORT,Gaharu GAHA-1S Jarak Pendek,weapon,air_defence_system,GAHARU,I,Jarak Pendek,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_I_MEDIUM,Gaharu GAHA-1M Sedang,weapon,air_defence_system,GAHARU,I,Sedang,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_I_LONG,Gaharu GAHA-1L Jarak Jauh,weapon,air_defence_system,GAHARU,I,Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_I_NAVAL,Gaharu GAHA-1N Kapal,weapon,air_defence_system,GAHARU,I,Kapal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_II_MANPORTABLE,Gaharu GAHA-2M Panggul,weapon,air_defence_system,GAHARU,II,Panggul,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GAHARU_I_MANPORTABLE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_II_SHORT,Gaharu GAHA-2S Jarak Pendek,weapon,air_defence_system,GAHARU,II,Jarak Pendek,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GAHARU_I_SHORT,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_II_MEDIUM,Gaharu GAHA-2M Sedang,weapon,air_defence_system,GAHARU,II,Sedang,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GAHARU_I_MEDIUM,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_II_LONG,Gaharu GAHA-2L Jarak Jauh,weapon,air_defence_system,GAHARU,II,Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GAHARU_I_LONG,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GAHARU_II_NAVAL,Gaharu GAHA-2N Kapal,weapon,air_defence_system,GAHARU,II,Kapal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GAHARU_I_NAVAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_I_CLOSE_IN,Kayu Besi KAYU-1C Pertahanan Jarak Dekat,weapon,naval_defence,KAYU-BESI,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_I_DECOY,Kayu Besi KAYU-1D Pengecoh,weapon,naval_defence,KAYU-BESI,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_I_TORPEDO_DEFENCE,Kayu Besi KAYU-1T Penangkal Torpedo,weapon,naval_defence,KAYU-BESI,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_I_MINE,Kayu Besi KAYU-1M Ranjau,weapon,naval_defence,KAYU-BESI,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_I_REMOTE,Kayu Besi KAYU-1R Kendali Jarak Jauh,weapon,naval_defence,KAYU-BESI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_II_CLOSE_IN,Kayu Besi KAYU-2C Pertahanan Jarak Dekat,weapon,naval_defence,KAYU-BESI,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAYUBE_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_II_DECOY,Kayu Besi KAYU-2D Pengecoh,weapon,naval_defence,KAYU-BESI,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAYUBE_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_II_TORPEDO_DEFENCE,Kayu Besi KAYU-2T Penangkal Torpedo,weapon,naval_defence,KAYU-BESI,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAYUBE_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_II_MINE,Kayu Besi KAYU-2M Ranjau,weapon,naval_defence,KAYU-BESI,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAYUBE_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAYUBE_II_REMOTE,Kayu Besi KAYU-2R Kendali Jarak Jauh,weapon,naval_defence,KAYU-BESI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAYUBE_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_I_CLOSE_IN,Eboni EBON-1C Pertahanan Jarak Dekat,weapon,naval_defence,EBONI,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_I_DECOY,Eboni EBON-1D Pengecoh,weapon,naval_defence,EBONI,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_I_TORPEDO_DEFENCE,Eboni EBON-1T Penangkal Torpedo,weapon,naval_defence,EBONI,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_I_MINE,Eboni EBON-1M Ranjau,weapon,naval_defence,EBONI,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_I_REMOTE,Eboni EBON-1R Kendali Jarak Jauh,weapon,naval_defence,EBONI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_II_CLOSE_IN,Eboni EBON-2C Pertahanan Jarak Dekat,weapon,naval_defence,EBONI,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EBONI_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_II_DECOY,Eboni EBON-2D Pengecoh,weapon,naval_defence,EBONI,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EBONI_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_II_TORPEDO_DEFENCE,Eboni EBON-2T Penangkal Torpedo,weapon,naval_defence,EBONI,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EBONI_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_II_MINE,Eboni EBON-2M Ranjau,weapon,naval_defence,EBONI,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EBONI_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_EBONI_II_REMOTE,Eboni EBON-2R Kendali Jarak Jauh,weapon,naval_defence,EBONI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_EBONI_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_I_CLOSE_IN,Bangkirai BANG-1C Pertahanan Jarak Dekat,weapon,naval_defence,BANGKIRAI,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_I_DECOY,Bangkirai BANG-1D Pengecoh,weapon,naval_defence,BANGKIRAI,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_I_TORPEDO_DEFENCE,Bangkirai BANG-1T Penangkal Torpedo,weapon,naval_defence,BANGKIRAI,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_I_MINE,Bangkirai BANG-1M Ranjau,weapon,naval_defence,BANGKIRAI,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_I_REMOTE,Bangkirai BANG-1R Kendali Jarak Jauh,weapon,naval_defence,BANGKIRAI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_II_CLOSE_IN,Bangkirai BANG-2C Pertahanan Jarak Dekat,weapon,naval_defence,BANGKIRAI,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BANGKI_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_II_DECOY,Bangkirai BANG-2D Pengecoh,weapon,naval_defence,BANGKIRAI,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BANGKI_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_II_TORPEDO_DEFENCE,Bangkirai BANG-2T Penangkal Torpedo,weapon,naval_defence,BANGKIRAI,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BANGKI_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_II_MINE,Bangkirai BANG-2M Ranjau,weapon,naval_defence,BANGKIRAI,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BANGKI_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BANGKI_II_REMOTE,Bangkirai BANG-2R Kendali Jarak Jauh,weapon,naval_defence,BANGKIRAI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BANGKI_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_I_CLOSE_IN,Keruing KERU-1C Pertahanan Jarak Dekat,weapon,naval_defence,KERUING,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_I_DECOY,Keruing KERU-1D Pengecoh,weapon,naval_defence,KERUING,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_I_TORPEDO_DEFENCE,Keruing KERU-1T Penangkal Torpedo,weapon,naval_defence,KERUING,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_I_MINE,Keruing KERU-1M Ranjau,weapon,naval_defence,KERUING,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_I_REMOTE,Keruing KERU-1R Kendali Jarak Jauh,weapon,naval_defence,KERUING,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_II_CLOSE_IN,Keruing KERU-2C Pertahanan Jarak Dekat,weapon,naval_defence,KERUING,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KERUIN_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_II_DECOY,Keruing KERU-2D Pengecoh,weapon,naval_defence,KERUING,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KERUIN_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_II_TORPEDO_DEFENCE,Keruing KERU-2T Penangkal Torpedo,weapon,naval_defence,KERUING,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KERUIN_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_II_MINE,Keruing KERU-2M Ranjau,weapon,naval_defence,KERUING,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KERUIN_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KERUIN_II_REMOTE,Keruing KERU-2R Kendali Jarak Jauh,weapon,naval_defence,KERUING,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KERUIN_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_I_CLOSE_IN,Merbau MERB-1C Pertahanan Jarak Dekat,weapon,naval_defence,MERBAU,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_I_DECOY,Merbau MERB-1D Pengecoh,weapon,naval_defence,MERBAU,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_I_TORPEDO_DEFENCE,Merbau MERB-1T Penangkal Torpedo,weapon,naval_defence,MERBAU,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_I_MINE,Merbau MERB-1M Ranjau,weapon,naval_defence,MERBAU,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_I_REMOTE,Merbau MERB-1R Kendali Jarak Jauh,weapon,naval_defence,MERBAU,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_II_CLOSE_IN,Merbau MERB-2C Pertahanan Jarak Dekat,weapon,naval_defence,MERBAU,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERBAU_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_II_DECOY,Merbau MERB-2D Pengecoh,weapon,naval_defence,MERBAU,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERBAU_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_II_TORPEDO_DEFENCE,Merbau MERB-2T Penangkal Torpedo,weapon,naval_defence,MERBAU,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERBAU_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_II_MINE,Merbau MERB-2M Ranjau,weapon,naval_defence,MERBAU,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERBAU_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MERBAU_II_REMOTE,Merbau MERB-2R Kendali Jarak Jauh,weapon,naval_defence,MERBAU,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MERBAU_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_I_CLOSE_IN,Sonokeling SONO-1C Pertahanan Jarak Dekat,weapon,naval_defence,SONOKELING,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_I_DECOY,Sonokeling SONO-1D Pengecoh,weapon,naval_defence,SONOKELING,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_I_TORPEDO_DEFENCE,Sonokeling SONO-1T Penangkal Torpedo,weapon,naval_defence,SONOKELING,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_I_MINE,Sonokeling SONO-1M Ranjau,weapon,naval_defence,SONOKELING,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_I_REMOTE,Sonokeling SONO-1R Kendali Jarak Jauh,weapon,naval_defence,SONOKELING,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_II_CLOSE_IN,Sonokeling SONO-2C Pertahanan Jarak Dekat,weapon,naval_defence,SONOKELING,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SONOKE_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_II_DECOY,Sonokeling SONO-2D Pengecoh,weapon,naval_defence,SONOKELING,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SONOKE_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_II_TORPEDO_DEFENCE,Sonokeling SONO-2T Penangkal Torpedo,weapon,naval_defence,SONOKELING,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SONOKE_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_II_MINE,Sonokeling SONO-2M Ranjau,weapon,naval_defence,SONOKELING,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SONOKE_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SONOKE_II_REMOTE,Sonokeling SONO-2R Kendali Jarak Jauh,weapon,naval_defence,SONOKELING,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SONOKE_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_I_CLOSE_IN,Mahoni MAHO-1C Pertahanan Jarak Dekat,weapon,naval_defence,MAHONI,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_I_DECOY,Mahoni MAHO-1D Pengecoh,weapon,naval_defence,MAHONI,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_I_TORPEDO_DEFENCE,Mahoni MAHO-1T Penangkal Torpedo,weapon,naval_defence,MAHONI,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_I_MINE,Mahoni MAHO-1M Ranjau,weapon,naval_defence,MAHONI,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_I_REMOTE,Mahoni MAHO-1R Kendali Jarak Jauh,weapon,naval_defence,MAHONI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_II_CLOSE_IN,Mahoni MAHO-2C Pertahanan Jarak Dekat,weapon,naval_defence,MAHONI,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAHONI_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_II_DECOY,Mahoni MAHO-2D Pengecoh,weapon,naval_defence,MAHONI,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAHONI_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_II_TORPEDO_DEFENCE,Mahoni MAHO-2T Penangkal Torpedo,weapon,naval_defence,MAHONI,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAHONI_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_II_MINE,Mahoni MAHO-2M Ranjau,weapon,naval_defence,MAHONI,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAHONI_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAHONI_II_REMOTE,Mahoni MAHO-2R Kendali Jarak Jauh,weapon,naval_defence,MAHONI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAHONI_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_I_CLOSE_IN,Trembesi TREM-1C Pertahanan Jarak Dekat,weapon,naval_defence,TREMBESI,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_I_DECOY,Trembesi TREM-1D Pengecoh,weapon,naval_defence,TREMBESI,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_I_TORPEDO_DEFENCE,Trembesi TREM-1T Penangkal Torpedo,weapon,naval_defence,TREMBESI,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_I_MINE,Trembesi TREM-1M Ranjau,weapon,naval_defence,TREMBESI,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_I_REMOTE,Trembesi TREM-1R Kendali Jarak Jauh,weapon,naval_defence,TREMBESI,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_II_CLOSE_IN,Trembesi TREM-2C Pertahanan Jarak Dekat,weapon,naval_defence,TREMBESI,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TREMBE_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_II_DECOY,Trembesi TREM-2D Pengecoh,weapon,naval_defence,TREMBESI,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TREMBE_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_II_TORPEDO_DEFENCE,Trembesi TREM-2T Penangkal Torpedo,weapon,naval_defence,TREMBESI,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TREMBE_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_II_MINE,Trembesi TREM-2M Ranjau,weapon,naval_defence,TREMBESI,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TREMBE_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TREMBE_II_REMOTE,Trembesi TREM-2R Kendali Jarak Jauh,weapon,naval_defence,TREMBESI,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TREMBE_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_I_CLOSE_IN,Bambu Runcing BAMB-1C Pertahanan Jarak Dekat,weapon,naval_defence,BAMBU-RUNCING,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_I_DECOY,Bambu Runcing BAMB-1D Pengecoh,weapon,naval_defence,BAMBU-RUNCING,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_I_TORPEDO_DEFENCE,Bambu Runcing BAMB-1T Penangkal Torpedo,weapon,naval_defence,BAMBU-RUNCING,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_I_MINE,Bambu Runcing BAMB-1M Ranjau,weapon,naval_defence,BAMBU-RUNCING,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_I_REMOTE,Bambu Runcing BAMB-1R Kendali Jarak Jauh,weapon,naval_defence,BAMBU-RUNCING,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_II_CLOSE_IN,Bambu Runcing BAMB-2C Pertahanan Jarak Dekat,weapon,naval_defence,BAMBU-RUNCING,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAMBUR_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_II_DECOY,Bambu Runcing BAMB-2D Pengecoh,weapon,naval_defence,BAMBU-RUNCING,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAMBUR_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_II_TORPEDO_DEFENCE,Bambu Runcing BAMB-2T Penangkal Torpedo,weapon,naval_defence,BAMBU-RUNCING,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAMBUR_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_II_MINE,Bambu Runcing BAMB-2M Ranjau,weapon,naval_defence,BAMBU-RUNCING,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAMBUR_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_BAMBUR_II_REMOTE,Bambu Runcing BAMB-2R Kendali Jarak Jauh,weapon,naval_defence,BAMBU-RUNCING,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_BAMBUR_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_I_CLOSE_IN,Rotan ROTA-1C Pertahanan Jarak Dekat,weapon,naval_defence,ROTAN,I,Pertahanan Jarak Dekat,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_I_DECOY,Rotan ROTA-1D Pengecoh,weapon,naval_defence,ROTAN,I,Pengecoh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_I_TORPEDO_DEFENCE,Rotan ROTA-1T Penangkal Torpedo,weapon,naval_defence,ROTAN,I,Penangkal Torpedo,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_I_MINE,Rotan ROTA-1M Ranjau,weapon,naval_defence,ROTAN,I,Ranjau,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_I_REMOTE,Rotan ROTA-1R Kendali Jarak Jauh,weapon,naval_defence,ROTAN,I,Kendali Jarak Jauh,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_II_CLOSE_IN,Rotan ROTA-2C Pertahanan Jarak Dekat,weapon,naval_defence,ROTAN,II,Pertahanan Jarak Dekat,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ROTAN_I_CLOSE_IN,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_II_DECOY,Rotan ROTA-2D Pengecoh,weapon,naval_defence,ROTAN,II,Pengecoh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ROTAN_I_DECOY,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_II_TORPEDO_DEFENCE,Rotan ROTA-2T Penangkal Torpedo,weapon,naval_defence,ROTAN,II,Penangkal Torpedo,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ROTAN_I_TORPEDO_DEFENCE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_II_MINE,Rotan ROTA-2M Ranjau,weapon,naval_defence,ROTAN,II,Ranjau,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ROTAN_I_MINE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_ROTAN_II_REMOTE,Rotan ROTA-2R Kendali Jarak Jauh,weapon,naval_defence,ROTAN,II,Kendali Jarak Jauh,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_ROTAN_I_REMOTE,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_NIBUNG_I_SENTRY,Nibung NIBU-1S Penjaga,weapon,autonomous_platform,NIBUNG,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_I_LOGISTICS,Nibung NIBU-1L Logistik,weapon,autonomous_platform,NIBUNG,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_I_RECON,Nibung NIBU-1R Pengintai,weapon,autonomous_platform,NIBUNG,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_I_ESCORT,Nibung NIBU-1E Pengawal,weapon,autonomous_platform,NIBUNG,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_I_SWARM,Nibung NIBU-1S Kawanan,weapon,autonomous_platform,NIBUNG,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_II_SENTRY,Nibung NIBU-2S Penjaga,weapon,autonomous_platform,NIBUNG,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIBUNG_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_II_LOGISTICS,Nibung NIBU-2L Logistik,weapon,autonomous_platform,NIBUNG,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIBUNG_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_II_RECON,Nibung NIBU-2R Pengintai,weapon,autonomous_platform,NIBUNG,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIBUNG_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_II_ESCORT,Nibung NIBU-2E Pengawal,weapon,autonomous_platform,NIBUNG,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIBUNG_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIBUNG_II_SWARM,Nibung NIBU-2S Kawanan,weapon,autonomous_platform,NIBUNG,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIBUNG_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_I_SENTRY,Lontar LONT-1S Penjaga,weapon,autonomous_platform,LONTAR,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_I_LOGISTICS,Lontar LONT-1L Logistik,weapon,autonomous_platform,LONTAR,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_I_RECON,Lontar LONT-1R Pengintai,weapon,autonomous_platform,LONTAR,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_I_ESCORT,Lontar LONT-1E Pengawal,weapon,autonomous_platform,LONTAR,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_I_SWARM,Lontar LONT-1S Kawanan,weapon,autonomous_platform,LONTAR,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_II_SENTRY,Lontar LONT-2S Penjaga,weapon,autonomous_platform,LONTAR,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_LONTAR_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_II_LOGISTICS,Lontar LONT-2L Logistik,weapon,autonomous_platform,LONTAR,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_LONTAR_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_II_RECON,Lontar LONT-2R Pengintai,weapon,autonomous_platform,LONTAR,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_LONTAR_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_II_ESCORT,Lontar LONT-2E Pengawal,weapon,autonomous_platform,LONTAR,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_LONTAR_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_LONTAR_II_SWARM,Lontar LONT-2S Kawanan,weapon,autonomous_platform,LONTAR,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_LONTAR_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_I_SENTRY,Sagu SAGU-1S Penjaga,weapon,autonomous_platform,SAGU,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_I_LOGISTICS,Sagu SAGU-1L Logistik,weapon,autonomous_platform,SAGU,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_I_RECON,Sagu SAGU-1R Pengintai,weapon,autonomous_platform,SAGU,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_I_ESCORT,Sagu SAGU-1E Pengawal,weapon,autonomous_platform,SAGU,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_I_SWARM,Sagu SAGU-1S Kawanan,weapon,autonomous_platform,SAGU,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_II_SENTRY,Sagu SAGU-2S Penjaga,weapon,autonomous_platform,SAGU,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAGU_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_II_LOGISTICS,Sagu SAGU-2L Logistik,weapon,autonomous_platform,SAGU,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAGU_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_II_RECON,Sagu SAGU-2R Pengintai,weapon,autonomous_platform,SAGU,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAGU_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_II_ESCORT,Sagu SAGU-2E Pengawal,weapon,autonomous_platform,SAGU,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAGU_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_SAGU_II_SWARM,Sagu SAGU-2S Kawanan,weapon,autonomous_platform,SAGU,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SAGU_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_I_SENTRY,Aren AREN-1S Penjaga,weapon,autonomous_platform,AREN,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_I_LOGISTICS,Aren AREN-1L Logistik,weapon,autonomous_platform,AREN,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_I_RECON,Aren AREN-1R Pengintai,weapon,autonomous_platform,AREN,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_I_ESCORT,Aren AREN-1E Pengawal,weapon,autonomous_platform,AREN,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_I_SWARM,Aren AREN-1S Kawanan,weapon,autonomous_platform,AREN,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_II_SENTRY,Aren AREN-2S Penjaga,weapon,autonomous_platform,AREN,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_AREN_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_II_LOGISTICS,Aren AREN-2L Logistik,weapon,autonomous_platform,AREN,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_AREN_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_II_RECON,Aren AREN-2R Pengintai,weapon,autonomous_platform,AREN,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_AREN_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_II_ESCORT,Aren AREN-2E Pengawal,weapon,autonomous_platform,AREN,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_AREN_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_AREN_II_SWARM,Aren AREN-2S Kawanan,weapon,autonomous_platform,AREN,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_AREN_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_I_SENTRY,Nipah NIPA-1S Penjaga,weapon,autonomous_platform,NIPAH,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_I_LOGISTICS,Nipah NIPA-1L Logistik,weapon,autonomous_platform,NIPAH,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_I_RECON,Nipah NIPA-1R Pengintai,weapon,autonomous_platform,NIPAH,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_I_ESCORT,Nipah NIPA-1E Pengawal,weapon,autonomous_platform,NIPAH,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_I_SWARM,Nipah NIPA-1S Kawanan,weapon,autonomous_platform,NIPAH,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_II_SENTRY,Nipah NIPA-2S Penjaga,weapon,autonomous_platform,NIPAH,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIPAH_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_II_LOGISTICS,Nipah NIPA-2L Logistik,weapon,autonomous_platform,NIPAH,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIPAH_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_II_RECON,Nipah NIPA-2R Pengintai,weapon,autonomous_platform,NIPAH,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIPAH_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_II_ESCORT,Nipah NIPA-2E Pengawal,weapon,autonomous_platform,NIPAH,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIPAH_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_NIPAH_II_SWARM,Nipah NIPA-2S Kawanan,weapon,autonomous_platform,NIPAH,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_NIPAH_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_I_SENTRY,Kelapa KELA-1S Penjaga,weapon,autonomous_platform,KELAPA,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_I_LOGISTICS,Kelapa KELA-1L Logistik,weapon,autonomous_platform,KELAPA,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_I_RECON,Kelapa KELA-1R Pengintai,weapon,autonomous_platform,KELAPA,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_I_ESCORT,Kelapa KELA-1E Pengawal,weapon,autonomous_platform,KELAPA,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_I_SWARM,Kelapa KELA-1S Kawanan,weapon,autonomous_platform,KELAPA,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_II_SENTRY,Kelapa KELA-2S Penjaga,weapon,autonomous_platform,KELAPA,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELAPA_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_II_LOGISTICS,Kelapa KELA-2L Logistik,weapon,autonomous_platform,KELAPA,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELAPA_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_II_RECON,Kelapa KELA-2R Pengintai,weapon,autonomous_platform,KELAPA,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELAPA_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_II_ESCORT,Kelapa KELA-2E Pengawal,weapon,autonomous_platform,KELAPA,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELAPA_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_KELAPA_II_SWARM,Kelapa KELA-2S Kawanan,weapon,autonomous_platform,KELAPA,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELAPA_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_I_SENTRY,Pinang PINA-1S Penjaga,weapon,autonomous_platform,PINANG,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_I_LOGISTICS,Pinang PINA-1L Logistik,weapon,autonomous_platform,PINANG,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_I_RECON,Pinang PINA-1R Pengintai,weapon,autonomous_platform,PINANG,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_I_ESCORT,Pinang PINA-1E Pengawal,weapon,autonomous_platform,PINANG,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_I_SWARM,Pinang PINA-1S Kawanan,weapon,autonomous_platform,PINANG,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_II_SENTRY,Pinang PINA-2S Penjaga,weapon,autonomous_platform,PINANG,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PINANG_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_II_LOGISTICS,Pinang PINA-2L Logistik,weapon,autonomous_platform,PINANG,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PINANG_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_II_RECON,Pinang PINA-2R Pengintai,weapon,autonomous_platform,PINANG,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PINANG_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_II_ESCORT,Pinang PINA-2E Pengawal,weapon,autonomous_platform,PINANG,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PINANG_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PINANG_II_SWARM,Pinang PINA-2S Kawanan,weapon,autonomous_platform,PINANG,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PINANG_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_I_SENTRY,Pandan PAND-1S Penjaga,weapon,autonomous_platform,PANDAN,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_I_LOGISTICS,Pandan PAND-1L Logistik,weapon,autonomous_platform,PANDAN,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_I_RECON,Pandan PAND-1R Pengintai,weapon,autonomous_platform,PANDAN,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_I_ESCORT,Pandan PAND-1E Pengawal,weapon,autonomous_platform,PANDAN,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_I_SWARM,Pandan PAND-1S Kawanan,weapon,autonomous_platform,PANDAN,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_II_SENTRY,Pandan PAND-2S Penjaga,weapon,autonomous_platform,PANDAN,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANDAN_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_II_LOGISTICS,Pandan PAND-2L Logistik,weapon,autonomous_platform,PANDAN,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANDAN_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_II_RECON,Pandan PAND-2R Pengintai,weapon,autonomous_platform,PANDAN,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANDAN_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_II_ESCORT,Pandan PAND-2E Pengawal,weapon,autonomous_platform,PANDAN,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANDAN_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PANDAN_II_SWARM,Pandan PAND-2S Kawanan,weapon,autonomous_platform,PANDAN,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PANDAN_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_I_SENTRY,Halimun HALI-1S Penjaga,weapon,autonomous_platform,HALIMUN,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_I_LOGISTICS,Halimun HALI-1L Logistik,weapon,autonomous_platform,HALIMUN,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_I_RECON,Halimun HALI-1R Pengintai,weapon,autonomous_platform,HALIMUN,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_I_ESCORT,Halimun HALI-1E Pengawal,weapon,autonomous_platform,HALIMUN,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_I_SWARM,Halimun HALI-1S Kawanan,weapon,autonomous_platform,HALIMUN,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_II_SENTRY,Halimun HALI-2S Penjaga,weapon,autonomous_platform,HALIMUN,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HALIMU_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_II_LOGISTICS,Halimun HALI-2L Logistik,weapon,autonomous_platform,HALIMUN,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HALIMU_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_II_RECON,Halimun HALI-2R Pengintai,weapon,autonomous_platform,HALIMUN,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HALIMU_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_II_ESCORT,Halimun HALI-2E Pengawal,weapon,autonomous_platform,HALIMUN,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HALIMU_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_HALIMU_II_SWARM,Halimun HALI-2S Kawanan,weapon,autonomous_platform,HALIMUN,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_HALIMU_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_I_SENTRY,Ceremai CERE-1S Penjaga,weapon,autonomous_platform,CEREMAI,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_I_LOGISTICS,Ceremai CERE-1L Logistik,weapon,autonomous_platform,CEREMAI,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_I_RECON,Ceremai CERE-1R Pengintai,weapon,autonomous_platform,CEREMAI,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_I_ESCORT,Ceremai CERE-1E Pengawal,weapon,autonomous_platform,CEREMAI,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_I_SWARM,Ceremai CERE-1S Kawanan,weapon,autonomous_platform,CEREMAI,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_II_SENTRY,Ceremai CERE-2S Penjaga,weapon,autonomous_platform,CEREMAI,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEREMA_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_II_LOGISTICS,Ceremai CERE-2L Logistik,weapon,autonomous_platform,CEREMAI,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEREMA_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_II_RECON,Ceremai CERE-2R Pengintai,weapon,autonomous_platform,CEREMAI,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEREMA_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_II_ESCORT,Ceremai CERE-2E Pengawal,weapon,autonomous_platform,CEREMAI,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEREMA_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_CEREMA_II_SWARM,Ceremai CERE-2S Kawanan,weapon,autonomous_platform,CEREMAI,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_CEREMA_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_I_SENTRY,Tangkuban TANG-1S Penjaga,weapon,autonomous_platform,TANGKUBAN,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_I_LOGISTICS,Tangkuban TANG-1L Logistik,weapon,autonomous_platform,TANGKUBAN,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_I_RECON,Tangkuban TANG-1R Pengintai,weapon,autonomous_platform,TANGKUBAN,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_I_ESCORT,Tangkuban TANG-1E Pengawal,weapon,autonomous_platform,TANGKUBAN,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_I_SWARM,Tangkuban TANG-1S Kawanan,weapon,autonomous_platform,TANGKUBAN,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_II_SENTRY,Tangkuban TANG-2S Penjaga,weapon,autonomous_platform,TANGKUBAN,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TANGKU_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_II_LOGISTICS,Tangkuban TANG-2L Logistik,weapon,autonomous_platform,TANGKUBAN,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TANGKU_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_II_RECON,Tangkuban TANG-2R Pengintai,weapon,autonomous_platform,TANGKUBAN,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TANGKU_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_II_ESCORT,Tangkuban TANG-2E Pengawal,weapon,autonomous_platform,TANGKUBAN,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TANGKU_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_TANGKU_II_SWARM,Tangkuban TANG-2S Kawanan,weapon,autonomous_platform,TANGKUBAN,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TANGKU_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_I_SENTRY,Papandayan PAPA-1S Penjaga,weapon,autonomous_platform,PAPANDAYAN,I,Penjaga,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_I_LOGISTICS,Papandayan PAPA-1L Logistik,weapon,autonomous_platform,PAPANDAYAN,I,Logistik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_I_RECON,Papandayan PAPA-1R Pengintai,weapon,autonomous_platform,PAPANDAYAN,I,Pengintai,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_I_ESCORT,Papandayan PAPA-1E Pengawal,weapon,autonomous_platform,PAPANDAYAN,I,Pengawal,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_I_SWARM,Papandayan PAPA-1S Kawanan,weapon,autonomous_platform,PAPANDAYAN,I,Kawanan,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_II_SENTRY,Papandayan PAPA-2S Penjaga,weapon,autonomous_platform,PAPANDAYAN,II,Penjaga,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PAPAND_I_SENTRY,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_II_LOGISTICS,Papandayan PAPA-2L Logistik,weapon,autonomous_platform,PAPANDAYAN,II,Logistik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PAPAND_I_LOGISTICS,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_II_RECON,Papandayan PAPA-2R Pengintai,weapon,autonomous_platform,PAPANDAYAN,II,Pengintai,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PAPAND_I_RECON,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_II_ESCORT,Papandayan PAPA-2E Pengawal,weapon,autonomous_platform,PAPANDAYAN,II,Pengawal,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PAPAND_I_ESCORT,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_PAPAND_II_SWARM,Papandayan PAPA-2S Kawanan,weapon,autonomous_platform,PAPANDAYAN,II,Kawanan,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PAPAND_I_SWARM,P29_TECH_WEAPON_AUTONOMY_G2
+INS_WPN_GALUNG_I_RADAR,Galunggung GALU-1R Radar,weapon,support_system,GALUNGGUNG,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_I_EW,Galunggung GALU-1E Peperangan Elektronik,weapon,support_system,GALUNGGUNG,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_I_C2,Galunggung GALU-1C Komando-Kendali,weapon,support_system,GALUNGGUNG,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_I_MEDICAL,Galunggung GALU-1M Medis,weapon,support_system,GALUNGGUNG,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_I_ENGINEERING,Galunggung GALU-1E Zeni,weapon,support_system,GALUNGGUNG,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_II_RADAR,Galunggung GALU-2R Radar,weapon,support_system,GALUNGGUNG,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GALUNG_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_II_EW,Galunggung GALU-2E Peperangan Elektronik,weapon,support_system,GALUNGGUNG,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GALUNG_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_II_C2,Galunggung GALU-2C Komando-Kendali,weapon,support_system,GALUNGGUNG,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GALUNG_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_II_MEDICAL,Galunggung GALU-2M Medis,weapon,support_system,GALUNGGUNG,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GALUNG_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_GALUNG_II_ENGINEERING,Galunggung GALU-2E Zeni,weapon,support_system,GALUNGGUNG,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_GALUNG_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_I_RADAR,Muria MURI-1R Radar,weapon,support_system,MURIA,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_I_EW,Muria MURI-1E Peperangan Elektronik,weapon,support_system,MURIA,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_I_C2,Muria MURI-1C Komando-Kendali,weapon,support_system,MURIA,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_I_MEDICAL,Muria MURI-1M Medis,weapon,support_system,MURIA,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_I_ENGINEERING,Muria MURI-1E Zeni,weapon,support_system,MURIA,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_II_RADAR,Muria MURI-2R Radar,weapon,support_system,MURIA,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MURIA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_II_EW,Muria MURI-2E Peperangan Elektronik,weapon,support_system,MURIA,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MURIA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_II_C2,Muria MURI-2C Komando-Kendali,weapon,support_system,MURIA,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MURIA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_II_MEDICAL,Muria MURI-2M Medis,weapon,support_system,MURIA,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MURIA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MURIA_II_ENGINEERING,Muria MURI-2E Zeni,weapon,support_system,MURIA,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MURIA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_I_RADAR,Ungaran UNGA-1R Radar,weapon,support_system,UNGARAN,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_I_EW,Ungaran UNGA-1E Peperangan Elektronik,weapon,support_system,UNGARAN,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_I_C2,Ungaran UNGA-1C Komando-Kendali,weapon,support_system,UNGARAN,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_I_MEDICAL,Ungaran UNGA-1M Medis,weapon,support_system,UNGARAN,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_I_ENGINEERING,Ungaran UNGA-1E Zeni,weapon,support_system,UNGARAN,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_II_RADAR,Ungaran UNGA-2R Radar,weapon,support_system,UNGARAN,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_UNGARA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_II_EW,Ungaran UNGA-2E Peperangan Elektronik,weapon,support_system,UNGARAN,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_UNGARA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_II_C2,Ungaran UNGA-2C Komando-Kendali,weapon,support_system,UNGARAN,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_UNGARA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_II_MEDICAL,Ungaran UNGA-2M Medis,weapon,support_system,UNGARAN,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_UNGARA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_UNGARA_II_ENGINEERING,Ungaran UNGA-2E Zeni,weapon,support_system,UNGARAN,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_UNGARA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_I_RADAR,Kelud KELU-1R Radar,weapon,support_system,KELUD,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_I_EW,Kelud KELU-1E Peperangan Elektronik,weapon,support_system,KELUD,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_I_C2,Kelud KELU-1C Komando-Kendali,weapon,support_system,KELUD,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_I_MEDICAL,Kelud KELU-1M Medis,weapon,support_system,KELUD,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_I_ENGINEERING,Kelud KELU-1E Zeni,weapon,support_system,KELUD,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_II_RADAR,Kelud KELU-2R Radar,weapon,support_system,KELUD,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELUD_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_II_EW,Kelud KELU-2E Peperangan Elektronik,weapon,support_system,KELUD,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELUD_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_II_C2,Kelud KELU-2C Komando-Kendali,weapon,support_system,KELUD,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELUD_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_II_MEDICAL,Kelud KELU-2M Medis,weapon,support_system,KELUD,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELUD_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KELUD_II_ENGINEERING,Kelud KELU-2E Zeni,weapon,support_system,KELUD,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KELUD_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_I_RADAR,Penanggungan PENA-1R Radar,weapon,support_system,PENANGGUNGAN,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_I_EW,Penanggungan PENA-1E Peperangan Elektronik,weapon,support_system,PENANGGUNGAN,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_I_C2,Penanggungan PENA-1C Komando-Kendali,weapon,support_system,PENANGGUNGAN,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_I_MEDICAL,Penanggungan PENA-1M Medis,weapon,support_system,PENANGGUNGAN,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_I_ENGINEERING,Penanggungan PENA-1E Zeni,weapon,support_system,PENANGGUNGAN,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_II_RADAR,Penanggungan PENA-2R Radar,weapon,support_system,PENANGGUNGAN,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENANG_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_II_EW,Penanggungan PENA-2E Peperangan Elektronik,weapon,support_system,PENANGGUNGAN,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENANG_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_II_C2,Penanggungan PENA-2C Komando-Kendali,weapon,support_system,PENANGGUNGAN,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENANG_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_II_MEDICAL,Penanggungan PENA-2M Medis,weapon,support_system,PENANGGUNGAN,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENANG_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_PENANG_II_ENGINEERING,Penanggungan PENA-2E Zeni,weapon,support_system,PENANGGUNGAN,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_PENANG_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_I_RADAR,Singhasari SING-1R Radar,weapon,support_system,SINGHASARI,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_I_EW,Singhasari SING-1E Peperangan Elektronik,weapon,support_system,SINGHASARI,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_I_C2,Singhasari SING-1C Komando-Kendali,weapon,support_system,SINGHASARI,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_I_MEDICAL,Singhasari SING-1M Medis,weapon,support_system,SINGHASARI,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_I_ENGINEERING,Singhasari SING-1E Zeni,weapon,support_system,SINGHASARI,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_II_RADAR,Singhasari SING-2R Radar,weapon,support_system,SINGHASARI,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SINGHA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_II_EW,Singhasari SING-2E Peperangan Elektronik,weapon,support_system,SINGHASARI,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SINGHA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_II_C2,Singhasari SING-2C Komando-Kendali,weapon,support_system,SINGHASARI,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SINGHA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_II_MEDICAL,Singhasari SING-2M Medis,weapon,support_system,SINGHASARI,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SINGHA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SINGHA_II_ENGINEERING,Singhasari SING-2E Zeni,weapon,support_system,SINGHASARI,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SINGHA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_I_RADAR,Majapahit MAJA-1R Radar,weapon,support_system,MAJAPAHIT,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_I_EW,Majapahit MAJA-1E Peperangan Elektronik,weapon,support_system,MAJAPAHIT,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_I_C2,Majapahit MAJA-1C Komando-Kendali,weapon,support_system,MAJAPAHIT,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_I_MEDICAL,Majapahit MAJA-1M Medis,weapon,support_system,MAJAPAHIT,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_I_ENGINEERING,Majapahit MAJA-1E Zeni,weapon,support_system,MAJAPAHIT,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_II_RADAR,Majapahit MAJA-2R Radar,weapon,support_system,MAJAPAHIT,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAJAPA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_II_EW,Majapahit MAJA-2E Peperangan Elektronik,weapon,support_system,MAJAPAHIT,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAJAPA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_II_C2,Majapahit MAJA-2C Komando-Kendali,weapon,support_system,MAJAPAHIT,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAJAPA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_II_MEDICAL,Majapahit MAJA-2M Medis,weapon,support_system,MAJAPAHIT,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAJAPA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MAJAPA_II_ENGINEERING,Majapahit MAJA-2E Zeni,weapon,support_system,MAJAPAHIT,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MAJAPA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_I_RADAR,Sriwijaya SRIW-1R Radar,weapon,support_system,SRIWIJAYA,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_I_EW,Sriwijaya SRIW-1E Peperangan Elektronik,weapon,support_system,SRIWIJAYA,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_I_C2,Sriwijaya SRIW-1C Komando-Kendali,weapon,support_system,SRIWIJAYA,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_I_MEDICAL,Sriwijaya SRIW-1M Medis,weapon,support_system,SRIWIJAYA,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_I_ENGINEERING,Sriwijaya SRIW-1E Zeni,weapon,support_system,SRIWIJAYA,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_II_RADAR,Sriwijaya SRIW-2R Radar,weapon,support_system,SRIWIJAYA,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SRIWIJ_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_II_EW,Sriwijaya SRIW-2E Peperangan Elektronik,weapon,support_system,SRIWIJAYA,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SRIWIJ_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_II_C2,Sriwijaya SRIW-2C Komando-Kendali,weapon,support_system,SRIWIJAYA,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SRIWIJ_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_II_MEDICAL,Sriwijaya SRIW-2M Medis,weapon,support_system,SRIWIJAYA,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SRIWIJ_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_SRIWIJ_II_ENGINEERING,Sriwijaya SRIW-2E Zeni,weapon,support_system,SRIWIJAYA,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_SRIWIJ_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_I_RADAR,Mataram MATA-1R Radar,weapon,support_system,MATARAM,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_I_EW,Mataram MATA-1E Peperangan Elektronik,weapon,support_system,MATARAM,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_I_C2,Mataram MATA-1C Komando-Kendali,weapon,support_system,MATARAM,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_I_MEDICAL,Mataram MATA-1M Medis,weapon,support_system,MATARAM,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_I_ENGINEERING,Mataram MATA-1E Zeni,weapon,support_system,MATARAM,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_II_RADAR,Mataram MATA-2R Radar,weapon,support_system,MATARAM,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MATARA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_II_EW,Mataram MATA-2E Peperangan Elektronik,weapon,support_system,MATARAM,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MATARA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_II_C2,Mataram MATA-2C Komando-Kendali,weapon,support_system,MATARAM,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MATARA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_II_MEDICAL,Mataram MATA-2M Medis,weapon,support_system,MATARAM,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MATARA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MATARA_II_ENGINEERING,Mataram MATA-2E Zeni,weapon,support_system,MATARAM,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MATARA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_I_RADAR,Kediri KEDI-1R Radar,weapon,support_system,KEDIRI,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_I_EW,Kediri KEDI-1E Peperangan Elektronik,weapon,support_system,KEDIRI,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_I_C2,Kediri KEDI-1C Komando-Kendali,weapon,support_system,KEDIRI,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_I_MEDICAL,Kediri KEDI-1M Medis,weapon,support_system,KEDIRI,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_I_ENGINEERING,Kediri KEDI-1E Zeni,weapon,support_system,KEDIRI,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_II_RADAR,Kediri KEDI-2R Radar,weapon,support_system,KEDIRI,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEDIRI_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_II_EW,Kediri KEDI-2E Peperangan Elektronik,weapon,support_system,KEDIRI,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEDIRI_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_II_C2,Kediri KEDI-2C Komando-Kendali,weapon,support_system,KEDIRI,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEDIRI_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_II_MEDICAL,Kediri KEDI-2M Medis,weapon,support_system,KEDIRI,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEDIRI_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KEDIRI_II_ENGINEERING,Kediri KEDI-2E Zeni,weapon,support_system,KEDIRI,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KEDIRI_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_I_RADAR,Janggala JANG-1R Radar,weapon,support_system,JANGGALA,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_I_EW,Janggala JANG-1E Peperangan Elektronik,weapon,support_system,JANGGALA,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_I_C2,Janggala JANG-1C Komando-Kendali,weapon,support_system,JANGGALA,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_I_MEDICAL,Janggala JANG-1M Medis,weapon,support_system,JANGGALA,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_I_ENGINEERING,Janggala JANG-1E Zeni,weapon,support_system,JANGGALA,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_II_RADAR,Janggala JANG-2R Radar,weapon,support_system,JANGGALA,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JANGGA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_II_EW,Janggala JANG-2E Peperangan Elektronik,weapon,support_system,JANGGALA,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JANGGA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_II_C2,Janggala JANG-2C Komando-Kendali,weapon,support_system,JANGGALA,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JANGGA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_II_MEDICAL,Janggala JANG-2M Medis,weapon,support_system,JANGGALA,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JANGGA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_JANGGA_II_ENGINEERING,Janggala JANG-2E Zeni,weapon,support_system,JANGGALA,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_JANGGA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_I_RADAR,Kahuripan KAHU-1R Radar,weapon,support_system,KAHURIPAN,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_I_EW,Kahuripan KAHU-1E Peperangan Elektronik,weapon,support_system,KAHURIPAN,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_I_C2,Kahuripan KAHU-1C Komando-Kendali,weapon,support_system,KAHURIPAN,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_I_MEDICAL,Kahuripan KAHU-1M Medis,weapon,support_system,KAHURIPAN,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_I_ENGINEERING,Kahuripan KAHU-1E Zeni,weapon,support_system,KAHURIPAN,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_II_RADAR,Kahuripan KAHU-2R Radar,weapon,support_system,KAHURIPAN,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAHURI_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_II_EW,Kahuripan KAHU-2E Peperangan Elektronik,weapon,support_system,KAHURIPAN,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAHURI_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_II_C2,Kahuripan KAHU-2C Komando-Kendali,weapon,support_system,KAHURIPAN,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAHURI_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_II_MEDICAL,Kahuripan KAHU-2M Medis,weapon,support_system,KAHURIPAN,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAHURI_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KAHURI_II_ENGINEERING,Kahuripan KAHU-2E Zeni,weapon,support_system,KAHURIPAN,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KAHURI_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_I_RADAR,Medang MEDA-1R Radar,weapon,support_system,MEDANG,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_I_EW,Medang MEDA-1E Peperangan Elektronik,weapon,support_system,MEDANG,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_I_C2,Medang MEDA-1C Komando-Kendali,weapon,support_system,MEDANG,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_I_MEDICAL,Medang MEDA-1M Medis,weapon,support_system,MEDANG,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_I_ENGINEERING,Medang MEDA-1E Zeni,weapon,support_system,MEDANG,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_II_RADAR,Medang MEDA-2R Radar,weapon,support_system,MEDANG,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MEDANG_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_II_EW,Medang MEDA-2E Peperangan Elektronik,weapon,support_system,MEDANG,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MEDANG_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_II_C2,Medang MEDA-2C Komando-Kendali,weapon,support_system,MEDANG,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MEDANG_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_II_MEDICAL,Medang MEDA-2M Medis,weapon,support_system,MEDANG,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MEDANG_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_MEDANG_II_ENGINEERING,Medang MEDA-2E Zeni,weapon,support_system,MEDANG,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_MEDANG_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_I_RADAR,Tarumanagara TARU-1R Radar,weapon,support_system,TARUMANAGARA,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_I_EW,Tarumanagara TARU-1E Peperangan Elektronik,weapon,support_system,TARUMANAGARA,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_I_C2,Tarumanagara TARU-1C Komando-Kendali,weapon,support_system,TARUMANAGARA,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_I_MEDICAL,Tarumanagara TARU-1M Medis,weapon,support_system,TARUMANAGARA,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_I_ENGINEERING,Tarumanagara TARU-1E Zeni,weapon,support_system,TARUMANAGARA,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_II_RADAR,Tarumanagara TARU-2R Radar,weapon,support_system,TARUMANAGARA,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TARUMA_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_II_EW,Tarumanagara TARU-2E Peperangan Elektronik,weapon,support_system,TARUMANAGARA,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TARUMA_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_II_C2,Tarumanagara TARU-2C Komando-Kendali,weapon,support_system,TARUMANAGARA,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TARUMA_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_II_MEDICAL,Tarumanagara TARU-2M Medis,weapon,support_system,TARUMANAGARA,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TARUMA_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_TARUMA_II_ENGINEERING,Tarumanagara TARU-2E Zeni,weapon,support_system,TARUMANAGARA,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_TARUMA_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_I_RADAR,Kutai KUTA-1R Radar,weapon,support_system,KUTAI,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_I_EW,Kutai KUTA-1E Peperangan Elektronik,weapon,support_system,KUTAI,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_I_C2,Kutai KUTA-1C Komando-Kendali,weapon,support_system,KUTAI,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_I_MEDICAL,Kutai KUTA-1M Medis,weapon,support_system,KUTAI,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_I_ENGINEERING,Kutai KUTA-1E Zeni,weapon,support_system,KUTAI,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_II_RADAR,Kutai KUTA-2R Radar,weapon,support_system,KUTAI,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUTAI_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_II_EW,Kutai KUTA-2E Peperangan Elektronik,weapon,support_system,KUTAI,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUTAI_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_II_C2,Kutai KUTA-2C Komando-Kendali,weapon,support_system,KUTAI,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUTAI_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_II_MEDICAL,Kutai KUTA-2M Medis,weapon,support_system,KUTAI,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUTAI_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_KUTAI_II_ENGINEERING,Kutai KUTA-2E Zeni,weapon,support_system,KUTAI,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_KUTAI_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_I_RADAR,Demak DEMA-1R Radar,weapon,support_system,DEMAK,I,Radar,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_I_EW,Demak DEMA-1E Peperangan Elektronik,weapon,support_system,DEMAK,I,Peperangan Elektronik,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_I_C2,Demak DEMA-1C Komando-Kendali,weapon,support_system,DEMAK,I,Komando-Kendali,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_I_MEDICAL,Demak DEMA-1M Medis,weapon,support_system,DEMAK,I,Medis,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_I_ENGINEERING,Demak DEMA-1E Zeni,weapon,support_system,DEMAK,I,Zeni,2,2028,10,weapons,planned_runtime_equipment_variant,True,,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_II_RADAR,Demak DEMA-2R Radar,weapon,support_system,DEMAK,II,Radar,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_DEMAK_I_RADAR,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_II_EW,Demak DEMA-2E Peperangan Elektronik,weapon,support_system,DEMAK,II,Peperangan Elektronik,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_DEMAK_I_EW,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_II_C2,Demak DEMA-2C Komando-Kendali,weapon,support_system,DEMAK,II,Komando-Kendali,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_DEMAK_I_C2,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_II_MEDICAL,Demak DEMA-2M Medis,weapon,support_system,DEMAK,II,Medis,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_DEMAK_I_MEDICAL,P29_TECH_WEAPON_SUPPORT_G2
+INS_WPN_DEMAK_II_ENGINEERING,Demak DEMA-2E Zeni,weapon,support_system,DEMAK,II,Zeni,2,2031,10,weapons,planned_runtime_equipment_variant,True,INS_WPN_DEMAK_I_ENGINEERING,P29_TECH_WEAPON_SUPPORT_G2

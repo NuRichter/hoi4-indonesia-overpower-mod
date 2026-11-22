@@ -272,11 +272,23 @@ def main():
                   "any_state = { p29_cmp_in_active_phase = yes is_coastal = yes controller = { has_war_with = ROOT } } }")
         E += ["\tif = {", f"\t\tlimit = {{ check_variable = {{ p29_cmp_phase > {SL['min_phase'] - 1} }} {target} }}",
               "\t\tset_variable = { p29_sealift_n = 0 }"]
+        # Owner-safe version (the UNIT scope has no owner trigger): count Indonesia's own divisions in the state with
+        # the country trigger divisions_in_state (lower bound by buckets), remove them with the country effect
+        # delete_unit (only the scoped country's units), keep a garrison, re-raise the rest at the fronts.
+        keep, gar = SL.get("keep_garrison", 6), SL.get("garrison_template", "Divisi Infanteri Mekanis")
+        gdiv = (f"name = \\\"Garnisun Tanah Air\\\" division_template = \\\"{gar}\\\" start_experience_factor = 0.2 "
+                "start_equipment_factor = 0.8")
         for sid in home:
             thr = SL["capital_threshold"] if sid == cap_state else SL["pile_threshold"]
-            E.append(f"\t\tif = {{ limit = {{ divisions_in_state = {{ state = {sid} size > {thr} }} }} {sid} = {{ every_state_division = {{ "
-                     f"limit = {{ tag = INS }} random_select_amount = {SL['per_state_per_month']} "
-                     "ROOT = { add_to_variable = { p29_sealift_n = 1 } } destroy_unit = yes } } }")
+            buckets = [b for b in (30, 40, 60, 80, 100, 150, 200, 300, 400) if b > thr]
+            E += [f"\t\tif = {{ limit = {{ divisions_in_state = {{ state = {sid} size > {thr} }} }}",
+                  f"\t\t\tset_temp_variable = {{ p29_sl_n = {thr} }}"]
+            E += [f"\t\t\tif = {{ limit = {{ divisions_in_state = {{ state = {sid} size > {b} }} }} set_temp_variable = {{ p29_sl_n = {b} }} }}"
+                  for b in buckets]
+            E += [f"\t\t\tdelete_unit = {{ state = {sid} disband = no }}",
+                  f"\t\t\t{sid} = {{ create_unit = {{ division = \"{gdiv}\" owner = INS count = {keep} }} }}",
+                  f"\t\t\tsubtract_from_temp_variable = {{ p29_sl_n = {keep} }}",
+                  "\t\t\tadd_to_variable = { p29_sealift_n = p29_sl_n }", "\t\t}"]
         E += ["\t\tif = { limit = { check_variable = { p29_sealift_n > 0 } }",
               "\t\t\tfor_loop_effect = { end = p29_sealift_n p29_cmp_spawn_sealift = yes }",
               "\t\t\tadd_to_variable = { p29_sealift_total = p29_sealift_n }",
