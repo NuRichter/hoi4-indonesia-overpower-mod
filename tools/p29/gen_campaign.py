@@ -36,8 +36,21 @@ def projection():
     return lambda px: float(np.polyval(fx, px)), lambda py: float(np.polyval(fy, py))
 
 
+def province_continents():
+    """province id -> continent key, from the installed map (definition.csv continent index -> continent.txt order)"""
+    from p29.paths import GAME
+    import csv as _csv
+    names = re.findall(r"\b([a-z_]+)\b", open(os.path.join(GAME, "map", "continent.txt"), encoding="utf-8-sig").read().split("{", 1)[1])
+    out = {}
+    for row in _csv.reader(open(os.path.join(GAME, "map", "definition.csv"), encoding="utf-8-sig", errors="replace"), delimiter=";"):
+        if len(row) >= 8 and row[0].isdigit() and row[7].isdigit() and int(row[7]) > 0:
+            out[row[0]] = names[int(row[7]) - 1] if int(row[7]) - 1 < len(names) else None
+    return out
+
+
 def states():
     cen = json.load(open(os.path.join(DATA, "engine", "province_centroids.json")))
+    cont = province_continents()
     to_lon, to_lat = projection()
     out = {}
     for f in glob.glob(os.path.join(MOD, "history", "states", "*.txt")):
@@ -51,7 +64,9 @@ def states():
         if not pts:
             continue
         x = sum(p[0] for p in pts) / len(pts); y = sum(p[1] for p in pts) / len(pts)
-        out[int(sid.group(1))] = dict(owner=ow.group(1), lon=to_lon(x), lat=to_lat(y))
+        conts = [cont.get(p) for p in pv.group(1).split() if cont.get(p)]
+        out[int(sid.group(1))] = dict(owner=ow.group(1), lon=to_lon(x), lat=to_lat(y),
+                                      continent=max(set(conts), key=conts.count) if conts else None)
     return out
 
 
@@ -181,6 +196,8 @@ def main():
                 ids.add(k)
             elif any(b["lon"][0] <= v["lon"] <= b["lon"][1] and b["lat"][0] <= v["lat"] <= b["lat"][1] for b in ph.get("boxes", [])):
                 ids.add(k)
+            elif v.get("continent") in ph.get("continents", []):
+                ids.add(k)
         if not ph.get("all"):
             ids -= taken        # a state belongs to the first front that lists it
         taken |= ids
@@ -188,8 +205,10 @@ def main():
                            tags=[t for t in ph.get("tags", []) if t in tags_present]))
     # triggers
     T = [HDR]
+    named = " ".join(f"p29_cmp_in_{q['id']} = yes" for q in phases if not q.get("all"))
     for ph in phases:
-        cond = "always = yes" if ph.get("all") else "OR = { " + " ".join(f"state = {i}" for i in ph["ids"]) + " }"
+        # global front = every state outside the named fronts (Europe, Americas, ...): a target there still gets landings
+        cond = f"NOT = {{ OR = {{ {named} }} }}" if ph.get("all") else "OR = { " + " ".join(f"state = {i}" for i in ph["ids"]) + " }"
         T.append(f"p29_cmp_in_{ph['id']} = {{ {cond} }}")
     act = " ".join(f"AND = {{ ROOT = {{ check_variable = {{ p29_cmp_act_{ph['id']} = 1 }} }} p29_cmp_in_{ph['id']} = yes }}"
                    for ph in phases)
@@ -220,10 +239,6 @@ def main():
     E += [f"\tset_variable = {{ p29_cmp_act_{ph['id']} = 0 }}" for ph in phases]
     E.append("\tif = { limit = { has_war = yes }")
     for ph in phases:
-        if ph.get("all"):
-            E.append(f"\t\tif = {{ limit = {{ check_variable = {{ p29_cmp_fronts = 0 }} any_state = {{ controller = {{ has_war_with = ROOT }} }} }} "
-                     f"set_variable = {{ p29_cmp_act_{ph['id']} = 1 }} add_to_variable = {{ p29_cmp_fronts = 1 }} }}")
-            continue
         E.append(f"\t\tif = {{ limit = {{ any_state = {{ p29_cmp_in_{ph['id']} = yes controller = {{ has_war_with = ROOT }} }} }} "
                  f"set_variable = {{ p29_cmp_act_{ph['id']} = 1 }} add_to_variable = {{ p29_cmp_fronts = 1 }} }}")
     E += ["\t}", "\tif = { limit = { check_variable = { p29_cmp_act_tanah_air = 1 } } set_variable = { p29_cmp_phase = 1 } }",
@@ -320,7 +335,11 @@ def main():
                           mb["start_equipment_factor"], mb["start_experience_factor"])
     open(os.path.join(MOD, "common", "scripted_effects", "p29_campaign_effects.txt"), "w", encoding="utf-8").write("\n".join(E))
     idea = X.get("doctrine_idea")
-    startup = f"\ton_startup = {{ effect = {{ INS = {{ add_ideas = {idea} }} }} }}\n" if idea else ""
+    # T01 (2026-11-22): from month 8 the Indonesian AI reworked its templates; every create_unit naming the OOB templates
+    # then failed ("division string was not parsed correctly", 1,713 times). Lock the templates the scripts use.
+    tmpl = sorted({t for _, t in Lc["templates"]} | {t for _, t in MOBC["division_builder"]["templates"]} | {Lc["fallback_template"]})
+    locks = " ".join(f"if = {{ limit = {{ has_template = \"{t}\" }} set_division_template_lock = {{ division_template = \"{t}\" is_locked = yes }} }}" for t in tmpl)
+    startup = f"\ton_startup = {{ effect = {{ INS = {{ {'add_ideas = ' + idea if idea else ''} {locks} }} }} }}\n"
     open(os.path.join(MOD, "common", "on_actions", "p29_campaign_on_actions.txt"), "w", encoding="utf-8").write(
         HDR + "on_actions = {\n\ton_monthly_INS = { effect = { p29_campaign_monthly = yes } }\n" + startup + "}\n")
     if idea:   # GARUDA RAPID EXPEDITIONARY OPERATIONS: native naval-invasion modifiers (transport and supremacy still apply)

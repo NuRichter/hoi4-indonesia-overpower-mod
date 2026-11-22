@@ -1,0 +1,45 @@
+# Pakta Pertahanan Nusantara (user 2026-11-22): Indonesia is confident enough to campaign against everyone
+# ("Indonesia vs Everyone") EXCEPT countries that cooperate by joining its defence pact. Pact members may, in stages,
+# become strategic partners (subjects) and finally join the Republic of Indonesia. Every step is decided by the AI
+# of the country concerned (event ai_chance). Consumed by tools/p29/gen_pact.py and tools/p29/gen_tension.py.
+
+faction:
+  template_id: faction_template_p29_nusantara   # existing hand-written template (common/factions/templates/p29_factions.txt)
+  name: "Pakta Pertahanan Nusantara"
+  manifest: faction_manifest_regional_expansionism     # vanilla manifest (common/factions templates)
+  icon: GFX_faction_logo_generic_15
+  rules: [change_leader_rule_never, call_to_war_rule_faction_leader_only]   # no joining restriction by region
+
+diplomasi_garuda:          # monthly offers by the Indonesian AI
+  offers_per_month: 2
+  recontact_days: 720
+  refusal_tension: 30      # added to the refusing country's p29_tension (tension.yaml ladder)
+
+acceptance:                # AI chance of the invited country to join
+  base: 15
+  opinion_above_50: 3
+  opinion_above_0: 1.5
+  opinion_below_minus_25: 0.2
+  at_war_elsewhere: 2      # already at war with someone else: protection is attractive
+  zone: 1.5                # Pacific / Indian Ocean islands, mainland SE Asia (campaign fronts)
+  major: 0.1
+  refuse_base: 60
+
+integration:
+  partner:                 # stage 2: strategic partner = Indonesian subject (puppet)
+    after_months: 12
+    monthly_chance: 8
+    accept_base: 20
+    opinion_above_50: 3
+    major: 0.05
+    refuse_base: 60
+  republic:                # stage 3: joins the Republic of Indonesia (annexed, cores, population)
+    after_months: 24
+    monthly_chance: 6
+    accept_base: 15
+    opinion_above_75: 3
+    refuse_base: 60
+
+assertiveness:             # Indonesia vs Everyone: monthly tension on every non-cooperating country
+  everyone: 1              # all countries outside the pact (not allied, not subject)
+  refused_pact: 2          # additionally, while the refusal flag lasts

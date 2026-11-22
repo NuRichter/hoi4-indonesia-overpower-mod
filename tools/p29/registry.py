@@ -37,8 +37,8 @@ ISO_TAG = {
     "YEM": "YEM", "ZMB": "ZAM", "ZWE": "ZIM", "SUR": "SUR",
     # SSU/LES/SWZ are NEW tags created by this mod (South Sudan, Lesotho, Eswatini); others not represented
     "SDS": "SSU", "LSO": "LES", "SWZ": "SWZ", "PSX": "PAL", "SAH": "WES", "SOL_SOMALILAND": None, "CYN": None,
-    "COM": None, "MUS": None, "SYC": None, "STP": None, "BRB": "BAS", "LCA": "BAS", "VCT": "BAS", "GRD": "BAS",
-    "ATG": "BAS", "DMA": "BAS", "KNA": "BAS", "TON": None, "KIR": None, "MHL": None, "NRU": None, "TUV": None,
+    "COM": None, "MUS": None, "SYC": None, "STP": "STP", "BRB": "BAS", "LCA": "BAS", "VCT": "BAS", "GRD": "BAS",
+    "ATG": "BAS", "DMA": "BAS", "KNA": "BAS", "TON": None, "KIR": "KIR", "MHL": "MHL", "NRU": "NRU", "TUV": "TUV",
     "AND": None, "MCO": None, "LIE": None, "SMR": None, "VAT": None,
 }
 

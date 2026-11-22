@@ -1,7 +1,7 @@
 state = {
 	id = 82
 	name = "STATE_82"
-	manpower = 1153681
+	manpower = 1191873
 	state_category = rural
 	resources = {
 		aluminium = 19
@@ -12,7 +12,7 @@ state = {
 		victory_points = { 9606 10 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 3
 		}
 	}

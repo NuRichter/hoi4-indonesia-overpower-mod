@@ -10,6 +10,8 @@ p29_campaign_monthly = {
 	set_variable = { p29_cmp_act_samudera_hindia = 0 }
 	set_variable = { p29_cmp_act_australia = 0 }
 	set_variable = { p29_cmp_act_asia_tenggara = 0 }
+	set_variable = { p29_cmp_act_india = 0 }
+	set_variable = { p29_cmp_act_afrika = 0 }
 	set_variable = { p29_cmp_act_asia = 0 }
 	set_variable = { p29_cmp_act_dunia = 0 }
 	if = { limit = { has_war = yes }
@@ -20,8 +22,10 @@ p29_campaign_monthly = {
 		if = { limit = { any_state = { p29_cmp_in_samudera_hindia = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_samudera_hindia = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
 		if = { limit = { any_state = { p29_cmp_in_australia = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_australia = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
 		if = { limit = { any_state = { p29_cmp_in_asia_tenggara = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_asia_tenggara = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
+		if = { limit = { any_state = { p29_cmp_in_india = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_india = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
+		if = { limit = { any_state = { p29_cmp_in_afrika = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_afrika = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
 		if = { limit = { any_state = { p29_cmp_in_asia = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_asia = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
-		if = { limit = { check_variable = { p29_cmp_fronts = 0 } any_state = { controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_dunia = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
+		if = { limit = { any_state = { p29_cmp_in_dunia = yes controller = { has_war_with = ROOT } } } set_variable = { p29_cmp_act_dunia = 1 } add_to_variable = { p29_cmp_fronts = 1 } }
 	}
 	if = { limit = { check_variable = { p29_cmp_act_tanah_air = 1 } } set_variable = { p29_cmp_phase = 1 } }
 	else_if = { limit = { check_variable = { p29_cmp_fronts > 0 } } set_variable = { p29_cmp_phase = 2 } }
@@ -39,6 +43,10 @@ p29_campaign_monthly = {
 	if = { limit = { check_variable = { p29_cmp_act_australia = 0 } has_country_flag = p29_cmp_open_australia } clr_country_flag = p29_cmp_open_australia log = "P29_FRONT [GetDateText] SELESAI: Front Invasi Australia & Oseania" }
 	if = { limit = { check_variable = { p29_cmp_act_asia_tenggara = 1 } NOT = { has_country_flag = p29_cmp_open_asia_tenggara } } set_country_flag = p29_cmp_open_asia_tenggara log = "P29_FRONT [GetDateText] DIBUKA: Front Asia Tenggara Daratan" }
 	if = { limit = { check_variable = { p29_cmp_act_asia_tenggara = 0 } has_country_flag = p29_cmp_open_asia_tenggara } clr_country_flag = p29_cmp_open_asia_tenggara log = "P29_FRONT [GetDateText] SELESAI: Front Asia Tenggara Daratan" }
+	if = { limit = { check_variable = { p29_cmp_act_india = 1 } NOT = { has_country_flag = p29_cmp_open_india } } set_country_flag = p29_cmp_open_india log = "P29_FRONT [GetDateText] DIBUKA: Front Invasi India & Asia Selatan" }
+	if = { limit = { check_variable = { p29_cmp_act_india = 0 } has_country_flag = p29_cmp_open_india } clr_country_flag = p29_cmp_open_india log = "P29_FRONT [GetDateText] SELESAI: Front Invasi India & Asia Selatan" }
+	if = { limit = { check_variable = { p29_cmp_act_afrika = 1 } NOT = { has_country_flag = p29_cmp_open_afrika } } set_country_flag = p29_cmp_open_afrika log = "P29_FRONT [GetDateText] DIBUKA: Kampanye Afrika" }
+	if = { limit = { check_variable = { p29_cmp_act_afrika = 0 } has_country_flag = p29_cmp_open_afrika } clr_country_flag = p29_cmp_open_afrika log = "P29_FRONT [GetDateText] SELESAI: Kampanye Afrika" }
 	if = { limit = { check_variable = { p29_cmp_act_asia = 1 } NOT = { has_country_flag = p29_cmp_open_asia } } set_country_flag = p29_cmp_open_asia log = "P29_FRONT [GetDateText] DIBUKA: Front Asia Selatan & Timur" }
 	if = { limit = { check_variable = { p29_cmp_act_asia = 0 } has_country_flag = p29_cmp_open_asia } clr_country_flag = p29_cmp_open_asia log = "P29_FRONT [GetDateText] SELESAI: Front Asia Selatan & Timur" }
 	if = { limit = { check_variable = { p29_cmp_act_dunia = 1 } NOT = { has_country_flag = p29_cmp_open_dunia } } set_country_flag = p29_cmp_open_dunia log = "P29_FRONT [GetDateText] DIBUKA: Front Global" }
@@ -134,6 +142,30 @@ p29_campaign_monthly = {
 						}
 						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
 						log = "P29_LANDING [GetDateText] Front Asia Tenggara Daratan: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				25 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_india = 0 } }
+					random_state = { limit = { p29_cmp_in_india = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Front Invasi India & Asia Selatan: state=[THIS.GetName] korps=6 divisi"
+					}
+				}
+				15 = {
+					modifier = { factor = 0 check_variable = { p29_cmp_act_afrika = 0 } }
+					random_state = { limit = { p29_cmp_in_afrika = yes is_coastal = yes controller = { has_war_with = ROOT } }
+						random_list = {
+							50 = { if = { limit = { ROOT = { has_template = "Divisi Marinir" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Marinir\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							30 = { if = { limit = { ROOT = { has_template = "Divisi Infanteri Mekanis" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+							20 = { if = { limit = { ROOT = { has_template = "Divisi Lapis Baja Nusantara" } } create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } else = { create_unit = { division = "name = \"Korps Pendarat Mothership\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.2 start_equipment_factor = 0.5" owner = INS count = 6 allow_spawning_on_enemy_provs = yes } } }
+						}
+						ROOT = { add_to_variable = { p29_cmp_landings = 1 } add_manpower = -36000 }
+						log = "P29_LANDING [GetDateText] Kampanye Afrika: state=[THIS.GetName] korps=6 divisi"
 					}
 				}
 				10 = {

@@ -13,8 +13,8 @@ p29_world_buildings = {
 		add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
 	}
 	282 = {
-		add_extra_state_shared_building_slots = 14
-		add_building_construction = { type = industrial_complex level = 12 instant_build = yes }
+		add_extra_state_shared_building_slots = 13
+		add_building_construction = { type = industrial_complex level = 11 instant_build = yes }
 	}
 	292 = {
 		add_extra_state_shared_building_slots = 8
@@ -242,16 +242,16 @@ p29_world_buildings = {
 		add_building_construction = { type = dockyard level = 13 instant_build = yes }
 	}
 	528 = {
-		add_extra_state_shared_building_slots = 5
-		add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 	}
 	531 = {
-		add_extra_state_shared_building_slots = 12
-		add_building_construction = { type = industrial_complex level = 10 instant_build = yes }
+		add_extra_state_shared_building_slots = 10
+		add_building_construction = { type = industrial_complex level = 8 instant_build = yes }
 	}
 	532 = {
-		add_extra_state_shared_building_slots = 7
-		add_building_construction = { type = industrial_complex level = 5 instant_build = yes }
+		add_extra_state_shared_building_slots = 5
+		add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
 	}
 	558 = {
 		add_extra_state_shared_building_slots = 20

@@ -21,6 +21,9 @@
 | [017](#adr-017-hands-off-host-back-to-haiti-supersedes-the-host-part-of-adr-011-2026-11-22-measured) | Hands-off host back to Haiti (hosting INS disabled its AI) | Accepted |
 | [018](#adr-018-automation-must-never-touch-the-users-other-applications-2026-11-22-incident) | Automation never touches the user's other applications | Accepted |
 | [019](#adr-019-user-decision-full-mothership-deployment-exception-to-addendum-03-32-2026-11-22) | User decision: full mothership deployment (exception to Add. 03 §3.2) | Accepted |
+| [020](#adr-020-operasi-ketegasan-nusantara-tension-ladder-indiaafrica-fronts-eastern-bloc-reaction-2026-11-22-user-request) | Operasi Ketegasan: tension ladder, India/Africa fronts, Eastern-bloc reaction | Accepted |
+| [021](#adr-021-pakta-pertahanan-nusantara-and-indonesia-vs-everyone-2026-11-22-user-request) | Pakta Pertahanan Nusantara, Indonesia vs Everyone, integration ladder | Accepted |
+| [022](#adr-022-us-alliance-network-nato-and-us-treaty-allies-2026-11-22-user-request) | US alliance network: NATO + treaty allies join automatically | Accepted |
 
 ## ADR-001 Tests use an overlay mod
 **Context** The old harness rewrote `Perang2029/common/bookmarks/p29_bookmarks.txt` and wrote a hook into
@@ -208,3 +211,39 @@ an owner-safe sealift: Indonesia's own divisions in an overcrowded home state ar
 (country trigger, own units only), removed with `delete_unit = { state = X }` in Indonesia's scope (own units only),
 6 garrison divisions re-raised at home, the rest re-raised at the fronts (70 % equipment). Capacity remains bounded
 by the motherships (canon 5, more when launched in war). Recorded as a deliberate exception to Addendum 03 §3.2.
+
+## ADR-020 Operasi Ketegasan Nusantara: tension ladder, India/Africa fronts, Eastern-bloc reaction (2026-11-22, user request)
+**Context** User: hostile-opinion countries (even neutral ones) may provoke an Indonesian declaration of war and a
+full invasion (India front, African campaign, all Pacific and Indian Ocean islands); Arya's course may also sour the
+Eastern bloc (China, North Korea, Russia).
+**Decision** `tension.yaml` + `gen_tension.py`. Monthly tension per country from its opinion of Indonesia
+(< -50: +8, < -25: +4, > 0: -3, else -1). >= 40: Krisis Diplomatik event (AI: protest / show of force / de-escalate
+by personality). >= 70: targeted decision "Operasi Ketegasan: <country>" - AI-weighted by personality, target size,
+current wars and strategic zone (x3 Pacific/Indian Ocean islands, x2 India, Africa, Australia, mainland SE Asia);
+taking it declares war (topple_government) and sets the total-war doctrine. New fronts "India & Asia Selatan"
+(39 states) and "Kampanye Afrika" (118 states, continent from the installed map). The global front now covers every
+state outside the named fronts. Eastern-bloc reaction: chance-based native opinion modifiers (militarisation,
+expansion, aggression, regional hegemony) that decay over time and feed the tension ladder both ways.
+**Consequence** Wars of choice stay AI decisions; nothing is scheduled. Verified by T01 (2 years, no forced war).
+
+## ADR-021 Pakta Pertahanan Nusantara and "Indonesia vs Everyone" (2026-11-22, user request)
+**Context** User: Indonesia is assertive and confident enough to campaign against everyone, except countries that
+cooperate through an alliance ("Pakta Pertahanan Nusantara"); allies may in stages join the Republic of Indonesia.
+**Decision** `pact.yaml` + `gen_pact.py`: own 1.20 faction template (no regional joining rule; vanilla generic
+templates restrict members to neighbours), created by Indonesia at start. Diplomasi Garuda: 2 offers per month to
+countries in no faction, not subjects, not at war with Indonesia; the invited AI decides (opinion, other wars,
+strategic zone, major status). Refusal: +30 tension and a 2-year refusal flag. Tension ladder (ADR-020) now adds +1
+per month for every country outside the pact and +2 while it refuses. Integration: member 12 months -> strategic
+partner (puppet) -> 24 months as subject -> joins the Republic (cores, annexation, population and mobilisation
+ceiling from the world database); every step accepted or refused by the member's AI.
+**Consequence** Over years every non-cooperating country drifts towards Operasi Ketegasan; joining the pact is the
+only stable way out. All wars remain AI decisions.
+
+## ADR-022 US alliance network: NATO and US treaty allies (2026-11-22, user request)
+**Context** User: when Indonesia fights a NATO country or a US ally, NATO must join automatically. T01 showed the
+faction already pulls NATO in when Indonesia attacks a member (France, Oct 2030 -> all 32 members at war a month
+later), but US treaty allies outside the faction (e.g. the Philippines) did not trigger the US.
+**Decision** `strategic_ai.yaml: alliance_network` (leader USA, treaty allies JAP, KOR, PHI, AST, NZL, FOR,
+faction_auto_join). In `on_declare_war`, when Indonesia attacks the US, a member of the US faction or a treaty ally,
+the US declares war (topple_government) and every member of the US faction not yet at war follows. Indonesia's
+strategic response event fires once per 30-day wave instead of once per declaring country.

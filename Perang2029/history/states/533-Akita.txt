@@ -1,12 +1,12 @@
 state = {
 	id = 533
 	name = "STATE_533"
-	manpower = 7908578
+	manpower = 7565703
 	state_category = megalopolis
 	resources = {
 		oil = 2
-		steel = 384
-		coal = 3
+		steel = 269
+		coal = 2
 	}
 	history = {
 		owner = JAP

@@ -1,0 +1,62 @@
+# Operasi Ketegasan Nusantara (user request 2026-11-22): countries with a bad opinion of Indonesia build up tension;
+# the Indonesian AI may escalate to a declaration of war and a full invasion. Every step is an AI decision
+# (Addendum 03 §5.1): nothing here forces a war. Consumed by tools/p29/gen_tension.py.
+
+tension:
+  opinion_hostile: {below: -50, monthly: 8}
+  opinion_bad: {below: -25, monthly: 4}
+  opinion_good: {above: 0, monthly: -3}
+  neutral_decay: -1
+  crisis_at: 40              # Krisis Diplomatik event for the Indonesian AI
+  crisis_reset_below: 20
+  operation_at: 70           # targeted decision "Operasi Ketegasan" becomes available against that country
+  operation_reset_below: 50
+
+crisis_options:              # AI chance weights by strategic personality (1..6, strategic_ai.yaml)
+  protest:  {base: 40, tension: 0}
+  show_of_force: {base: 30, tension: 5, war_support: 0.03}
+  deescalate: {base: 30, tension: -25}
+  personality_factor:        # factor on [protest, show_of_force, deescalate]
+    1: [1.0, 0.7, 1.5]
+    2: [1.2, 1.0, 1.0]
+    3: [0.8, 2.0, 0.4]
+    4: [0.5, 3.0, 0.1]
+    5: [1.5, 0.3, 2.0]
+    6: [0.6, 2.5, 0.3]
+
+operation:
+  pp_cost: 50
+  cooldown_days: 120
+  ai_base: 5
+  personality_factor: {1: 0.5, 2: 0.5, 3: 3, 4: 4, 5: 0.2, 6: 4}
+  opinion_below_75_factor: 2
+  major_target_factor: 0.3   # cautious against major powers, except personality 4 (existential)
+  at_war_factor: 0.5
+  many_enemies: {above: 4, factor: 0.2}
+
+# Strategic zones (campaign fronts, gen_campaign.py): a hostile country owning territory there is a more likely
+# target - "menguasai seluruh kepulauan Pasifik dan Hindia, front India, kampanye Afrika" (user 2026-11-22).
+zone_factor:
+  pasifik_barat: 3
+  pasifik_tengah: 3
+  samudera_hindia: 3
+  india: 2
+  afrika: 2
+  australia: 2
+  asia_tenggara: 2
+
+# World reaction to Arya's political and military course (user 2026-11-22: "Blok Timur seperti China, Korea Utara
+# dan Rusia memiliki potensi Bad Opinion juga"). Monthly chances; native opinion modifiers that decay over time.
+world_reaction:
+  blocs:
+    blok_timur: [PRC, NKO, SOV]
+  rules:
+    - {id: militerisasi, when: "check_variable = { p29_mob_tier > 2 }", chance: 15, modifier: p29_op_ins_militarisasi}
+    - {id: ekspansi, when: "check_variable = { p29_end_gain > 7 }", chance: 25, modifier: p29_op_ins_ekspansi}
+    - {id: agresi, when: "has_country_flag = p29_tension_operation_recent", chance: 60, modifier: p29_op_ins_agresi}
+    - {id: hegemoni_regional, when: "check_variable = { p29_cmp_fronts > 2 }", chance: 10, modifier: p29_op_ins_hegemoni}
+  opinion_modifiers:
+    p29_op_ins_militarisasi: {value: -15, decay: 0.5}
+    p29_op_ins_ekspansi: {value: -25, decay: 0.5}
+    p29_op_ins_agresi: {value: -20, decay: 0.5}
+    p29_op_ins_hegemoni: {value: -10, decay: 0.5}

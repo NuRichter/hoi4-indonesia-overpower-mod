@@ -1,11 +1,11 @@
 state = {
 	id = 219
 	name = "STATE_219"
-	manpower = 10039949
+	manpower = 10305008
 	state_category = megalopolis
 	resources = {
-		steel = 63
-		coal = 50
+		steel = 67
+		coal = 53
 	}
 	history = {
 		owner = SOV

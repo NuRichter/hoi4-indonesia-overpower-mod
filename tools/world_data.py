@@ -17,9 +17,11 @@ assign("TML", [721])
 assign("PNG", [523, 737, 979, 1073, 1070])
 assign("SOL", [634, 734])
 assign("VAN", [1071])
-assign("FIJ", [636, 725, 639, 643])
+assign("FIJ", [636])
+assign("NRU", [725]); assign("KIR", [639]); assign("TUV", [643])   # border audit 2026-11-22: independent states, not Fiji
 assign("SAM", [726])
-assign("FSM", [633, 684])
+assign("FSM", [684])
+assign("MHL", [633])   # border audit 2026-11-22: Marshall Islands, not Micronesia
 assign("PLU", [647])
 assign("AST", [711, 712])
 assign("USA", [646, 1072])
@@ -92,7 +94,7 @@ assign("CAR", [660]); assign("RCG", [772]); assign("CMR", [773]); assign("CHA", 
 assign("DAH", [776]); assign("TOG", [777]); assign("VOL", [778]); assign("IVO", [779]); assign("GNA", [780])
 assign("NGR", [781, 515]); assign("MAD", [543])
 assign("ALG", [459, 460, 513, 514]); assign("TUN", [458, 665]); assign("MOR", [461, 462, 290, 783, 699])
-assign("EQG", [297, 705]); assign("GNB", [296]); assign("CBV", [702])
+assign("EQG", [297]); assign("STP", [705]); assign("GNB", [296]); assign("CBV", [702])   # border audit 2026-11-22: STP split from EQG
 assign("ANG", [540, 796, 891, 892]); assign("MZB", [544, 896, 897])
 # --- Middle East ---
 assign("YEM", [659, 992, 906]); assign("UAE", [658]); assign("QAT", [765]); assign("BHR", [1014])
@@ -147,6 +149,10 @@ COUNTRIES = {
     "VAN": (0.33, D, 1, 1, 0, 0),
     "SAM": (0.22, D, 1, 1, 0, 0),
     "FSM": (0.15, D, 1, 1, 0, 0),
+    "MHL": (0.042, D, 0.1, 1, 0, 0),   # no armed forces (US defence under the Compact)
+    "NRU": (0.012, D, 0.1, 1, 0, 0),   # no armed forces
+    "KIR": (0.13, D, 0.1, 1, 0, 0),    # no armed forces
+    "TUV": (0.011, D, 0.1, 1, 0, 0),   # no armed forces
     "PLU": (0.02, D, 1, 1, 0, 0),
     # South / Central Asia
     "RAJ": (1463.0, D, 1455, 190, 55, 20),
@@ -298,6 +304,7 @@ COUNTRIES = {
     "GAB": (2.5, N, 5, 2, 0, 0),
     "GNB": (2.2, N, 4, 1, 0, 0),
     "EQG": (2.0, N, 1, 1, 0, 0),
+    "STP": (0.23, D, 0.3, 1, 0, 0),
     "DJI": (1.2, N, 10, 1, 0, 0),
     "CBV": (0.53, D, 1, 1, 0, 0),
 }

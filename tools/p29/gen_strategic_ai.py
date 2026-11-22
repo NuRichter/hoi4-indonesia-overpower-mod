@@ -104,6 +104,25 @@ def triggers():
         "}", ""])
 
 
+def alliance_network():
+    """User 2026-11-22: when Indonesia goes to war with a NATO member or a US treaty ally, the US and NATO join.
+    Faction mechanics already bring NATO in when a member is attacked (seen in T01); this makes it explicit and also
+    covers US treaty allies outside the faction (Philippines, Japan, Korea, Australia, New Zealand, Taiwan)."""
+    A = C.get("alliance_network") or {}
+    if not A:
+        return []
+    lead, allies = A["leader"], A["treaty_allies"]
+    cond = " ".join(f"tag = {t}" for t in allies)
+    L = [f"\t\t\t# alliance network ({lead} + its faction + treaty allies): ROOT = Indonesia attacking FROM",
+         f"\t\t\tif = {{ limit = {{ tag = INS FROM = {{ OR = {{ tag = {lead} is_in_faction_with = {lead} {cond} }} }} {lead} = {{ exists = yes }} }}",
+         f"\t\t\t\t{lead} = {{ if = {{ limit = {{ NOT = {{ has_war_with = INS }} }} declare_war_on = {{ target = INS type = topple_government }} }} }}"]
+    if A.get("faction_auto_join"):
+        L.append(f"\t\t\t\tevery_country = {{ limit = {{ is_in_faction_with = {lead} NOT = {{ tag = INS }} NOT = {{ has_war_with = INS }} }} "
+                 "declare_war_on = { target = INS type = topple_government } }")
+    L += [f"\t\t\t\tlog = \"P29_ALLIANCE [GetDateText] {lead} dan sekutunya memasuki perang membela [FROM.GetName]\"", "\t\t\t}"]
+    return L
+
+
 def events():
     pol = C["retaliation_policies"]
     L = [HDR, "add_namespace = p29_sai", ""]
@@ -166,8 +185,10 @@ def on_actions():
         "\ton_startup = { effect = { INS = { p29_sai_init = yes } } }",
         "\ton_declare_war = {", "\t\teffect = {",
         "\t\t\t# ROOT = attacker, FROM = defender",
-        "\t\t\tif = { limit = { FROM = { tag = INS } NOT = { tag = INS } }",
-        "\t\t\t\tINS = { set_variable = { p29_last_attacker = ROOT } country_event = { id = p29_sai.1 } }", "\t\t\t}",
+        # one strategic response per wave: a coalition declaring war member by member must not fire 30 response events
+        "\t\t\tif = { limit = { FROM = { tag = INS } NOT = { tag = INS } INS = { NOT = { has_country_flag = p29_sai_responded } } }",
+        "\t\t\t\tINS = { set_variable = { p29_last_attacker = ROOT } set_country_flag = { flag = p29_sai_responded days = 30 } country_event = { id = p29_sai.1 } }", "\t\t\t}",
+        ] + alliance_network() + [
         "\t\t\tif = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { NOT = { tag = INS } OR = { is_in_faction_with = INS is_subject_of = INS INS = { has_guaranteed = PREV } } } }",
         "\t\t\t\tINS = { set_variable = { p29_last_attacker = ROOT } set_variable = { p29_last_defender = FROM } country_event = { id = p29_sai.2 } }", "\t\t\t}",
         "\t\t\tif = { limit = { is_in_faction_with = INS FROM = { tag = INS } } set_country_flag = p29_mem_betrayed_ins }",

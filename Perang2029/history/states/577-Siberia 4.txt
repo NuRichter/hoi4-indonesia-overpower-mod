@@ -1,7 +1,7 @@
 state = {
 	id = 577
 	name = "STATE_577"
-	manpower = 35287
+	manpower = 36219
 	state_category = pastoral
 	resources = {
 		oil = 1917

@@ -4,8 +4,14 @@ on_actions = {
 	on_declare_war = {
 		effect = {
 			# ROOT = attacker, FROM = defender
-			if = { limit = { FROM = { tag = INS } NOT = { tag = INS } }
-				INS = { set_variable = { p29_last_attacker = ROOT } country_event = { id = p29_sai.1 } }
+			if = { limit = { FROM = { tag = INS } NOT = { tag = INS } INS = { NOT = { has_country_flag = p29_sai_responded } } }
+				INS = { set_variable = { p29_last_attacker = ROOT } set_country_flag = { flag = p29_sai_responded days = 30 } country_event = { id = p29_sai.1 } }
+			}
+			# alliance network (USA + its faction + treaty allies): ROOT = Indonesia attacking FROM
+			if = { limit = { tag = INS FROM = { OR = { tag = USA is_in_faction_with = USA tag = JAP tag = KOR tag = PHI tag = AST tag = NZL tag = FOR } } USA = { exists = yes } }
+				USA = { if = { limit = { NOT = { has_war_with = INS } } declare_war_on = { target = INS type = topple_government } } }
+				every_country = { limit = { is_in_faction_with = USA NOT = { tag = INS } NOT = { has_war_with = INS } } declare_war_on = { target = INS type = topple_government } }
+				log = "P29_ALLIANCE [GetDateText] USA dan sekutunya memasuki perang membela [FROM.GetName]"
 			}
 			if = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { NOT = { tag = INS } OR = { is_in_faction_with = INS is_subject_of = INS INS = { has_guaranteed = PREV } } } }
 				INS = { set_variable = { p29_last_attacker = ROOT } set_variable = { p29_last_defender = FROM } country_event = { id = p29_sai.2 } }

@@ -7,7 +7,11 @@ owner_overrides:
   309: {owner: SUR, reason: "Suriname"}
   884: {owner: SSU, reason: "South Sudan"}
   885: {owner: SSU, reason: "South Sudan"}
-  536: {owner: SOV, reason: "Sakhalin/Kurils", claims: [JAP]}
+  # 536 is HOKKAIDO (Japan). A wrong override "536 = SOV, Sakhalin/Kurils" came from extrapolated geo-model points
+  # (province centroids outside the calibration hull shifted ~2 deg north); removed 2026-11-22 (border audit).
+  80: {owner: UKR, reason: "Northern Bukovina (Chernivtsi oblast) - Ukraine; all interpolated provinces in UKR"}
+  147: {owner: SOV, reason: "Salla/Kuolajarvi area ceded 1940 - Russia; 3/3 interpolated provinces in RUS"}
+  490: {owner: PRU, reason: "Amazon territory, Peruvian since the 1942 Rio Protocol; 4/4 interpolated provinces in PER"}
 
 new_states: {}               # DISABLED 2026-11-22: any new state id (tested: 1-province Lesotho split from state 719)
                              # crashes HOI4 v1.20 after "Launching SINGLEPLAYER-game" (EXCEPTION_ACCESS_VIOLATION),

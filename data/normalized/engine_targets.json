@@ -18368,6 +18368,230 @@
     "src": "rails=3819"
    }
   },
+  "KIR": {
+   "iso3": "KIR",
+   "name": "Kiribati",
+   "population": {
+    "v": 116545,
+    "rule": "observed",
+    "src": "cia_factbook:2024"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "P1_army_share",
+    "src": "navy=None air=None"
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "F1_mil",
+    "src": "milex=None ppp_factor=1.29 share=0.25"
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "F2_civ",
+    "src": "gdp_ppp=517000000"
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "F3_dock",
+    "src": "naval=0.0 commercial=0.0"
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.04"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
+   }
+  },
   "KOR": {
    "iso3": "KOR",
    "name": "South Korea",
@@ -21950,6 +22174,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=23389"
+   }
+  },
+  "MHL": {
+   "iso3": "MHL",
+   "name": "Marshall Is.",
+   "population": {
+    "v": 82011,
+    "rule": "observed",
+    "src": "cia_factbook:2024"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "P1_army_share",
+    "src": "navy=None air=None"
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "F1_mil",
+    "src": "milex=None ppp_factor=1.00 share=0.25"
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "F2_civ",
+    "src": "gdp_ppp=297000000"
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "F3_dock",
+    "src": "naval=0.0 commercial=0.0"
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.5,
+    "rule": "E1_default",
+    "src": "no electricity data"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "MLD": {
@@ -25758,6 +26206,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=3848"
+   }
+  },
+  "NRU": {
+   "iso3": "NRU",
+   "name": "Nauru",
+   "population": {
+    "v": 9930,
+    "rule": "observed",
+    "src": "cia_factbook:2025"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "P1_army_share",
+    "src": "navy=None air=None"
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "F1_mil",
+    "src": "milex=None ppp_factor=1.00 share=0.25"
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "F2_civ",
+    "src": "gdp_ppp=151000000"
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "F3_dock",
+    "src": "naval=0.0 commercial=0.0"
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.05"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "NZL": {
@@ -33600,6 +34272,230 @@
     "src": "rails=248"
    }
   },
+  "STP": {
+   "iso3": "STP",
+   "name": "São Tomé and Principe",
+   "population": {
+    "v": 223561,
+    "rule": "observed",
+    "src": "cia_factbook:2024"
+   },
+   "active_personnel": {
+    "v": 300,
+    "rule": "observed",
+    "src": "wiki_iiss_personnel@1380910017:2025"
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": "wiki_iiss_personnel@1380910017:2025"
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": "wiki_iiss_personnel@1380910017:2025"
+   },
+   "army_personnel": {
+    "v": 210,
+    "rule": "P1_army_share",
+    "src": "navy=None air=None"
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0013"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 4,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 1,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 450,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 18,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "F1_mil",
+    "src": "milex=None ppp_factor=1.37 share=0.25"
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "F2_civ",
+    "src": "gdp_ppp=1593000000"
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "F3_dock",
+    "src": "naval=0.0 commercial=0.0"
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.09"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
+   }
+  },
   "SUD": {
    "iso3": "SDN",
    "name": "Sudan",
@@ -36510,6 +37406,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=11497"
+   }
+  },
+  "TUV": {
+   "iso3": "TUV",
+   "name": "Tuvalu",
+   "population": {
+    "v": 11824,
+    "rule": "observed",
+    "src": "cia_factbook:2025"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "P1_army_share",
+    "src": "navy=None air=None"
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "F1_mil",
+    "src": "milex=None ppp_factor=1.09 share=0.25"
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "F2_civ",
+    "src": "gdp_ppp=71000000"
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "F3_dock",
+    "src": "naval=0.0 commercial=0.0"
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.5,
+    "rule": "E1_default",
+    "src": "no electricity data"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "TZN": {
@@ -58277,6 +59397,230 @@
     "src": "rails=3819"
    }
   },
+  "KIR": {
+   "iso3": "KIR",
+   "name": "Kiribati",
+   "population": {
+    "v": 122427,
+    "rule": "B_projection_pop",
+    "src": "owid_cagr=0.0165"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.04"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
+   }
+  },
   "KOR": {
    "iso3": "KOR",
    "name": "South Korea",
@@ -61859,6 +63203,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=23389"
+   }
+  },
+  "MHL": {
+   "iso3": "MHL",
+   "name": "Marshall Is.",
+   "population": {
+    "v": 83995,
+    "rule": "B_projection_pop",
+    "src": "owid_cagr=0.0080"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.5,
+    "rule": "E1_default",
+    "src": "no electricity data"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "MLD": {
@@ -65667,6 +67235,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=3848"
+   }
+  },
+  "NRU": {
+   "iso3": "NRU",
+   "name": "Nauru",
+   "population": {
+    "v": 10136,
+    "rule": "B_projection_pop",
+    "src": "owid_cagr=0.0069"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.05"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "NZL": {
@@ -73509,6 +75301,230 @@
     "src": "rails=248"
    }
   },
+  "STP": {
+   "iso3": "STP",
+   "name": "São Tomé and Principe",
+   "population": {
+    "v": 236511,
+    "rule": "B_projection_pop",
+    "src": "owid_cagr=0.0189"
+   },
+   "active_personnel": {
+    "v": 304,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": "wiki_iiss_personnel@1380910017:2025"
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": "wiki_iiss_personnel@1380910017:2025"
+   },
+   "army_personnel": {
+    "v": 213,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0013"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 4,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 1,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 450,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 18,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.95,
+    "rule": "E1_energy_mix",
+    "src": "coal=None total=0.09"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
+   }
+  },
   "SUD": {
    "iso3": "SDN",
    "name": "Sudan",
@@ -76419,6 +78435,230 @@
     "v": 3,
     "rule": "I2_rail_density",
     "src": "rails=11497"
+   }
+  },
+  "TUV": {
+   "iso3": "TUV",
+   "name": "Tuvalu",
+   "population": {
+    "v": 11195,
+    "rule": "B_projection_pop",
+    "src": "owid_cagr=-0.0181"
+   },
+   "active_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "reserve_personnel": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "paramilitary": {
+    "v": 0,
+    "rule": "observed",
+    "src": ""
+   },
+   "army_personnel": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "conscription_law": {
+    "v": "volunteer_only",
+    "rule": "P2_law_by_share",
+    "src": "share=0.0000"
+   },
+   "tanks": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "armored_vehicles": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "sp_artillery": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "towed_artillery": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "mlrs": {
+    "v": 0,
+    "rule": "Q2_fallback",
+    "src": ""
+   },
+   "fighters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_aircraft": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "transports": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "trainers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "special_mission": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "tankers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "attack_helicopters": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "aircraft_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "helicopter_carriers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "destroyers": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "frigates": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "corvettes": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "submarines": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "patrol_vessels": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "mine_warfare": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "merchant_marine": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "small_arms": {
+    "v": 0,
+    "rule": "Q3_small_arms_ratio",
+    "src": "Small Arms Survey 2018 ratio"
+   },
+   "trucks": {
+    "v": 0,
+    "rule": "Q4_trucks_ratio",
+    "src": ""
+   },
+   "nuclear_warheads": {
+    "v": 0,
+    "rule": "Q2_zero",
+    "src": ""
+   },
+   "mil_factories": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "civ_factories": {
+    "v": 1,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "dockyards": {
+    "v": 0,
+    "rule": "B_projection_generic",
+    "src": ""
+   },
+   "res_oil": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_steel": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_aluminium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_chromium": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_tungsten": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_rubber": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "res_coal": {
+    "v": 0.0,
+    "rule": "R2_not_listed_zero",
+    "src": ""
+   },
+   "energy_noncoal_modifier": {
+    "v": -0.5,
+    "rule": "E1_default",
+    "src": "no electricity data"
+   },
+   "infrastructure": {
+    "v": 2,
+    "rule": "I1_default",
+    "src": "roads=None area=None"
+   },
+   "rail_level": {
+    "v": 1,
+    "rule": "I2_rail_density",
+    "src": "rails=None"
    }
   },
   "TZN": {

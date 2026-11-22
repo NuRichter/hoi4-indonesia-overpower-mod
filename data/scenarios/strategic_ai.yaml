@@ -42,3 +42,9 @@ doctrine:
   total_retaliation: true     # attacked -> always mobilise + escalate (conquer/invade the aggressor), never ultimatum/negotiate
   defend_allies: true         # faction members, subjects and countries guaranteed by Indonesia: always join, no white peace
   total_war_pressure: 100     # mobilisation pressure floor while a defensive war started by an aggressor lasts (tier 5)
+
+# User 2026-11-22: "ketika Indonesia berperang dengan suatu negara NATO dan sekutunya Amerika, otomatis NATO ikut perang"
+alliance_network:
+  leader: USA                            # leads the NATO faction (faction_template_p29_nato, 32 members as of 2026)
+  treaty_allies: [JAP, KOR, PHI, AST, NZL, FOR]   # US mutual-defence treaties / Taiwan Relations Act, outside the faction
+  faction_auto_join: true                # every member of the US faction enters the war as well

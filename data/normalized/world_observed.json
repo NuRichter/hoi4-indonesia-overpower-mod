@@ -82372,12 +82372,12 @@
   },
   {
    "iso3": "KIR",
-   "tag": null,
+   "tag": "KIR",
    "name": "Kiribati",
    "official_name": "Republic of Kiribati",
    "classification": "sovereign_un",
    "sovereign_iso3": "KIR",
-   "represented_in_game": false,
+   "represented_in_game": true,
    "government_type": "presidential republic",
    "capital": {
     "name": "Tarawa",
@@ -100588,12 +100588,12 @@
   },
   {
    "iso3": "MHL",
-   "tag": null,
+   "tag": "MHL",
    "name": "Marshall Is.",
    "official_name": "Republic of the Marshall Islands",
    "classification": "sovereign_un",
    "sovereign_iso3": "MHL",
-   "represented_in_game": false,
+   "represented_in_game": true,
    "government_type": "mixed presidential-parliamentary system in free association with the US",
    "capital": {
     "name": "Majuro",
@@ -115636,12 +115636,12 @@
   },
   {
    "iso3": "NRU",
-   "tag": null,
+   "tag": "NRU",
    "name": "Nauru",
    "official_name": "Republic of Nauru",
    "classification": "sovereign_un",
    "sovereign_iso3": "NRU",
-   "represented_in_game": false,
+   "represented_in_game": true,
    "government_type": "parliamentary republic",
    "capital": {
     "name": "no official capital",
@@ -140188,12 +140188,12 @@
   },
   {
    "iso3": "STP",
-   "tag": null,
+   "tag": "STP",
    "name": "São Tomé and Principe",
    "official_name": "Democratic Republic of Sao Tome and Principe",
    "classification": "sovereign_un",
    "sovereign_iso3": "STP",
-   "represented_in_game": false,
+   "represented_in_game": true,
    "government_type": "semi-presidential republic",
    "capital": {
     "name": "Sao Tome",
@@ -155236,12 +155236,12 @@
   },
   {
    "iso3": "TUV",
-   "tag": null,
+   "tag": "TUV",
    "name": "Tuvalu",
    "official_name": "none",
    "classification": "sovereign_un",
    "sovereign_iso3": "TUV",
-   "represented_in_game": false,
+   "represented_in_game": true,
    "government_type": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
    "capital": {
     "name": "Funafuti",

@@ -2,3 +2,8 @@
 SSU = "countries/South Sudan.txt"
 LES = "countries/Lesotho.txt"
 SWZ = "countries/Eswatini.txt"
+STP = "countries/Sao Tome and Principe.txt"
+NRU = "countries/Nauru.txt"
+KIR = "countries/Kiribati.txt"
+TUV = "countries/Tuvalu.txt"
+MHL = "countries/Marshall Islands.txt"

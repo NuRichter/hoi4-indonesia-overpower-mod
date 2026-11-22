@@ -54,6 +54,14 @@ fronts:
     boxes: [{lon: [92, 116], lat: [-11, 28]}]
     tags: [MAL, SNG, BRN, SIA, VIN, CAM, LAO, BRM]
     exclude_tags: [PRC, RAJ, BAN]
+  - id: india
+    name: "Front Invasi India & Asia Selatan"
+    weight: 25
+    tags: [RAJ, BAN, NEP, BHU, PAK, SRL]
+  - id: afrika
+    name: "Kampanye Afrika"
+    weight: 15
+    continents: [africa]           # state continent from the installed map (definition.csv + continent.txt)
   - id: asia
     name: "Front Asia Selatan & Timur"
     weight: 10
@@ -61,7 +69,7 @@ fronts:
   - id: dunia
     name: "Front Global"
     weight: 5
-    all: true                    # only used when no other front is active
+    all: true                    # every state outside the named fronts (Europe, Americas, Middle East, ...)
 
 # Operasi Pemberangkatan (user 2026-11-22: "masih memupuk ... lambatnya pengangkutan pasukan"): while the campaign is
 # abroad (phase >= 2), Indonesian divisions piling up in a home state are carried by the motherships to the front:
@@ -101,6 +109,8 @@ expeditionary:
     pasifik_barat: [p29_area_se_asia, p29_area_oceania]
     jepang_korea: [p29_area_east_asia]
     pasifik_tengah: [p29_area_oceania, p29_area_north_america]
+    india: [p29_area_south_asia]
+    afrika: [p29_area_africa]
     samudera_hindia: [p29_area_south_asia, p29_area_africa, p29_area_oceania]
     australia: [p29_area_oceania]
     asia_tenggara: [p29_area_se_asia]

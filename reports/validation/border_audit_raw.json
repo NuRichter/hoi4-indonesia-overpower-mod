@@ -1,0 +1,11612 @@
+[
+{
+"state": 1,
+"name": "Corsica",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"FRA": 3
+}
+},
+{
+"state": 10,
+"name": "Warsaw",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POL": 9
+}
+},
+{
+"state": 100,
+"name": "Iceland",
+"owner": "ICE",
+"geo": "ICE",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ICE": 7
+}
+},
+{
+"state": 1000,
+"name": "East Azerbaijan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PER": 5
+}
+},
+{
+"state": 1001,
+"name": "Kurdistan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PER": 4
+}
+},
+{
+"state": 1002,
+"name": "Yazd",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PER": 3
+}
+},
+{
+"state": 1003,
+"name": "South Khorasan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PER": 5
+}
+},
+{
+"state": 1004,
+"name": "North Khorasan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PER": 3
+}
+},
+{
+"state": 1005,
+"name": "Qataghan",
+"owner": "AFG",
+"geo": "AFG",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"PAK": 1,
+"AFG": 4
+}
+},
+{
+"state": 1006,
+"name": "Khyber Pass",
+"owner": "AFG",
+"geo": "AFG",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"AFG": 2
+}
+},
+{
+"state": 1007,
+"name": "Maymanah",
+"owner": "AFG",
+"geo": "AFG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"AFG": 5
+}
+},
+{
+"state": 1008,
+"name": "Qandahar",
+"owner": "AFG",
+"geo": "AFG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"AFG": 5
+}
+},
+{
+"state": 1009,
+"name": "Farah",
+"owner": "AFG",
+"geo": "AFG",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"AFG": 4,
+"PER": 1
+}
+},
+{
+"state": 101,
+"name": "Greenland",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"DEN": 5
+}
+},
+{
+"state": 1010,
+"name": "Al Anbar",
+"owner": "IRQ",
+"geo": "IRQ",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"IRQ": 3
+}
+},
+{
+"state": 1011,
+"name": "Al Basrah",
+"owner": "IRQ",
+"geo": "IRQ",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"IRQ": 6
+}
+},
+{
+"state": 1012,
+"name": "Kalat",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PAK": 3
+}
+},
+{
+"state": 1013,
+"name": "Musandam",
+"owner": "OMA",
+"geo": "UAE",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"UAE": 1
+}
+},
+{
+"state": 1014,
+"name": "Bahrain",
+"owner": "BHR",
+"geo": "BHR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BHR": 1
+}
+},
+{
+"state": 1015,
+"name": "Oman",
+"owner": "OMA",
+"geo": "OMA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"OMA": 2
+}
+},
+{
+"state": 1016,
+"name": "Dhofar",
+"owner": "OMA",
+"geo": "OMA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"OMA": 2
+}
+},
+{
+"state": 1017,
+"name": "Da Nang",
+"owner": "VIN",
+"geo": "VIN",
+"share": 0.67,
+"provs": 9,
+"mix": {
+"LAO": 3,
+"VIN": 6
+}
+},
+{
+"state": 1018,
+"name": "Minami Ky\u016bsh\u016b",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"JAP": 8
+}
+},
+{
+"state": 1019,
+"name": "Minami Tohoku",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"JAP": 6
+}
+},
+{
+"state": 102,
+"name": "North Slovenia",
+"owner": "SLV",
+"geo": "SLV",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SLV": 6
+}
+},
+{
+"state": 1020,
+"name": "San'in",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"JAP": 5
+}
+},
+{
+"state": 1021,
+"name": "Singapore",
+"owner": "SNG",
+"geo": "INS",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"INS": 1
+}
+},
+{
+"state": 1022,
+"name": "Interior Borneo",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"INS": 10
+}
+},
+{
+"state": 1023,
+"name": "Brunei",
+"owner": "BRN",
+"geo": "MAL",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"MAL": 2
+}
+},
+{
+"state": 1024,
+"name": "Sabah",
+"owner": "MAL",
+"geo": "MAL",
+"share": 0.75,
+"provs": 12,
+"mix": {
+"MAL": 9,
+"INS": 3
+}
+},
+{
+"state": 1025,
+"name": "Zamboanga",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PHI": 6
+}
+},
+{
+"state": 1026,
+"name": "Northern Mindanao",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"PHI": 11
+}
+},
+{
+"state": 1027,
+"name": "Bataan",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PHI": 7
+}
+},
+{
+"state": 1028,
+"name": "Hamgyong",
+"owner": "NKO",
+"geo": "NKO",
+"share": 0.9,
+"provs": 20,
+"mix": {
+"KOR": 2,
+"NKO": 18
+}
+},
+{
+"state": 1029,
+"name": "Gangwon",
+"owner": "KOR",
+"geo": "KOR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"KOR": 8
+}
+},
+{
+"state": 103,
+"name": "Dalmatia",
+"owner": "CRO",
+"geo": "CRO",
+"share": 0.73,
+"provs": 11,
+"mix": {
+"CRO": 8,
+"BOS": 3
+}
+},
+{
+"state": 1030,
+"name": "Gyeongsang",
+"owner": "KOR",
+"geo": "KOR",
+"share": 0.88,
+"provs": 8,
+"mix": {
+"KOR": 7,
+"JAP": 1
+}
+},
+{
+"state": 1031,
+"name": "Chungcheong-Jeolla",
+"owner": "KOR",
+"geo": "KOR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"KOR": 6
+}
+},
+{
+"state": 1032,
+"name": "Yan'an",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 1033,
+"name": "STATE_1033",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 1034,
+"name": "Suzhou",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 7
+}
+},
+{
+"state": 1035,
+"name": "Nanjing",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 1036,
+"name": "Wuhan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PRC": 3
+}
+},
+{
+"state": 1037,
+"name": "Chongqing",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PRC": 5
+}
+},
+{
+"state": 1038,
+"name": "Jinan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 27,
+"mix": {
+"PRC": 27
+}
+},
+{
+"state": 1039,
+"name": "Hebei-Chahar",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 104,
+"name": "Bosnia",
+"owner": "BOS",
+"geo": "BOS",
+"share": 0.94,
+"provs": 17,
+"mix": {
+"BOS": 16,
+"CRO": 1
+}
+},
+{
+"state": 1040,
+"name": "Alxa",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 1041,
+"name": "Chengdu",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 1042,
+"name": "Khotan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 1043,
+"name": "Pailingmiao",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"PRC": 2
+}
+},
+{
+"state": 1044,
+"name": "Wuwei",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PRC": 5
+}
+},
+{
+"state": 1045,
+"name": "Guyuan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 1046,
+"name": "Yulin",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PRC": 3
+}
+},
+{
+"state": 1047,
+"name": "Bangka-Belitung",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"INS": 3
+}
+},
+{
+"state": 1048,
+"name": "Padang",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"INS": 16
+}
+},
+{
+"state": 1049,
+"name": "Medan and Riouw",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"INS": 17
+}
+},
+{
+"state": 105,
+"name": "Montenegro",
+"owner": "MNT",
+"geo": "MNT",
+"share": 0.6,
+"provs": 5,
+"mix": {
+"SER": 1,
+"KOS": 1,
+"MNT": 3
+}
+},
+{
+"state": 1050,
+"name": "Atjeh",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"INS": 8
+}
+},
+{
+"state": 1051,
+"name": "East Java",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"INS": 19
+}
+},
+{
+"state": 1052,
+"name": "Bali",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"INS": 3
+}
+},
+{
+"state": 1053,
+"name": "East Nusa Tenggara",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"INS": 8
+}
+},
+{
+"state": 1054,
+"name": "Dutch Timor",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"INS": 3
+}
+},
+{
+"state": 1055,
+"name": "East Kalimantan",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 23,
+"mix": {
+"INS": 23
+}
+},
+{
+"state": 1056,
+"name": "Manado",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"INS": 15
+}
+},
+{
+"state": 1057,
+"name": "Dutch Papua",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"INS": 9
+}
+},
+{
+"state": 1058,
+"name": "Batavia",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"INS": 3
+}
+},
+{
+"state": 1059,
+"name": "Limbang",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MAL": 3
+}
+},
+{
+"state": 106,
+"name": "Macedonia",
+"owner": "MAC",
+"geo": "MAC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"MAC": 6
+}
+},
+{
+"state": 1060,
+"name": "Johor",
+"owner": "MAL",
+"geo": "MAL",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"MAL": 3,
+"SNG": 1
+}
+},
+{
+"state": 1061,
+"name": "Perlis-Kedah",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MAL": 3
+}
+},
+{
+"state": 1062,
+"name": "Kelantan-Terengganu",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"MAL": 6
+}
+},
+{
+"state": 1063,
+"name": "Pahang",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MAL": 5
+}
+},
+{
+"state": 1064,
+"name": "Perak",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MAL": 5
+}
+},
+{
+"state": 1065,
+"name": "Penang",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"MAL": 1
+}
+},
+{
+"state": 1066,
+"name": "Cochinchina",
+"owner": "VIN",
+"geo": "VIN",
+"share": 0.92,
+"provs": 13,
+"mix": {
+"VIN": 12,
+"CAM": 1
+}
+},
+{
+"state": 1067,
+"name": "Battambang",
+"owner": "CAM",
+"geo": "CAM",
+"share": 0.67,
+"provs": 6,
+"mix": {
+"SIA": 2,
+"CAM": 4
+}
+},
+{
+"state": 1068,
+"name": "Bassac",
+"owner": "LAO",
+"geo": "LAO",
+"share": 0.62,
+"provs": 8,
+"mix": {
+"SIA": 2,
+"LAO": 5,
+"CAM": 1
+}
+},
+{
+"state": 1069,
+"name": "Lan Chang",
+"owner": "LAO",
+"geo": "SIA",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"SIA": 2,
+"LAO": 1
+}
+},
+{
+"state": 107,
+"name": "Serbia",
+"owner": "SER",
+"geo": "SER",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SER": 8
+}
+},
+{
+"state": 1070,
+"name": "Bougainville",
+"owner": "PNG",
+"geo": "PNG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PNG": 4
+}
+},
+{
+"state": 1071,
+"name": "Vanuatu",
+"owner": "VAN",
+"geo": "VAN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"VAN": 3
+}
+},
+{
+"state": 1073,
+"name": "Interior Papua",
+"owner": "PNG",
+"geo": "PNG",
+"share": 0.91,
+"provs": 11,
+"mix": {
+"PNG": 10,
+"INS": 1
+}
+},
+{
+"state": 1074,
+"name": "Gibson Desert",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"AST": 9
+}
+},
+{
+"state": 1075,
+"name": "West Queensland",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"AST": 6
+}
+},
+{
+"state": 1076,
+"name": "Bangkok State",
+"owner": "SIA",
+"geo": "SIA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SIA": 3
+}
+},
+{
+"state": 1077,
+"name": "Central Siam",
+"owner": "SIA",
+"geo": "SIA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SIA": 7
+}
+},
+{
+"state": 1078,
+"name": "Eastern Siam",
+"owner": "SIA",
+"geo": "SIA",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SIA": 6
+}
+},
+{
+"state": 108,
+"name": "Morava",
+"owner": "SER",
+"geo": "SER",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SER": 10
+}
+},
+{
+"state": 1080,
+"name": "Marlborough",
+"owner": "NZL",
+"geo": "NZL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"NZL": 1
+}
+},
+{
+"state": 109,
+"name": "Croatia",
+"owner": "CRO",
+"geo": "CRO",
+"share": 0.82,
+"provs": 11,
+"mix": {
+"CRO": 9,
+"SER": 2
+}
+},
+{
+"state": 11,
+"name": "Kaunas",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"LIT": 5
+}
+},
+{
+"state": 110,
+"name": "Oslofjord",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"NOR": 8
+}
+},
+{
+"state": 111,
+"name": "Uusimaa",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"FIN": 8
+}
+},
+{
+"state": 112,
+"name": "Lisbon",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"POR": 5
+}
+},
+{
+"state": 113,
+"name": "Leinster",
+"owner": "IRE",
+"geo": "IRE",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"IRE": 8
+}
+},
+{
+"state": 114,
+"name": "Sardinia",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ITA": 8
+}
+},
+{
+"state": 115,
+"name": "Sicily",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"ITA": 10
+}
+},
+{
+"state": 116,
+"name": "Malta",
+"owner": "MLT",
+"geo": "MLT",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"MLT": 1
+}
+},
+{
+"state": 117,
+"name": "Campania",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"ITA": 9
+}
+},
+{
+"state": 118,
+"name": "Gibraltar",
+"owner": "ENG",
+"geo": "SPR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"SPR": 1
+}
+},
+{
+"state": 119,
+"name": "Northern Ireland",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ENG": 6
+}
+},
+{
+"state": 12,
+"name": "Vidzeme",
+"owner": "LAT",
+"geo": "LAT",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"LAT": 5
+}
+},
+{
+"state": 120,
+"name": "Scottish Highlands",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"ENG": 16
+}
+},
+{
+"state": 121,
+"name": "Lothian",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ENG": 6
+}
+},
+{
+"state": 122,
+"name": "Wales",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ENG": 8
+}
+},
+{
+"state": 123,
+"name": "South-West England",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ENG": 6
+}
+},
+{
+"state": 124,
+"name": "Gotland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SWE": 2
+}
+},
+{
+"state": 125,
+"name": "East Anglia",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ENG": 7
+}
+},
+{
+"state": 126,
+"name": "Greater London Area",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ENG": 4
+}
+},
+{
+"state": 127,
+"name": "Sussex",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ENG": 6
+}
+},
+{
+"state": 128,
+"name": "West Midlands",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ENG": 7
+}
+},
+{
+"state": 129,
+"name": "East Midlands",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ENG": 7
+}
+},
+{
+"state": 13,
+"name": "P\u00e4rnu",
+"owner": "EST",
+"geo": "EST",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"EST": 6
+}
+},
+{
+"state": 130,
+"name": "Yorkshire",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"ENG": 9
+}
+},
+{
+"state": 131,
+"name": "Northumberland",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ENG": 3
+}
+},
+{
+"state": 132,
+"name": "Lancashire",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ENG": 4
+}
+},
+{
+"state": 133,
+"name": "Lanark",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ENG": 8
+}
+},
+{
+"state": 134,
+"name": "Connaught",
+"owner": "IRE",
+"geo": "IRE",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"IRE": 9
+}
+},
+{
+"state": 135,
+"name": "Munster",
+"owner": "IRE",
+"geo": "IRE",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"IRE": 10
+}
+},
+{
+"state": 136,
+"name": "Aberdeenshire",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ENG": 7
+}
+},
+{
+"state": 137,
+"name": "Crimea",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SOV": 9
+}
+},
+{
+"state": 138,
+"name": "Sk\u00e5ne",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SWE": 11
+}
+},
+{
+"state": 139,
+"name": "Sm\u00e5land",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SWE": 13
+}
+},
+{
+"state": 14,
+"name": "Brittany",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"FRA": 10
+}
+},
+{
+"state": 140,
+"name": "V\u00e4sterg\u00f6tland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SWE": 9
+}
+},
+{
+"state": 141,
+"name": "S\u00f6dermanland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"SWE": 19
+}
+},
+{
+"state": 142,
+"name": "Vestlandet",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"NOR": 24
+}
+},
+{
+"state": 143,
+"name": "Tr\u00f8ndelag",
+"owner": "NOR",
+"geo": "NOR",
+"share": 0.94,
+"provs": 17,
+"mix": {
+"NOR": 16,
+"SWE": 1
+}
+},
+{
+"state": 144,
+"name": "Nordland",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"NOR": 8
+}
+},
+{
+"state": 145,
+"name": "\u00c5land",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"FIN": 1
+}
+},
+{
+"state": 146,
+"name": "Karjala",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 15
+}
+},
+{
+"state": 147,
+"name": "Salla",
+"owner": "FIN",
+"geo": "SOV",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"SOV": 2,
+"FIN": 1
+}
+},
+{
+"state": 148,
+"name": "Lappi",
+"owner": "FIN",
+"geo": "FIN",
+"share": 0.83,
+"provs": 29,
+"mix": {
+"FIN": 24,
+"NOR": 2,
+"SWE": 3
+}
+},
+{
+"state": 149,
+"name": "Vaasa",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"FIN": 17
+}
+},
+{
+"state": 15,
+"name": "Normandy",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"FRA": 15
+}
+},
+{
+"state": 150,
+"name": "Kuopio",
+"owner": "FIN",
+"geo": "FIN",
+"share": 0.95,
+"provs": 28,
+"mix": {
+"FIN": 20,
+"SOV": 1
+}
+},
+{
+"state": 151,
+"name": "Eastern Swiss Alps",
+"owner": "SWI",
+"geo": "SWI",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"SWI": 4,
+"AUS": 1
+}
+},
+{
+"state": 152,
+"name": "STATE_152",
+"owner": "AUS",
+"geo": "AUS",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"AUS": 6
+}
+},
+{
+"state": 153,
+"name": "Tyrol",
+"owner": "AUS",
+"geo": "AUS",
+"share": 0.89,
+"provs": 9,
+"mix": {
+"AUS": 8,
+"ITA": 1
+}
+},
+{
+"state": 154,
+"name": "STATE_154",
+"owner": "HUN",
+"geo": "HUN",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"HUN": 10
+}
+},
+{
+"state": 155,
+"name": "STATE_155",
+"owner": "HUN",
+"geo": "HUN",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"HUN": 9
+}
+},
+{
+"state": 156,
+"name": "Calabria",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"ITA": 5
+}
+},
+{
+"state": 157,
+"name": "Abruzzo",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"ITA": 11
+}
+},
+{
+"state": 158,
+"name": "Piedmont",
+"owner": "ITA",
+"geo": "ITA",
+"share": 0.94,
+"provs": 17,
+"mix": {
+"ITA": 16,
+"FRA": 1
+}
+},
+{
+"state": 159,
+"name": "Lombardy",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"ITA": 10
+}
+},
+{
+"state": 16,
+"name": "Ile de France",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"FRA": 9
+}
+},
+{
+"state": 160,
+"name": "Veneto",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ITA": 8
+}
+},
+{
+"state": 161,
+"name": "Emilia Romagna",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"ITA": 9
+}
+},
+{
+"state": 162,
+"name": "Tuscany",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"ITA": 11
+}
+},
+{
+"state": 163,
+"name": "Zadar",
+"owner": "CRO",
+"geo": "CRO",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"CRO": 1
+}
+},
+{
+"state": 164,
+"name": "Dodecanese",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"GRE": 2
+}
+},
+{
+"state": 165,
+"name": "Catalonia",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SPR": 14
+}
+},
+{
+"state": 166,
+"name": "Western Arag\u00f3n",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SPR": 11
+}
+},
+{
+"state": 167,
+"name": "Valencia",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SPR": 10
+}
+},
+{
+"state": 168,
+"name": "Murcia",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SPR": 11
+}
+},
+{
+"state": 169,
+"name": "Sevilla",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SPR": 14
+}
+},
+{
+"state": 17,
+"name": "Franche-Comte",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"FRA": 10
+}
+},
+{
+"state": 170,
+"name": "Extremadura",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SPR": 17
+}
+},
+{
+"state": 171,
+"name": "Galicia",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SPR": 13
+}
+},
+{
+"state": 172,
+"name": "Navarra",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SPR": 5
+}
+},
+{
+"state": 173,
+"name": "Granada",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SPR": 11
+}
+},
+{
+"state": 174,
+"name": "Le\u00f3n",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SPR": 13
+}
+},
+{
+"state": 175,
+"name": "Ciudad Real",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SPR": 10
+}
+},
+{
+"state": 176,
+"name": "Burgos",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SPR": 13
+}
+},
+{
+"state": 177,
+"name": "Islas Baleares",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SPR": 3
+}
+},
+{
+"state": 178,
+"name": "Islas Canarias",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"SPR": 1
+}
+},
+{
+"state": 179,
+"name": "Beja",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POR": 9
+}
+},
+{
+"state": 18,
+"name": "Champagne",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"FRA": 12
+}
+},
+{
+"state": 180,
+"name": "Porto",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"POR": 7
+}
+},
+{
+"state": 181,
+"name": "Guarda",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"POR": 8
+}
+},
+{
+"state": 182,
+"name": "Crete",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"GRE": 4
+}
+},
+{
+"state": 183,
+"name": "Cyprus",
+"owner": "CYP",
+"geo": "CYP",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"CYP": 1
+}
+},
+{
+"state": 184,
+"name": "Thrace",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"GRE": 4
+}
+},
+{
+"state": 185,
+"name": "Epirus",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"GRE": 12
+}
+},
+{
+"state": 186,
+"name": "Peloponnese",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"GRE": 7
+}
+},
+{
+"state": 187,
+"name": "Aegean Islands",
+"owner": "GRE",
+"geo": "GRE",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"GRE": 2,
+"TUR": 1
+}
+},
+{
+"state": 188,
+"name": "Memel",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"LIT": 1
+}
+},
+{
+"state": 189,
+"name": "\u017demaitija",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"LIT": 6
+}
+},
+{
+"state": 19,
+"name": "Aquitaine",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"FRA": 5
+}
+},
+{
+"state": 190,
+"name": "Kurzeme",
+"owner": "LAT",
+"geo": "LAT",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"LAT": 6
+}
+},
+{
+"state": 191,
+"name": "Tartu",
+"owner": "EST",
+"geo": "EST",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"EST": 5
+}
+},
+{
+"state": 192,
+"name": "Odessa",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"UKR": 6
+}
+},
+{
+"state": 193,
+"name": "Chernigov",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"UKR": 14
+}
+},
+{
+"state": 194,
+"name": "Mozyr",
+"owner": "BLR",
+"geo": "BLR",
+"share": 0.8,
+"provs": 10,
+"mix": {
+"BLR": 8,
+"UKR": 2
+}
+},
+{
+"state": 195,
+"name": "Leningrad",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 196,
+"name": "Kherson",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"UKR": 8
+}
+},
+{
+"state": 197,
+"name": "Mykolaiv",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"UKR": 8
+}
+},
+{
+"state": 198,
+"name": "Vinnytsia",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"UKR": 6
+}
+},
+{
+"state": 199,
+"name": "STATE_199",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"UKR": 6
+}
+},
+{
+"state": 2,
+"name": "Lazio",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ITA": 8
+}
+},
+{
+"state": 20,
+"name": "Rhone",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"FRA": 13
+}
+},
+{
+"state": 200,
+"name": "Zaporozhe",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"UKR": 9
+}
+},
+{
+"state": 201,
+"name": "Zhytomyr",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"UKR": 12
+}
+},
+{
+"state": 202,
+"name": "Kiev",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"UKR": 11
+}
+},
+{
+"state": 203,
+"name": "Cherkasy",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"UKR": 14
+}
+},
+{
+"state": 204,
+"name": "Bobruysk",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"BLR": 8
+}
+},
+{
+"state": 205,
+"name": "Kaluga",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 206,
+"name": "Minsk",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"BLR": 10
+}
+},
+{
+"state": 207,
+"name": "Vitebsk",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"BLR": 11
+}
+},
+{
+"state": 208,
+"name": "Luga",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 209,
+"name": "Pskov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 21,
+"name": "Bouches-du-Rh\u00f4ne",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"FRA": 5
+}
+},
+{
+"state": 210,
+"name": "Nevel",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SOV": 13
+}
+},
+{
+"state": 211,
+"name": "Burgas",
+"owner": "BUL",
+"geo": "BUL",
+"share": 0.86,
+"provs": 7,
+"mix": {
+"BUL": 6,
+"TUR": 1
+}
+},
+{
+"state": 212,
+"name": "Plovdiv",
+"owner": "BUL",
+"geo": "BUL",
+"share": 0.82,
+"provs": 11,
+"mix": {
+"GRE": 1,
+"BUL": 9,
+"MAC": 1
+}
+},
+{
+"state": 213,
+"name": "Murmansk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 33,
+"mix": {
+"SOV": 33
+}
+},
+{
+"state": 214,
+"name": "Arkhangelsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"SOV": 15
+}
+},
+{
+"state": 215,
+"name": "Onega",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.97,
+"provs": 37,
+"mix": {
+"SOV": 35,
+"FIN": 1
+}
+},
+{
+"state": 216,
+"name": "Olonets",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 217,
+"name": "Stalingrad",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"SOV": 15
+}
+},
+{
+"state": 218,
+"name": "Rostov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SOV": 8
+}
+},
+{
+"state": 219,
+"name": "Moscow",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"SOV": 25
+}
+},
+{
+"state": 22,
+"name": "Languedoc",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FRA": 11
+}
+},
+{
+"state": 220,
+"name": "Kursk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SOV": 14
+}
+},
+{
+"state": 221,
+"name": "Kharkov",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"UKR": 11
+}
+},
+{
+"state": 222,
+"name": "Orel",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SOV": 13
+}
+},
+{
+"state": 223,
+"name": "Tula",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SOV": 14
+}
+},
+{
+"state": 224,
+"name": "Bryansk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 225,
+"name": "Sumy",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"UKR": 11
+}
+},
+{
+"state": 226,
+"name": "Dnipropetrovsk",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"UKR": 12
+}
+},
+{
+"state": 227,
+"name": "Stalino",
+"owner": "SOV",
+"geo": "UKR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"UKR": 10
+}
+},
+{
+"state": 228,
+"name": "Voroshilovgrad",
+"owner": "SOV",
+"geo": "UKR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"UKR": 10
+}
+},
+{
+"state": 229,
+"name": "Azerbaijan",
+"owner": "AZR",
+"geo": "AZR",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"AZR": 17
+}
+},
+{
+"state": 23,
+"name": "Poitou",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"FRA": 10
+}
+},
+{
+"state": 230,
+"name": "Armenia",
+"owner": "ARM",
+"geo": "ARM",
+"share": 0.89,
+"provs": 10,
+"mix": {
+"ARM": 8,
+"AZR": 1
+}
+},
+{
+"state": 231,
+"name": "Georgia",
+"owner": "GEO",
+"geo": "GEO",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"GEO": 15
+}
+},
+{
+"state": 232,
+"name": "Dagestan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 233,
+"name": "Sochi",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SOV": 7
+}
+},
+{
+"state": 234,
+"name": "Krasnodar",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 26,
+"mix": {
+"SOV": 26
+}
+},
+{
+"state": 235,
+"name": "Stavropol",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"SOV": 21
+}
+},
+{
+"state": 236,
+"name": "Astrakhan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"SOV": 15
+}
+},
+{
+"state": 237,
+"name": "Kalmykia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"SOV": 28
+}
+},
+{
+"state": 238,
+"name": "Volgodonsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 239,
+"name": "Saratov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"SOV": 24
+}
+},
+{
+"state": 24,
+"name": "Centre",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"FRA": 9
+}
+},
+{
+"state": 240,
+"name": "Belgorod",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SOV": 13
+}
+},
+{
+"state": 241,
+"name": "Gomel",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"BLR": 13
+}
+},
+{
+"state": 242,
+"name": "Smolensk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 243,
+"name": "Roslavl",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SOV": 9
+}
+},
+{
+"state": 244,
+"name": "Volkhov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SOV": 8
+}
+},
+{
+"state": 245,
+"name": "Millerovo",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 246,
+"name": "Rzhev",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"SOV": 24
+}
+},
+{
+"state": 247,
+"name": "Kalinin",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 248,
+"name": "Yaroslavl",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"SOV": 23
+}
+},
+{
+"state": 249,
+"name": "Kazan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"SOV": 28
+}
+},
+{
+"state": 25,
+"name": "Limousin",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"FRA": 13
+}
+},
+{
+"state": 250,
+"name": "Ulyanovsky",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"SOV": 20
+}
+},
+{
+"state": 251,
+"name": "Kuybyshev",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 252,
+"name": "Gorky",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 37,
+"mix": {
+"SOV": 37
+}
+},
+{
+"state": 253,
+"name": "Ivanovo",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 31,
+"mix": {
+"SOV": 31
+}
+},
+{
+"state": 254,
+"name": "Ryazan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"SOV": 24
+}
+},
+{
+"state": 255,
+"name": "Penza",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 32,
+"mix": {
+"SOV": 32
+}
+},
+{
+"state": 256,
+"name": "Chuvashia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SOV": 9
+}
+},
+{
+"state": 257,
+"name": "Tambov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 258,
+"name": "Lipetsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 259,
+"name": "Poltava",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"UKR": 10
+}
+},
+{
+"state": 26,
+"name": "Auvergne",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FRA": 11
+}
+},
+{
+"state": 260,
+"name": "Voronezh",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"SOV": 21
+}
+},
+{
+"state": 261,
+"name": "Ohio",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"USA": 24
+}
+},
+{
+"state": 262,
+"name": "Pechora",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SOV": 9
+}
+},
+{
+"state": 263,
+"name": "Novgorod",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SOV": 14
+}
+},
+{
+"state": 264,
+"name": "Tikhvin",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"SOV": 27
+}
+},
+{
+"state": 265,
+"name": "Mikhaylovka",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"SOV": 20
+}
+},
+{
+"state": 266,
+"name": "Tehran",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PER": 5
+}
+},
+{
+"state": 267,
+"name": "Kabul",
+"owner": "AFG",
+"geo": "AFG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"AFG": 5
+}
+},
+{
+"state": 268,
+"name": "French Somaliland",
+"owner": "DJI",
+"geo": "DJI",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"DJI": 2
+}
+},
+{
+"state": 27,
+"name": "Bourgogne",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"FRA": 12
+}
+},
+{
+"state": 271,
+"name": "Shewa",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ETH": 4
+}
+},
+{
+"state": 272,
+"name": "Senegal",
+"owner": "SEN",
+"geo": "SEN",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"SEN": 5,
+"GAM": 1
+}
+},
+{
+"state": 273,
+"name": "Libyan Desert",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"LBA": 16
+}
+},
+{
+"state": 274,
+"name": "Ghana",
+"owner": "GHA",
+"geo": "GHA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"GHA": 6
+}
+},
+{
+"state": 275,
+"name": "Transvaal",
+"owner": "SAF",
+"geo": "SAF",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SAF": 11
+}
+},
+{
+"state": 276,
+"name": "Southern Ontario",
+"owner": "CAN",
+"geo": "CAN",
+"share": 0.94,
+"provs": 36,
+"mix": {
+"CAN": 33,
+"USA": 2
+}
+},
+{
+"state": 277,
+"name": "Mexico City",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MEX": 5
+}
+},
+{
+"state": 278,
+"name": "STATE_278",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"ARG": 20
+}
+},
+{
+"state": 279,
+"name": "Santiago",
+"owner": "CHL",
+"geo": "CHL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"CHL": 7
+}
+},
+{
+"state": 28,
+"name": "Alsace-Lorraine",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"FRA": 8
+}
+},
+{
+"state": 280,
+"name": "Mato Grosso",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"BRA": 8
+}
+},
+{
+"state": 281,
+"name": "Maldives",
+"owner": "MLD",
+"geo": "MLD",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"MLD": 1
+}
+},
+{
+"state": 282,
+"name": "Kanto",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"JAP": 11
+}
+},
+{
+"state": 283,
+"name": "Gansu",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 284,
+"name": "Wellington",
+"owner": "NZL",
+"geo": "NZL",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"NZL": 3
+}
+},
+{
+"state": 285,
+"name": "New South Wales",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 42,
+"mix": {
+"AST": 42
+}
+},
+{
+"state": 286,
+"name": "STATE_286",
+"owner": "VIN",
+"geo": "VIN",
+"share": 0.77,
+"provs": 22,
+"mix": {
+"LAO": 2,
+"VIN": 17,
+"CAM": 3
+}
+},
+{
+"state": 287,
+"name": "Taklamakan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 288,
+"name": "Magwe",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"BRM": 11
+}
+},
+{
+"state": 289,
+"name": "Western Siam",
+"owner": "SIA",
+"geo": "SIA",
+"share": 0.71,
+"provs": 14,
+"mix": {
+"SIA": 10,
+"BRM": 4
+}
+},
+{
+"state": 29,
+"name": "Nord-Pas-de-Calais",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"FRA": 8
+}
+},
+{
+"state": 290,
+"name": "Spanish Africa",
+"owner": "MOR",
+"geo": "MOR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"MOR": 6
+}
+},
+{
+"state": 291,
+"name": "Baghdad",
+"owner": "IRQ",
+"geo": "IRQ",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"IRQ": 7
+}
+},
+{
+"state": 292,
+"name": "Nejd",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SAU": 8
+}
+},
+{
+"state": 293,
+"name": "STATE_293",
+"owner": "YEM",
+"geo": "YEM",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"YEM": 5
+}
+},
+{
+"state": 294,
+"name": "STATE_294",
+"owner": "OMA",
+"geo": "OMA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"OMA": 5
+}
+},
+{
+"state": 295,
+"name": "L\u00e9opoldville",
+"owner": "COG",
+"geo": "COG",
+"share": 0.78,
+"provs": 9,
+"mix": {
+"COG": 7,
+"ANG": 2
+}
+},
+{
+"state": 296,
+"name": "Portuguese Guinea",
+"owner": "GNB",
+"geo": "GNB",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"GNB": 2
+}
+},
+{
+"state": 297,
+"name": "Equatorial Guinea",
+"owner": "EQG",
+"geo": "EQG",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"EQG": 2
+}
+},
+{
+"state": 298,
+"name": "Liberia",
+"owner": "LIB",
+"geo": "LIB",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"LIB": 2
+}
+},
+{
+"state": 299,
+"name": "Falkland Islands",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"ENG": 2
+}
+},
+{
+"state": 3,
+"name": "Swiss Plateau",
+"owner": "SWI",
+"geo": "SWI",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SWI": 5
+}
+},
+{
+"state": 30,
+"name": "Loire",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FRA": 11
+}
+},
+{
+"state": 300,
+"name": "STATE_300",
+"owner": "URG",
+"geo": "URG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"URG": 4
+}
+},
+{
+"state": 301,
+"name": "Paraguay",
+"owner": "PAR",
+"geo": "PAR",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PAR": 5
+}
+},
+{
+"state": 302,
+"name": "La Paz",
+"owner": "BOL",
+"geo": "BOL",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"BOL": 12
+}
+},
+{
+"state": 303,
+"name": "Lima",
+"owner": "PRU",
+"geo": "PRU",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRU": 7
+}
+},
+{
+"state": 304,
+"name": "Panam\u00e1",
+"owner": "PAN",
+"geo": "PAN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PAN": 2
+}
+},
+{
+"state": 305,
+"name": "Ecuador",
+"owner": "ECU",
+"geo": "ECU",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ECU": 8
+}
+},
+{
+"state": 306,
+"name": "Cundinamarca",
+"owner": "COL",
+"geo": "COL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"COL": 7
+}
+},
+{
+"state": 307,
+"name": "Miranda",
+"owner": "VEN",
+"geo": "VEN",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"VEN": 11
+}
+},
+{
+"state": 308,
+"name": "Leeward Islands",
+"owner": "BAS",
+"geo": "BAS",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BAS": 2
+}
+},
+{
+"state": 309,
+"name": "Suriname",
+"owner": "SUR",
+"geo": "SUR",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SUR": 3
+}
+},
+{
+"state": 31,
+"name": "Midi Pyrenees",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"FRA": 18
+}
+},
+{
+"state": 310,
+"name": "French Guiana",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"FRA": 2
+}
+},
+{
+"state": 311,
+"name": "British Honduras",
+"owner": "BLZ",
+"geo": "BLZ",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BLZ": 1
+}
+},
+{
+"state": 312,
+"name": "Honduras",
+"owner": "HON",
+"geo": "HON",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"NIC": 1,
+"HON": 2
+}
+},
+{
+"state": 313,
+"name": "Guatemala",
+"owner": "GUA",
+"geo": "GUA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"GUA": 4
+}
+},
+{
+"state": 314,
+"name": "El Salvador",
+"owner": "ELS",
+"geo": "ELS",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"ELS": 2
+}
+},
+{
+"state": 315,
+"name": "Cuba",
+"owner": "CUB",
+"geo": "CUB",
+"share": 0.9,
+"provs": 10,
+"mix": {
+"CUB": 9,
+"USA": 1
+}
+},
+{
+"state": 316,
+"name": "Costa Rica",
+"owner": "COS",
+"geo": "COS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"COS": 3
+}
+},
+{
+"state": 317,
+"name": "Nicaragua",
+"owner": "NIC",
+"geo": "NIC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"NIC": 4
+}
+},
+{
+"state": 318,
+"name": "Haiti",
+"owner": "HAI",
+"geo": "HAI",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"HAI": 3
+}
+},
+{
+"state": 319,
+"name": "Dominican Republic",
+"owner": "DOM",
+"geo": "DOM",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"DOM": 4
+}
+},
+{
+"state": 32,
+"name": "Alpes",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"FRA": 6
+}
+},
+{
+"state": 320,
+"name": "French India",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"RAJ": 1
+}
+},
+{
+"state": 321,
+"name": "Goa",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"RAJ": 1
+}
+},
+{
+"state": 322,
+"name": "Nagqu",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 323,
+"name": "Nepal",
+"owner": "NEP",
+"geo": "NEP",
+"share": 0.86,
+"provs": 7,
+"mix": {
+"NEP": 6,
+"PRC": 1
+}
+},
+{
+"state": 324,
+"name": "Bhutan",
+"owner": "BHU",
+"geo": "BHU",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BHU": 2
+}
+},
+{
+"state": 325,
+"name": "Yunnan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"PRC": 18
+}
+},
+{
+"state": 326,
+"name": "Hong Kong",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"PRC": 1
+}
+},
+{
+"state": 327,
+"name": "Manila",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PHI": 10
+}
+},
+{
+"state": 328,
+"name": "Kirin",
+"owner": "PRC",
+"geo": "PRC",
+"share": 0.85,
+"provs": 39,
+"mix": {
+"NKO": 6,
+"PRC": 33
+}
+},
+{
+"state": 329,
+"name": "Tannu Tuva",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 33,
+"name": "Centre-Sud",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"FRA": 9
+}
+},
+{
+"state": 330,
+"name": "Ulaanbaatar",
+"owner": "MON",
+"geo": "MON",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"MON": 14
+}
+},
+{
+"state": 331,
+"name": "Newfoundland",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 332,
+"name": "Labrador",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 333,
+"name": "STATE_333",
+"owner": "MAL",
+"geo": "MAL",
+"share": 0.78,
+"provs": 9,
+"mix": {
+"INS": 2,
+"MAL": 7
+}
+},
+{
+"state": 334,
+"name": "Kalimantan Barat",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"INS": 10
+}
+},
+{
+"state": 335,
+"name": "West Java",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"INS": 10
+}
+},
+{
+"state": 336,
+"name": "STATE_336",
+"owner": "MAL",
+"geo": "MAL",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MAL": 3
+}
+},
+{
+"state": 337,
+"name": "Faroe Islands",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"DEN": 1
+}
+},
+{
+"state": 338,
+"name": "Gloucestershire",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ENG": 6
+}
+},
+{
+"state": 339,
+"name": "Izmir",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"TUR": 10
+}
+},
+{
+"state": 34,
+"name": "Wallonia",
+"owner": "BEL",
+"geo": "BEL",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BEL": 4
+}
+},
+{
+"state": 340,
+"name": "Bursa",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"TUR": 10
+}
+},
+{
+"state": 341,
+"name": "Edirne",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"TUR": 6
+}
+},
+{
+"state": 342,
+"name": "Antalya",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"TUR": 8
+}
+},
+{
+"state": 343,
+"name": "Afyon",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"TUR": 11
+}
+},
+{
+"state": 344,
+"name": "Malatya",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"TUR": 7
+}
+},
+{
+"state": 345,
+"name": "Mersin",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"TUR": 8
+}
+},
+{
+"state": 346,
+"name": "Konya",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"TUR": 13
+}
+},
+{
+"state": 347,
+"name": "Izmit",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"TUR": 8
+}
+},
+{
+"state": 348,
+"name": "Kayseri",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"TUR": 9
+}
+},
+{
+"state": 349,
+"name": "Sivas",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"TUR": 8
+}
+},
+{
+"state": 35,
+"name": "Brabant",
+"owner": "HOL",
+"geo": "HOL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"HOL": 7
+}
+},
+{
+"state": 350,
+"name": "Diyarbak\u0131r",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"TUR": 6
+}
+},
+{
+"state": 351,
+"name": "Vologda",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 70,
+"mix": {
+"SOV": 70
+}
+},
+{
+"state": 352,
+"name": "Hakkari",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"TUR": 7
+}
+},
+{
+"state": 353,
+"name": "Tunceli",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"TUR": 7
+}
+},
+{
+"state": 354,
+"name": "Trabzon",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"TUR": 12
+}
+},
+{
+"state": 355,
+"name": "Samsun",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"TUR": 9
+}
+},
+{
+"state": 356,
+"name": "Kastamonu",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"TUR": 11
+}
+},
+{
+"state": 357,
+"name": "New England",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 32,
+"mix": {
+"USA": 31
+}
+},
+{
+"state": 358,
+"name": "New York",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 34,
+"mix": {
+"USA": 33
+}
+},
+{
+"state": 359,
+"name": "New Jersey",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"USA": 8
+}
+},
+{
+"state": 36,
+"name": "Friesland",
+"owner": "HOL",
+"geo": "HOL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"HOL": 8
+}
+},
+{
+"state": 360,
+"name": "Pennsylvania",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 35,
+"mix": {
+"USA": 35
+}
+},
+{
+"state": 361,
+"name": "Maryland",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"USA": 8
+}
+},
+{
+"state": 362,
+"name": "Virginia",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"USA": 18
+}
+},
+{
+"state": 363,
+"name": "North Carolina",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"USA": 20
+}
+},
+{
+"state": 364,
+"name": "South Carolina",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"USA": 12
+}
+},
+{
+"state": 365,
+"name": "Georgia",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"USA": 19
+}
+},
+{
+"state": 366,
+"name": "Florida",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"USA": 16
+}
+},
+{
+"state": 367,
+"name": "Alabama",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"USA": 16
+}
+},
+{
+"state": 368,
+"name": "Tennessee",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"USA": 15
+}
+},
+{
+"state": 369,
+"name": "Kentucky",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 37,
+"name": "Sjaelland",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"DEN": 5
+}
+},
+{
+"state": 370,
+"name": "Mississippi",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 371,
+"name": "Louisiana",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 372,
+"name": "Arkansas",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 373,
+"name": "Missouri",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"USA": 18
+}
+},
+{
+"state": 374,
+"name": "Oklahoma",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"USA": 16
+}
+},
+{
+"state": 375,
+"name": "Texas",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 49,
+"mix": {
+"USA": 49
+}
+},
+{
+"state": 376,
+"name": "New Mexico",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"USA": 15
+}
+},
+{
+"state": 377,
+"name": "Arizona",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 378,
+"name": "California",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 57,
+"mix": {
+"USA": 57
+}
+},
+{
+"state": 379,
+"name": "Nevada",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 38,
+"name": "G\u00e4vleborg",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 26,
+"mix": {
+"SWE": 26
+}
+},
+{
+"state": 380,
+"name": "Utah",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"USA": 13
+}
+},
+{
+"state": 381,
+"name": "Wyoming",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"USA": 13
+}
+},
+{
+"state": 382,
+"name": "Colorado",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"USA": 17
+}
+},
+{
+"state": 383,
+"name": "Kansas",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"USA": 15
+}
+},
+{
+"state": 384,
+"name": "Nebraska",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"USA": 13
+}
+},
+{
+"state": 385,
+"name": "Oregon",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 23,
+"mix": {
+"USA": 23
+}
+},
+{
+"state": 386,
+"name": "Washington",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"USA": 22
+}
+},
+{
+"state": 387,
+"name": "Idaho",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"USA": 13
+}
+},
+{
+"state": 388,
+"name": "Montana",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 23,
+"mix": {
+"USA": 23
+}
+},
+{
+"state": 389,
+"name": "North Dakota",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"USA": 12
+}
+},
+{
+"state": 39,
+"name": "South Tyrol",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"ITA": 5
+}
+},
+{
+"state": 390,
+"name": "South Dakota",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"USA": 12
+}
+},
+{
+"state": 391,
+"name": "Minnesota",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"USA": 20
+}
+},
+{
+"state": 392,
+"name": "Iowa",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"USA": 16
+}
+},
+{
+"state": 393,
+"name": "Michigan",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"USA": 24
+}
+},
+{
+"state": 394,
+"name": "Wisconsin",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"USA": 18
+}
+},
+{
+"state": 395,
+"name": "Illinois",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"USA": 24
+}
+},
+{
+"state": 396,
+"name": "Indiana",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"USA": 17
+}
+},
+{
+"state": 397,
+"name": "Syktyvkar",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"SOV": 22
+}
+},
+{
+"state": 398,
+"name": "Perm",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 33,
+"mix": {
+"SOV": 33
+}
+},
+{
+"state": 399,
+"name": "Udmurtia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 4,
+"name": "Lower Austria",
+"owner": "AUS",
+"geo": "AUS",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"AUS": 10
+}
+},
+{
+"state": 40,
+"name": "Altai Krai",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 400,
+"name": "Kirov",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 65,
+"mix": {
+"SOV": 65
+}
+},
+{
+"state": 401,
+"name": "Balakovo",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 402,
+"name": "Akhtubinsk",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 33,
+"mix": {
+"KAZ": 33
+}
+},
+{
+"state": 403,
+"name": "Tyumen",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 404,
+"name": "Kyzyl Orda",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"KAZ": 18
+}
+},
+{
+"state": 405,
+"name": "Tashkent",
+"owner": "UZB",
+"geo": "UZB",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"UZB": 5
+}
+},
+{
+"state": 406,
+"name": "Guryev",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"KAZ": 19
+}
+},
+{
+"state": 407,
+"name": "Ural'sk",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 39,
+"mix": {
+"KAZ": 39
+}
+},
+{
+"state": 408,
+"name": "Vladivostok",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.97,
+"provs": 37,
+"mix": {
+"SOV": 35,
+"PRC": 1
+}
+},
+{
+"state": 409,
+"name": "Khabarovsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 26,
+"mix": {
+"SOV": 26
+}
+},
+{
+"state": 41,
+"name": "Madrid",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SPR": 13
+}
+},
+{
+"state": 410,
+"name": "Sistan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PER": 7
+}
+},
+{
+"state": 411,
+"name": "Isfahan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PER": 6
+}
+},
+{
+"state": 412,
+"name": "Fars",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PER": 10
+}
+},
+{
+"state": 413,
+"name": "Khuzestan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PER": 4
+}
+},
+{
+"state": 414,
+"name": "Kerman",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PER": 4
+}
+},
+{
+"state": 415,
+"name": "Herat",
+"owner": "AFG",
+"geo": "AFG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"AFG": 6
+}
+},
+{
+"state": 416,
+"name": "Khorasan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PER": 6
+}
+},
+{
+"state": 417,
+"name": "Hamadan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PER": 5
+}
+},
+{
+"state": 418,
+"name": "Semnan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PER": 7
+}
+},
+{
+"state": 419,
+"name": "West Azerbaijan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PER": 4
+}
+},
+{
+"state": 42,
+"name": "Moselland",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"GER": 9
+}
+},
+{
+"state": 420,
+"name": "Gilan",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PER": 7
+}
+},
+{
+"state": 421,
+"name": "Ilam",
+"owner": "PER",
+"geo": "PER",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PER": 3
+}
+},
+{
+"state": 422,
+"name": "Ceylon",
+"owner": "SRL",
+"geo": "SRL",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SRL": 8
+}
+},
+{
+"state": 423,
+"name": "Southern Madras",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"RAJ": 20
+}
+},
+{
+"state": 424,
+"name": "Northern Madras",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"RAJ": 15
+}
+},
+{
+"state": 425,
+"name": "Mysore",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"RAJ": 12
+}
+},
+{
+"state": 426,
+"name": "Orissa",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"RAJ": 20
+}
+},
+{
+"state": 427,
+"name": "Hyderabad",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"RAJ": 17
+}
+},
+{
+"state": 428,
+"name": "Gujarat",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 0.93,
+"provs": 14,
+"mix": {
+"RAJ": 13,
+"PAK": 1
+}
+},
+{
+"state": 429,
+"name": "Bombay",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"RAJ": 16
+}
+},
+{
+"state": 43,
+"name": "Northern Hungary",
+"owner": "HUN",
+"geo": "HUN",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"HUN": 9
+}
+},
+{
+"state": 430,
+"name": "East Bengal",
+"owner": "BAN",
+"geo": "BAN",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"BAN": 19
+}
+},
+{
+"state": 431,
+"name": "West Bengal",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"RAJ": 15
+}
+},
+{
+"state": 432,
+"name": "Assam",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 0.92,
+"provs": 12,
+"mix": {
+"RAJ": 11,
+"BAN": 1
+}
+},
+{
+"state": 433,
+"name": "Rajahsthan",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"RAJ": 14
+}
+},
+{
+"state": 434,
+"name": "Arunachal Pradesh",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"RAJ": 4
+}
+},
+{
+"state": 435,
+"name": "Bihar",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 0.94,
+"provs": 17,
+"mix": {
+"RAJ": 16,
+"NEP": 1
+}
+},
+{
+"state": 436,
+"name": "Central Provinces",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"RAJ": 19
+}
+},
+{
+"state": 437,
+"name": "Central India",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"RAJ": 10
+}
+},
+{
+"state": 438,
+"name": "United Provinces",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 0.96,
+"provs": 24,
+"mix": {
+"RAJ": 23,
+"NEP": 1
+}
+},
+{
+"state": 439,
+"name": "Delhi",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"RAJ": 4
+}
+},
+{
+"state": 44,
+"name": "Central Albania",
+"owner": "ALB",
+"geo": "ALB",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ALB": 7
+}
+},
+{
+"state": 440,
+"name": "West Punjab",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"PAK": 13
+}
+},
+{
+"state": 441,
+"name": "Kashmir",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 0.71,
+"provs": 7,
+"mix": {
+"PRC": 2,
+"RAJ": 5
+}
+},
+{
+"state": 442,
+"name": "Peshawar",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PAK": 3
+}
+},
+{
+"state": 443,
+"name": "Sind",
+"owner": "PAK",
+"geo": "PAK",
+"share": 0.8,
+"provs": 10,
+"mix": {
+"PAK": 8,
+"RAJ": 2
+}
+},
+{
+"state": 444,
+"name": "South Baluchistan",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PAK": 5
+}
+},
+{
+"state": 445,
+"name": "STATE_445",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PAK": 4
+}
+},
+{
+"state": 446,
+"name": "Suez",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"EGY": 4
+}
+},
+{
+"state": 447,
+"name": "Alexandria",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"EGY": 7
+}
+},
+{
+"state": 448,
+"name": "Tripoli",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"LBA": 8
+}
+},
+{
+"state": 449,
+"name": "El Agheila",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"LBA": 7
+}
+},
+{
+"state": 45,
+"name": "Vojvodina",
+"owner": "SER",
+"geo": "SER",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SER": 5
+}
+},
+{
+"state": 450,
+"name": "Benghasi",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"LBA": 4
+}
+},
+{
+"state": 451,
+"name": "Derna",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"LBA": 8
+}
+},
+{
+"state": 452,
+"name": "Matrouh",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"EGY": 9
+}
+},
+{
+"state": 453,
+"name": "Sinai",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"EGY": 7
+}
+},
+{
+"state": 454,
+"name": "Palestine",
+"owner": "ISR",
+"geo": "ISR",
+"share": 0.67,
+"provs": 10,
+"mix": {
+"EGY": 1,
+"ISR": 6,
+"PAL": 2
+}
+},
+{
+"state": 455,
+"name": "Jordan",
+"owner": "JOR",
+"geo": "JOR",
+"share": 0.77,
+"provs": 13,
+"mix": {
+"JOR": 10,
+"SAU": 1,
+"PAL": 2
+}
+},
+{
+"state": 456,
+"name": "Aswan",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"EGY": 15
+}
+},
+{
+"state": 457,
+"name": "Eastern Desert",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"EGY": 9
+}
+},
+{
+"state": 458,
+"name": "Tunisia",
+"owner": "TUN",
+"geo": "TUN",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"TUN": 12
+}
+},
+{
+"state": 459,
+"name": "Algiers",
+"owner": "ALG",
+"geo": "ALG",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"ALG": 10
+}
+},
+{
+"state": 46,
+"name": "Muntenia",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"ROM": 14
+}
+},
+{
+"state": 460,
+"name": "Constantine",
+"owner": "ALG",
+"geo": "ALG",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"ALG": 11
+}
+},
+{
+"state": 461,
+"name": "Casablanca",
+"owner": "MOR",
+"geo": "MOR",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"MOR": 17
+}
+},
+{
+"state": 462,
+"name": "Marrakech",
+"owner": "MOR",
+"geo": "MOR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"MOR": 14
+}
+},
+{
+"state": 463,
+"name": "Alaska",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"USA": 14
+}
+},
+{
+"state": 464,
+"name": "Nova Scotia",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"CAN": 8
+}
+},
+{
+"state": 465,
+"name": "New Brunswick",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"CAN": 8
+}
+},
+{
+"state": 466,
+"name": "Nord du Quebec",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"CAN": 10
+}
+},
+{
+"state": 467,
+"name": "Manitoba",
+"owner": "CAN",
+"geo": "CAN",
+"share": 0.82,
+"provs": 12,
+"mix": {
+"CAN": 9,
+"USA": 2
+}
+},
+{
+"state": 468,
+"name": "Saint Lawrence",
+"owner": "CAN",
+"geo": "CAN",
+"share": 0.93,
+"provs": 15,
+"mix": {
+"CAN": 14,
+"USA": 1
+}
+},
+{
+"state": 469,
+"name": "Saskatchewan",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"CAN": 14
+}
+},
+{
+"state": 47,
+"name": "Attica",
+"owner": "GRE",
+"geo": "GRE",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"GRE": 9
+}
+},
+{
+"state": 470,
+"name": "Alberta",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"CAN": 17
+}
+},
+{
+"state": 471,
+"name": "Prince Rupert",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"CAN": 8
+}
+},
+{
+"state": 472,
+"name": "N.W Territories",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"CAN": 8
+}
+},
+{
+"state": 473,
+"name": "British Columbia",
+"owner": "CAN",
+"geo": "CAN",
+"share": 0.95,
+"provs": 22,
+"mix": {
+"CAN": 21,
+"USA": 1
+}
+},
+{
+"state": 474,
+"name": "Yucatan",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MEX": 3
+}
+},
+{
+"state": 475,
+"name": "Chiapas",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MEX": 3
+}
+},
+{
+"state": 476,
+"name": "Oaxaca",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MEX": 5
+}
+},
+{
+"state": 477,
+"name": "Veracruz",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"MEX": 4
+}
+},
+{
+"state": 478,
+"name": "Jalisco",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"MEX": 6
+}
+},
+{
+"state": 479,
+"name": "Tamaulipas",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"MEX": 7
+}
+},
+{
+"state": 48,
+"name": "Sofia",
+"owner": "BUL",
+"geo": "BUL",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"BUL": 8
+}
+},
+{
+"state": 480,
+"name": "Coahuila",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"MEX": 9
+}
+},
+{
+"state": 481,
+"name": "Durango",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"MEX": 9
+}
+},
+{
+"state": 482,
+"name": "Chihuahua",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"MEX": 11
+}
+},
+{
+"state": 483,
+"name": "Sonora",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"MEX": 10
+}
+},
+{
+"state": 484,
+"name": "Baja California",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"MEX": 9
+}
+},
+{
+"state": 485,
+"name": "Guerrero",
+"owner": "MEX",
+"geo": "MEX",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MEX": 5
+}
+},
+{
+"state": 486,
+"name": "Meta",
+"owner": "COL",
+"geo": "COL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"COL": 7
+}
+},
+{
+"state": 487,
+"name": "Santa Cruz",
+"owner": "BOL",
+"geo": "BOL",
+"share": 0.91,
+"provs": 11,
+"mix": {
+"BOL": 10,
+"BRA": 1
+}
+},
+{
+"state": 488,
+"name": "Bolivar",
+"owner": "VEN",
+"geo": "VEN",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"VEN": 8
+}
+},
+{
+"state": 489,
+"name": "Zulia",
+"owner": "VEN",
+"geo": "VEN",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"VEN": 7
+}
+},
+{
+"state": 49,
+"name": "Ankara",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"TUR": 11
+}
+},
+{
+"state": 490,
+"name": "Pastaza",
+"owner": "ECU",
+"geo": "PRU",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"PRU": 3,
+"ECU": 1
+}
+},
+{
+"state": 491,
+"name": "Loreto",
+"owner": "PRU",
+"geo": "PRU",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"PRU": 4,
+"BRA": 1
+}
+},
+{
+"state": 492,
+"name": "Arequipa",
+"owner": "PRU",
+"geo": "PRU",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRU": 7
+}
+},
+{
+"state": 493,
+"name": "La Libertad",
+"owner": "COL",
+"geo": "COL",
+"share": 0.82,
+"provs": 11,
+"mix": {
+"COL": 9,
+"VEN": 1,
+"PAN": 1
+}
+},
+{
+"state": 494,
+"name": "Ucayali",
+"owner": "PRU",
+"geo": "PRU",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRU": 7
+}
+},
+{
+"state": 495,
+"name": "Amazonas",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 44,
+"mix": {
+"BRA": 44
+}
+},
+{
+"state": 496,
+"name": "Minas Gerais",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 23,
+"mix": {
+"BRA": 23
+}
+},
+{
+"state": 497,
+"name": "Maranh\u00e3o",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"BRA": 5
+}
+},
+{
+"state": 498,
+"name": "Rio Grande do Norte",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 499,
+"name": "Bahia",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"BRA": 16
+}
+},
+{
+"state": 5,
+"name": "Ermland-Masuren",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"POL": 11
+}
+},
+{
+"state": 50,
+"name": "W\u00fcrttemberg",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"GER": 11
+}
+},
+{
+"state": 500,
+"name": "Rio de Janeiro",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BRA": 4
+}
+},
+{
+"state": 501,
+"name": "S\u00e3o Paulo",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"BRA": 14
+}
+},
+{
+"state": 502,
+"name": "Rio Grande do Sul",
+"owner": "BRA",
+"geo": "BRA",
+"share": 0.92,
+"provs": 13,
+"mix": {
+"BRA": 12,
+"ARG": 1
+}
+},
+{
+"state": 503,
+"name": "Santa Catarina",
+"owner": "BRA",
+"geo": "BRA",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"BRA": 3,
+"ARG": 1
+}
+},
+{
+"state": 504,
+"name": "STATE_504",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 505,
+"name": "Goi\u00e1s",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"BRA": 6
+}
+},
+{
+"state": 506,
+"name": "Antofagasta",
+"owner": "CHL",
+"geo": "CHL",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"CHL": 6
+}
+},
+{
+"state": 507,
+"name": "Magallanes",
+"owner": "CHL",
+"geo": "CHL",
+"share": 0.75,
+"provs": 5,
+"mix": {
+"CHL": 3,
+"ARG": 1
+}
+},
+{
+"state": 508,
+"name": "Tucum\u00e1n",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ARG": 4
+}
+},
+{
+"state": 509,
+"name": "Chaco Austral",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ARG": 8
+}
+},
+{
+"state": 51,
+"name": "Rhineland",
+"owner": "GER",
+"geo": "GER",
+"share": 0.89,
+"provs": 9,
+"mix": {
+"GER": 8,
+"HOL": 1
+}
+},
+{
+"state": 510,
+"name": "STATE_510",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ARG": 8
+}
+},
+{
+"state": 511,
+"name": "Mendoza",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"ARG": 5
+}
+},
+{
+"state": 512,
+"name": "STATE_512",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"ARG": 9
+}
+},
+{
+"state": 513,
+"name": "Tlemcen",
+"owner": "ALG",
+"geo": "ALG",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"ALG": 22
+}
+},
+{
+"state": 514,
+"name": "Algerian Desert",
+"owner": "ALG",
+"geo": "ALG",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"ALG": 17
+}
+},
+{
+"state": 515,
+"name": "Southern Sahara",
+"owner": "NGR",
+"geo": "NGR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"NGR": 9
+}
+},
+{
+"state": 516,
+"name": "Dudinka",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 517,
+"name": "Victoria",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"AST": 13
+}
+},
+{
+"state": 519,
+"name": "South Australia",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"AST": 15
+}
+},
+{
+"state": 52,
+"name": "Oberbayern",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"GER": 12
+}
+},
+{
+"state": 520,
+"name": "Northern Territory",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"AST": 25
+}
+},
+{
+"state": 521,
+"name": "Queensland",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 31,
+"mix": {
+"AST": 31
+}
+},
+{
+"state": 522,
+"name": "Western Australia",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"AST": 20
+}
+},
+{
+"state": 523,
+"name": "Papua",
+"owner": "PNG",
+"geo": "PNG",
+"share": 0.9,
+"provs": 21,
+"mix": {
+"PNG": 19,
+"INS": 2
+}
+},
+{
+"state": 525,
+"name": "Gyeonggi",
+"owner": "KOR",
+"geo": "KOR",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"KOR": 4
+}
+},
+{
+"state": 527,
+"name": "Pyongan-Hwanghae",
+"owner": "NKO",
+"geo": "NKO",
+"share": 0.8,
+"provs": 19,
+"mix": {
+"NKO": 12,
+"KOR": 3
+}
+},
+{
+"state": 528,
+"name": "STATE_528",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"JAP": 8
+}
+},
+{
+"state": 529,
+"name": "STATE_529",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"JAP": 7
+}
+},
+{
+"state": 53,
+"name": "Niederbayern",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"GER": 10
+}
+},
+{
+"state": 530,
+"name": "Shikoku",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"JAP": 7
+}
+},
+{
+"state": 531,
+"name": "Kansai",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"JAP": 11
+}
+},
+{
+"state": 532,
+"name": "Tokai",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"JAP": 9
+}
+},
+{
+"state": 533,
+"name": "STATE_533",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"JAP": 11
+}
+},
+{
+"state": 534,
+"name": "STATE_534",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"JAP": 7
+}
+},
+{
+"state": 535,
+"name": "STATE_535",
+"owner": "JAP",
+"geo": "JAP",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"JAP": 4
+}
+},
+{
+"state": 536,
+"name": "Hokkaido",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.5,
+"provs": 12,
+"mix": {
+"SOV": 6,
+"JAP": 6
+}
+},
+{
+"state": 537,
+"name": "South Sakhalin",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SOV": 3
+}
+},
+{
+"state": 538,
+"name": "Coquilhatville",
+"owner": "COG",
+"geo": "COG",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"COG": 9
+}
+},
+{
+"state": 539,
+"name": "Gabon",
+"owner": "GAB",
+"geo": "GAB",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"GAB": 4
+}
+},
+{
+"state": 54,
+"name": "Franken",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"GER": 12
+}
+},
+{
+"state": 540,
+"name": "Luanda",
+"owner": "ANG",
+"geo": "ANG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ANG": 7
+}
+},
+{
+"state": 541,
+"name": "Khomas",
+"owner": "NMB",
+"geo": "NMB",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"NMB": 3
+}
+},
+{
+"state": 542,
+"name": "Bechuanaland",
+"owner": "BOT",
+"geo": "BOT",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"BOT": 5
+}
+},
+{
+"state": 543,
+"name": "Madagascar",
+"owner": "MAD",
+"geo": "MAD",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"MAD": 10
+}
+},
+{
+"state": 544,
+"name": "Louren\u00e7o Marques",
+"owner": "MZB",
+"geo": "MZB",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"MZB": 4
+}
+},
+{
+"state": 545,
+"name": "Rhodesia",
+"owner": "ZIM",
+"geo": "ZIM",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ZIM": 6
+}
+},
+{
+"state": 546,
+"name": "Tanganyika",
+"owner": "TZN",
+"geo": "TZN",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"TZN": 18
+}
+},
+{
+"state": 547,
+"name": "Nairobi",
+"owner": "KEN",
+"geo": "KEN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"KEN": 4
+}
+},
+{
+"state": 548,
+"name": "Uganda",
+"owner": "UGA",
+"geo": "UGA",
+"share": 0.83,
+"provs": 7,
+"mix": {
+"UGA": 5,
+"COG": 1
+}
+},
+{
+"state": 549,
+"name": "Kurdufan",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SUD": 8
+}
+},
+{
+"state": 55,
+"name": "Hessen",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"GER": 14
+}
+},
+{
+"state": 550,
+"name": "Eritrea",
+"owner": "ERI",
+"geo": "ERI",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ERI": 8
+}
+},
+{
+"state": 551,
+"name": "Khartoum",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SUD": 13
+}
+},
+{
+"state": 552,
+"name": "Western Desert",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"EGY": 10
+}
+},
+{
+"state": 553,
+"name": "Lebanon",
+"owner": "LEB",
+"geo": "LEB",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"LEB": 3
+}
+},
+{
+"state": 554,
+"name": "Damascus",
+"owner": "SYR",
+"geo": "SYR",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"ISR": 1,
+"SYR": 4
+}
+},
+{
+"state": 555,
+"name": "Kuril Islands",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SOV": 1
+}
+},
+{
+"state": 556,
+"name": "Bamako",
+"owner": "MLI",
+"geo": "MLI",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"MLI": 3,
+"GNA": 1
+}
+},
+{
+"state": 557,
+"name": "Mauritania",
+"owner": "MRT",
+"geo": "MRT",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MRT": 5
+}
+},
+{
+"state": 558,
+"name": "Lagos",
+"owner": "NGA",
+"geo": "NGA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"NGA": 5
+}
+},
+{
+"state": 559,
+"name": "Somaliland",
+"owner": "SOM",
+"geo": "SOM",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOM": 12
+}
+},
+{
+"state": 56,
+"name": "Weser-Ems",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"GER": 10
+}
+},
+{
+"state": 560,
+"name": "Nikolayevsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 561,
+"name": "Amur",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SOV": 14
+}
+},
+{
+"state": 562,
+"name": "Okhotsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SOV": 11
+}
+},
+{
+"state": 563,
+"name": "Chita",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.95,
+"provs": 21,
+"mix": {
+"SOV": 20,
+"PRC": 1
+}
+},
+{
+"state": 564,
+"name": "Buryatia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 565,
+"name": "Bodaybo",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SOV": 10
+}
+},
+{
+"state": 566,
+"name": "Irkutsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SOV": 11
+}
+},
+{
+"state": 567,
+"name": "Bratsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"SOV": 18
+}
+},
+{
+"state": 568,
+"name": "Krasnoyarsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 569,
+"name": "Khakassia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SOV": 13
+}
+},
+{
+"state": 57,
+"name": "Westfalen",
+"owner": "GER",
+"geo": "GER",
+"share": 0.9,
+"provs": 10,
+"mix": {
+"GER": 9,
+"HOL": 1
+}
+},
+{
+"state": 570,
+"name": "Novosibirsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SOV": 16
+}
+},
+{
+"state": 571,
+"name": "Omsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SOV": 11
+}
+},
+{
+"state": 572,
+"name": "Chelyabinsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 15,
+"mix": {
+"SOV": 15
+}
+},
+{
+"state": 573,
+"name": "Zlatoust",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SOV": 10
+}
+},
+{
+"state": 574,
+"name": "Yakutsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"SOV": 24
+}
+},
+{
+"state": 575,
+"name": "Kirensk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SOV": 13
+}
+},
+{
+"state": 576,
+"name": "Yeniseisk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"SOV": 25
+}
+},
+{
+"state": 577,
+"name": "Surgut",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"SOV": 20
+}
+},
+{
+"state": 578,
+"name": "Tomsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"SOV": 21
+}
+},
+{
+"state": 579,
+"name": "Salekhard",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SOV": 9
+}
+},
+{
+"state": 58,
+"name": "Holstein",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"GER": 6
+}
+},
+{
+"state": 580,
+"name": "Tobolsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 581,
+"name": "Northern Urals",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 582,
+"name": "Magnitogorsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 583,
+"name": "Kostanay",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 0.85,
+"provs": 27,
+"mix": {
+"KAZ": 23,
+"SOV": 4
+}
+},
+{
+"state": 584,
+"name": "Ashkhabad",
+"owner": "TMS",
+"geo": "TMS",
+"share": 0.92,
+"provs": 26,
+"mix": {
+"TMS": 24,
+"KAZ": 2
+}
+},
+{
+"state": 585,
+"name": "Navoi",
+"owner": "UZB",
+"geo": "UZB",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"UZB": 6
+}
+},
+{
+"state": 586,
+"name": "Alma-Ata",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"KAZ": 10
+}
+},
+{
+"state": 587,
+"name": "Ust Urt",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"KAZ": 12
+}
+},
+{
+"state": 588,
+"name": "Semipalatinsk",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 0.84,
+"provs": 20,
+"mix": {
+"KAZ": 16,
+"SOV": 3
+}
+},
+{
+"state": 589,
+"name": "Ayaguz",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"KAZ": 17
+}
+},
+{
+"state": 59,
+"name": "Hannover",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"GER": 18
+}
+},
+{
+"state": 590,
+"name": "Akmolinsk",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"KAZ": 28
+}
+},
+{
+"state": 591,
+"name": "Hainan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PRC": 5
+}
+},
+{
+"state": 592,
+"name": "Guangzhou",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"PRC": 11
+}
+},
+{
+"state": 593,
+"name": "Guangdong",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"PRC": 17
+}
+},
+{
+"state": 594,
+"name": "Nanning",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"PRC": 16
+}
+},
+{
+"state": 595,
+"name": "Fujian",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"PRC": 13
+}
+},
+{
+"state": 596,
+"name": "Zhejiang",
+"owner": "PRC",
+"geo": "PRC",
+"share": 0.96,
+"provs": 23,
+"mix": {
+"PRC": 22,
+"FOR": 1
+}
+},
+{
+"state": 597,
+"name": "Shandong",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"PRC": 13
+}
+},
+{
+"state": 598,
+"name": "Jiangsu",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"PRC": 18
+}
+},
+{
+"state": 599,
+"name": "Guangxi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"PRC": 13
+}
+},
+{
+"state": 6,
+"name": "Flanders",
+"owner": "BEL",
+"geo": "BEL",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BEL": 4
+}
+},
+{
+"state": 60,
+"name": "Th\u00fcringen",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"GER": 9
+}
+},
+{
+"state": 600,
+"name": "Jiangxi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 29,
+"mix": {
+"PRC": 28
+}
+},
+{
+"state": 601,
+"name": "STATE_601",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 602,
+"name": "Hunan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 23,
+"mix": {
+"PRC": 22
+}
+},
+{
+"state": 603,
+"name": "Guizhou",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 604,
+"name": "Qinghai",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 605,
+"name": "Sichuan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"PRC": 13
+}
+},
+{
+"state": 606,
+"name": "Anhui",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"PRC": 19
+}
+},
+{
+"state": 607,
+"name": "Henan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 27,
+"mix": {
+"PRC": 27
+}
+},
+{
+"state": 608,
+"name": "STATE_608",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"PRC": 9
+}
+},
+{
+"state": 609,
+"name": "East Hebei",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRC": 7
+}
+},
+{
+"state": 61,
+"name": "Mecklenburg",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"GER": 6
+}
+},
+{
+"state": 610,
+"name": "Jehol",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 27,
+"mix": {
+"PRC": 27
+}
+},
+{
+"state": 611,
+"name": "STATE_611",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 612,
+"name": "STATE_612",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"PRC": 14
+}
+},
+{
+"state": 613,
+"name": "Shanghai",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 614,
+"name": "Hebei",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"PRC": 14
+}
+},
+{
+"state": 615,
+"name": "Shanxi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"PRC": 22
+}
+},
+{
+"state": 616,
+"name": "Ningxia",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 617,
+"name": "Urumqi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"PRC": 12
+}
+},
+{
+"state": 618,
+"name": "Dzungaria",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"PRC": 14
+}
+},
+{
+"state": 619,
+"name": "Yarkand",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 62,
+"name": "Vorpommern",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"GER": 7
+}
+},
+{
+"state": 620,
+"name": "Hubei",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"PRC": 13
+}
+},
+{
+"state": 621,
+"name": "Suiyuan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"PRC": 9
+}
+},
+{
+"state": 622,
+"name": "STATE_622",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PRC": 3
+}
+},
+{
+"state": 623,
+"name": "Luzon",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"PHI": 11
+}
+},
+{
+"state": 624,
+"name": "Central Islands",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PHI": 6
+}
+},
+{
+"state": 625,
+"name": "STATE_625",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PHI": 5
+}
+},
+{
+"state": 626,
+"name": "Palawan",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"PHI": 3
+}
+},
+{
+"state": 627,
+"name": "STATE_627",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"PHI": 9
+}
+},
+{
+"state": 628,
+"name": "STATE_628",
+"owner": "PHI",
+"geo": "PHI",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"PHI": 9
+}
+},
+{
+"state": 629,
+"name": "Hawaii",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"USA": 5
+}
+},
+{
+"state": 63,
+"name": "Hinterpommern",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"POL": 14
+}
+},
+{
+"state": 634,
+"name": "Solomon Islands",
+"owner": "SOL",
+"geo": "SOL",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SOL": 10
+}
+},
+{
+"state": 635,
+"name": "New Caledonia",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"FRA": 5
+}
+},
+{
+"state": 636,
+"name": "Fiji",
+"owner": "FIJ",
+"geo": "FIJ",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"FIJ": 3
+}
+},
+{
+"state": 637,
+"name": "Kamchatka",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SOV": 4
+}
+},
+{
+"state": 638,
+"name": "Guam",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"USA": 1
+}
+},
+{
+"state": 64,
+"name": "Brandenburg",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"GER": 16
+}
+},
+{
+"state": 640,
+"name": "Mandalay",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"BRM": 6
+}
+},
+{
+"state": 644,
+"name": "Kolyma",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 646,
+"name": "Saipan",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"USA": 3
+}
+},
+{
+"state": 647,
+"name": "Palau",
+"owner": "PLU",
+"geo": "PLU",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"PLU": 2
+}
+},
+{
+"state": 649,
+"name": "Galapagos Islands",
+"owner": "ECU",
+"geo": "ECU",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"ECU": 1
+}
+},
+{
+"state": 65,
+"name": "Sachsen",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"GER": 11
+}
+},
+{
+"state": 651,
+"name": "Ufa",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"SOV": 21
+}
+},
+{
+"state": 652,
+"name": "Orenburg",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"SOV": 25
+}
+},
+{
+"state": 653,
+"name": "Sverdlovsk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"SOV": 20
+}
+},
+{
+"state": 654,
+"name": "Oyrot Region",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 655,
+"name": "North Sakhalin",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SOV": 3
+}
+},
+{
+"state": 656,
+"name": "Kuwait",
+"owner": "KUW",
+"geo": "KUW",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"KUW": 3
+}
+},
+{
+"state": 657,
+"name": "Birobidzhan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 658,
+"name": "Abu Dhabi",
+"owner": "UAE",
+"geo": "UAE",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"UAE": 4
+}
+},
+{
+"state": 659,
+"name": "STATE_659",
+"owner": "YEM",
+"geo": "YEM",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"YEM": 5
+}
+},
+{
+"state": 66,
+"name": "Lower Silesia",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"POL": 12
+}
+},
+{
+"state": 660,
+"name": "Equatorial Africa",
+"owner": "CAR",
+"geo": "CAR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"CAR": 8
+}
+},
+{
+"state": 661,
+"name": "Tripolitania",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"LBA": 10
+}
+},
+{
+"state": 662,
+"name": "Sirte",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"LBA": 5
+}
+},
+{
+"state": 663,
+"name": "Cyrenaica",
+"owner": "LBA",
+"geo": "LBA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"LBA": 13
+}
+},
+{
+"state": 664,
+"name": "Southern Slovakia",
+"owner": "SLO",
+"geo": "SLO",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SLO": 6
+}
+},
+{
+"state": 665,
+"name": "Gab\u00e8s",
+"owner": "TUN",
+"geo": "TUN",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"TUN": 10
+}
+},
+{
+"state": 666,
+"name": "Norrbotten",
+"owner": "SWE",
+"geo": "SWE",
+"share": 0.87,
+"provs": 32,
+"mix": {
+"NOR": 4,
+"SWE": 27
+}
+},
+{
+"state": 667,
+"name": "West Nusa Tenggara",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"INS": 12
+}
+},
+{
+"state": 668,
+"name": "The Moluccas",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"INS": 10
+}
+},
+{
+"state": 669,
+"name": "Dutch New Guinea",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"INS": 19
+}
+},
+{
+"state": 67,
+"name": "Upper Silesia",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"POL": 5
+}
+},
+{
+"state": 670,
+"name": "Laos",
+"owner": "LAO",
+"geo": "LAO",
+"share": 0.77,
+"provs": 22,
+"mix": {
+"VIN": 4,
+"LAO": 17,
+"SIA": 1
+}
+},
+{
+"state": 671,
+"name": "Tonkin",
+"owner": "VIN",
+"geo": "VIN",
+"share": 0.83,
+"provs": 18,
+"mix": {
+"VIN": 15,
+"PRC": 3
+}
+},
+{
+"state": 672,
+"name": "South Sumatra",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"INS": 19
+}
+},
+{
+"state": 673,
+"name": "Sulawesi",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"INS": 12
+}
+},
+{
+"state": 674,
+"name": "Central Australia",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"AST": 10
+}
+},
+{
+"state": 675,
+"name": "Al Hajara",
+"owner": "IRQ",
+"geo": "IRQ",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"IRQ": 3
+}
+},
+{
+"state": 676,
+"name": "Mosul",
+"owner": "IRQ",
+"geo": "IRQ",
+"share": 0.91,
+"provs": 11,
+"mix": {
+"IRQ": 10,
+"PER": 1
+}
+},
+{
+"state": 677,
+"name": "Aleppo",
+"owner": "SYR",
+"geo": "SYR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SYR": 7
+}
+},
+{
+"state": 678,
+"name": "Rub al Khali",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SAU": 4
+}
+},
+{
+"state": 679,
+"name": "Madinah",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SAU": 7
+}
+},
+{
+"state": 68,
+"name": "Ostmark",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"POL": 7
+}
+},
+{
+"state": 680,
+"name": "Deir-az-Zur",
+"owner": "SYR",
+"geo": "SYR",
+"share": 0.85,
+"provs": 13,
+"mix": {
+"SYR": 11,
+"TUR": 2
+}
+},
+{
+"state": 681,
+"name": "Cape",
+"owner": "SAF",
+"geo": "SAF",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SAF": 11
+}
+},
+{
+"state": 682,
+"name": "Northern Ontario",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"CAN": 23
+}
+},
+{
+"state": 683,
+"name": "Nunavut",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"CAN": 2
+}
+},
+{
+"state": 684,
+"name": "Caroline Islands",
+"owner": "FSM",
+"geo": "FSM",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FSM": 6
+}
+},
+{
+"state": 685,
+"name": "Panam\u00e1 Canal",
+"owner": "PAN",
+"geo": "CUB",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"CUB": 1
+}
+},
+{
+"state": 686,
+"name": "Puerto Rico",
+"owner": "USA",
+"geo": "USA",
+"share": 0.5,
+"provs": 2,
+"mix": {
+"USA": 1,
+"ENG": 1
+}
+},
+{
+"state": 687,
+"name": "British Guyana",
+"owner": "GYA",
+"geo": "GYA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"GYA": 3
+}
+},
+{
+"state": 688,
+"name": "Chaco Boreal",
+"owner": "PAR",
+"geo": "PAR",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"PAR": 5
+}
+},
+{
+"state": 689,
+"name": "Jamaica",
+"owner": "JAM",
+"geo": "JAM",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"JAM": 2
+}
+},
+{
+"state": 69,
+"name": "North Sudetenland",
+"owner": "CZE",
+"geo": "CZE",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"CZE": 9
+}
+},
+{
+"state": 690,
+"name": "Northern Bahamas",
+"owner": "BAH",
+"geo": "BAH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BAH": 2
+}
+},
+{
+"state": 691,
+"name": "Trinidad",
+"owner": "TRI",
+"geo": "TRI",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"TRI": 2
+}
+},
+{
+"state": 692,
+"name": "Windward Islands",
+"owner": "BAS",
+"geo": "BAS",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BAS": 4
+}
+},
+{
+"state": 693,
+"name": "Southern Bahamas",
+"owner": "BAH",
+"geo": "BAH",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BAH": 2
+}
+},
+{
+"state": 694,
+"name": "French Caribbean",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"FRA": 3
+}
+},
+{
+"state": 695,
+"name": "Cura\u00e7ao",
+"owner": "HOL",
+"geo": "HOL",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"HOL": 1
+}
+},
+{
+"state": 696,
+"name": "Bermuda",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"ENG": 1
+}
+},
+{
+"state": 697,
+"name": "Madeira",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"POR": 1
+}
+},
+{
+"state": 698,
+"name": "Azores",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"POR": 1
+}
+},
+{
+"state": 699,
+"name": "Rio de Oro",
+"owner": "MOR",
+"geo": "MOR",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"MOR": 5,
+"WES": 1
+}
+},
+{
+"state": 7,
+"name": "Holland",
+"owner": "HOL",
+"geo": "HOL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"HOL": 5
+}
+},
+{
+"state": 70,
+"name": "Western Slovakia",
+"owner": "SLO",
+"geo": "SLO",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"SLO": 7
+}
+},
+{
+"state": 700,
+"name": "Sierra Leone",
+"owner": "SIE",
+"geo": "SIE",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SIE": 2
+}
+},
+{
+"state": 701,
+"name": "Gambia",
+"owner": "GAM",
+"geo": "GAM",
+"share": 0.5,
+"provs": 2,
+"mix": {
+"GAM": 1,
+"SEN": 1
+}
+},
+{
+"state": 706,
+"name": "Reunion",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"FRA": 1
+}
+},
+{
+"state": 71,
+"name": "Eastern Slovakia",
+"owner": "SLO",
+"geo": "SLO",
+"share": 0.86,
+"provs": 7,
+"mix": {
+"SLO": 6,
+"POL": 1
+}
+},
+{
+"state": 711,
+"name": "Christmas Island",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"AST": 1
+}
+},
+{
+"state": 714,
+"name": "Heilungkiang",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 28,
+"mix": {
+"PRC": 28
+}
+},
+{
+"state": 715,
+"name": "STATE_715",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 21,
+"mix": {
+"PRC": 21
+}
+},
+{
+"state": 716,
+"name": "STATE_716",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 25,
+"mix": {
+"PRC": 25
+}
+},
+{
+"state": 717,
+"name": "Sungkiang",
+"owner": "PRC",
+"geo": "PRC",
+"share": 0.97,
+"provs": 30,
+"mix": {
+"PRC": 29,
+"NKO": 1
+}
+},
+{
+"state": 718,
+"name": "Stanleyville",
+"owner": "COG",
+"geo": "COG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"COG": 8
+}
+},
+{
+"state": 719,
+"name": "Natal",
+"owner": "SAF",
+"geo": "SAF",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SAF": 7
+}
+},
+{
+"state": 72,
+"name": "Trans-Olza",
+"owner": "CZE",
+"geo": "SLO",
+"share": 0.5,
+"provs": 2,
+"mix": {
+"SLO": 1,
+"CZE": 1
+}
+},
+{
+"state": 721,
+"name": "East Timor",
+"owner": "TML",
+"geo": "TML",
+"share": 0.6,
+"provs": 5,
+"mix": {
+"TML": 3,
+"INS": 2
+}
+},
+{
+"state": 722,
+"name": "Petsamo",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"SOV": 3,
+"NOR": 1
+}
+},
+{
+"state": 724,
+"name": "Southern Siam",
+"owner": "SIA",
+"geo": "SIA",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"SIA": 16
+}
+},
+{
+"state": 728,
+"name": "Guangzhouwan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"PRC": 1
+}
+},
+{
+"state": 729,
+"name": "Macau",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"PRC": 1
+}
+},
+{
+"state": 73,
+"name": "Carpathian Ruthenia",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"UKR": 5
+}
+},
+{
+"state": 730,
+"name": "St Pierre and Miquelon",
+"owner": "FRA",
+"geo": "CAN",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"CAN": 1
+}
+},
+{
+"state": 731,
+"name": "Central Macedonia",
+"owner": "GRE",
+"geo": "GRE",
+"share": 0.89,
+"provs": 9,
+"mix": {
+"GRE": 8,
+"MAC": 1
+}
+},
+{
+"state": 732,
+"name": "Pamir",
+"owner": "KYR",
+"geo": "KYR",
+"share": 0.78,
+"provs": 19,
+"mix": {
+"KYR": 14,
+"TAJ": 2,
+"UZB": 1,
+"PRC": 1
+}
+},
+{
+"state": 733,
+"name": "Andaman",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"RAJ": 2
+}
+},
+{
+"state": 734,
+"name": "STATE_734",
+"owner": "SOL",
+"geo": "SOL",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"SOL": 1
+}
+},
+{
+"state": 735,
+"name": "Savoy",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FRA": 11
+}
+},
+{
+"state": 736,
+"name": "Litorale",
+"owner": "SLV",
+"geo": "SLV",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"SLV": 2,
+"ITA": 1
+}
+},
+{
+"state": 737,
+"name": "Bismarck",
+"owner": "PNG",
+"geo": "PNG",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"PNG": 16
+}
+},
+{
+"state": 738,
+"name": "Aru Islands",
+"owner": "INS",
+"geo": "INS",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"INS": 2
+}
+},
+{
+"state": 739,
+"name": "Haida Gwaii",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"CAN": 1
+}
+},
+{
+"state": 74,
+"name": "Sudeten Silesia",
+"owner": "CZE",
+"geo": "CZE",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"CZE": 4
+}
+},
+{
+"state": 740,
+"name": "Vancouver Island",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 741,
+"name": "Cambodia",
+"owner": "CAM",
+"geo": "CAM",
+"share": 0.86,
+"provs": 23,
+"mix": {
+"CAM": 19,
+"SIA": 2,
+"VIN": 1
+}
+},
+{
+"state": 742,
+"name": "Stalinabad",
+"owner": "TAJ",
+"geo": "TAJ",
+"share": 0.83,
+"provs": 12,
+"mix": {
+"TAJ": 10,
+"UZB": 1,
+"AFG": 1
+}
+},
+{
+"state": 743,
+"name": "Qingdao",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"PRC": 1
+}
+},
+{
+"state": 744,
+"name": "Xian",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"PRC": 11
+}
+},
+{
+"state": 745,
+"name": "Dalian",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"PRC": 2
+}
+},
+{
+"state": 746,
+"name": "Ordos",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRC": 7
+}
+},
+{
+"state": 747,
+"name": "Dali",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 748,
+"name": "Zunyi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 749,
+"name": "Huangshan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 75,
+"name": "Moravia",
+"owner": "CZE",
+"geo": "CZE",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"CZE": 7
+}
+},
+{
+"state": 750,
+"name": "Changde",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 751,
+"name": "Liangshan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 752,
+"name": "Ganzi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRC": 7
+}
+},
+{
+"state": 753,
+"name": "Gannan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 754,
+"name": "Golog",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 755,
+"name": "Haixi",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"PRC": 10
+}
+},
+{
+"state": 756,
+"name": "Jiuquan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 757,
+"name": "Shigatse",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"PRC": 7
+}
+},
+{
+"state": 758,
+"name": "Ngari",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"PRC": 6
+}
+},
+{
+"state": 759,
+"name": "Kunlun Shan",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PRC": 4
+}
+},
+{
+"state": 76,
+"name": "North Transylvania",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"ROM": 17
+}
+},
+{
+"state": 760,
+"name": "Dabancheng",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"PRC": 8
+}
+},
+{
+"state": 761,
+"name": "Hulunbuir",
+"owner": "PRC",
+"geo": "PRC",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"PRC": 12
+}
+},
+{
+"state": 762,
+"name": "Katowice",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"POL": 2
+}
+},
+{
+"state": 763,
+"name": "K\u00f6nigsberg",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.67,
+"provs": 6,
+"mix": {
+"SOV": 4,
+"POL": 2
+}
+},
+{
+"state": 764,
+"name": "West Banat",
+"owner": "SER",
+"geo": "SER",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SER": 4
+}
+},
+{
+"state": 765,
+"name": "Qatar",
+"owner": "QAT",
+"geo": "QAT",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"QAT": 1
+}
+},
+{
+"state": 766,
+"name": "Southern Bessarabia",
+"owner": "UKR",
+"geo": "UKR",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"UKR": 3,
+"MOL": 1
+}
+},
+{
+"state": 767,
+"name": "North Darfur",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SUD": 3
+}
+},
+{
+"state": 768,
+"name": "Rwanda",
+"owner": "RWA",
+"geo": "RWA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"RWA": 2
+}
+},
+{
+"state": 769,
+"name": "Burundi",
+"owner": "BRD",
+"geo": "BRD",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BRD": 2
+}
+},
+{
+"state": 77,
+"name": "Dobrudja",
+"owner": "BUL",
+"geo": "BUL",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BUL": 2
+}
+},
+{
+"state": 770,
+"name": "Malawi",
+"owner": "MLW",
+"geo": "MLW",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"MLW": 3
+}
+},
+{
+"state": 771,
+"name": "Zambia",
+"owner": "ZAM",
+"geo": "ZAM",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ZAM": 6
+}
+},
+{
+"state": 772,
+"name": "Middle Congo",
+"owner": "RCG",
+"geo": "RCG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"RCG": 5
+}
+},
+{
+"state": 773,
+"name": "Cameroon",
+"owner": "CMR",
+"geo": "CMR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"CMR": 7
+}
+},
+{
+"state": 774,
+"name": "Chad",
+"owner": "CHA",
+"geo": "CHA",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"CHA": 11
+}
+},
+{
+"state": 775,
+"name": "B.E.T.",
+"owner": "CHA",
+"geo": "CHA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"CHA": 3
+}
+},
+{
+"state": 776,
+"name": "Dahomey",
+"owner": "DAH",
+"geo": "DAH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"DAH": 3
+}
+},
+{
+"state": 777,
+"name": "Togo",
+"owner": "TOG",
+"geo": "TOG",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"TOG": 3
+}
+},
+{
+"state": 778,
+"name": "Upper Volta",
+"owner": "VOL",
+"geo": "VOL",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"VOL": 5,
+"MLI": 1
+}
+},
+{
+"state": 779,
+"name": "Ivory Coast",
+"owner": "IVO",
+"geo": "IVO",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"IVO": 5,
+"GNA": 1
+}
+},
+{
+"state": 78,
+"name": "Bessarabia",
+"owner": "MOL",
+"geo": "MOL",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"MOL": 10
+}
+},
+{
+"state": 780,
+"name": "Guinea",
+"owner": "GNA",
+"geo": "GNA",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"GNA": 5,
+"LIB": 1
+}
+},
+{
+"state": 781,
+"name": "Niger",
+"owner": "NGR",
+"geo": "NGR",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"NGR": 3
+}
+},
+{
+"state": 782,
+"name": "Tombouctou",
+"owner": "MLI",
+"geo": "MLI",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"MLI": 4
+}
+},
+{
+"state": 783,
+"name": "Sidi Ifni",
+"owner": "MOR",
+"geo": "MOR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"MOR": 1
+}
+},
+{
+"state": 784,
+"name": "Vilna",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"LIT": 4
+}
+},
+{
+"state": 785,
+"name": "Picardy",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"FRA": 7
+}
+},
+{
+"state": 786,
+"name": "Mauritanian Desert",
+"owner": "MRT",
+"geo": "MRT",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"MRT": 7
+}
+},
+{
+"state": 787,
+"name": "Northern Kashmir",
+"owner": "PAK",
+"geo": "PAK",
+"share": 0.5,
+"provs": 4,
+"mix": {
+"PAK": 2,
+"RAJ": 1,
+"PRC": 1
+}
+},
+{
+"state": 788,
+"name": "Salamanca",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SPR": 6
+}
+},
+{
+"state": 789,
+"name": "C\u00f3rdoba",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SPR": 12
+}
+},
+{
+"state": 79,
+"name": "Moldova",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"ROM": 16
+}
+},
+{
+"state": 790,
+"name": "Asturias",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SPR": 9
+}
+},
+{
+"state": 791,
+"name": "Valladolid",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"SPR": 13
+}
+},
+{
+"state": 792,
+"name": "Pa\u00eds Vasco",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SPR": 4
+}
+},
+{
+"state": 793,
+"name": "Guadalajara",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SPR": 14
+}
+},
+{
+"state": 794,
+"name": "Eastern Arag\u00f3n",
+"owner": "SPR",
+"geo": "SPR",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"SPR": 14
+}
+},
+{
+"state": 795,
+"name": "Santar\u00e9m",
+"owner": "POR",
+"geo": "POR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"POR": 8
+}
+},
+{
+"state": 796,
+"name": "Cabinda",
+"owner": "ANG",
+"geo": "ANG",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"ANG": 1
+}
+},
+{
+"state": 797,
+"name": "Istanbul",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"TUR": 2
+}
+},
+{
+"state": 798,
+"name": "Amasya",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"TUR": 6
+}
+},
+{
+"state": 799,
+"name": "Hatay",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"TUR": 1
+}
+},
+{
+"state": 8,
+"name": "Luxembourg",
+"owner": "LUX",
+"geo": "LUX",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"LUX": 2
+}
+},
+{
+"state": 80,
+"name": "Bucovina",
+"owner": "ROM",
+"geo": "UKR",
+"share": 0.5,
+"provs": 2,
+"mix": {
+"UKR": 1,
+"ROM": 1
+}
+},
+{
+"state": 800,
+"name": "Van",
+"owner": "TUR",
+"geo": "TUR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"TUR": 6
+}
+},
+{
+"state": 801,
+"name": "Moesia",
+"owner": "BUL",
+"geo": "BUL",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"BUL": 6
+}
+},
+{
+"state": 802,
+"name": "Kosovo",
+"owner": "KOS",
+"geo": "KOS",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"KOS": 3,
+"SER": 1
+}
+},
+{
+"state": 803,
+"name": "Southern Serbia",
+"owner": "SER",
+"geo": "SER",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"KOS": 1,
+"SER": 2
+}
+},
+{
+"state": 804,
+"name": "Herzegovina",
+"owner": "BOS",
+"geo": "BOS",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BOS": 4
+}
+},
+{
+"state": 805,
+"name": "Northern Epirus",
+"owner": "ALB",
+"geo": "ALB",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"ALB": 2,
+"GRE": 1
+}
+},
+{
+"state": 806,
+"name": "Pyr\u00e9n\u00e9es-Atlantiques",
+"owner": "FRA",
+"geo": "FRA",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"SPR": 1,
+"FRA": 2
+}
+},
+{
+"state": 807,
+"name": "Gdynia",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"POL": 8
+}
+},
+{
+"state": 808,
+"name": "R\u012bga",
+"owner": "LAT",
+"geo": "LAT",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"LAT": 3
+}
+},
+{
+"state": 809,
+"name": "Zemgale",
+"owner": "LAT",
+"geo": "LAT",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"LAT": 6
+}
+},
+{
+"state": 81,
+"name": "Oltenia",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ROM": 8
+}
+},
+{
+"state": 810,
+"name": "Latgale",
+"owner": "LAT",
+"geo": "LAT",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"LAT": 9
+}
+},
+{
+"state": 811,
+"name": "Saaremaa",
+"owner": "EST",
+"geo": "EST",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"EST": 2
+}
+},
+{
+"state": 812,
+"name": "Harju",
+"owner": "EST",
+"geo": "EST",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"EST": 4
+}
+},
+{
+"state": 813,
+"name": "Virumaa",
+"owner": "EST",
+"geo": "EST",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"EST": 6
+}
+},
+{
+"state": 814,
+"name": "S\u016bduva",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"LIT": 4
+}
+},
+{
+"state": 815,
+"name": "Auk\u0161taitija",
+"owner": "LIT",
+"geo": "LIT",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"LIT": 8
+}
+},
+{
+"state": 816,
+"name": "West Virginia",
+"owner": "USA",
+"geo": "USA",
+"share": 1.0,
+"provs": 13,
+"mix": {
+"USA": 13
+}
+},
+{
+"state": 817,
+"name": "Gobi",
+"owner": "MON",
+"geo": "MON",
+"share": 0.97,
+"provs": 29,
+"mix": {
+"MON": 28,
+"PRC": 1
+}
+},
+{
+"state": 818,
+"name": "Khovd",
+"owner": "MON",
+"geo": "MON",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"MON": 12
+}
+},
+{
+"state": 819,
+"name": "Dornod",
+"owner": "MON",
+"geo": "MON",
+"share": 0.92,
+"provs": 13,
+"mix": {
+"MON": 12,
+"PRC": 1
+}
+},
+{
+"state": 82,
+"name": "Banat",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ROM": 6
+}
+},
+{
+"state": 820,
+"name": "Kh\u00f6vsg\u00f6l",
+"owner": "MON",
+"geo": "MON",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"MON": 8
+}
+},
+{
+"state": 821,
+"name": "Chechnya-Ingushetia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"SOV": 5,
+"GEO": 1
+}
+},
+{
+"state": 822,
+"name": "Chukotka",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SOV": 1
+}
+},
+{
+"state": 823,
+"name": "Karakalpakstan",
+"owner": "UZB",
+"geo": "UZB",
+"share": 0.91,
+"provs": 12,
+"mix": {
+"UZB": 10,
+"KAZ": 1
+}
+},
+{
+"state": 824,
+"name": "Yamalia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SOV": 10
+}
+},
+{
+"state": 825,
+"name": "Nenets",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SOV": 10
+}
+},
+{
+"state": 826,
+"name": "Abkhazia",
+"owner": "GEO",
+"geo": "GEO",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"GEO": 4
+}
+},
+{
+"state": 827,
+"name": "Kabardino-Balkaria",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SOV": 4
+}
+},
+{
+"state": 828,
+"name": "North Ossetia",
+"owner": "SOV",
+"geo": "SOV",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"SOV": 2,
+"GEO": 1
+}
+},
+{
+"state": 829,
+"name": "Engels-Marxstadt",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"SOV": 12
+}
+},
+{
+"state": 83,
+"name": "Crisana",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ROM": 4
+}
+},
+{
+"state": 830,
+"name": "Bukhara",
+"owner": "UZB",
+"geo": "UZB",
+"share": 0.8,
+"provs": 10,
+"mix": {
+"UZB": 8,
+"TAJ": 2
+}
+},
+{
+"state": 831,
+"name": "Khiva",
+"owner": "UZB",
+"geo": "UZB",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"UZB": 5
+}
+},
+{
+"state": 832,
+"name": "Tashauz",
+"owner": "TMS",
+"geo": "TMS",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"TMS": 4
+}
+},
+{
+"state": 833,
+"name": "Mari El",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 834,
+"name": "Balta-Tiraspol",
+"owner": "UKR",
+"geo": "UKR",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"MOL": 1,
+"UKR": 3
+}
+},
+{
+"state": 835,
+"name": "Hararghe",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ETH": 6
+}
+},
+{
+"state": 836,
+"name": "Bale",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 837,
+"name": "Sidamo",
+"owner": "ETH",
+"geo": "ETH",
+"share": 0.75,
+"provs": 4,
+"mix": {
+"ETH": 3,
+"KEN": 1
+}
+},
+{
+"state": 838,
+"name": "Illubabor-Kaffa",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 839,
+"name": "Welega",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 84,
+"name": "Transylvania",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"ROM": 11
+}
+},
+{
+"state": 840,
+"name": "Gojjam",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"ETH": 2
+}
+},
+{
+"state": 841,
+"name": "Begemder",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 842,
+"name": "Tigray",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 843,
+"name": "Wello",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"ETH": 2
+}
+},
+{
+"state": 844,
+"name": "Jubaland",
+"owner": "SOM",
+"geo": "SOM",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SOM": 2
+}
+},
+{
+"state": 845,
+"name": "Jura Mountains",
+"owner": "SWI",
+"geo": "SWI",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SWI": 4
+}
+},
+{
+"state": 846,
+"name": "Ticino",
+"owner": "SWI",
+"geo": "SWI",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SWI": 2
+}
+},
+{
+"state": 847,
+"name": "Western Swiss Alps",
+"owner": "SWI",
+"geo": "SWI",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SWI": 4
+}
+},
+{
+"state": 848,
+"name": "Vorarlberg",
+"owner": "AUS",
+"geo": "AUS",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"AUS": 2
+}
+},
+{
+"state": 849,
+"name": "Puglia",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"ITA": 8
+}
+},
+{
+"state": 85,
+"name": "Danzig",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"POL": 1
+}
+},
+{
+"state": 850,
+"name": "Trentino",
+"owner": "ITA",
+"geo": "ITA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"ITA": 2
+}
+},
+{
+"state": 851,
+"name": "Var",
+"owner": "FRA",
+"geo": "FRA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"FRA": 4
+}
+},
+{
+"state": 852,
+"name": "Istria",
+"owner": "CRO",
+"geo": "SLV",
+"share": 0.5,
+"provs": 2,
+"mix": {
+"SLV": 1,
+"CRO": 1
+}
+},
+{
+"state": 853,
+"name": "Ljubljana",
+"owner": "SLV",
+"geo": "SLV",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SLV": 2
+}
+},
+{
+"state": 854,
+"name": "Jawf",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SAU": 5
+}
+},
+{
+"state": 855,
+"name": "Tabuk",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"SAU": 8
+}
+},
+{
+"state": 856,
+"name": "Asir-Makkah",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SAU": 6
+}
+},
+{
+"state": 857,
+"name": "Al-Qassim",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SAU": 5
+}
+},
+{
+"state": 858,
+"name": "Najiran",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SAU": 4
+}
+},
+{
+"state": 859,
+"name": "Dammam",
+"owner": "SAU",
+"geo": "SAU",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"SAU": 4
+}
+},
+{
+"state": 86,
+"name": "Pozna\u0144",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POL": 9
+}
+},
+{
+"state": 860,
+"name": "C\u00f4te-Nord",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"CAN": 7
+}
+},
+{
+"state": 861,
+"name": "Saguenay",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"CAN": 2
+}
+},
+{
+"state": 862,
+"name": "Ouest du Quebec",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"CAN": 12
+}
+},
+{
+"state": 863,
+"name": "Maurice",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 864,
+"name": "Yukon Territory",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"CAN": 3
+}
+},
+{
+"state": 865,
+"name": "N. Saskatchewan",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 866,
+"name": "Districts of Ontario",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"CAN": 5
+}
+},
+{
+"state": 867,
+"name": "Northern Manitoba",
+"owner": "CAN",
+"geo": "CAN",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"CAN": 7
+}
+},
+{
+"state": 868,
+"name": "Isan",
+"owner": "SIA",
+"geo": "SIA",
+"share": 0.89,
+"provs": 18,
+"mix": {
+"SIA": 16,
+"LAO": 2
+}
+},
+{
+"state": 869,
+"name": "Lanna",
+"owner": "SIA",
+"geo": "SIA",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"SIA": 9
+}
+},
+{
+"state": 87,
+"name": "\u0141\u00f3dz",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"POL": 7
+}
+},
+{
+"state": 870,
+"name": "Pilbara-Kimberley",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"AST": 9
+}
+},
+{
+"state": 871,
+"name": "Esperence-Goldfields",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"AST": 11
+}
+},
+{
+"state": 872,
+"name": "North Queensland",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"AST": 19
+}
+},
+{
+"state": 873,
+"name": "Channel Country",
+"owner": "AST",
+"geo": "AST",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"AST": 5
+}
+},
+{
+"state": 874,
+"name": "Magadan",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SOV": 3
+}
+},
+{
+"state": 876,
+"name": "Udachny",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 877,
+"name": "Verkhoyansk",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SOV": 5
+}
+},
+{
+"state": 878,
+"name": "Khatangsky",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SOV": 6
+}
+},
+{
+"state": 879,
+"name": "Kargopol",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 17,
+"mix": {
+"SOV": 17
+}
+},
+{
+"state": 88,
+"name": "Krak\u00f3w",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"POL": 14
+}
+},
+{
+"state": 880,
+"name": "Kotlas",
+"owner": "SOV",
+"geo": "SOV",
+"share": 1.0,
+"provs": 19,
+"mix": {
+"SOV": 19
+}
+},
+{
+"state": 881,
+"name": "Karagandy",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 22,
+"mix": {
+"KAZ": 22
+}
+},
+{
+"state": 882,
+"name": "Pavlodar",
+"owner": "KAZ",
+"geo": "KAZ",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"KAZ": 9
+}
+},
+{
+"state": 883,
+"name": "Kassala",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"SUD": 5
+}
+},
+{
+"state": 886,
+"name": "Blue Nile",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"SUD": 6
+}
+},
+{
+"state": 887,
+"name": "South Darfur",
+"owner": "SUD",
+"geo": "SUD",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"SUD": 2
+}
+},
+{
+"state": 888,
+"name": "Lusambo",
+"owner": "COG",
+"geo": "COG",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"COG": 8
+}
+},
+{
+"state": 889,
+"name": "Elisabethville",
+"owner": "COG",
+"geo": "COG",
+"share": 0.86,
+"provs": 7,
+"mix": {
+"COG": 6,
+"ANG": 1
+}
+},
+{
+"state": 89,
+"name": "Stanis\u0142aw\u00f3w",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"UKR": 7
+}
+},
+{
+"state": 890,
+"name": "Costermansville",
+"owner": "COG",
+"geo": "COG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"COG": 5
+}
+},
+{
+"state": 891,
+"name": "Zambesi",
+"owner": "ANG",
+"geo": "ANG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"ANG": 5
+}
+},
+{
+"state": 892,
+"name": "South West Angola",
+"owner": "ANG",
+"geo": "ANG",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"ANG": 6
+}
+},
+{
+"state": 893,
+"name": "Karas",
+"owner": "NMB",
+"geo": "NMB",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"NMB": 5
+}
+},
+{
+"state": 894,
+"name": "Kunene",
+"owner": "NMB",
+"geo": "NMB",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"NMB": 3
+}
+},
+{
+"state": 895,
+"name": "Otjozondjupa",
+"owner": "NMB",
+"geo": "NMB",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"NMB": 3
+}
+},
+{
+"state": 896,
+"name": "Manica e Sofala",
+"owner": "MZB",
+"geo": "MZB",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"MZB": 4
+}
+},
+{
+"state": 897,
+"name": "Zambezia-Mo\u00e7ambique",
+"owner": "MZB",
+"geo": "MZB",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"MZB": 8
+}
+},
+{
+"state": 898,
+"name": "Gao",
+"owner": "MLI",
+"geo": "MLI",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"MLI": 5
+}
+},
+{
+"state": 899,
+"name": "Kayes-Koulikoro",
+"owner": "MLI",
+"geo": "MLI",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"SEN": 1,
+"MLI": 5
+}
+},
+{
+"state": 9,
+"name": "Bohemia",
+"owner": "CZE",
+"geo": "CZE",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"CZE": 14
+}
+},
+{
+"state": 90,
+"name": "Kielce",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"POL": 7
+}
+},
+{
+"state": 900,
+"name": "Benue",
+"owner": "NGA",
+"geo": "NGA",
+"share": 0.8,
+"provs": 5,
+"mix": {
+"NGA": 4,
+"CMR": 1
+}
+},
+{
+"state": 901,
+"name": "Borno",
+"owner": "NGA",
+"geo": "NGA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"NGA": 4
+}
+},
+{
+"state": 902,
+"name": "Sokoto",
+"owner": "NGA",
+"geo": "NGA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"NGA": 7
+}
+},
+{
+"state": 903,
+"name": "Garissa",
+"owner": "KEN",
+"geo": "KEN",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"KEN": 4
+}
+},
+{
+"state": 904,
+"name": "Nyanza-Rift Valley",
+"owner": "KEN",
+"geo": "KEN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"KEN": 3
+}
+},
+{
+"state": 905,
+"name": "Mombasa",
+"owner": "KEN",
+"geo": "KEN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"KEN": 3
+}
+},
+{
+"state": 906,
+"name": "Socotra",
+"owner": "YEM",
+"geo": "YEM",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"YEM": 1
+}
+},
+{
+"state": 907,
+"name": "Cairo",
+"owner": "EGY",
+"geo": "EGY",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"EGY": 11
+}
+},
+{
+"state": 908,
+"name": "Afar",
+"owner": "ETH",
+"geo": "ETH",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ETH": 3
+}
+},
+{
+"state": 909,
+"name": "Schleswig",
+"owner": "GER",
+"geo": "GER",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"GER": 3
+}
+},
+{
+"state": 91,
+"name": "Lw\u00f3w",
+"owner": "UKR",
+"geo": "UKR",
+"share": 0.9,
+"provs": 10,
+"mix": {
+"UKR": 9,
+"POL": 1
+}
+},
+{
+"state": 910,
+"name": "Bornholm",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"DEN": 1
+}
+},
+{
+"state": 911,
+"name": "Fyn",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"DEN": 3
+}
+},
+{
+"state": 912,
+"name": "Southern Jutland",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"DEN": 3
+}
+},
+{
+"state": 913,
+"name": "\u00d6sterg\u00f6tland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"SWE": 10
+}
+},
+{
+"state": 914,
+"name": "Jan Mayen",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"NOR": 1
+}
+},
+{
+"state": 915,
+"name": "Bohusl\u00e4n",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"SWE": 2
+}
+},
+{
+"state": 916,
+"name": "Dalarna",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 18,
+"mix": {
+"SWE": 17
+}
+},
+{
+"state": 917,
+"name": "J\u00e4mtland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 0.94,
+"provs": 19,
+"mix": {
+"SWE": 17,
+"NOR": 1
+}
+},
+{
+"state": 918,
+"name": "V\u00e4sterbotten",
+"owner": "SWE",
+"geo": "SWE",
+"share": 0.91,
+"provs": 34,
+"mix": {
+"SWE": 31,
+"NOR": 3
+}
+},
+{
+"state": 919,
+"name": "V\u00e4rmland",
+"owner": "SWE",
+"geo": "SWE",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"SWE": 10
+}
+},
+{
+"state": 92,
+"name": "Lublin",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POL": 9
+}
+},
+{
+"state": 920,
+"name": "Opplandene",
+"owner": "NOR",
+"geo": "NOR",
+"share": 0.95,
+"provs": 22,
+"mix": {
+"NOR": 21,
+"SWE": 1
+}
+},
+{
+"state": 921,
+"name": "Telemark",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"NOR": 10
+}
+},
+{
+"state": 922,
+"name": "Agder",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"NOR": 9
+}
+},
+{
+"state": 923,
+"name": "Helgeland",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"NOR": 8
+}
+},
+{
+"state": 924,
+"name": "Troms",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"NOR": 9
+}
+},
+{
+"state": 925,
+"name": "Finnmark",
+"owner": "NOR",
+"geo": "NOR",
+"share": 1.0,
+"provs": 20,
+"mix": {
+"NOR": 20
+}
+},
+{
+"state": 926,
+"name": "Turku",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"FIN": 8
+}
+},
+{
+"state": 927,
+"name": "H\u00e4me",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"FIN": 9
+}
+},
+{
+"state": 928,
+"name": "Kymi",
+"owner": "FIN",
+"geo": "FIN",
+"share": 0.71,
+"provs": 8,
+"mix": {
+"SOV": 2,
+"FIN": 5
+}
+},
+{
+"state": 929,
+"name": "Oulu",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 24,
+"mix": {
+"FIN": 24
+}
+},
+{
+"state": 93,
+"name": "Wo\u0142yn",
+"owner": "UKR",
+"geo": "UKR",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"UKR": 10
+}
+},
+{
+"state": 930,
+"name": "Mikkeli",
+"owner": "FIN",
+"geo": "FIN",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"FIN": 9
+}
+},
+{
+"state": 931,
+"name": "Cumbria",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ENG": 4
+}
+},
+{
+"state": 932,
+"name": "Isle of Man",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"ENG": 1
+}
+},
+{
+"state": 933,
+"name": "Shetland Islands",
+"owner": "ENG",
+"geo": "ENG",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"ENG": 1
+}
+},
+{
+"state": 934,
+"name": "Shkod\u00ebr",
+"owner": "ALB",
+"geo": "ALB",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ALB": 3
+}
+},
+{
+"state": 935,
+"name": "Cear\u00e1",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BRA": 4
+}
+},
+{
+"state": 936,
+"name": "Pernambuco",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"BRA": 14
+}
+},
+{
+"state": 937,
+"name": "Piau\u00ed",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"BRA": 5
+}
+},
+{
+"state": 938,
+"name": "Par\u00e1",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"BRA": 8
+}
+},
+{
+"state": 939,
+"name": "Amap\u00e1",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BRA": 2
+}
+},
+{
+"state": 94,
+"name": "Polesie",
+"owner": "BLR",
+"geo": "BLR",
+"share": 0.75,
+"provs": 16,
+"mix": {
+"UKR": 4,
+"BLR": 12
+}
+},
+{
+"state": 940,
+"name": "Acre",
+"owner": "BRA",
+"geo": "BRA",
+"share": 0.67,
+"provs": 3,
+"mix": {
+"BRA": 2,
+"PRU": 1
+}
+},
+{
+"state": 941,
+"name": "Tocantins",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BRA": 4
+}
+},
+{
+"state": 942,
+"name": "STATE_942",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 943,
+"name": "Esp\u00edrito Santo",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 944,
+"name": "Paran\u00e1",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"BRA": 7
+}
+},
+{
+"state": 945,
+"name": "Cerro Largo",
+"owner": "URG",
+"geo": "URG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"URG": 4
+}
+},
+{
+"state": 946,
+"name": "Paysand\u00fa",
+"owner": "URG",
+"geo": "URG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"URG": 5
+}
+},
+{
+"state": 947,
+"name": "Tacna-Moquegua",
+"owner": "PRU",
+"geo": "PRU",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"PRU": 2
+}
+},
+{
+"state": 949,
+"name": "Ays\u00e9n",
+"owner": "CHL",
+"geo": "CHL",
+"share": 0.83,
+"provs": 6,
+"mix": {
+"CHL": 5,
+"ARG": 1
+}
+},
+{
+"state": 95,
+"name": "Nowogr\u00f3dek",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"BLR": 11
+}
+},
+{
+"state": 950,
+"name": "Araucan\u00eda",
+"owner": "CHL",
+"geo": "CHL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"CHL": 5
+}
+},
+{
+"state": 951,
+"name": "Arica y Tarapac\u00e1",
+"owner": "CHL",
+"geo": "CHL",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"CHL": 4
+}
+},
+{
+"state": 952,
+"name": "Atacama",
+"owner": "CHL",
+"geo": "CHL",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"CHL": 4
+}
+},
+{
+"state": 953,
+"name": "Tierra del Fuego",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ARG": 3
+}
+},
+{
+"state": 954,
+"name": "Santa Cruz",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"ARG": 5
+}
+},
+{
+"state": 955,
+"name": "Chubut",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ARG": 7
+}
+},
+{
+"state": 956,
+"name": "Santa Fe",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"ARG": 7
+}
+},
+{
+"state": 957,
+"name": "Formosa",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"ARG": 3
+}
+},
+{
+"state": 958,
+"name": "San Luis y La Pampa",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"ARG": 9
+}
+},
+{
+"state": 959,
+"name": "Los Andes",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ARG": 4
+}
+},
+{
+"state": 96,
+"name": "Wilejka",
+"owner": "BLR",
+"geo": "BLR",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"BLR": 7
+}
+},
+{
+"state": 960,
+"name": "San Juan y La Rioja",
+"owner": "ARG",
+"geo": "ARG",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ARG": 4
+}
+},
+{
+"state": 961,
+"name": "STATE_961",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BRA": 1
+}
+},
+{
+"state": 962,
+"name": "STATE_962",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BRA": 1
+}
+},
+{
+"state": 963,
+"name": "STATE_963",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BRA": 2
+}
+},
+{
+"state": 964,
+"name": "STATE_964",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BRA": 4
+}
+},
+{
+"state": 965,
+"name": "STATE_965",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"BRA": 2
+}
+},
+{
+"state": 966,
+"name": "STATE_966",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BRA": 1
+}
+},
+{
+"state": 967,
+"name": "STATE_967",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"BRA": 1
+}
+},
+{
+"state": 968,
+"name": "STATE_968",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 969,
+"name": "Rio Branco",
+"owner": "BRA",
+"geo": "BRA",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"BRA": 3
+}
+},
+{
+"state": 97,
+"name": "Bia\u0142ystok",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POL": 9
+}
+},
+{
+"state": 970,
+"name": "Debar",
+"owner": "MAC",
+"geo": "MAC",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"MAC": 3
+}
+},
+{
+"state": 971,
+"name": "Northern Dobruja",
+"owner": "ROM",
+"geo": "ROM",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ROM": 4
+}
+},
+{
+"state": 972,
+"name": "South Sudetenland",
+"owner": "CZE",
+"geo": "CZE",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"CZE": 5
+}
+},
+{
+"state": 973,
+"name": "STATE_973",
+"owner": "HUN",
+"geo": "HUN",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"HUN": 3
+}
+},
+{
+"state": 974,
+"name": "South Transdanubia",
+"owner": "HUN",
+"geo": "HUN",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"HUN": 6
+}
+},
+{
+"state": 975,
+"name": "Burgenland",
+"owner": "AUS",
+"geo": "AUS",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"AUS": 3
+}
+},
+{
+"state": 976,
+"name": "Steiermark-K\u00e4rnten",
+"owner": "AUS",
+"geo": "AUS",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"AUS": 9
+}
+},
+{
+"state": 977,
+"name": "Antwerp",
+"owner": "BEL",
+"geo": "BEL",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BEL": 4
+}
+},
+{
+"state": 978,
+"name": "Baden",
+"owner": "GER",
+"geo": "GER",
+"share": 0.86,
+"provs": 7,
+"mix": {
+"GER": 6,
+"SWI": 1
+}
+},
+{
+"state": 979,
+"name": "New Guinea",
+"owner": "PNG",
+"geo": "PNG",
+"share": 1.0,
+"provs": 12,
+"mix": {
+"PNG": 12
+}
+},
+{
+"state": 98,
+"name": "P\u0142ock",
+"owner": "POL",
+"geo": "POL",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"POL": 9
+}
+},
+{
+"state": 980,
+"name": "Ardennes",
+"owner": "BEL",
+"geo": "BEL",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"BEL": 5
+}
+},
+{
+"state": 981,
+"name": "Barotseland",
+"owner": "ZAM",
+"geo": "ZAM",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"ZAM": 4
+}
+},
+{
+"state": 982,
+"name": "Madras States",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 5,
+"mix": {
+"RAJ": 5
+}
+},
+{
+"state": 983,
+"name": "Kolhapur and Deccan",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 9,
+"mix": {
+"RAJ": 9
+}
+},
+{
+"state": 984,
+"name": "Bastar",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"RAJ": 8
+}
+},
+{
+"state": 985,
+"name": "Sikkim",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 1,
+"mix": {
+"RAJ": 1
+}
+},
+{
+"state": 986,
+"name": "East Punjab",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 8,
+"mix": {
+"RAJ": 8
+}
+},
+{
+"state": 987,
+"name": "Waziristan",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PAK": 4
+}
+},
+{
+"state": 988,
+"name": "North Baluchistan",
+"owner": "PAK",
+"geo": "PAK",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"PAK": 4
+}
+},
+{
+"state": 989,
+"name": "Bahawalpur",
+"owner": "PAK",
+"geo": "PAK",
+"share": 0.5,
+"provs": 6,
+"mix": {
+"PAK": 3,
+"RAJ": 3
+}
+},
+{
+"state": 99,
+"name": "Jutland",
+"owner": "DEN",
+"geo": "DEN",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"DEN": 11
+}
+},
+{
+"state": 990,
+"name": "Manipur",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"RAJ": 3
+}
+},
+{
+"state": 991,
+"name": "Gwalior",
+"owner": "RAJ",
+"geo": "RAJ",
+"share": 1.0,
+"provs": 3,
+"mix": {
+"RAJ": 3
+}
+},
+{
+"state": 992,
+"name": "Province of Aden",
+"owner": "YEM",
+"geo": "YEM",
+"share": 1.0,
+"provs": 2,
+"mix": {
+"YEM": 2
+}
+},
+{
+"state": 993,
+"name": "Kentung and Yawnghwe",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 4,
+"mix": {
+"BRM": 4
+}
+},
+{
+"state": 994,
+"name": "Tenasserim",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 16,
+"mix": {
+"BRM": 16
+}
+},
+{
+"state": 995,
+"name": "Pegu",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 6,
+"mix": {
+"BRM": 6
+}
+},
+{
+"state": 996,
+"name": "Irrawaddy",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 7,
+"mix": {
+"BRM": 7
+}
+},
+{
+"state": 997,
+"name": "Arakan",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 10,
+"mix": {
+"BRM": 10
+}
+},
+{
+"state": 998,
+"name": "Sagaing",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 14,
+"mix": {
+"BRM": 14
+}
+},
+{
+"state": 999,
+"name": "Federated Shan",
+"owner": "BRM",
+"geo": "BRM",
+"share": 1.0,
+"provs": 11,
+"mix": {
+"BRM": 11
+}
+}
+]

@@ -1,7 +1,7 @@
 state = {
 	id = 530
 	name = "STATE_530"
-	manpower = 6135885
+	manpower = 5869865
 	state_category = megalopolis
 	history = {
 		owner = JAP

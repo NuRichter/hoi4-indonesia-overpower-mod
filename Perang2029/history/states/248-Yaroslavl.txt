@@ -1,7 +1,7 @@
 state = {
 	id = 248
 	name = "STATE_248"
-	manpower = 2004789
+	manpower = 2057716
 	state_category = large_town
 	history = {
 		owner = SOV

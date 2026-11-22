@@ -31,7 +31,19 @@ NEW_TAGS = {
     "SSU": dict(name="South Sudan", adj="South Sudanese", file="South Sudan", color=(15, 120, 60), culture="african_gfx", culture2d="african_2d"),
     "LES": dict(name="Lesotho", adj="Basotho", file="Lesotho", color=(0, 56, 147), culture="african_gfx", culture2d="african_2d"),
     "SWZ": dict(name="Eswatini", adj="Swazi", file="Eswatini", color=(62, 94, 185), culture="african_gfx", culture2d="african_2d"),
+    # border audit 2026-11-22: independent island states that had been merged into Fiji / Micronesia / Eq. Guinea
+    "STP": dict(name="Sao Tome and Principe", adj="Santomean", file="Sao Tome and Principe", color=(18, 173, 43), culture="african_gfx", culture2d="african_2d"),
+    "NRU": dict(name="Nauru", adj="Nauruan", file="Nauru", color=(0, 43, 127), culture="asian_gfx", culture2d="asian_2d"),
+    "KIR": dict(name="Kiribati", adj="I-Kiribati", file="Kiribati", color=(206, 17, 38), culture="asian_gfx", culture2d="asian_2d"),
+    "TUV": dict(name="Tuvalu", adj="Tuvaluan", file="Tuvalu", color=(91, 146, 229), culture="asian_gfx", culture2d="asian_2d"),
+    "MHL": dict(name="Marshall Islands", adj="Marshallese", file="Marshall Islands", color=(0, 56, 147), culture="asian_gfx", culture2d="asian_2d"),
 }
+
+
+def _star(d, cx, cy, r, n=5, inner=0.45, fill=(255, 255, 255)):
+    pts = [(cx + (r if i % 2 == 0 else r * inner) * math.sin(i * math.pi / n), cy - (r if i % 2 == 0 else r * inner) * math.cos(i * math.pi / n))
+           for i in range(2 * n)]
+    d.polygon(pts, fill=fill)
 
 
 # ------------------------------------------------------------------------------------------ flags
@@ -62,6 +74,35 @@ def flag(tag, w, h):
             y += h * k / 14
         d.ellipse([w * 0.36, h * 0.36, w * 0.64, h * 0.64], fill=(255, 255, 255))
         d.pieslice([w * 0.36, h * 0.36, w * 0.64, h * 0.64], 90, 270, fill=(0, 0, 0))
+    elif tag == "STP":   # green-yellow-green, red hoist triangle, two black stars
+        d.rectangle([0, 0, w, h], fill=(18, 173, 43))
+        d.rectangle([0, h / 3, w, 2 * h / 3], fill=(255, 206, 0))
+        d.polygon([(0, 0), (w * 0.3, h / 2), (0, h)], fill=(210, 16, 52))
+        for cx in (w * 0.5, w * 0.75):
+            _star(d, cx, h / 2, h * 0.13, fill=(0, 0, 0))
+    elif tag == "NRU":   # blue, thin yellow line, white 12-point star
+        d.rectangle([0, 0, w, h], fill=(0, 43, 127))
+        d.rectangle([0, h * 0.47, w, h * 0.53], fill=(255, 196, 0))
+        _star(d, w * 0.25, h * 0.75, h * 0.14, n=12, inner=0.6)
+    elif tag == "KIR":   # red sky with yellow rising sun, blue/white waves
+        d.rectangle([0, 0, w, h / 2], fill=(206, 17, 38))
+        d.pieslice([w * 0.3, h * 0.25, w * 0.7, h * 0.75], 180, 360, fill=(252, 209, 22))
+        for i in range(6):
+            d.rectangle([0, h / 2 + i * h / 12, w, h / 2 + (i + 1) * h / 12], fill=(0, 56, 147) if i % 2 == 0 else (255, 255, 255))
+    elif tag == "TUV":   # light blue, blue canton with red/white cross, yellow stars
+        d.rectangle([0, 0, w, h], fill=(91, 146, 229))
+        d.rectangle([0, 0, w / 2, h / 2], fill=(1, 33, 105))
+        d.rectangle([w / 4 - w / 40, 0, w / 4 + w / 40, h / 2], fill=(255, 255, 255))
+        d.rectangle([0, h / 4 - h / 25, w / 2, h / 4 + h / 25], fill=(255, 255, 255))
+        d.rectangle([w / 4 - w / 80, 0, w / 4 + w / 80, h / 2], fill=(200, 16, 46))
+        d.rectangle([0, h / 4 - h / 50, w / 2, h / 4 + h / 50], fill=(200, 16, 46))
+        for sx, sy in ((0.62, 0.3), (0.7, 0.55), (0.8, 0.25), (0.85, 0.7), (0.92, 0.45), (0.58, 0.75), (0.75, 0.85), (0.9, 0.12), (0.66, 0.12)):
+            _star(d, w * sx, h * sy, h * 0.05, fill=(255, 206, 0))
+    elif tag == "MHL":   # blue, orange and white diagonal rays, white star
+        d.rectangle([0, 0, w, h], fill=(0, 56, 147))
+        d.polygon([(0, h), (w, h * 0.12), (w, h * 0.3), (0, h)], fill=(221, 117, 0))
+        d.polygon([(0, h), (w, 0), (w, h * 0.12), (0, h)], fill=(255, 255, 255))
+        _star(d, w * 0.2, h * 0.3, h * 0.17, n=12, inner=0.5)
     return im
 
 

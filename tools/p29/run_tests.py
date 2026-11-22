@@ -114,6 +114,9 @@ FIXED_COALITION = "".join(
 for _r in ("a", "b", "c", "d", "e", "f", "g", "h", "i", "j"):   # i/j = full mothership (ADR-019)   # a/b = before the invasion-gate defines, c/d = after, e/f = + home-defence weights, no buffers, more marines
     CASES[f"W04_fixed_coalition_1y_{_r}"] = Case(f"W04_fixed_coalition_1y_{_r}", bookmark="PERANG", days=365, timeout=4000,
                                                  hook=FIXED_COALITION, backend=True)
+# T01 = no forced war: does the AI build tension, open crises and launch Operasi Ketegasan by itself? (ADR-020)
+CASES["T01_tension_peace_2y"] = Case("T01_tension_peace_2y", bookmark="PERANG", days=730, timeout=6000, backend=True)
+CASES["T02_pact_vs_everyone_2y"] = Case("T02_pact_vs_everyone_2y", bookmark="PERANG", days=730, timeout=6000, backend=True)
 CASES["BT2_extreme_1y"] = Case("BT2_extreme_1y", bookmark="PERANG", days=365, timeout=5000, hook=_WAR,
                                extra_files=_bt_overlay("extreme"))
 

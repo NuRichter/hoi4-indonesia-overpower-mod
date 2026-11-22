@@ -8,7 +8,7 @@
   "partially_recognised": 4,
   "sovereign_observer": 1
  },
- "represented_in_game": 184,
+ "represented_in_game": 189,
  "field_coverage": {
   "population": "191/194",
   "population_male": "190/194",
@@ -104,18 +104,13 @@
   "CYN",
   "FLK",
   "IOT",
-  "KIR",
   "LIE",
   "MCO",
-  "MHL",
   "MUS",
-  "NRU",
   "SMR",
   "SOL_SOMALILAND",
-  "STP",
   "SYC",
   "TON",
-  "TUV",
   "VAT"
  ]
 }

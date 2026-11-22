@@ -39,6 +39,8 @@ STEPS = [
     ("p29/catalogue/generate.py", "Garuda equipment catalogue Layer A (Addendum 04)"),
     ("p29/catalogue/validate.py", "catalogue validation N01-T01 + integrity"),
     ("p29/gen_campaign.py", "Rencana Kampanye: staged theatres, mothership landings, phase AI strategies"),
+    ("p29/gen_tension.py", "Operasi Ketegasan: tension ladder, AI war decision, world reaction"),
+    ("p29/gen_pact.py", "Pakta Pertahanan Nusantara: offers, integration ladder"),
     ("p29/gen_neo_nusantara.py", "Penyatuan Neo Nusantara (MAL, BRN, PHI, TML, PNG)"),
     ("p29/gen_ui_modern.py", "modern loading screens / bookmark pictures (public-domain photos)"),
     ("p29/gen_world_commanders.py", "modern commanders with licensed photos (ADR-009)"),
@@ -46,6 +48,8 @@ STEPS = [
     ("p29/gen_map_modern.py", "modern map: new tags, flags, building positions, modern state/city names"),
     ("p29/gen_modern_tech.py", "modern technology layer (years +80, modern names)"),
     ("p29/gen_engine_rules.py", "real-scale engine rules (units, prices, resources, buildings, defines)"),
+    ("p29/border_audit.py", "border audit vs modern geography (reviewed exceptions)"),
+    ("p29/check_refs.py", "reference check: faction templates defined"),
     ("validate_mod.py", "legacy static validator"),
     ("p29/audit.py", "static audit"),
 ]

@@ -3,10 +3,10 @@
 units = {
 	fleet = {
 		name = "Gugus Patroli Pesisir"
-		naval_base = 13021
+		naval_base = 4286
 		task_force = {
 			name = "Gugus Patroli Pesisir 1"
-			location = 13021
+			location = 4286
 			ship = { name = "FIJ PV-0001" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = FIJ version_name = "Modern PV" } } }
 			ship = { name = "FIJ PV-0002" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = FIJ version_name = "Modern PV" } } }
 		}

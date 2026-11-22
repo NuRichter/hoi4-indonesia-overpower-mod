@@ -1,16 +1,14 @@
 state = {
 	id = 705
 	name = "STATE_705"
-	manpower = 211715
-	state_category = tiny_island
-	resources = {
-		oil = 21
-	}
+	manpower = 223561
+	state_category = pastoral
 	history = {
-		owner = EQG
-		add_core_of = EQG
+		owner = STP
+		add_core_of = STP
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 			13015 = { naval_base = 1 }
 		}
 	}

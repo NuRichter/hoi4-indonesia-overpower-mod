@@ -8909,6 +8909,116 @@
    }
   }
  },
+ "KIR": {
+  "2026": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  },
+  "2029": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  }
+ },
  "KOR": {
   "2026": {
    "divisions": {
@@ -10548,6 +10658,116 @@
      "total": 178,
      "deployed": 0,
      "stockpile": 178,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  }
+ },
+ "MHL": {
+  "2026": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  },
+  "2029": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
      "shortage": 0
     },
     "modern_tank_chassis_1": {
@@ -12424,6 +12644,116 @@
      "total": 36,
      "deployed": 0,
      "stockpile": 36,
+     "shortage": 0
+    }
+   }
+  }
+ },
+ "NRU": {
+  "2026": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  },
+  "2029": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
      "shortage": 0
     }
    }
@@ -16169,6 +16499,116 @@
    }
   }
  },
+ "STP": {
+  "2026": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 450,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6050
+    },
+    "motorized_equipment_1": {
+     "total": 18,
+     "deployed": 10,
+     "stockpile": 8,
+     "shortage": 0
+    },
+    "mechanized_equipment_3": {
+     "total": 4,
+     "deployed": 0,
+     "stockpile": 4,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 1,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 35
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  },
+  "2029": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 450,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6050
+    },
+    "motorized_equipment_1": {
+     "total": 18,
+     "deployed": 10,
+     "stockpile": 8,
+     "shortage": 0
+    },
+    "mechanized_equipment_3": {
+     "total": 4,
+     "deployed": 0,
+     "stockpile": 4,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 1,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 35
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  }
+ },
  "SUD": {
   "2026": {
    "divisions": {
@@ -17484,6 +17924,116 @@
      "total": 2350,
      "deployed": 1200,
      "stockpile": 1150,
+     "shortage": 0
+    }
+   }
+  }
+ },
+ "TUV": {
+  "2026": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    }
+   }
+  },
+  "2029": {
+   "divisions": {
+    "Divisi Lapis Baja Modern": 0,
+    "Divisi Mekanis Modern": 0,
+    "Divisi Bermotor Modern": 0,
+    "Divisi Infanteri Modern": 1
+   },
+   "ships": 0,
+   "planes": 0,
+   "equipment": {
+    "infantry_equipment_3": {
+     "total": 0,
+     "deployed": 6500,
+     "stockpile": 0,
+     "shortage": 6500
+    },
+    "motorized_equipment_1": {
+     "total": 0,
+     "deployed": 10,
+     "stockpile": 0,
+     "shortage": 10
+    },
+    "mechanized_equipment_3": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "artillery_equipment_3": {
+     "total": 0,
+     "deployed": 36,
+     "stockpile": 0,
+     "shortage": 36
+    },
+    "rocket_artillery_equipment_2": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "helicopter_equipment_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
+     "shortage": 0
+    },
+    "modern_tank_chassis_1": {
+     "total": 0,
+     "deployed": 0,
+     "stockpile": 0,
      "shortage": 0
     }
    }

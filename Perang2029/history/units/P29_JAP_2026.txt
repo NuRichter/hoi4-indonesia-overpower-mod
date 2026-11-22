@@ -100,31 +100,31 @@ units = {
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 10 }
-		location = 1024
+		location = 1512
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 11 }
-		location = 1117
+		location = 1024
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 12 }
-		location = 1167
+		location = 1117
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 13 }
-		location = 1123
+		location = 1167
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 14 }
-		location = 13025
+		location = 1123
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}

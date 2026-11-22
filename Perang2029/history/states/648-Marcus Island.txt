@@ -1,7 +1,7 @@
 state = {
 	id = 648
 	name = "STATE_648"
-	manpower = 1853
+	manpower = 1773
 	state_category = tiny_island
 	history = {
 		owner = JAP

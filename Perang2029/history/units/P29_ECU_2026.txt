@@ -29,7 +29,7 @@ units = {
 	}
 	division = {
 		division_name = { is_name_ordered = yes name_order = 2 }
-		location = 8149
+		location = 5023
 		division_template = "Divisi Mekanis Modern"
 		start_experience_factor = 0.4
 	}

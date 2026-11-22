@@ -1,7 +1,7 @@
 state = {
 	id = 532
 	name = "STATE_532"
-	manpower = 13298744
+	manpower = 12722179
 	state_category = megalopolis
 	history = {
 		owner = JAP
@@ -10,8 +10,8 @@ state = {
 		victory_points = { 10125 25 }
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 7
-			arms_factory = 2
+			industrial_complex = 8
+			arms_factory = 1
 			dockyard = 3
 		}
 	}

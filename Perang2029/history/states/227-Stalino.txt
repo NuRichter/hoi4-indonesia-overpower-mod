@@ -1,10 +1,10 @@
 state = {
 	id = 227
 	name = "STATE_227"
-	manpower = 4537415
-	state_category = metropolis
+	manpower = 4657205
+	state_category = megalopolis
 	resources = {
-		coal = 254
+		coal = 271
 	}
 	history = {
 		owner = SOV
@@ -13,7 +13,7 @@ state = {
 		victory_points = { 6474 10 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 2
 			dockyard = 6
 			air_base = 10

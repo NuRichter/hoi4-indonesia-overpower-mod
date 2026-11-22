@@ -1,13 +1,14 @@
 state = {
 	id = 637
 	name = "STATE_637"
-	manpower = 58812
+	manpower = 60365
 	state_category = "pastoral"
 	history = {
 		owner = SOV
 		add_core_of = SOV
 		buildings = {
 			infrastructure = 1
+			dockyard = 1
 			12207 = { naval_base = 1 }
 		}
 	}
