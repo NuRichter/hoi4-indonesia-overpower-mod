@@ -38,3 +38,9 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 46 producer = NGR }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = NGR_p29_cmd_Q30336039
+recruit_character = NGR_p29_cmd_Q120968448
+recruit_character = NGR_p29_cmd_Q66764706
+recruit_character = NGR_p29_cmd_Q356835

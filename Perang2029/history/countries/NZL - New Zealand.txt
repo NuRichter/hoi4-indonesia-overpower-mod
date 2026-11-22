@@ -42,3 +42,8 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 1 producer = NZL }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = NZL_p29_cmd_Q7823129
+recruit_character = NZL_p29_cmd_Q1110625
+recruit_character = NZL_p29_cmd_Q112659476

@@ -47,3 +47,11 @@ set_grand_doctrine = new_battlefield_support
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 12 producer = PHI variant_name = "Modern MBT" } }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = PHI_p29_cmd_Q47359684
+recruit_character = PHI_p29_cmd_Q52274914
+recruit_character = PHI_p29_cmd_Q19560819
+recruit_character = PHI_p29_cmd_Q16192654
+recruit_character = PHI_p29_cmd_Q6187667
+recruit_character = PHI_p29_cmd_Q17385724

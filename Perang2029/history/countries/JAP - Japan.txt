@@ -46,3 +46,13 @@ set_grand_doctrine = new_operational_integrity
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 22 producer = JAP }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = JAP_p29_cmd_Q100454700
+recruit_character = JAP_p29_cmd_Q38278750
+recruit_character = JAP_p29_cmd_Q18545857
+recruit_character = JAP_p29_cmd_Q97277091
+recruit_character = JAP_p29_cmd_Q62270288
+recruit_character = JAP_p29_cmd_Q21600210
+recruit_character = JAP_p29_cmd_Q7792917
+recruit_character = JAP_p29_cmd_Q24874499

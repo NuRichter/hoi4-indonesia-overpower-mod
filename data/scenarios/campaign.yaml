@@ -1,0 +1,106 @@
+# Rencana Kampanye Indonesia (user requests 2026-11-22): CONCURRENT multi-front deployment.
+# "Pasifik Barat hingga Pasifik Tengah (dibantu mothership), Front Invasi Jepang dan Korea, Front Invasi Australia dan
+#  Oseania, Front Invasi seluruh kepulauan di Samudera Hindia, dan lain sebagainya" - all fronts run at the same time.
+# A front is active while any of its states is controlled by a country at war with Indonesia. Mothership landings are
+# shared between active fronts by weight. The AI still fights every battle. Consumed by tools/p29/gen_campaign.py.
+
+landings:
+  enabled: false                 # Addendum 03 §3.2: no unit creation on distant enemy territory (teleport) - kept for reference
+  min_tier: 2                    # regional war or worse (mobilisation engine tier)
+  base_per_month: 10             # canon 5 motherships x 2 sorties per month
+  max_per_month: 20              # p29_motherships_built (motherships launched during war) x 2, capped
+  sorties_per_mothership: 2
+  divisions_per_landing: 6       # one reinforced corps per sortie
+  start_equipment_factor: 0.5    # embarked stocks of the mothership; the rest reinforces 1:1 from the national stockpile
+  start_experience_factor: 0.2
+  manpower_per_division: 12000   # removed from the manpower pool for the embarked corps (x equipment factor)
+  templates:                     # weight, template (must exist; checked with has_template)
+    - [50, "Divisi Marinir"]
+    - [30, "Divisi Infanteri Mekanis"]
+    - [20, "Divisi Lapis Baja Nusantara"]
+  fallback_template: "Divisi Infanteri Kostrad"
+
+# Fronts (a state belongs to the first front listed that matches it). weight = share of mothership landings.
+# boxes use approximate lon/lat fitted from the map; several boxes allowed (Pacific crosses the 180th meridian).
+fronts:
+  - id: pasifik_barat
+    name: "Front Pasifik Barat"
+    weight: 30
+    boxes: [{lon: [116, 160], lat: [-12, 27]}]
+    tags: [PNG, PHI, TML, SOL, PLU, FSM, FOR]
+    exclude_tags: [PRC, JAP, KOR, NKO]
+  - id: jepang_korea
+    name: "Front Invasi Jepang & Korea"
+    weight: 25
+    tags: [JAP, KOR, NKO]
+  - id: pasifik_tengah
+    name: "Front Pasifik Tengah (mothership)"
+    weight: 15
+    boxes: [{lon: [160, 180], lat: [-25, 30]}, {lon: [-180, -140], lat: [-25, 30]}]
+    tags: [FIJ, VAN, SAM]
+  - id: samudera_hindia
+    name: "Front Kepulauan Samudera Hindia"
+    weight: 15
+    tags: [MAD, SRL, MLD]
+    states: [281, 422, 543, 706, 707, 708, 709, 710, 711, 712, 713, 733, 906]   # Maldives, Ceylon, Madagascar, Reunion, Mauritius, Comoros, Seychelles, Diego Garcia, Christmas, Cocos, Kerguelen, Andaman, Socotra
+  - id: australia
+    name: "Front Invasi Australia & Oseania"
+    weight: 30
+    boxes: [{lon: [110, 180], lat: [-56, -10]}]
+    tags: [AST, NZL]
+  - id: asia_tenggara
+    name: "Front Asia Tenggara Daratan"
+    weight: 20
+    boxes: [{lon: [92, 116], lat: [-11, 28]}]
+    tags: [MAL, SNG, BRN, SIA, VIN, CAM, LAO, BRM]
+    exclude_tags: [PRC, RAJ, BAN]
+  - id: asia
+    name: "Front Asia Selatan & Timur"
+    weight: 10
+    boxes: [{lon: [60, 150], lat: [-11, 55]}]
+  - id: dunia
+    name: "Front Global"
+    weight: 5
+    all: true                    # only used when no other front is active
+
+# Operasi Pemberangkatan (user 2026-11-22: "masih memupuk ... lambatnya pengangkutan pasukan"): while the campaign is
+# abroad (phase >= 2), Indonesian divisions piling up in a home state are carried by the motherships to the front:
+# the division is removed at home (destroy_unit) and re-raised abroad (occupied enemy state of the active phase,
+# else any occupied foreign state, else a beachhead) with most of its equipment; the rest refills 1:1 from stockpile.
+sealift:
+  enabled: false                 # Addendum 03 §3.2: destroy-at-home / re-raise-abroad is teleportation - replaced by staging + native invasions. Also unsafe: the engine has no owner trigger in division (UNIT) scope, `tag = INS` is invalid there (error.log 2026-11-22)
+  min_phase: 2
+  pile_threshold: 20            # divisions in one home state before the sealift takes the excess
+  capital_threshold: 40         # capital state keeps a larger garrison
+  per_state_per_month: 10
+  start_equipment_factor: 0.7
+  start_experience_factor: 0.3
+
+# every country at war with Indonesia becomes a conquest target of the Indonesian AI (coalition members were left
+# at attitude "neutral / WantsIgnore" because only the first aggressor got the conquer strategy)
+enemy_targeting:
+  conquer: 250
+  antagonize: 100
+
+# Addendum 03 (2026-11-22): native-mechanics expeditionary warfare (replaces landings/sealift above)
+expeditionary:
+  staging: true                  # corps divisions are raised at the home port facing an active front (then move by native transport)
+  buffer_share: 0.0              # share of all armies the AI keeps buffered at the staging ports of active fronts (put_unit_buffers)
+  invasion_dominance_weight: 150   # W04 g/h: naval supremacy along invasion paths (was 30)
+  naval_dominance_value: 100       # naval_dominance on the 6 sea regions nearest to each active front and its staging port
+  doctrine_idea: p29_INS_garuda_ekspedisi     # GARUDA RAPID EXPEDITIONARY OPERATIONS (native naval-invasion modifiers)
+  doctrine_modifiers:
+    naval_invasion_division_cap: 40
+    naval_invasion_plan_cap: 10
+    naval_invasion_prep_days: -7
+    invasion_preparation: 0.5
+    amphibious_invasion: 0.5
+    naval_invasion_planning_bonus_speed: 1
+  front_areas:                   # ai areas (gen_strategic_ai) in which the buffered units of a front may be used
+    pasifik_barat: [p29_area_se_asia, p29_area_oceania]
+    jepang_korea: [p29_area_east_asia]
+    pasifik_tengah: [p29_area_oceania, p29_area_north_america]
+    samudera_hindia: [p29_area_south_asia, p29_area_africa, p29_area_oceania]
+    australia: [p29_area_oceania]
+    asia_tenggara: [p29_area_se_asia]
+    asia: [p29_area_south_asia, p29_area_east_asia]

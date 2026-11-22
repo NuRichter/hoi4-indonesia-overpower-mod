@@ -36,3 +36,8 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 14 producer = LUX }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = LUX_p29_cmd_Q836772
+recruit_character = LUX_p29_cmd_Q2188802
+recruit_character = LUX_p29_cmd_Q737408

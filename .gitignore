@@ -9,3 +9,4 @@ build/
 tools/.venv/
 data/raw/naturalearth/ne_10m_admin_1_states_provinces.geojson
 reports/**/*_setup.log
+reports/.harness_restore.json

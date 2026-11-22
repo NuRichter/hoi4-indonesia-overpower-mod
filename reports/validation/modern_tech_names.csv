@@ -1,0 +1,652 @@
+key,vanilla,modern
+aa_cannon_1,Cannons I,Meriam I
+aa_cannon_2,Large Cannons,Meriam Besar
+aa_cannon_3,Cannons II,Meriam II
+aa_hmg,Heavy MG,Senapan Mesin Berat
+aa_lmg,Light MG,Senapan Mesin Ringan
+advanced_computing_machine,Advanced Computing Machine,Superkomputer AI Mutakhir
+advanced_decryption,Decryption - Automated Deduction,Kriptanalisis Kuantum - Automated Deduction
+advanced_depth_charges,Depth Charge Mortar,Senjata Anti-Kapal Selam Mortir
+advanced_dp_light_battery,Advanced Dual-Purpose Battery,Dual-Purpose Battery Mutakhir
+advanced_encryption,Encryption - Pulse-code Modulation,Kriptografi Pascakuantum - Pulse-code Modulation
+advanced_fire_control_system,Advanced Fire Control System,Fire Control System Mutakhir
+advanced_heavy_battery,Advanced Heavy Battery,Battery Berat Mutakhir
+advanced_heavy_tank_chassis,Advanced Heavy Tank,MBT Berat Mutakhir
+advanced_infantry_weapons2,Improved Infantry Equipment III,Perlengkapan Infanteri Modern Lanjut III
+advanced_light_battery,Advanced Light Battery,Battery Ringan Mutakhir
+advanced_light_tank_chassis,Advanced Light Tank,Kendaraan Tempur Ringan Mutakhir
+advanced_machine_tools,Advanced Machine Tools,Mesin CNC & Robotika Mutakhir
+advanced_medium_tank_chassis,Advanced Medium Tank,Tank Menengah Digital Mutakhir
+advanced_naval_mines,Acoustic Mine,Acoustic Ranjau Laut Pintar
+advanced_oil_processing,Advanced Oil Processing,Minyak Pengolahan Mutakhir
+advanced_radio,Advanced Radio,Jaringan Data Taktis Mutakhir
+advanced_rocket_engines,Advanced Rocket Engines,Rudal Mesin Mutakhir
+advanced_rubber_processing,Advanced Rubber Processing,Karet Pengolahan Mutakhir
+advanced_ship_torpedo_launcher,Advanced Ship Torpedo Launcher,Kapal Torpedo Kendali Peluncur Mutakhir
+advanced_sonar,Advanced Sonar,Sonar Larik Mutakhir
+advanced_special_forces,Advanced Special Forces Training,Khusus Pasukan Pelatihan Mutakhir
+air_torpedoe_1,Air Launched Torpedoes,Udara Launched Torpedo Kendali
+air_torpedoe_2,Improved Air Launched Torpedoes,Udara Launched Torpedo Kendali Lanjut
+air_torpedoe_3,Advanced Air Launched Torpedoes,Udara Launched Torpedo Kendali Mutakhir
+aircraft_construction,Aircraft Construction,Aircraft Konstruksi Modular
+amphibious_drive,Amphibious Drive,Amfibi Drive
+amphibious_mechanized_equipment,Amphibious Landing Vehicles,Amfibi Landing Vehicles
+amphibious_mechanized_equipment_1,Basic Amphibious Tractor,Amfibi Tractor Dasar
+amphibious_mechanized_equipment_1_short,Basic Amtrac,Amtrac Dasar
+amphibious_mechanized_equipment_2,Improved Amphibious Tractor,Amfibi Tractor Lanjut
+amphibious_mechanized_equipment_2_short,Improved Amtrac,Amtrac Lanjut
+amphibious_mechanized_infantry,Amphibious Tractors,Amfibi Tractors
+amphibious_mechanized_infantry_2,Improved Amphibious Tractors,Amfibi Tractors Lanjut
+amphibious_tank,Amphibious Tank,Amfibi Tank
+amphibious_tank_2,Improved Amphibious Tank,Amfibi Tank Lanjut
+amphibious_tank_chassis,Amphibious Tank,Amfibi Tank
+amphibious_tank_chassis_1,Amphibious Tank,Amfibi Tank
+amphibious_tank_equipment_1,Basic Amphibious Tank,Amfibi Tank Dasar
+amphibious_tank_equipment_2,Improved Amphibious Tank,Amfibi Tank Lanjut
+anti_air_equipment,Towed Anti-Aircraft,Towed Pertahanan Udara SHORAD
+anti_air_equipment_1,Towed Anti-Aircraft,Towed Pertahanan Udara SHORAD
+anti_air_equipment_1_short,Anti-Aircraft,Pertahanan Udara SHORAD
+anti_air_equipment_2,Improved Anti-Air,Pertahanan Udara SHORAD Lanjut
+anti_air_equipment_3,Advanced Anti-Air,Pertahanan Udara SHORAD Mutakhir
+anti_air_equipment_short,Anti-Aircraft,Pertahanan Udara SHORAD
+anti_tank_equipment,Towed Anti-Tank,Towed Rudal Antitank
+anti_tank_equipment_1,Towed Anti-Tank,Towed Rudal Antitank
+anti_tank_equipment_1_short,Anti-Tank,Rudal Antitank
+anti_tank_equipment_2,Improved Anti-Tank,Rudal Antitank Lanjut
+anti_tank_equipment_3,Advanced Anti-Tank,Rudal Antitank Mutakhir
+anti_tank_equipment_short,Anti-Tank,Rudal Antitank
+antiair1,Anti-Air Upgrade,Pertahanan Udara SHORAD Peningkatan
+antiair2,Anti-Air II,Pertahanan Udara SHORAD II
+antiair3,Improved Anti-Air Upgrade I,Pertahanan Udara SHORAD Peningkatan Lanjut I
+antiair4,Improved Anti-Air Upgrade II,Pertahanan Udara SHORAD Peningkatan Lanjut II
+antiair5,Anti-Air V,Pertahanan Udara SHORAD V
+antitank1,Anti-Tank Upgrade,Rudal Antitank Peningkatan
+antitank2,Anti-Tank II,Rudal Antitank II
+antitank3,Improved Anti-Tank Upgrade I,Rudal Antitank Peningkatan Lanjut I
+antitank4,Improved Anti-Tank Upgrade II,Rudal Antitank Peningkatan Lanjut II
+antitank5,Anti-Tank V,Rudal Antitank V
+armor_piercing_bombs,Armor Piercing Bombs,Lapis Baja Komposit Piercing Bom Pintar
+armor_tech_1,Basic Armor Protection,Lapis Baja Komposit Protection Dasar
+armor_tech_2,Improved Armor Protection,Lapis Baja Komposit Protection Lanjut
+armor_tech_3,Advanced Armor Protection,Lapis Baja Komposit Protection Mutakhir
+armor_tech_4,Modern Armor Protection,Lapis Baja Komposit Protection Generasi Baru
+armored_car_at_equipment,Anti-Tank Armored Car,Rudal Antitank Kendaraan Lapis Baja Beroda
+armored_car_equipment,Armored Car,Kendaraan Lapis Baja Beroda
+armored_car_equipment_1,Basic Armored Car,Kendaraan Lapis Baja Beroda Dasar
+armored_car_equipment_2,Improved Armored Car,Kendaraan Lapis Baja Beroda Lanjut
+armored_support_vehicle,Armored Support Vehicle,Armored Pendukung Vehicle
+armored_support_vehicle_1,Armored Support Vehicle,Armored Pendukung Vehicle
+artillery1,Artillery I,Artileri Presisi I
+artillery2,Improved Artillery Upgrade I,Artileri Presisi Peningkatan Lanjut I
+artillery3,Improved Artillery Upgrade II,Artileri Presisi Peningkatan Lanjut II
+artillery4,Artillery IV,Artileri Presisi IV
+artillery5,Advanced Artillery Upgrade,Artileri Presisi Peningkatan Mutakhir
+artillery_equipment,Towed Artillery,Towed Artileri Presisi
+artillery_equipment_1,Towed Artillery,Towed Artileri Presisi
+artillery_equipment_1_short,Artillery,Artileri Presisi
+artillery_equipment_2,Improved Artillery,Artileri Presisi Lanjut
+artillery_equipment_3,Advanced Artillery,Artileri Presisi Mutakhir
+artillery_equipment_short,Artillery,Artileri Presisi
+assembly_line_production,Assembly Line Production,Lini Produksi Otomatis Production
+atomic_research,Atomic Research,Nuklir Research
+ballistic_missile_equipment_1,Basic Ballistic Missile,Ballistic Missile Dasar
+ballistic_missile_equipment_2,Medium Range Ballistic Missile,Range Ballistic Missile Menengah
+basic_battery,Naval Gunnery,Angkatan Laut Gunnery
+basic_carrier,Basic Carrier (Carrier II),Kapal Induk (Kapal Induk II) Dasar
+basic_cruiser_armor_scheme,Basic Cruiser Armor Scheme,Perusak Berpeluru Kendali Lapis Baja Komposit Scheme Dasar
+basic_decryption,Decryption - Frequency Analysis,Kriptanalisis Kuantum - Frequency Analysis
+basic_depth_charges,Basic Depth Charges,Senjata Anti-Kapal Selam Dasar
+basic_dp_light_battery,Basic Dual-Purpose Battery,Dual-Purpose Battery Dasar
+basic_encryption,Encryption - Polyalphabetical Ciphers,Kriptografi Pascakuantum - Polyalphabetical Ciphers
+basic_fire_control_system,Basic Fire Control System,Fire Control System Dasar
+basic_fortification_tech,Basic Fortification,Fortification Dasar
+basic_heavy_armor_scheme,Inclined Belt Armor Scheme,Inclined Belt Lapis Baja Komposit Scheme
+basic_heavy_battery,Basic Heavy Battery,Battery Berat Dasar
+basic_heavy_cruiser,Basic Heavy Cruiser (Heavy Cruiser II),Penjelajah Rudal (Penjelajah Rudal II) Dasar
+basic_heavy_shell,Armor-Piercing Capped Shell,Lapis Baja Komposit-Piercing Capped Proyektil
+basic_heavy_tank_chassis,Basic Heavy Tank,MBT Berat Dasar
+basic_light_battery,Basic Light Battery,Battery Ringan Dasar
+basic_light_shell,Small-Caliber Semi-Armor Piercing Shell,Ringan-Kaliber Semi-Lapis Baja Komposit Piercing Proyektil
+basic_light_tank_chassis,Basic Light Tank,Kendaraan Tempur Ringan Dasar
+basic_machine_tools,Basic Machine Tools,Mesin CNC & Robotika Dasar
+basic_medium_tank_chassis,Basic Medium Tank,Tank Menengah Digital Dasar
+basic_naval_mines,Contact Mine,Contact Ranjau Laut Pintar
+basic_ship_hull_carrier,1936 Carrier Hull,1936 Kapal Induk Lambung
+basic_ship_hull_cruiser,1936 Cruiser Hull,1936 Perusak Berpeluru Kendali Lambung
+basic_ship_hull_heavy,1936 Heavy Ship Hull,1936 Berat Kapal Lambung
+basic_submarine_snorkel,Basic Submarine Snorkel,Kapal Selam Snorkel Dasar
+basic_torpedo,Basic Torpedo,Torpedo Kendali Dasar
+battle_cruiser_1,Battlecruiser I,Kapal Arsenal Ringan I
+battle_cruiser_2,Battlecruiser II,Kapal Arsenal Ringan II
+battleship_1,Battleship I,Kapal Arsenal Rudal I
+battleship_2,Battleship II,Kapal Arsenal Rudal II
+battleship_3,Battleship III,Kapal Arsenal Rudal III
+battleship_4,Battleship IV,Kapal Arsenal Rudal IV
+carrier_1,Carrier I,Kapal Induk I
+carrier_2,Carrier II,Kapal Induk II
+carrier_3,Carrier III,Kapal Induk III
+carrier_4,Carrier IV,Kapal Induk IV
+centimetric_radar,Centimetric Radar,Centimetric Radar AESA
+coastal_defense_ships,Coastal Defense Ships,Pesisir Defense Ships
+coastal_fort_tech_1,Improved Coastal Fortifications,Pesisir Benteng Beton Pintar Lanjut
+coastal_fort_tech_2,Advanced Coastal Fortifications,Pesisir Benteng Beton Pintar Mutakhir
+computing_machine,Computing Machine,Superkomputer AI
+concentrated_industry,Concentrated Industry I,Terpusat Industri 4.0 I
+concentrated_industry2,Concentrated Industry II,Terpusat Industri 4.0 II
+concentrated_industry3,Concentrated Industry III,Terpusat Industri 4.0 III
+concentrated_industry4,Concentrated Industry IV,Terpusat Industri 4.0 IV
+concentrated_industry5,Concentrated Industry V,Terpusat Industri 4.0 V
+construction1,Construction I,Konstruksi Modular I
+construction2,Construction II,Konstruksi Modular II
+construction3,Construction III,Konstruksi Modular III
+construction4,Construction IV,Konstruksi Modular IV
+construction5,Construction V,Konstruksi Modular V
+cruiser_submarines,Cruiser Submarine Hull,Perusak Berpeluru Kendali Kapal Selam Lambung
+cv_fighter_equipment_0,Inter-War Carrier Fighter,Inter-Perang Kapal Induk Pesawat Tempur
+cv_fighter_equipment_0_short,CV Fighter,CV Pesawat Tempur
+cv_fighter_equipment_1,Carrier Fighter I,Kapal Induk Pesawat Tempur I
+cv_fighter_equipment_1_short,CV Fighter I,CV Pesawat Tempur I
+cv_fighter_equipment_2,Carrier Fighter II,Kapal Induk Pesawat Tempur II
+cv_fighter_equipment_2_short,CV Fighter II,CV Pesawat Tempur II
+cv_fighter_equipment_3,Carrier Fighter III,Kapal Induk Pesawat Tempur III
+cv_fighter_equipment_3_short,CV Fighter III,CV Pesawat Tempur III
+cv_nav_bomber_equipment_1,Carrier Naval Bomber I,Kapal Induk Pesawat Antikapal I
+cv_nav_bomber_equipment_2,Carrier Naval Bomber II,Kapal Induk Pesawat Antikapal II
+cv_nav_bomber_equipment_3,Carrier Naval Bomber III,Kapal Induk Pesawat Antikapal III
+cv_small_plane_airframe_0,Inter-War Carrier Airframe,Inter-Perang Kapal Induk Rangka Pesawat
+cv_small_plane_airframe_1,Basic Carrier Airframe,Kapal Induk Rangka Pesawat Dasar
+cv_small_plane_airframe_2,Improved Carrier Airframe,Kapal Induk Rangka Pesawat Lanjut
+cv_small_plane_airframe_3,Advanced Carrier Airframe,Kapal Induk Rangka Pesawat Mutakhir
+cv_small_plane_airframe_4,Modern Carrier Airframe,Kapal Induk Rangka Pesawat Generasi Baru
+cv_small_plane_suicide_airframe,Carrier Suicide Craft,Kapal Induk Suicide Craft
+desert_training_tech,Desert Training,Desert Pelatihan
+destroyer_1,Destroyer I,Fregat Multiperan I
+destroyer_2,Destroyer II,Fregat Multiperan II
+destroyer_3,Destroyer III,Fregat Multiperan III
+destroyer_4,Destroyer IV,Fregat Multiperan IV
+dispersed_industry,Dispersed Industry I,Tersebar Industri 4.0 I
+dispersed_industry2,Dispersed Industry II,Tersebar Industri 4.0 II
+dispersed_industry3,Dispersed Industry III,Tersebar Industri 4.0 III
+dispersed_industry4,Dispersed Industry IV,Tersebar Industri 4.0 IV
+dispersed_industry5,Dispersed Industry V,Tersebar Industri 4.0 V
+early_bombs,Bombs,Bom Pintar
+early_carrier,Early Carrier (Carrier I),Kapal Induk (Kapal Induk I) Awal
+electronic_mechanical_engineering,Electronic Mechanical Engineering,Elektronik Mekatronika Rekayasa
+elite_forces,Elite Forces,Elite Pasukan
+engine_tech_1,Basic Engine,Mesin Dasar
+engine_tech_2,Improved Engine,Mesin Lanjut
+engine_tech_3,Advanced Engine,Mesin Mutakhir
+engine_tech_4,Modern Engine,Mesin Generasi Baru
+engines_1,Engines I,Mesin I
+engines_2,Engines II,Mesin II
+engines_3,Engines III,Mesin III
+engines_4,Engines IV,Mesin IV
+escort_carrier,Escort Carrier,Escort Kapal Induk
+excavation1,Excavation I,Penambangan Otomatis I
+excavation2,Excavation II,Penambangan Otomatis II
+excavation3,Excavation III,Penambangan Otomatis III
+excavation4,Excavation IV,Penambangan Otomatis IV
+excavation5,Excavation V,Penambangan Otomatis V
+experimental_rockets,Experimental Rockets,Rudal Eksperimental
+extreme_environment_training,Extreme Environment Training,Extreme Environment Pelatihan
+fighter_equipment_0,Inter-War Fighter,Inter-Perang Pesawat Tempur
+fighter_equipment_0_short,Fighter,Pesawat Tempur
+fighter_equipment_1,Fighter I,Pesawat Tempur I
+fighter_equipment_1_short,Fighter I,Pesawat Tempur I
+fighter_equipment_2,Fighter II,Pesawat Tempur II
+fighter_equipment_2_short,Fighter II,Pesawat Tempur II
+fighter_equipment_3,Fighter III,Pesawat Tempur III
+fighter_equipment_3_short,Fighter III,Pesawat Tempur III
+fire_control_methods_3,Shell Dyes,Proyektil Dyes
+fleet_submarines,Fleet Submarine,Fleet Kapal Selam
+fuel_refining,Fuel Refining I,Bahan Bakar Pengilangan I
+fuel_refining2,Fuel Refining II,Bahan Bakar Pengilangan II
+fuel_refining3,Fuel Refining III,Bahan Bakar Pengilangan III
+fuel_refining4,Fuel Refining IV,Bahan Bakar Pengilangan IV
+fuel_refining5,Fuel Refining V,Bahan Bakar Pengilangan V
+fuel_silos,Fuel Storage,Bahan Bakar Storage
+guided_missile_equipment_1,Basic Guided Missile,Guided Missile Dasar
+guided_missile_equipment_2,Improved Guided Missile,Guided Missile Lanjut
+guided_missile_equipment_3,Advanced Guided Missile,Guided Missile Mutakhir
+gw_armored_car_equipment,Inter-War Armored Car,Inter-Perang Kendaraan Lapis Baja Beroda
+gw_tank_equipment,Great War Tank,Great Perang Tank
+gw_tank_equipment_short,Great War Tank,Great Perang Tank
+gwtank,Great War Tank,Great Perang Tank
+gwtank_chassis,Inter-War Tank Development,Inter-Perang Tank Development
+heavy_battleship2,Super-Heavy Battleship II,Berat Kapal Arsenal Rudal Super II
+heavy_bombs,Heavy Bombs,Bom Pintar Berat
+heavy_cruiser_1,Heavy Cruiser I,Penjelajah Rudal I
+heavy_cruiser_2,Heavy Cruiser II,Penjelajah Rudal II
+heavy_cruiser_3,Heavy Cruiser III,Penjelajah Rudal III
+heavy_cruiser_4,Heavy Cruiser IV,Penjelajah Rudal IV
+heavy_fighter_equipment_1,Heavy Fighter I,Pesawat Tempur Berat I
+heavy_fighter_equipment_1_short,Heavy Fighter I,Pesawat Tempur Berat I
+heavy_fighter_equipment_2,Heavy Fighter II,Pesawat Tempur Berat II
+heavy_fighter_equipment_2_short,Heavy Fighter II,Pesawat Tempur Berat II
+heavy_fighter_equipment_3,Heavy Fighter III,Pesawat Tempur Berat III
+heavy_fighter_equipment_3_short,Heavy Fighter III,Pesawat Tempur Berat III
+heavy_tank_aa_chassis,Heavy SP Anti-Air,SP Pertahanan Udara SHORAD Berat
+heavy_tank_aa_equipment_1,Heavy SP Anti-Air I,SP Pertahanan Udara SHORAD Berat I
+heavy_tank_aa_equipment_2,Heavy SP Anti-Air II,SP Pertahanan Udara SHORAD Berat II
+heavy_tank_aa_equipment_3,Heavy SP Anti-Air III,SP Pertahanan Udara SHORAD Berat III
+heavy_tank_amphibious_chassis,Heavy Amphibious Tanks,Amfibi Tanks Berat
+heavy_tank_artillery_chassis,Heavy SP Artillery,SP Artileri Presisi Berat
+heavy_tank_artillery_equipment_1,Heavy SP Artillery I,SP Artileri Presisi Berat I
+heavy_tank_artillery_equipment_2,Heavy SP Artillery II,SP Artileri Presisi Berat II
+heavy_tank_artillery_equipment_3,Heavy SP Artillery III,SP Artileri Presisi Berat III
+heavy_tank_chassis,Heavy Tank,MBT Berat
+heavy_tank_chassis_0,Inter-War Heavy Tank,Inter-Perang MBT Berat
+heavy_tank_chassis_1,Basic Heavy Tank,MBT Berat Dasar
+heavy_tank_chassis_2,Improved Heavy Tank,MBT Berat Lanjut
+heavy_tank_chassis_3,Advanced Heavy Tank,MBT Berat Mutakhir
+heavy_tank_destroyer_chassis,Heavy Tank Destroyer,MBT Berat Fregat Multiperan
+heavy_tank_destroyer_equipment_1,Heavy Tank Destroyer I,MBT Berat Fregat Multiperan I
+heavy_tank_destroyer_equipment_2,Heavy Tank Destroyer II,MBT Berat Fregat Multiperan II
+heavy_tank_destroyer_equipment_3,Heavy Tank Destroyer III,MBT Berat Fregat Multiperan III
+heavy_tank_equipment_1,Heavy Tank I,MBT Berat I
+heavy_tank_equipment_2,Heavy Tank II,MBT Berat II
+heavy_tank_equipment_3,Heavy Tank III,MBT Berat III
+heavy_tank_flame_chassis,Heavy Flame Tank,Flame Tank Berat
+helicopter_equipment,Helicopter,Helikopter Serbu
+helicopter_equipment_1,Helicopter,Helikopter Serbu
+helicopter_equipment_1_short,Helicopter,Helikopter Serbu
+helicopter_equipment_short,Helicopter,Helikopter Serbu
+hills_training_tech,Hills Training,Hills Pelatihan
+homing_torpedo,Homing Torpedo,Homing Torpedo Kendali
+improved_computing_machine,Improved Computing Machine,Superkomputer AI Lanjut
+improved_decryption,Decryption - Side-channel Attack,Kriptanalisis Kuantum - Side-channel Attack
+improved_depth_charges,Depth Charge Thrower,Senjata Anti-Kapal Selam Thrower
+improved_destroyer,Improved Destroyer (Destroyer III),Fregat Multiperan (Fregat Multiperan III) Lanjut
+improved_dp_light_battery,Improved Dual-Purpose Battery,Dual-Purpose Battery Lanjut
+improved_encryption,Encryption - Cyclic Permutations,Kriptografi Pascakuantum - Cyclic Permutations
+improved_fire_control_system,Improved Fire Control System,Fire Control System Lanjut
+improved_heavy_armor_scheme,All-or-Nothing Armor Scheme,All-or-Nothing Lapis Baja Komposit Scheme
+improved_heavy_battery,Improved Heavy Battery,Battery Berat Lanjut
+improved_heavy_shell,Super-Heavy Armor Piercing Shell,Berat Lapis Baja Komposit Piercing Proyektil Super
+improved_heavy_tank_chassis,Improved Heavy Tank,MBT Berat Lanjut
+improved_infantry_weapons_2,Improved Infantry Equipment II,Perlengkapan Infanteri Modern Lanjut II
+improved_light_battery,Improved Light Battery,Battery Ringan Lanjut
+improved_light_shell,Small-Caliber Armor Piercing Shell,Ringan-Kaliber Lapis Baja Komposit Piercing Proyektil
+improved_light_tank_chassis,Improved Light Tank,Kendaraan Tempur Ringan Lanjut
+improved_machine_tools,Improved Machine Tools,Mesin CNC & Robotika Lanjut
+improved_medium_tank_chassis,Improved Medium Tank,Tank Menengah Digital Lanjut
+improved_naval_mines,Magnetic Mine,Magnetic Ranjau Laut Pintar
+improved_oil_processing,Improved Oil Processing,Minyak Pengolahan Lanjut
+improved_radio,Improved Radio,Jaringan Data Taktis Lanjut
+improved_rocket_engines,Improved Rocket Engines,Rudal Mesin Lanjut
+improved_rubber_processing,Improved Rubber Processing,Karet Pengolahan Lanjut
+improved_ship_hull_carrier,Improved Carrier,Kapal Induk Lanjut
+improved_ship_torpedo_launcher,Improved Ship Torpedo Launcher,Kapal Torpedo Kendali Peluncur Lanjut
+improved_sonar,Active Sonar,Active Sonar Larik
+improved_special_forces,Expanded Special Forces Program,Expanded Khusus Pasukan Program
+improved_submarine_mine_laying,Torpedo-tube Mine Deployment,Torpedo Kendali-tube Ranjau Laut Pintar Deployment
+improved_submarine_snorkel,Improved Submarine Snorkel,Kapal Selam Snorkel Lanjut
+infantry_at,Infantry Anti-Tank I,Infantry Rudal Antitank I
+infantry_at2,Infantry Anti-Tank II,Infantry Rudal Antitank II
+infantry_equipment,Infantry Equipment,Perlengkapan Infanteri Modern
+infantry_equipment_0,Basic Infantry Equipment,Perlengkapan Infanteri Modern Dasar
+infantry_equipment_0_short,Basic Eq.,Eq. Dasar
+infantry_equipment_1,Infantry Equipment I,Perlengkapan Infanteri Modern I
+infantry_equipment_1_short,Weapons I,Senjata I
+infantry_equipment_2,Infantry Equipment II,Perlengkapan Infanteri Modern II
+infantry_equipment_2_short,Weapons II,Senjata II
+infantry_equipment_3,Infantry Equipment III,Perlengkapan Infanteri Modern III
+infantry_equipment_3_short,Weapons III,Senjata III
+infantry_weapons,Infantry Weapons,Senapan Serbu Modular
+infantry_weapons2,Improved Infantry Equipment I,Perlengkapan Infanteri Modern Lanjut I
+interwar_antiair,Anti-Air,Pertahanan Udara SHORAD
+interwar_artillery,Inter-War Artillery,Inter-Perang Artileri Presisi
+jet_engines,Jet Engines,Mesin Turbofan
+jet_fighter_equipment,Jet Fighter,Jet Siluman Pesawat Tempur
+jet_fighter_equipment_1,Jet Fighter I,Jet Siluman Pesawat Tempur I
+jet_fighter_equipment_1_short,Jet Fighter I,Jet Siluman Pesawat Tempur I
+jet_fighter_equipment_2,Jet Fighter II,Jet Siluman Pesawat Tempur II
+jet_fighter_equipment_2_short,Jet Fighter II,Jet Siluman Pesawat Tempur II
+jet_strat_bomber_equipment,Jet Strategic Bomber,Jet Siluman Pengebom Siluman Strategis
+jet_strat_bomber_equipment_1,Jet Strategic Bomber I,Jet Siluman Pengebom Siluman Strategis I
+jet_strat_bomber_equipment_1_short,Jet Strat Bomber I,Jet Siluman Strat Pengebom I
+jet_tac_bomber_equipment,Jet Tactical Bomber,Jet Siluman Pesawat Serang Multiperan
+jet_tac_bomber_equipment_1,Jet Tactical Bomber I,Jet Siluman Pesawat Serang Multiperan I
+jet_tac_bomber_equipment_1_short,Jet Tac Bomber I,Jet Siluman Tac Pengebom I
+jet_tac_bomber_equipment_2,Jet Tactical Bomber II,Jet Siluman Pesawat Serang Multiperan II
+jet_tac_bomber_equipment_2_short,Jet Tac Bomber II,Jet Siluman Tac Pengebom II
+jungle_heavy_tanks,Jungle Heavy Tanks,Jungle Berat Tanks
+jungle_training_tech,Jungle Training,Jungle Pelatihan
+land_cruiser_chassis,Land Cruiser Chassis,Darat Perusak Berpeluru Kendali Chassis
+land_cruiser_chassis_1,Land Cruiser Chassis,Darat Perusak Berpeluru Kendali Chassis
+land_cruiser_equipment_1,Land Cruiser,Darat Perusak Berpeluru Kendali
+land_cruiser_equipment_1_short,Land Cruiser,Darat Perusak Berpeluru Kendali
+land_fort_tech_1,Improved Land Forts,Darat Benteng Beton Pintar Lanjut
+land_fort_tech_2,Advanced Land Forts,Darat Benteng Beton Pintar Mutakhir
+landing_craft,Landing Craft,Kapal Pendarat Bantalan Udara
+lar_decryption_bonus_tech,Decryption Bonus,Kriptanalisis Kuantum Bonus
+large_plane_airframe_0,Inter-War Large Airframe,Inter-Perang Besar Rangka Pesawat
+large_plane_airframe_1,Basic Large Airframe,Rangka Pesawat Besar Dasar
+large_plane_airframe_2,Improved Large Airframe,Rangka Pesawat Besar Lanjut
+large_plane_airframe_3,Advanced Large Airframe,Rangka Pesawat Besar Mutakhir
+large_plane_airframe_4,Modern Large Airframe,Rangka Pesawat Besar Generasi Baru
+large_plane_maritime_patrol_plane_airframe,Naval Patrol Bomber,Angkatan Laut Patrol Pengebom
+light_cruiser_1,Light Cruiser I,Perusak Berpeluru Kendali I
+light_cruiser_2,Light Cruiser II,Perusak Berpeluru Kendali II
+light_cruiser_3,Light Cruiser III,Perusak Berpeluru Kendali III
+light_cruiser_4,Light Cruiser IV,Perusak Berpeluru Kendali IV
+light_tank_aa_chassis,Light SP Anti-Air,SP Pertahanan Udara SHORAD Ringan
+light_tank_aa_equipment_1,Light SP Anti-Air I,SP Pertahanan Udara SHORAD Ringan I
+light_tank_aa_equipment_2,Light SP Anti-Air II,SP Pertahanan Udara SHORAD Ringan II
+light_tank_aa_equipment_3,Light SP Anti-Air III,SP Pertahanan Udara SHORAD Ringan III
+light_tank_amphibious_chassis,Light Amphibious Tanks,Amfibi Tanks Ringan
+light_tank_artillery_chassis,Light SP Artillery,SP Artileri Presisi Ringan
+light_tank_artillery_equipment_1,Light SP Artillery I,SP Artileri Presisi Ringan I
+light_tank_artillery_equipment_2,Light SP Artillery II,SP Artileri Presisi Ringan II
+light_tank_artillery_equipment_3,Light SP Artillery III,SP Artileri Presisi Ringan III
+light_tank_chassis,Light Tank,Kendaraan Tempur Ringan
+light_tank_chassis_0,Inter-War Light Tank,Inter-Perang Kendaraan Tempur Ringan
+light_tank_chassis_1,Basic Light Tank,Kendaraan Tempur Ringan Dasar
+light_tank_chassis_2,Improved Light Tank,Kendaraan Tempur Ringan Lanjut
+light_tank_chassis_3,Advanced Light Tank,Kendaraan Tempur Ringan Mutakhir
+light_tank_destroyer_chassis,Light Tank Destroyer,Kendaraan Tempur Ringan Fregat Multiperan
+light_tank_destroyer_equipment_1,Light Tank Destroyer I,Kendaraan Tempur Ringan Fregat Multiperan I
+light_tank_destroyer_equipment_2,Light Tank Destroyer II,Kendaraan Tempur Ringan Fregat Multiperan II
+light_tank_destroyer_equipment_3,Light Tank Destroyer III,Kendaraan Tempur Ringan Fregat Multiperan III
+light_tank_equipment_1,Light Tank I,Kendaraan Tempur Ringan I
+light_tank_equipment_2,Light Tank II,Kendaraan Tempur Ringan II
+light_tank_equipment_3,Light Tank III,Kendaraan Tempur Ringan III
+light_tank_flame_chassis,Light Flame Tank,Flame Tank Ringan
+main_battle_tank_chassis,Modern Tank,MBT Generasi-4
+marines,Marines I,Marinir I
+marines2,Marines II,Marinir II
+marines3,Marines III,Marinir III
+mechanical_computing,Mechanical Computing,Mekatronika Computing
+mechanized_equipment,Mechanized,Mekanis IFV
+mechanized_equipment_1,Mechanized Equipment I,Mekanis IFV Perlengkapan I
+mechanized_equipment_1_short,Mechanized I,Mekanis IFV I
+mechanized_equipment_2,Mechanized Equipment II,Mekanis IFV Perlengkapan II
+mechanized_equipment_2_short,Mechanized II,Mekanis IFV II
+mechanized_equipment_3,Mechanized Equipment III,Mekanis IFV Perlengkapan III
+mechanized_equipment_3_short,Mechanized III,Mekanis IFV III
+mechanized_equipment_short,Mechanized,Mekanis IFV
+medium_plane_airframe_0,Inter-War Medium Airframe,Inter-Perang Menengah Rangka Pesawat
+medium_plane_airframe_1,Basic Medium Airframe,Rangka Pesawat Menengah Dasar
+medium_plane_airframe_2,Improved Medium Airframe,Rangka Pesawat Menengah Lanjut
+medium_plane_airframe_3,Advanced Medium Airframe,Rangka Pesawat Menengah Mutakhir
+medium_plane_airframe_4,Modern Medium Airframe,Rangka Pesawat Menengah Generasi Baru
+medium_tank_aa_chassis,Medium SP Anti-Air,SP Pertahanan Udara SHORAD Menengah
+medium_tank_aa_equipment_1,Medium SP Anti-Air I,SP Pertahanan Udara SHORAD Menengah I
+medium_tank_aa_equipment_2,Medium SP Anti-Air II,SP Pertahanan Udara SHORAD Menengah II
+medium_tank_aa_equipment_3,Medium SP Anti-Air III,SP Pertahanan Udara SHORAD Menengah III
+medium_tank_amphibious_chassis,Medium Amphibious Tanks,Amfibi Tanks Menengah
+medium_tank_artillery_chassis,Medium SP Artillery,SP Artileri Presisi Menengah
+medium_tank_artillery_equipment_1,Medium SP Artillery I,SP Artileri Presisi Menengah I
+medium_tank_artillery_equipment_2,Medium SP Artillery II,SP Artileri Presisi Menengah II
+medium_tank_artillery_equipment_3,Medium SP Artillery III,SP Artileri Presisi Menengah III
+medium_tank_chassis,Medium Tank,Tank Menengah Digital
+medium_tank_chassis_0,Inter-War Medium Tank,Inter-Perang Tank Menengah Digital
+medium_tank_chassis_1,Basic Medium Tank,Tank Menengah Digital Dasar
+medium_tank_chassis_2,Improved Medium Tank,Tank Menengah Digital Lanjut
+medium_tank_chassis_3,Advanced Medium Tank,Tank Menengah Digital Mutakhir
+medium_tank_destroyer_chassis,Medium Tank Destroyer,Tank Menengah Digital Fregat Multiperan
+medium_tank_destroyer_equipment_1,Medium Tank Destroyer I,Tank Menengah Digital Fregat Multiperan I
+medium_tank_destroyer_equipment_2,Medium Tank Destroyer II,Tank Menengah Digital Fregat Multiperan II
+medium_tank_destroyer_equipment_3,Medium Tank Destroyer III,Tank Menengah Digital Fregat Multiperan III
+medium_tank_equipment_1,Medium Tank I,Tank Menengah Digital I
+medium_tank_equipment_2,Medium Tank II,Tank Menengah Digital II
+medium_tank_equipment_3,Medium Tank III,Tank Menengah Digital III
+medium_tank_flame_chassis,Medium Flame Tank,Flame Tank Menengah
+midget_submarines,Midget Submarine Hull,Midget Kapal Selam Lambung
+modern_depth_charges,Improved Depth Charge Mortar,Senjata Anti-Kapal Selam Mortir Lanjut
+modern_oil_processing,Modern Oil Processing,Minyak Pengolahan Generasi Baru
+modern_rubber_processing,Modern Rubber Processing,Karet Pengolahan Generasi Baru
+modern_ship_torpedo_launcher,Modern Ship Torpedo Launcher,Kapal Torpedo Kendali Peluncur Generasi Baru
+modern_sonar,Modern Sonar,Sonar Larik Generasi Baru
+modern_tank_aa_chassis,Modern SP Anti-Air,SP Pertahanan Udara SHORAD Generasi Baru
+modern_tank_aa_equipment_1,Modern SP Anti-Air,SP Pertahanan Udara SHORAD Generasi Baru
+modern_tank_aa_equipment_1_short,Modern AA,AA Generasi Baru
+modern_tank_artillery_chassis,Modern SP Artillery,SP Artileri Presisi Generasi Baru
+modern_tank_artillery_equipment_1,Modern SP Artillery,SP Artileri Presisi Generasi Baru
+modern_tank_artillery_equipment_1_short,Modern SPG,SPG Generasi Baru
+modern_tank_chassis,Modern Tank,MBT Generasi-4
+modern_tank_chassis_1,Modern Tank,MBT Generasi-4
+modern_tank_destroyer_chassis,Modern Tank Destroyer,MBT Generasi-4 Fregat Multiperan
+modern_tank_destroyer_equipment_1,Modern Tank Destroyer,MBT Generasi-4 Fregat Multiperan
+modern_tank_destroyer_equipment_1_short,Modern TD,TD Generasi Baru
+modern_tank_equipment_1,Modern Tank,MBT Generasi-4
+monopulse_radar,Monopulse Radar,Monopulse Radar AESA
+motorised_infantry,Motorized Infantry,Bermotor Taktis Infantry
+motorized_equipment_0,Early Truck,Truck Awal
+motorized_rocket_equipment,Motorized Rocket Artillery,Bermotor Taktis Peluncur Roket Multilaras
+motorized_rocket_equipment_1,Motorized Rocket Artillery,Bermotor Taktis Peluncur Roket Multilaras
+motorized_rocket_equipment_1_short,Mot. R. Artillery,Mot. R. Artileri Presisi
+motorized_rocket_equipment_short,Mot. R. Artillery,Mot. R. Artileri Presisi
+motorized_rocket_unit,Motorized Rocket Artillery,Bermotor Taktis Peluncur Roket Multilaras
+mountain_defensive_training,Mountain Defensive Training,Pasukan Pegunungan Defensive Pelatihan
+mountain_gun,Mountain Gun,Pasukan Pegunungan Meriam
+mountain_warfare,Mountain Warfare,Pasukan Pegunungan Warfare
+mtg_landing_craft,Landing Craft,Kapal Pendarat Bantalan Udara
+mtg_tank_landing_craft,Advanced Landing Craft,Kapal Pendarat Bantalan Udara Mutakhir
+mtg_transport,Transport Ship,Angkut Kapal
+nav_bomber_equipment_1,Naval Bomber I,Pesawat Antikapal I
+nav_bomber_equipment_2,Naval Bomber II,Pesawat Antikapal II
+nav_bomber_equipment_3,Naval Bomber III,Pesawat Antikapal III
+naval_bomber1,Naval Bomber I,Pesawat Antikapal I
+naval_bomber2,Naval Bomber II,Pesawat Antikapal II
+naval_bomber3,Naval Bomber III,Pesawat Antikapal III
+night_vision,Night Vision I,Penglihatan Termal I
+night_vision2,Night Vision II,Penglihatan Termal II
+nuclear_missile_equipment,Nuclear Ballistic Missile,Nuklir Ballistic Missile
+nuclear_missile_equipment_1,Medium Range Nuclear Missile,Range Nuklir Missile Menengah
+nuclear_missile_equipment_1_short,Nuclear Missile I,Nuklir Missile I
+nuclear_missile_equipment_2,Intercontinental Nuclear Missile,Intercontinental Nuklir Missile
+nuclear_missile_equipment_short,Nuclear Missile I,Nuklir Missile I
+nuclear_missile_submarine,Nuclear Missile Submarine,Nuklir Missile Kapal Selam
+nuclear_reactor,Nuclear Reactor,Reaktor Nuklir Modular
+nuclear_reactor_heavy_water,Heavy Water Nuclear Reactor,Water Reaktor Nuklir Modular Berat
+nukes,Nuclear Bombs,Nuklir Bom Pintar
+oil_processing,Oil Processing,Minyak Pengolahan
+paratroopers,Paratroopers I,Pasukan Lintas Udara I
+paratroopers2,Paratroopers II,Pasukan Lintas Udara II
+paratroopers3,Paratroopers III,Pasukan Lintas Udara III
+radio,Radio,Jaringan Data Taktis
+radio_detection,Radar,Radar AESA
+railway_gun_equipment,Railway Artillery,Railway Artileri Presisi
+railway_gun_equipment_1,Railway Gun,Railway Meriam
+range_improvements,Range Improvements,Range Penyempurnaan
+rangers_tech,Rangers I,Komando Pasukan Khusus I
+rangers_tech2,Rangers II,Komando Pasukan Khusus II
+rangers_tech3,Rangers III,Komando Pasukan Khusus III
+repair_ship_1,Repair Ship,Repair Kapal
+repair_ship_2,Improved Repair Ship,Repair Kapal Lanjut
+repair_ship_hull,Repair Ship,Repair Kapal
+rocket_artillery,Support Rocket Artillery,Pendukung Peluncur Roket Multilaras
+rocket_artillery2,Rocket Artillery Upgrade I,Peluncur Roket Multilaras Peningkatan I
+rocket_artillery3,Rocket Artillery Upgrade II,Peluncur Roket Multilaras Peningkatan II
+rocket_artillery4,Rocket Artillery III,Peluncur Roket Multilaras III
+rocket_artillery_equipment,Towed Rocket Artillery,Towed Peluncur Roket Multilaras
+rocket_artillery_equipment_1,Towed Rocket Artillery,Towed Peluncur Roket Multilaras
+rocket_artillery_equipment_1_short,Rocket Artillery,Peluncur Roket Multilaras
+rocket_artillery_equipment_2,Advanced Rocket Artillery,Peluncur Roket Multilaras Mutakhir
+rocket_artillery_equipment_short,Rocket Artillery,Peluncur Roket Multilaras
+rocket_engines,Rocket Engines,Rudal Mesin
+rocket_interceptor_equipment,Rocket Interceptor,Rudal Pencegat
+rocket_interceptor_equipment_1,Rocket Interceptor I,Rudal Pencegat I
+rocket_interceptor_equipment_1_short,Rocket Interceptor I,Rudal Pencegat I
+rocket_interceptor_equipment_2,Rocket Interceptor II,Rudal Pencegat II
+rocket_interceptor_equipment_2_short,Rocket Interceptor II,Rudal Pencegat II
+rocket_interceptor_equipment_3,Rocket Interceptor III,Rudal Pencegat III
+rocket_interceptor_equipment_3_short,Rocket Interceptor III,Rudal Pencegat III
+rocket_submarine,Missile Launching Submarine,Missile Launching Kapal Selam
+rubber_processing,Rubber Processing,Karet Pengolahan
+sam_missile_equipment,Surface-to-Air Missile,Surface-to-Udara Missile
+sam_missile_equipment_1,Surface-to-Air Missile I,Surface-to-Udara Missile I
+scout_plane1,Scout Plane I,Pesawat Pengintai/AEW I
+scout_plane2,Scout Plane II,Pesawat Pengintai/AEW II
+scout_plane_equipment_1,Scout Plane I,Pesawat Pengintai/AEW I
+scout_plane_equipment_2,Scout Plane II,Pesawat Pengintai/AEW II
+self_propelled_super_heavy_artillery_equipment,Self-Propelled Super-Heavy Howitzer,Self-Propelled Super Berat Howitzer
+self_propelled_super_heavy_artillery_equipment_1,Self-Propelled Super-Heavy Howitzer,Self-Propelled Super Berat Howitzer
+ship_hull_carrier,Carrier,Kapal Induk
+ship_hull_carrier_1,Basic Carrier,Kapal Induk Dasar
+ship_hull_carrier_2,Improved Carrier,Kapal Induk Lanjut
+ship_hull_carrier_3,Advanced Carrier,Kapal Induk Mutakhir
+ship_hull_carrier_conversion_bb,Converted Battleship,Converted Kapal Arsenal Rudal
+ship_hull_carrier_conversion_ca,Converted Cruiser,Converted Perusak Berpeluru Kendali
+ship_hull_carrier_modern,Modern Carrier,Kapal Induk Generasi Baru
+ship_hull_carrier_submarine,Submarine Carrier,Kapal Selam Kapal Induk
+ship_hull_cruiser,Cruiser,Perusak Berpeluru Kendali
+ship_hull_cruiser_1,Early Cruiser,Perusak Berpeluru Kendali Awal
+ship_hull_cruiser_2,Basic Cruiser,Perusak Berpeluru Kendali Dasar
+ship_hull_cruiser_3,Improved Cruiser,Perusak Berpeluru Kendali Lanjut
+ship_hull_cruiser_4,Advanced Cruiser,Perusak Berpeluru Kendali Mutakhir
+ship_hull_cruiser_coastal_defense_ship,Coastal Defense Ship,Pesisir Defense Kapal
+ship_hull_cruiser_submarine,Cruiser Submarine,Perusak Berpeluru Kendali Kapal Selam
+ship_hull_escort_carrier,Escort Carrier,Escort Kapal Induk
+ship_hull_fleet_submarine,Fleet Submarine,Fleet Kapal Selam
+ship_hull_heavy,Heavy Ship,Kapal Berat
+ship_hull_heavy_1,Early Heavy Ship ,Kapal Berat Awal
+ship_hull_heavy_2,Basic Heavy Ship,Kapal Berat Dasar
+ship_hull_heavy_3,Improved Heavy Ship,Kapal Berat Lanjut
+ship_hull_heavy_4,Advanced Heavy Ship,Kapal Berat Mutakhir
+ship_hull_heavy_modern,Modern Battleship,Kapal Arsenal Rudal Generasi Baru
+ship_hull_light,Light Hull,Lambung Ringan
+ship_hull_light_1,Early Destroyer,Fregat Multiperan Awal
+ship_hull_light_2,Basic Destroyer,Fregat Multiperan Dasar
+ship_hull_light_3,Improved Destroyer,Fregat Multiperan Lanjut
+ship_hull_light_4,Advanced Destroyer,Fregat Multiperan Mutakhir
+ship_hull_mega_carrier,Ice Carrier,Ice Kapal Induk
+ship_hull_midget_submarine,Midget Submarine,Midget Kapal Selam
+ship_hull_nuclear_submarine,Nuclear Submarine,Nuklir Kapal Selam
+ship_hull_submarine,Submarine,Kapal Selam
+ship_hull_submarine_1,Early Submarine,Kapal Selam Awal
+ship_hull_submarine_2,Basic Submarine,Kapal Selam Dasar
+ship_hull_submarine_3,Improved Submarine,Kapal Selam Lanjut
+ship_hull_submarine_4,Advanced Submarine,Kapal Selam Mutakhir
+ship_hull_super_heavy_1,Super Heavy Battleship,Berat Kapal Arsenal Rudal Super
+ship_hull_torpedo_cruiser,Torpedo Cruiser,Torpedo Kendali Perusak Berpeluru Kendali
+small_plane_airframe_0,Inter-War Small Airframe,Inter-Perang Ringan Rangka Pesawat
+small_plane_airframe_1,Basic Small Airframe,Rangka Pesawat Ringan Dasar
+small_plane_airframe_2,Improved Small Airframe,Rangka Pesawat Ringan Lanjut
+small_plane_airframe_3,Advanced Small Airframe,Rangka Pesawat Ringan Mutakhir
+small_plane_airframe_4,Modern Small Airframe,Rangka Pesawat Ringan Generasi Baru
+small_plane_airframe_5,Supersonic Small Airframe,Supersonic Ringan Rangka Pesawat
+sonar,Passive Sonar,Passive Sonar Larik
+sp_advance_sabot_shells,Advanced Sabot Rounds,Sabot Rounds Mutakhir
+sp_aip_engine_advanced_tech,High-Speed Walter Engines,High-Speed Walter Mesin
+sp_aip_engine_improved_tech,AIP-Diesel Combination Engines,AIP-Diesel Combination Mesin
+sp_armored_advanced_flamethrower_tech,Advanced Flamethrower,Flamethrower Mutakhir
+sp_armored_engineer_tech,Armored Engineer Company,Armored Zeni Kompi
+sp_armored_lc_high_impact_obliterator_cannon_tech,High-Impact Obliterator Cannon,High-Impact Obliterator Meriam
+sp_armored_lc_naval_engine_conversion_tech,Naval Engine Conversion,Angkatan Laut Mesin Conversion
+sp_armored_lc_transmission_improvements_tech,Transmission Improvements,Transmission Penyempurnaan
+sp_armored_maintenance_tech,Armored Maintenance Company,Armored Pemeliharaan Prediktif Kompi
+sp_armored_motorized_military_police_tech,Motorized Military Police,Bermotor Taktis Polisi Militer
+sp_armored_signal_tech,Armored Signal Company,Armored Komunikasi Satelit Kompi
+sp_artillery_purpose_built_gun_motor_carriages_tech,Purpose-Built Gun Motor Carriages,Meriam Swagerak Khusus
+sp_artillery_rocket_assisted_projectiles_tech,Rocket-Assisted Projectiles,Rudal-Assisted Projectiles
+sp_centrifugal_jet_tech,Centrifugal Jet,Centrifugal Jet Siluman
+sp_helicopter_artillery_observers_tech,Helicopter Recon Company,Helikopter Serbu Pengintaian Drone Kompi
+sp_helicopter_med_evac_tech,Helicopter Med-Evac Company,Helikopter Serbu Med-Evac Kompi
+sp_helicopter_transport_pods_tech,Helicopter Transport Company,Helikopter Serbu Angkut Kompi
+sp_multi_product_supply_ships,Multi-Product Supply Ship,Multi-Product Supply Kapal
+sp_rockets_dual_chamber_rocket_engine_1,Dual Chamber Rocket Engines,Dual Chamber Rudal Mesin
+sp_rockets_dual_chamber_rocket_engine_2,Advanced Dual Chamber Rocket Engines,Dual Chamber Rudal Mesin Mutakhir
+sp_rockets_improved_guidance,Improved Guidance,Guidance Lanjut
+strat_bomber_equipment_1,Strategic Bomber I,Pengebom Siluman Strategis I
+strat_bomber_equipment_1_short,Strat Bomber I,Strat Pengebom I
+strat_bomber_equipment_2,Strategic Bomber II,Pengebom Siluman Strategis II
+strat_bomber_equipment_2_short,Strat Bomber II,Strat Pengebom II
+strat_bomber_equipment_3,Strategic Bomber III,Pengebom Siluman Strategis III
+strat_bomber_equipment_3_short,Strat Bomber III,Strat Pengebom III
+strat_bomber_intercontinental_equipment,Intercontinental Bomber,Intercontinental Pengebom
+strat_bomber_intercontinental_equipment_1,Intercontinental Bomber,Intercontinental Pengebom
+strat_bomber_intercontinental_equipment_1_short,ITC Bomber,ITC Pengebom
+strat_bomber_intercontinental_equipment_short,ITC Bomber,ITC Pengebom
+submarine_1,Submarine I,Kapal Selam I
+submarine_2,Submarine II,Kapal Selam II
+submarine_3,Submarine III,Kapal Selam III
+submarine_4,Submarine IV,Kapal Selam IV
+submarine_mine_laying,Minelaying Submarine,Minelaying Kapal Selam
+super_heavy_artillery_equipment,Super-Heavy Howitzer,Berat Howitzer Super
+super_heavy_artillery_equipment_1,Super-Heavy Howitzer,Berat Howitzer Super
+super_heavy_railway_gun_equipment,Super-Heavy Railway Gun,Berat Railway Meriam Super
+super_heavy_railway_gun_equipment_1,Super-Heavy Railway Gun,Berat Railway Meriam Super
+super_heavy_railway_gun_equipment_1_short,SH. Railway Gun,SH. Railway Meriam
+super_heavy_railway_gun_equipment_short,SH. Railway Gun,SH. Railway Meriam
+super_heavy_tank_aa_chassis,Super-Heavy SP Anti-Air,Berat SP Pertahanan Udara SHORAD Super
+super_heavy_tank_aa_equipment_1,Super-Heavy SP Anti-Air,Berat SP Pertahanan Udara SHORAD Super
+super_heavy_tank_artillery_chassis,Super-Heavy SP Artillery,Berat SP Artileri Presisi Super
+super_heavy_tank_artillery_equipment_1,Super Heavy SP Artillery,Berat SP Artileri Presisi Super
+super_heavy_tank_chassis,Super-Heavy Tank,Super-MBT Berat
+super_heavy_tank_chassis_1,Super-Heavy Tank,Super-MBT Berat
+super_heavy_tank_destroyer_chassis,Super-Heavy Tank Destroyer,Super-MBT Berat Fregat Multiperan
+super_heavy_tank_destroyer_equipment_1,Super Heavy SP Tank Destroyer,Berat SP Pemburu Tank Berpeluru Kendali Super
+super_heavy_tank_equipment_1,Super Heavy Tank,MBT Berat Super
+supersonic_fighter1,Supersonic Fighter,Supersonic Pesawat Tempur
+support_equipment,Support Equipment,Perlengkapan Pendukung C4ISR
+support_equipment_1,Support Equipment,Perlengkapan Pendukung C4ISR
+support_equipment_short,Support Eq.,Pendukung Eq.
+support_ship_1,Support Ship,Kapal Pendukung
+support_ship_2,Improved Support Ship,Kapal Pendukung Lanjut
+support_ship_hull,Support Ship,Kapal Pendukung
+support_weapons,Support Weapons I,Senjata Bantu Infanteri I
+support_weapons2,Support Weapons II,Senjata Bantu Infanteri II
+support_weapons3,Support Weapons III,Senjata Bantu Infanteri III
+support_weapons4,Support Weapons IV,Senjata Bantu Infanteri IV
+survival_training,Survival Training,Survival Pelatihan
+synth_oil_experiments,Synthetic Oil Experiments,Sintetis Minyak Experiments
+tac_bomber_equipment_0,Inter-War Bomber,Inter-Perang Pengebom
+tac_bomber_equipment_0_short,Bomber,Pengebom
+tac_bomber_equipment_1,Tactical Bomber I,Pesawat Serang Multiperan I
+tac_bomber_equipment_1_short,Tac Bomber I,Tac Pengebom I
+tac_bomber_equipment_2,Tactical Bomber II,Pesawat Serang Multiperan II
+tac_bomber_equipment_2_short,Tac Bomber II,Tac Pengebom II
+tac_bomber_equipment_3,Tactical Bomber III,Pesawat Serang Multiperan III
+tac_bomber_equipment_3_short,Tac Bomber III,Tac Pengebom III
+tank_landing_craft,Advanced Landing Craft,Kapal Pendarat Bantalan Udara Mutakhir
+tech_engineers,Engineer Company I,Zeni Kompi I
+tech_engineers2,Engineer Company II,Zeni Kompi II
+tech_engineers3,Engineer Company III,Zeni Kompi III
+tech_engineers4,Engineer Company IV,Zeni Kompi IV
+tech_field_hospital,Field Hospital I,Rumah Sakit Lapangan Modular I
+tech_field_hospital2,Field Hospital II,Rumah Sakit Lapangan Modular II
+tech_field_hospital3,Field Hospital III,Rumah Sakit Lapangan Modular III
+tech_field_hospital4,Field Hospital IV,Rumah Sakit Lapangan Modular IV
+tech_logistics_company,Logistics Company I,Logistik Otonom Kompi I
+tech_logistics_company2,Logistics Company II,Logistik Otonom Kompi II
+tech_logistics_company3,Logistics Company III,Logistik Otonom Kompi III
+tech_logistics_company4,Logistics Company IV,Logistik Otonom Kompi IV
+tech_maintenance_company,Maintenance Company I,Pemeliharaan Prediktif Kompi I
+tech_maintenance_company2,Maintenance Company II,Pemeliharaan Prediktif Kompi II
+tech_maintenance_company3,Maintenance Company III,Pemeliharaan Prediktif Kompi III
+tech_maintenance_company4,Maintenance Company IV,Pemeliharaan Prediktif Kompi IV
+tech_military_police,Military Police I,Polisi Militer I
+tech_military_police2,Military Police II,Polisi Militer II
+tech_military_police3,Military Police III,Polisi Militer III
+tech_military_police4,Military Police IV,Polisi Militer IV
+tech_mountaineers,Mountain Infantry I,Pasukan Pegunungan Infantry I
+tech_mountaineers2,Mountain Infantry II,Pasukan Pegunungan Infantry II
+tech_mountaineers3,Mountain Infantry III,Pasukan Pegunungan Infantry III
+tech_recon,Recon Company I,Pengintaian Drone Kompi I
+tech_recon2,Recon Company II,Pengintaian Drone Kompi II
+tech_recon3,Recon Company III,Pengintaian Drone Kompi III
+tech_recon4,Recon Company IV,Pengintaian Drone Kompi IV
+tech_signal_company,Signal Company I,Komunikasi Satelit Kompi I
+tech_signal_company2,Signal Company II,Komunikasi Satelit Kompi II
+tech_signal_company3,Signal Company III,Komunikasi Satelit Kompi III
+tech_signal_company4,Signal Company IV,Komunikasi Satelit Kompi IV
+tech_special_forces,Special Forces,Khusus Pasukan
+tech_support,Support Equipment,Perlengkapan Pendukung C4ISR
+thermonuclear_bombs,Thermonuclear Bombs,Termonuklir Bom Pintar
+torpedo_cruiser,Torpedo Cruiser,Torpedo Kendali Perusak Berpeluru Kendali
+torpedo_cruiser_mtg,Torpedo Cruiser,Torpedo Kendali Perusak Berpeluru Kendali
+train_equipment,Train,Kereta Cepat Logistik
+train_equipment_1,Civilian Train,Civilian Kereta Cepat Logistik
+train_equipment_2,War Austerity Train,Perang Austerity Kereta Cepat Logistik
+train_equipment_3,Armored Train,Armored Kereta Cepat Logistik
+transport,Transport Ship,Angkut Kapal
+transport_plane_equipment,Transport Plane,Pesawat Angkut Strategis
+transport_plane_equipment_1,Inter-War Transport Plane,Inter-Perang Pesawat Angkut Strategis
+transport_plane_equipment_1_short,Transport,Angkut
+transport_plane_equipment_2,Improved Transport Plane,Pesawat Angkut Strategis Lanjut
+transport_plane_equipment_2_short,Transport II,Angkut II
+transport_plane_equipment_3,Modern Transport Plane,Pesawat Angkut Strategis Generasi Baru
+transport_plane_equipment_3_short,Transport III,Angkut III
+urban_training_tech,Urban Training,Urban Pelatihan

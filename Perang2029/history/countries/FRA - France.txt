@@ -52,3 +52,13 @@ set_grand_doctrine = new_operational_integrity
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 3 producer = FRA variant_name = "Modern MBT" } }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = FRA_p29_cmd_Q297318
+recruit_character = FRA_p29_cmd_Q33115691
+recruit_character = FRA_p29_cmd_Q65515763
+recruit_character = FRA_p29_cmd_Q3022669
+recruit_character = FRA_p29_cmd_Q33275664
+recruit_character = FRA_p29_cmd_Q17580025
+recruit_character = FRA_p29_cmd_Q3134445
+recruit_character = FRA_p29_cmd_Q86091075

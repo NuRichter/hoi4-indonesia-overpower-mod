@@ -3,6 +3,6 @@ scripted_gui = {
 	p29_stats_panel = {
 		context_type = player_context
 		window_name = "p29_stats_window"
-		visible = { original_tag = INS }
+		visible = { OR = { original_tag = INS has_global_flag = p29_spectator } }
 	}
 }

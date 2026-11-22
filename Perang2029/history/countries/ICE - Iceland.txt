@@ -36,3 +36,6 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 10 producer = ICE }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = ICE_p29_cmd_Q3101322

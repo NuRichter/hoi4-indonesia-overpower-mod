@@ -47,3 +47,13 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 14 producer = EGY }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = EGY_p29_cmd_Q4116437
+recruit_character = EGY_p29_cmd_Q55196900
+recruit_character = EGY_p29_cmd_Q110444356
+recruit_character = EGY_p29_cmd_Q126988491
+recruit_character = EGY_p29_cmd_Q138143112
+recruit_character = EGY_p29_cmd_Q20387152
+recruit_character = EGY_p29_cmd_Q124728620
+recruit_character = EGY_p29_cmd_Q136533538

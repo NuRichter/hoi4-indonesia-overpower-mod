@@ -39,3 +39,6 @@ set_grand_doctrine = new_battlefield_support
 	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_MLT_2029_naval" }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = MLT_p29_cmd_Q6776927

@@ -37,3 +37,7 @@ set_grand_doctrine = new_battlefield_support
 	oob = "P29_AFG_2029"
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = AFG_p29_cmd_Q1953460
+recruit_character = AFG_p29_cmd_Q6891952

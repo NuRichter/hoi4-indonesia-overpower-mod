@@ -47,3 +47,26 @@ training:
   demobilisation_rate_per_month: 0.04
 
 evaluation_interval_days: 30          # configurable evaluation frequency (performance)
+
+# Korps Mobilisasi Nasional (engine breakthrough, requested by the user 2026-11-22):
+# the native AI only raises the divisions it "wants" (NAI.WANTED_UNITS_* defines, cap 500), so mobilised manpower
+# piled up in the pool. During war the engine now raises divisions itself with create_unit. Divisions spawn with
+# 5 % equipment and reinforce from the real stockpile and manpower pool (1:1, no free soldiers or weapons).
+division_builder:
+  enabled: true
+  min_tier: 2                     # regional war or worse
+  max_divisions: 2000             # performance ceiling for Indonesia (~20 M soldiers in divisions)
+  max_new_per_month: 80           # ~1 M soldiers per month (training capacity 1.5 M/month)
+  manpower_per_division_k: 12
+  keep_pool_k: 1500               # always keep this much for reinforcement of existing divisions
+  idle_home_share_stop: 0.85     # Addendum 03 §5.4/§7: stop raising divisions when >= 85 % sit at home (0.6 shrank the army to 309-411 divisions in W04 g/h)
+  forward_share: 0.0              # Addendum 03 §3.2: no spawning in occupied foreign states (was 0.6)              # Korps Ekspedisi: share of new divisions spawned in occupied enemy states (when any exist)
+  start_equipment_factor: 0.05
+  start_experience_factor: 0.10
+  templates:                      # weight, template name (must exist in INS OOB; checked with has_template)
+    - [40, "Divisi Infanteri Mekanis"]
+    - [15, "Divisi Kostrad Pegunungan"]   # W04: amphibious units are preferred for invasions (was 25)
+    - [35, "Divisi Marinir"]            # W04: was 10
+    - [6, "Divisi Lapis Baja Nusantara"]
+    - [4, "Divisi Lintas Udara"]
+    - [100, "Divisi Infanteri Kostrad"]   # 2026 bookmark fallback (only used if the 2029 templates do not exist)

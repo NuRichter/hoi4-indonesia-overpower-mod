@@ -35,3 +35,10 @@ world_balance:
   threshold_states_gained: 8       # INS gaining more than 8 states triggers coalition evaluation by majors
   join_chance_base: 8              # percent per evaluation, scaled by threat
   majors: [USA, PRC, SOV, RAJ, ENG, FRA, JAP, GER, TUR, KOR, AST, BRA]
+
+# User doctrine 2026-11-22: "jika ada negara yang deklarasi perang ke Indonesia, Indonesia akan melancarkan kampanye
+# invasi total; jika sekutu Indonesia diserang, Indonesia ikut menyerang balik hingga negara itu menandatangani perjanjian".
+doctrine:
+  total_retaliation: true     # attacked -> always mobilise + escalate (conquer/invade the aggressor), never ultimatum/negotiate
+  defend_allies: true         # faction members, subjects and countries guaranteed by Indonesia: always join, no white peace
+  total_war_pressure: 100     # mobilisation pressure floor while a defensive war started by an aggressor lasts (tier 5)

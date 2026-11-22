@@ -3,9 +3,9 @@
 guiTypes = {
 	containerWindowType = {
 		name = "p29_stats_window"
-		orientation = UPPER_RIGHT
-		position = { x = -540 y = 70 }
-		size = { width = 530 height = 314 }
+		orientation = LOWER_LEFT
+		position = { x = 8 y = -342 }
+		size = { width = 530 height = 334 }
 		moveable = yes
 		background = { name = "p29_stats_bg" quadTextureSprite = "GFX_tiled_generic_bg_1" }
 		instantTextBoxType = {
@@ -445,6 +445,15 @@ guiTypes = {
 			position = { x = 10 y = 278 }
 			font = "hoi_16mbs"
 			text = "P29_STATS_INS_L5"
+			maxWidth = 510
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "p29_stats_ins_6"
+			position = { x = 10 y = 298 }
+			font = "hoi_16mbs"
+			text = "P29_STATS_INS_L6"
 			maxWidth = 510
 			maxHeight = 20
 			format = left

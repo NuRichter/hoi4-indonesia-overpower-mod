@@ -1,0 +1,859 @@
+kind,key,artwork,text
+equipment_icon,amphibious_mechanized_equipment,no sprite,modern
+equipment_icon,amphibious_mechanized_equipment_1,no sprite,modern
+equipment_icon,amphibious_mechanized_equipment_2,no sprite,modern
+equipment_icon,amphibious_tank_chassis,VANILLA,modern
+equipment_icon,amphibious_tank_chassis_1,no sprite,modern
+equipment_icon,amphibious_tank_equipment_1,no sprite,modern
+equipment_icon,amphibious_tank_equipment_2,no sprite,modern
+equipment_icon,anti_air_equipment,no sprite,modern
+equipment_icon,anti_air_equipment_1,no sprite,modern
+equipment_icon,anti_air_equipment_2,no sprite,modern
+equipment_icon,anti_air_equipment_3,no sprite,modern
+equipment_icon,anti_tank_equipment,no sprite,modern
+equipment_icon,anti_tank_equipment_1,no sprite,modern
+equipment_icon,anti_tank_equipment_2,no sprite,modern
+equipment_icon,anti_tank_equipment_3,no sprite,modern
+equipment_icon,armored_car_at_equipment,no sprite,modern
+equipment_icon,armored_car_equipment,no sprite,modern
+equipment_icon,armored_car_equipment_1,no sprite,modern
+equipment_icon,armored_car_equipment_2,no sprite,modern
+equipment_icon,armored_support_vehicle,no sprite,modern
+equipment_icon,armored_support_vehicle_1,no sprite,modern
+equipment_icon,artillery_equipment,no sprite,modern
+equipment_icon,artillery_equipment_1,no sprite,modern
+equipment_icon,artillery_equipment_2,no sprite,modern
+equipment_icon,artillery_equipment_3,no sprite,modern
+equipment_icon,ballistic_missile_equipment,no sprite,vanilla text
+equipment_icon,ballistic_missile_equipment_1,VANILLA,modern
+equipment_icon,ballistic_missile_equipment_2,VANILLA,modern
+equipment_icon,ballistic_missile_equipment_3,VANILLA,vanilla text
+equipment_icon,battle_cruiser_1,no sprite,modern
+equipment_icon,battle_cruiser_2,no sprite,modern
+equipment_icon,battleship_1,no sprite,modern
+equipment_icon,battleship_2,no sprite,modern
+equipment_icon,battleship_3,no sprite,modern
+equipment_icon,battleship_4,no sprite,modern
+equipment_icon,carrier_1,no sprite,modern
+equipment_icon,carrier_2,no sprite,modern
+equipment_icon,carrier_3,no sprite,modern
+equipment_icon,carrier_4,no sprite,modern
+equipment_icon,convoy,VANILLA,vanilla text
+equipment_icon,convoy_1,no sprite,vanilla text
+equipment_icon,cruiser_submarine,no sprite,vanilla text
+equipment_icon,cv_fighter_equipment_0,no sprite,modern
+equipment_icon,cv_fighter_equipment_1,no sprite,modern
+equipment_icon,cv_fighter_equipment_2,no sprite,modern
+equipment_icon,cv_fighter_equipment_3,no sprite,modern
+equipment_icon,cv_nav_bomber_equipment_1,no sprite,modern
+equipment_icon,cv_nav_bomber_equipment_2,no sprite,modern
+equipment_icon,cv_nav_bomber_equipment_3,no sprite,modern
+equipment_icon,cv_small_plane_airframe,no sprite,vanilla text
+equipment_icon,cv_small_plane_airframe_0,no sprite,modern
+equipment_icon,cv_small_plane_airframe_1,no sprite,modern
+equipment_icon,cv_small_plane_airframe_2,no sprite,modern
+equipment_icon,cv_small_plane_airframe_3,no sprite,modern
+equipment_icon,cv_small_plane_airframe_4,no sprite,modern
+equipment_icon,cv_small_plane_cas_airframe,no sprite,vanilla text
+equipment_icon,cv_small_plane_naval_bomber_airframe,no sprite,vanilla text
+equipment_icon,cv_small_plane_suicide_airframe,no sprite,modern
+equipment_icon,destroyer_1,no sprite,modern
+equipment_icon,destroyer_2,no sprite,modern
+equipment_icon,destroyer_3,no sprite,modern
+equipment_icon,destroyer_4,no sprite,modern
+equipment_icon,escort_carrier,no sprite,modern
+equipment_icon,explosive_ammo_equipment,VANILLA,vanilla text
+equipment_icon,explosive_ammo_equipment_1,no sprite,vanilla text
+equipment_icon,fighter_equipment_0,no sprite,modern
+equipment_icon,fighter_equipment_1,no sprite,modern
+equipment_icon,fighter_equipment_2,no sprite,modern
+equipment_icon,fighter_equipment_3,no sprite,modern
+equipment_icon,fleet_submarine,no sprite,vanilla text
+equipment_icon,floating_harbor_equipment,VANILLA,vanilla text
+equipment_icon,floating_harbor_equipment_1,VANILLA,vanilla text
+equipment_icon,guided_missile_equipment,no sprite,vanilla text
+equipment_icon,guided_missile_equipment_1,VANILLA,modern
+equipment_icon,guided_missile_equipment_2,VANILLA,modern
+equipment_icon,guided_missile_equipment_3,VANILLA,modern
+equipment_icon,gw_armored_car_equipment,no sprite,modern
+equipment_icon,gw_tank_equipment,no sprite,modern
+equipment_icon,heavy_cruiser_1,no sprite,modern
+equipment_icon,heavy_cruiser_2,no sprite,modern
+equipment_icon,heavy_cruiser_3,no sprite,modern
+equipment_icon,heavy_cruiser_4,no sprite,modern
+equipment_icon,heavy_fighter_equipment_1,no sprite,modern
+equipment_icon,heavy_fighter_equipment_2,no sprite,modern
+equipment_icon,heavy_fighter_equipment_3,no sprite,modern
+equipment_icon,heavy_tank_aa_chassis,no sprite,modern
+equipment_icon,heavy_tank_aa_equipment_1,no sprite,modern
+equipment_icon,heavy_tank_aa_equipment_2,no sprite,modern
+equipment_icon,heavy_tank_aa_equipment_3,no sprite,modern
+equipment_icon,heavy_tank_amphibious_chassis,no sprite,modern
+equipment_icon,heavy_tank_artillery_chassis,no sprite,modern
+equipment_icon,heavy_tank_artillery_equipment_1,no sprite,modern
+equipment_icon,heavy_tank_artillery_equipment_2,no sprite,modern
+equipment_icon,heavy_tank_artillery_equipment_3,no sprite,modern
+equipment_icon,heavy_tank_chassis,no sprite,modern
+equipment_icon,heavy_tank_chassis_0,VANILLA,modern
+equipment_icon,heavy_tank_chassis_1,no sprite,modern
+equipment_icon,heavy_tank_chassis_2,no sprite,modern
+equipment_icon,heavy_tank_chassis_3,no sprite,modern
+equipment_icon,heavy_tank_destroyer_chassis,no sprite,modern
+equipment_icon,heavy_tank_destroyer_equipment_1,no sprite,modern
+equipment_icon,heavy_tank_destroyer_equipment_2,no sprite,modern
+equipment_icon,heavy_tank_destroyer_equipment_3,no sprite,modern
+equipment_icon,heavy_tank_equipment_1,no sprite,modern
+equipment_icon,heavy_tank_equipment_2,no sprite,modern
+equipment_icon,heavy_tank_equipment_3,no sprite,modern
+equipment_icon,heavy_tank_flame_chassis,no sprite,modern
+equipment_icon,helicopter_equipment,VANILLA,modern
+equipment_icon,helicopter_equipment_1,no sprite,modern
+equipment_icon,infantry_equipment,no sprite,modern
+equipment_icon,infantry_equipment_0,no sprite,modern
+equipment_icon,infantry_equipment_1,no sprite,modern
+equipment_icon,infantry_equipment_2,no sprite,modern
+equipment_icon,infantry_equipment_3,no sprite,modern
+equipment_icon,jet_fighter_equipment,no sprite,modern
+equipment_icon,jet_fighter_equipment_1,no sprite,modern
+equipment_icon,jet_fighter_equipment_2,no sprite,modern
+equipment_icon,jet_strat_bomber_equipment,no sprite,modern
+equipment_icon,jet_strat_bomber_equipment_1,no sprite,modern
+equipment_icon,jet_tac_bomber_equipment,no sprite,modern
+equipment_icon,jet_tac_bomber_equipment_1,no sprite,modern
+equipment_icon,jet_tac_bomber_equipment_2,no sprite,modern
+equipment_icon,land_cruiser_chassis,VANILLA,modern
+equipment_icon,land_cruiser_chassis_1,no sprite,modern
+equipment_icon,land_cruiser_equipment_1,no sprite,modern
+equipment_icon,large_plane_airframe,no sprite,vanilla text
+equipment_icon,large_plane_airframe_0,no sprite,modern
+equipment_icon,large_plane_airframe_1,no sprite,modern
+equipment_icon,large_plane_airframe_2,no sprite,modern
+equipment_icon,large_plane_airframe_3,no sprite,modern
+equipment_icon,large_plane_airframe_4,no sprite,modern
+equipment_icon,large_plane_maritime_patrol_plane_airframe,no sprite,modern
+equipment_icon,light_cruiser_1,no sprite,modern
+equipment_icon,light_cruiser_2,no sprite,modern
+equipment_icon,light_cruiser_3,no sprite,modern
+equipment_icon,light_cruiser_4,no sprite,modern
+equipment_icon,light_tank_aa_chassis,no sprite,modern
+equipment_icon,light_tank_aa_equipment_1,no sprite,modern
+equipment_icon,light_tank_aa_equipment_2,no sprite,modern
+equipment_icon,light_tank_aa_equipment_3,no sprite,modern
+equipment_icon,light_tank_amphibious_chassis,no sprite,modern
+equipment_icon,light_tank_artillery_chassis,no sprite,modern
+equipment_icon,light_tank_artillery_equipment_1,no sprite,modern
+equipment_icon,light_tank_artillery_equipment_2,no sprite,modern
+equipment_icon,light_tank_artillery_equipment_3,no sprite,modern
+equipment_icon,light_tank_chassis,no sprite,modern
+equipment_icon,light_tank_chassis_0,VANILLA,modern
+equipment_icon,light_tank_chassis_1,no sprite,modern
+equipment_icon,light_tank_chassis_2,no sprite,modern
+equipment_icon,light_tank_chassis_3,no sprite,modern
+equipment_icon,light_tank_destroyer_chassis,no sprite,modern
+equipment_icon,light_tank_destroyer_equipment_1,no sprite,modern
+equipment_icon,light_tank_destroyer_equipment_2,no sprite,modern
+equipment_icon,light_tank_destroyer_equipment_3,no sprite,modern
+equipment_icon,light_tank_equipment_1,no sprite,modern
+equipment_icon,light_tank_equipment_2,no sprite,modern
+equipment_icon,light_tank_equipment_3,no sprite,modern
+equipment_icon,light_tank_flame_chassis,no sprite,modern
+equipment_icon,mechanized_equipment,no sprite,modern
+equipment_icon,mechanized_equipment_1,no sprite,modern
+equipment_icon,mechanized_equipment_2,no sprite,modern
+equipment_icon,mechanized_equipment_3,no sprite,modern
+equipment_icon,medium_plane_airframe,no sprite,vanilla text
+equipment_icon,medium_plane_airframe_0,no sprite,modern
+equipment_icon,medium_plane_airframe_1,no sprite,modern
+equipment_icon,medium_plane_airframe_2,no sprite,modern
+equipment_icon,medium_plane_airframe_3,no sprite,modern
+equipment_icon,medium_plane_airframe_4,no sprite,modern
+equipment_icon,medium_plane_fighter_airframe,no sprite,vanilla text
+equipment_icon,medium_plane_scout_plane_airframe,no sprite,vanilla text
+equipment_icon,medium_tank_aa_chassis,no sprite,modern
+equipment_icon,medium_tank_aa_equipment_1,no sprite,modern
+equipment_icon,medium_tank_aa_equipment_2,no sprite,modern
+equipment_icon,medium_tank_aa_equipment_3,no sprite,modern
+equipment_icon,medium_tank_amphibious_chassis,no sprite,modern
+equipment_icon,medium_tank_artillery_chassis,no sprite,modern
+equipment_icon,medium_tank_artillery_equipment_1,no sprite,modern
+equipment_icon,medium_tank_artillery_equipment_2,no sprite,modern
+equipment_icon,medium_tank_artillery_equipment_3,no sprite,modern
+equipment_icon,medium_tank_chassis,no sprite,modern
+equipment_icon,medium_tank_chassis_0,VANILLA,modern
+equipment_icon,medium_tank_chassis_1,no sprite,modern
+equipment_icon,medium_tank_chassis_2,no sprite,modern
+equipment_icon,medium_tank_chassis_3,no sprite,modern
+equipment_icon,medium_tank_destroyer_chassis,no sprite,modern
+equipment_icon,medium_tank_destroyer_equipment_1,no sprite,modern
+equipment_icon,medium_tank_destroyer_equipment_2,no sprite,modern
+equipment_icon,medium_tank_destroyer_equipment_3,no sprite,modern
+equipment_icon,medium_tank_equipment_1,no sprite,modern
+equipment_icon,medium_tank_equipment_2,no sprite,modern
+equipment_icon,medium_tank_equipment_3,no sprite,modern
+equipment_icon,medium_tank_flame_chassis,no sprite,modern
+equipment_icon,mega_carrier,no sprite,vanilla text
+equipment_icon,midget_submarine,no sprite,vanilla text
+equipment_icon,modern_battleship,VANILLA,vanilla text
+equipment_icon,modern_carrier,VANILLA,vanilla text
+equipment_icon,modern_tank_aa_chassis,no sprite,modern
+equipment_icon,modern_tank_aa_equipment_1,no sprite,modern
+equipment_icon,modern_tank_artillery_chassis,no sprite,modern
+equipment_icon,modern_tank_artillery_equipment_1,no sprite,modern
+equipment_icon,modern_tank_chassis,no sprite,modern
+equipment_icon,modern_tank_chassis_1,no sprite,modern
+equipment_icon,modern_tank_destroyer_chassis,no sprite,modern
+equipment_icon,modern_tank_destroyer_equipment_1,no sprite,modern
+equipment_icon,modern_tank_equipment_1,no sprite,modern
+equipment_icon,mothership_equipment,VANILLA,vanilla text
+equipment_icon,mothership_equipment_0,no sprite,vanilla text
+equipment_icon,motorbike_equipment,no sprite,vanilla text
+equipment_icon,motorbike_equipment_1,VANILLA,vanilla text
+equipment_icon,motorized_equipment,no sprite,vanilla text
+equipment_icon,motorized_equipment_0,VANILLA,modern
+equipment_icon,motorized_equipment_1,VANILLA,vanilla text
+equipment_icon,motorized_rocket_equipment,no sprite,modern
+equipment_icon,motorized_rocket_equipment_1,no sprite,modern
+equipment_icon,nav_bomber_equipment_1,no sprite,modern
+equipment_icon,nav_bomber_equipment_2,no sprite,modern
+equipment_icon,nav_bomber_equipment_3,no sprite,modern
+equipment_icon,nuclear_missile_equipment,no sprite,modern
+equipment_icon,nuclear_missile_equipment_1,VANILLA,modern
+equipment_icon,nuclear_missile_equipment_2,VANILLA,modern
+equipment_icon,nuclear_missile_submarine,no sprite,modern
+equipment_icon,nuclear_submarine,no sprite,vanilla text
+equipment_icon,railway_gun_equipment,no sprite,modern
+equipment_icon,railway_gun_equipment_1,no sprite,modern
+equipment_icon,repair_ship_1,VANILLA,modern
+equipment_icon,repair_ship_2,VANILLA,modern
+equipment_icon,repair_ship_hull,no sprite,modern
+equipment_icon,rocket_artillery_equipment,no sprite,modern
+equipment_icon,rocket_artillery_equipment_1,no sprite,modern
+equipment_icon,rocket_artillery_equipment_2,no sprite,modern
+equipment_icon,rocket_interceptor_equipment,no sprite,modern
+equipment_icon,rocket_interceptor_equipment_1,VANILLA,modern
+equipment_icon,rocket_interceptor_equipment_2,VANILLA,modern
+equipment_icon,rocket_interceptor_equipment_3,VANILLA,modern
+equipment_icon,rocket_submarine,no sprite,modern
+equipment_icon,rocket_suicide_equipment_1,no sprite,vanilla text
+equipment_icon,sam_missile_equipment,VANILLA,modern
+equipment_icon,sam_missile_equipment_1,no sprite,modern
+equipment_icon,scout_plane_equipment_1,no sprite,modern
+equipment_icon,scout_plane_equipment_2,no sprite,modern
+equipment_icon,self_propelled_super_heavy_artillery_equipment,VANILLA,modern
+equipment_icon,self_propelled_super_heavy_artillery_equipment_1,no sprite,modern
+equipment_icon,ship_hull_carrier,no sprite,modern
+equipment_icon,ship_hull_carrier_1,no sprite,modern
+equipment_icon,ship_hull_carrier_2,no sprite,modern
+equipment_icon,ship_hull_carrier_3,no sprite,modern
+equipment_icon,ship_hull_carrier_conversion_bb,no sprite,modern
+equipment_icon,ship_hull_carrier_conversion_ca,VANILLA,modern
+equipment_icon,ship_hull_carrier_modern,no sprite,modern
+equipment_icon,ship_hull_carrier_submarine,VANILLA,modern
+equipment_icon,ship_hull_cruiser,no sprite,modern
+equipment_icon,ship_hull_cruiser_1,VANILLA,modern
+equipment_icon,ship_hull_cruiser_2,VANILLA,modern
+equipment_icon,ship_hull_cruiser_3,VANILLA,modern
+equipment_icon,ship_hull_cruiser_4,VANILLA,modern
+equipment_icon,ship_hull_cruiser_coastal_defense_ship,VANILLA,modern
+equipment_icon,ship_hull_cruiser_modern_aa,no sprite,vanilla text
+equipment_icon,ship_hull_cruiser_panzerschiff,VANILLA,vanilla text
+equipment_icon,ship_hull_cruiser_submarine,no sprite,modern
+equipment_icon,ship_hull_escort_carrier,no sprite,modern
+equipment_icon,ship_hull_fleet_submarine,no sprite,modern
+equipment_icon,ship_hull_heavy,no sprite,modern
+equipment_icon,ship_hull_heavy_1,no sprite,modern
+equipment_icon,ship_hull_heavy_2,no sprite,modern
+equipment_icon,ship_hull_heavy_3,no sprite,modern
+equipment_icon,ship_hull_heavy_4,no sprite,modern
+equipment_icon,ship_hull_heavy_modern,no sprite,modern
+equipment_icon,ship_hull_light,no sprite,modern
+equipment_icon,ship_hull_light_1,no sprite,modern
+equipment_icon,ship_hull_light_2,no sprite,modern
+equipment_icon,ship_hull_light_3,no sprite,modern
+equipment_icon,ship_hull_light_4,no sprite,modern
+equipment_icon,ship_hull_mega_carrier,no sprite,modern
+equipment_icon,ship_hull_midget_submarine,no sprite,modern
+equipment_icon,ship_hull_nuclear_submarine,no sprite,modern
+equipment_icon,ship_hull_pre_dreadnought,VANILLA,vanilla text
+equipment_icon,ship_hull_submarine,no sprite,modern
+equipment_icon,ship_hull_submarine_1,no sprite,modern
+equipment_icon,ship_hull_submarine_2,no sprite,modern
+equipment_icon,ship_hull_submarine_3,no sprite,modern
+equipment_icon,ship_hull_submarine_4,no sprite,modern
+equipment_icon,ship_hull_super_heavy_1,no sprite,modern
+equipment_icon,ship_hull_torpedo_cruiser,no sprite,modern
+equipment_icon,small_plane_airframe,no sprite,vanilla text
+equipment_icon,small_plane_airframe_0,no sprite,modern
+equipment_icon,small_plane_airframe_1,no sprite,modern
+equipment_icon,small_plane_airframe_2,no sprite,modern
+equipment_icon,small_plane_airframe_3,no sprite,modern
+equipment_icon,small_plane_airframe_4,no sprite,modern
+equipment_icon,small_plane_airframe_5,VANILLA,modern
+equipment_icon,small_plane_cas_airframe,no sprite,vanilla text
+equipment_icon,small_plane_naval_bomber_airframe,no sprite,vanilla text
+equipment_icon,small_plane_suicide_airframe,no sprite,vanilla text
+equipment_icon,strat_bomber_equipment_1,no sprite,modern
+equipment_icon,strat_bomber_equipment_2,no sprite,modern
+equipment_icon,strat_bomber_equipment_3,no sprite,modern
+equipment_icon,strat_bomber_intercontinental_equipment,VANILLA,modern
+equipment_icon,strat_bomber_intercontinental_equipment_1,no sprite,modern
+equipment_icon,submarine_1,no sprite,modern
+equipment_icon,submarine_2,no sprite,modern
+equipment_icon,submarine_3,no sprite,modern
+equipment_icon,submarine_4,no sprite,modern
+equipment_icon,super_heavy_artillery_equipment,VANILLA,modern
+equipment_icon,super_heavy_artillery_equipment_1,no sprite,modern
+equipment_icon,super_heavy_railway_gun_equipment,VANILLA,modern
+equipment_icon,super_heavy_railway_gun_equipment_1,no sprite,modern
+equipment_icon,super_heavy_tank_aa_chassis,no sprite,modern
+equipment_icon,super_heavy_tank_aa_equipment_1,no sprite,modern
+equipment_icon,super_heavy_tank_artillery_chassis,no sprite,modern
+equipment_icon,super_heavy_tank_artillery_equipment_1,no sprite,modern
+equipment_icon,super_heavy_tank_chassis,VANILLA,modern
+equipment_icon,super_heavy_tank_chassis_1,no sprite,modern
+equipment_icon,super_heavy_tank_destroyer_chassis,no sprite,modern
+equipment_icon,super_heavy_tank_destroyer_equipment_1,no sprite,modern
+equipment_icon,super_heavy_tank_equipment_1,no sprite,modern
+equipment_icon,supersonic_fighter_equipment_1,no sprite,vanilla text
+equipment_icon,support_equipment,no sprite,modern
+equipment_icon,support_equipment_1,no sprite,modern
+equipment_icon,support_ship_1,VANILLA,modern
+equipment_icon,support_ship_2,VANILLA,modern
+equipment_icon,support_ship_hull,no sprite,modern
+equipment_icon,tac_bomber_equipment_0,no sprite,modern
+equipment_icon,tac_bomber_equipment_1,no sprite,modern
+equipment_icon,tac_bomber_equipment_2,no sprite,modern
+equipment_icon,tac_bomber_equipment_3,no sprite,modern
+equipment_icon,torpedo_cruiser,no sprite,modern
+equipment_icon,train_equipment,VANILLA,modern
+equipment_icon,train_equipment_1,VANILLA,modern
+equipment_icon,train_equipment_2,VANILLA,modern
+equipment_icon,train_equipment_3,VANILLA,modern
+equipment_icon,transport_plane_equipment,VANILLA,modern
+equipment_icon,transport_plane_equipment_1,VANILLA,modern
+equipment_icon,transport_plane_equipment_2,VANILLA,modern
+equipment_icon,transport_plane_equipment_3,VANILLA,modern
+equipment_icon,values,no sprite,vanilla text
+technology_icon,aa_cannon_1,VANILLA,modern
+technology_icon,aa_cannon_2,VANILLA,modern
+technology_icon,aa_cannon_3,VANILLA,modern
+technology_icon,aa_hmg,VANILLA,modern
+technology_icon,aa_lmg,VANILLA,modern
+technology_icon,advanced_battleship,VANILLA,vanilla text
+technology_icon,advanced_carrier,VANILLA,vanilla text
+technology_icon,advanced_computing_machine,VANILLA,modern
+technology_icon,advanced_decryption,VANILLA,modern
+technology_icon,advanced_depth_charges,VANILLA,modern
+technology_icon,advanced_destroyer,VANILLA,vanilla text
+technology_icon,advanced_dp_light_battery,VANILLA,modern
+technology_icon,advanced_encryption,VANILLA,modern
+technology_icon,advanced_equipment_conversion,VANILLA,vanilla text
+technology_icon,advanced_fire_control_system,VANILLA,modern
+technology_icon,advanced_heavy_art,no sprite,vanilla text
+technology_icon,advanced_heavy_battery,VANILLA,modern
+technology_icon,advanced_heavy_cruiser,VANILLA,vanilla text
+technology_icon,advanced_heavy_spaa,no sprite,vanilla text
+technology_icon,advanced_heavy_tank,VANILLA,vanilla text
+technology_icon,advanced_heavy_tank_chassis,VANILLA,modern
+technology_icon,advanced_heavy_td,no sprite,vanilla text
+technology_icon,advanced_infantry_weapons,VANILLA,vanilla text
+technology_icon,advanced_infantry_weapons2,VANILLA,modern
+technology_icon,advanced_large_airframe,VANILLA,vanilla text
+technology_icon,advanced_light_art,no sprite,vanilla text
+technology_icon,advanced_light_battery,VANILLA,modern
+technology_icon,advanced_light_cruiser,VANILLA,vanilla text
+technology_icon,advanced_light_spaa,no sprite,vanilla text
+technology_icon,advanced_light_tank,VANILLA,vanilla text
+technology_icon,advanced_light_tank_chassis,VANILLA,modern
+technology_icon,advanced_light_td,no sprite,vanilla text
+technology_icon,advanced_machine_tools,VANILLA,modern
+technology_icon,advanced_medium_airframe,VANILLA,vanilla text
+technology_icon,advanced_medium_art,no sprite,vanilla text
+technology_icon,advanced_medium_spaa,no sprite,vanilla text
+technology_icon,advanced_medium_tank,VANILLA,vanilla text
+technology_icon,advanced_medium_tank_chassis,VANILLA,modern
+technology_icon,advanced_medium_td,no sprite,vanilla text
+technology_icon,advanced_modern_tank_turret_tech,no sprite,vanilla text
+technology_icon,advanced_naval_mines,VANILLA,modern
+technology_icon,advanced_oil_processing,VANILLA,modern
+technology_icon,advanced_radio,VANILLA,modern
+technology_icon,advanced_rocket_engines,VANILLA,modern
+technology_icon,advanced_rubber_processing,VANILLA,modern
+technology_icon,advanced_ship_hull_carrier,VANILLA,vanilla text
+technology_icon,advanced_ship_hull_cruiser,VANILLA,vanilla text
+technology_icon,advanced_ship_hull_heavy,VANILLA,vanilla text
+technology_icon,advanced_ship_hull_light,VANILLA,vanilla text
+technology_icon,advanced_ship_hull_submarine,VANILLA,vanilla text
+technology_icon,advanced_ship_torpedo_launcher,VANILLA,modern
+technology_icon,advanced_small_airframe,VANILLA,vanilla text
+technology_icon,advanced_sonar,VANILLA,modern
+technology_icon,advanced_special_forces,VANILLA,modern
+technology_icon,advanced_submarine,VANILLA,vanilla text
+technology_icon,aerial_hangars,VANILLA,vanilla text
+technology_icon,air_torpedoe_1,VANILLA,modern
+technology_icon,air_torpedoe_2,VANILLA,modern
+technology_icon,air_torpedoe_3,VANILLA,modern
+technology_icon,aircraft_construction,VANILLA,modern
+technology_icon,airdrop_mines,VANILLA,vanilla text
+technology_icon,airdrop_mines_bba,VANILLA,vanilla text
+technology_icon,airsweep_mines,VANILLA,vanilla text
+technology_icon,airsweep_mines_bba,VANILLA,vanilla text
+technology_icon,amphibious_drive,VANILLA,modern
+technology_icon,amphibious_mechanized_infantry,VANILLA,modern
+technology_icon,amphibious_mechanized_infantry_2,VANILLA,modern
+technology_icon,amphibious_tank,VANILLA,modern
+technology_icon,amphibious_tank_2,VANILLA,modern
+technology_icon,amphibious_tank_chassis,VANILLA,modern
+technology_icon,antiair1,VANILLA,modern
+technology_icon,antiair2,VANILLA,modern
+technology_icon,antiair3,VANILLA,modern
+technology_icon,antiair4,VANILLA,modern
+technology_icon,antiair5,VANILLA,modern
+technology_icon,antitank1,VANILLA,modern
+technology_icon,antitank2,VANILLA,modern
+technology_icon,antitank3,VANILLA,modern
+technology_icon,antitank4,VANILLA,modern
+technology_icon,antitank5,VANILLA,modern
+technology_icon,armor_piercing_bombs,VANILLA,modern
+technology_icon,armor_tech_1,VANILLA,modern
+technology_icon,armor_tech_2,VANILLA,modern
+technology_icon,armor_tech_3,VANILLA,modern
+technology_icon,armor_tech_4,VANILLA,modern
+technology_icon,armored_car1,VANILLA,vanilla text
+technology_icon,armored_car2,VANILLA,vanilla text
+technology_icon,armored_car3,VANILLA,vanilla text
+technology_icon,armored_car_at_upgrade,no sprite,vanilla text
+technology_icon,armored_train,VANILLA,vanilla text
+technology_icon,artillery1,VANILLA,modern
+technology_icon,artillery2,VANILLA,modern
+technology_icon,artillery3,VANILLA,modern
+technology_icon,artillery4,VANILLA,modern
+technology_icon,artillery5,VANILLA,modern
+technology_icon,assembly_line_production,VANILLA,modern
+technology_icon,atomic_research,VANILLA,modern
+technology_icon,basic_battery,VANILLA,modern
+technology_icon,basic_battlecruiser,VANILLA,vanilla text
+technology_icon,basic_battleship,VANILLA,vanilla text
+technology_icon,basic_carrier,VANILLA,modern
+technology_icon,basic_cruiser_armor_scheme,VANILLA,modern
+technology_icon,basic_decryption,VANILLA,modern
+technology_icon,basic_depth_charges,VANILLA,modern
+technology_icon,basic_destroyer,VANILLA,vanilla text
+technology_icon,basic_dp_light_battery,VANILLA,modern
+technology_icon,basic_encryption,VANILLA,modern
+technology_icon,basic_fire_control_system,VANILLA,modern
+technology_icon,basic_fortification_tech,VANILLA,modern
+technology_icon,basic_heavy_armor_scheme,VANILLA,modern
+technology_icon,basic_heavy_art,no sprite,vanilla text
+technology_icon,basic_heavy_battery,VANILLA,modern
+technology_icon,basic_heavy_cruiser,VANILLA,modern
+technology_icon,basic_heavy_shell,VANILLA,modern
+technology_icon,basic_heavy_spaa,no sprite,vanilla text
+technology_icon,basic_heavy_tank,VANILLA,vanilla text
+technology_icon,basic_heavy_tank_chassis,VANILLA,modern
+technology_icon,basic_heavy_td,no sprite,vanilla text
+technology_icon,basic_large_airframe,VANILLA,vanilla text
+technology_icon,basic_light_art,no sprite,vanilla text
+technology_icon,basic_light_battery,VANILLA,modern
+technology_icon,basic_light_cruiser,VANILLA,vanilla text
+technology_icon,basic_light_shell,VANILLA,modern
+technology_icon,basic_light_spaa,no sprite,vanilla text
+technology_icon,basic_light_tank,VANILLA,vanilla text
+technology_icon,basic_light_tank_chassis,VANILLA,modern
+technology_icon,basic_light_td,no sprite,vanilla text
+technology_icon,basic_machine_tools,VANILLA,modern
+technology_icon,basic_medium_airframe,VANILLA,vanilla text
+technology_icon,basic_medium_art,no sprite,vanilla text
+technology_icon,basic_medium_spaa,no sprite,vanilla text
+technology_icon,basic_medium_tank,VANILLA,vanilla text
+technology_icon,basic_medium_tank_chassis,VANILLA,modern
+technology_icon,basic_medium_td,no sprite,vanilla text
+technology_icon,basic_naval_mines,VANILLA,modern
+technology_icon,basic_ship_hull_carrier,VANILLA,modern
+technology_icon,basic_ship_hull_cruiser,VANILLA,modern
+technology_icon,basic_ship_hull_heavy,VANILLA,modern
+technology_icon,basic_ship_hull_light,VANILLA,vanilla text
+technology_icon,basic_ship_hull_submarine,VANILLA,vanilla text
+technology_icon,basic_small_airframe,VANILLA,vanilla text
+technology_icon,basic_submarine,VANILLA,vanilla text
+technology_icon,basic_submarine_snorkel,VANILLA,modern
+technology_icon,basic_torpedo,VANILLA,modern
+technology_icon,basic_train,VANILLA,vanilla text
+technology_icon,bba_early_transport_plane,VANILLA,vanilla text
+technology_icon,bba_improved_transport_plane,VANILLA,vanilla text
+technology_icon,bba_strategic_airlifter,VANILLA,vanilla text
+technology_icon,bicycle_infantry,no sprite,vanilla text
+technology_icon,blackshirt_assault_battalion_tech,no sprite,vanilla text
+technology_icon,camelry,no sprite,vanilla text
+technology_icon,camicie_nere_security_militias,no sprite,vanilla text
+technology_icon,cavity_magnatron,VANILLA,vanilla text
+technology_icon,centimetric_radar,VANILLA,modern
+technology_icon,coastal_defense_ships,no sprite,modern
+technology_icon,coastal_fort_tech_1,VANILLA,modern
+technology_icon,coastal_fort_tech_2,VANILLA,modern
+technology_icon,commercial_nuclear_reactor_tech,no sprite,vanilla text
+technology_icon,computing_machine,VANILLA,modern
+technology_icon,concentrated_industry,VANILLA,modern
+technology_icon,concentrated_industry2,VANILLA,modern
+technology_icon,concentrated_industry3,VANILLA,modern
+technology_icon,concentrated_industry4,VANILLA,modern
+technology_icon,concentrated_industry5,VANILLA,modern
+technology_icon,construction1,VANILLA,modern
+technology_icon,construction2,VANILLA,modern
+technology_icon,construction3,VANILLA,modern
+technology_icon,construction4,VANILLA,modern
+technology_icon,construction5,VANILLA,modern
+technology_icon,cruiser_submarines,no sprite,modern
+technology_icon,cv_early_fighter,no sprite,vanilla text
+technology_icon,cv_fighter1,no sprite,vanilla text
+technology_icon,cv_fighter2,no sprite,vanilla text
+technology_icon,cv_fighter3,no sprite,vanilla text
+technology_icon,cv_naval_bomber1,no sprite,vanilla text
+technology_icon,cv_naval_bomber2,no sprite,vanilla text
+technology_icon,cv_naval_bomber3,no sprite,vanilla text
+technology_icon,damage_control_1,VANILLA,vanilla text
+technology_icon,damage_control_2,VANILLA,vanilla text
+technology_icon,damage_control_3,VANILLA,vanilla text
+technology_icon,degaussing,VANILLA,vanilla text
+technology_icon,desert_training_tech,no sprite,modern
+technology_icon,dispersed_industry,VANILLA,modern
+technology_icon,dispersed_industry2,VANILLA,modern
+technology_icon,dispersed_industry3,VANILLA,modern
+technology_icon,dispersed_industry4,VANILLA,modern
+technology_icon,dispersed_industry5,VANILLA,modern
+technology_icon,early_battlecruiser,VANILLA,vanilla text
+technology_icon,early_battleship,VANILLA,vanilla text
+technology_icon,early_bomber,VANILLA,vanilla text
+technology_icon,early_bombs,VANILLA,modern
+technology_icon,early_carrier,VANILLA,modern
+technology_icon,early_destroyer,VANILLA,vanilla text
+technology_icon,early_fighter,VANILLA,vanilla text
+technology_icon,early_heavy_cruiser,VANILLA,vanilla text
+technology_icon,early_light_cruiser,VANILLA,vanilla text
+technology_icon,early_ship_hull_cruiser,VANILLA,vanilla text
+technology_icon,early_ship_hull_heavy,VANILLA,vanilla text
+technology_icon,early_ship_hull_light,VANILLA,vanilla text
+technology_icon,early_ship_hull_submarine,VANILLA,vanilla text
+technology_icon,early_submarine,VANILLA,vanilla text
+technology_icon,early_transport_plane,VANILLA,vanilla text
+technology_icon,electronic_mechanical_engineering,VANILLA,modern
+technology_icon,elephantry,no sprite,vanilla text
+technology_icon,elite_forces,VANILLA,modern
+technology_icon,engine_tech_1,VANILLA,modern
+technology_icon,engine_tech_2,VANILLA,modern
+technology_icon,engine_tech_3,VANILLA,modern
+technology_icon,engine_tech_4,VANILLA,modern
+technology_icon,engines_1,VANILLA,modern
+technology_icon,engines_2,VANILLA,modern
+technology_icon,engines_3,VANILLA,modern
+technology_icon,engines_4,VANILLA,modern
+technology_icon,excavation1,VANILLA,modern
+technology_icon,excavation2,VANILLA,modern
+technology_icon,excavation3,VANILLA,modern
+technology_icon,excavation4,VANILLA,modern
+technology_icon,excavation5,VANILLA,modern
+technology_icon,experimental_rockets,VANILLA,modern
+technology_icon,extreme_environment_training,VANILLA,modern
+technology_icon,fighter1,VANILLA,vanilla text
+technology_icon,fighter2,VANILLA,vanilla text
+technology_icon,fighter3,VANILLA,vanilla text
+technology_icon,fire_control_methods_1,VANILLA,vanilla text
+technology_icon,fire_control_methods_2,VANILLA,vanilla text
+technology_icon,fire_control_methods_3,VANILLA,modern
+technology_icon,fleet_submarines,no sprite,modern
+technology_icon,flexible_line,VANILLA,vanilla text
+technology_icon,fuel_refining,VANILLA,modern
+technology_icon,fuel_refining2,VANILLA,modern
+technology_icon,fuel_refining3,VANILLA,modern
+technology_icon,fuel_refining4,VANILLA,modern
+technology_icon,fuel_refining5,VANILLA,modern
+technology_icon,fuel_silos,VANILLA,modern
+technology_icon,gw_artillery,VANILLA,vanilla text
+technology_icon,gwtank,VANILLA,modern
+technology_icon,gwtank_chassis,VANILLA,modern
+technology_icon,heavy_battleship,VANILLA,vanilla text
+technology_icon,heavy_battleship2,VANILLA,modern
+technology_icon,heavy_bombs,VANILLA,modern
+technology_icon,heavy_fighter1,VANILLA,vanilla text
+technology_icon,heavy_fighter2,VANILLA,vanilla text
+technology_icon,heavy_fighter3,VANILLA,vanilla text
+technology_icon,hills_training_tech,no sprite,modern
+technology_icon,homing_torpedo,VANILLA,modern
+technology_icon,improved_battleship,VANILLA,vanilla text
+technology_icon,improved_carrier,VANILLA,vanilla text
+technology_icon,improved_computing_machine,VANILLA,modern
+technology_icon,improved_decryption,VANILLA,modern
+technology_icon,improved_depth_charges,VANILLA,modern
+technology_icon,improved_destroyer,VANILLA,modern
+technology_icon,improved_dp_light_battery,VANILLA,modern
+technology_icon,improved_encryption,VANILLA,modern
+technology_icon,improved_equipment_conversion,VANILLA,vanilla text
+technology_icon,improved_fire_control_system,VANILLA,modern
+technology_icon,improved_heavy_armor_scheme,VANILLA,modern
+technology_icon,improved_heavy_art,no sprite,vanilla text
+technology_icon,improved_heavy_battery,VANILLA,modern
+technology_icon,improved_heavy_cruiser,VANILLA,vanilla text
+technology_icon,improved_heavy_shell,VANILLA,modern
+technology_icon,improved_heavy_spaa,no sprite,vanilla text
+technology_icon,improved_heavy_tank,VANILLA,vanilla text
+technology_icon,improved_heavy_tank_chassis,VANILLA,modern
+technology_icon,improved_heavy_td,no sprite,vanilla text
+technology_icon,improved_infantry_weapons,VANILLA,vanilla text
+technology_icon,improved_infantry_weapons_2,VANILLA,modern
+technology_icon,improved_large_airframe,VANILLA,vanilla text
+technology_icon,improved_light_art,no sprite,vanilla text
+technology_icon,improved_light_battery,VANILLA,modern
+technology_icon,improved_light_cruiser,VANILLA,vanilla text
+technology_icon,improved_light_shell,VANILLA,modern
+technology_icon,improved_light_spaa,no sprite,vanilla text
+technology_icon,improved_light_tank,VANILLA,vanilla text
+technology_icon,improved_light_tank_chassis,VANILLA,modern
+technology_icon,improved_light_td,no sprite,vanilla text
+technology_icon,improved_machine_tools,VANILLA,modern
+technology_icon,improved_medium_airframe,VANILLA,vanilla text
+technology_icon,improved_medium_art,no sprite,vanilla text
+technology_icon,improved_medium_spaa,no sprite,vanilla text
+technology_icon,improved_medium_tank,VANILLA,vanilla text
+technology_icon,improved_medium_tank_chassis,VANILLA,modern
+technology_icon,improved_medium_td,no sprite,vanilla text
+technology_icon,improved_naval_mines,VANILLA,modern
+technology_icon,improved_oil_processing,VANILLA,modern
+technology_icon,improved_radio,VANILLA,modern
+technology_icon,improved_rocket_engines,VANILLA,modern
+technology_icon,improved_rubber_processing,VANILLA,modern
+technology_icon,improved_ship_hull_carrier,VANILLA,modern
+technology_icon,improved_ship_hull_cruiser,VANILLA,vanilla text
+technology_icon,improved_ship_hull_heavy,VANILLA,vanilla text
+technology_icon,improved_ship_hull_light,VANILLA,vanilla text
+technology_icon,improved_ship_hull_submarine,VANILLA,vanilla text
+technology_icon,improved_ship_torpedo_launcher,VANILLA,modern
+technology_icon,improved_small_airframe,VANILLA,vanilla text
+technology_icon,improved_sonar,VANILLA,modern
+technology_icon,improved_special_forces,VANILLA,modern
+technology_icon,improved_submarine,VANILLA,vanilla text
+technology_icon,improved_submarine_mine_laying,VANILLA,modern
+technology_icon,improved_submarine_snorkel,VANILLA,modern
+technology_icon,improved_transport_plane,VANILLA,vanilla text
+technology_icon,infantry_at,VANILLA,modern
+technology_icon,infantry_at2,VANILLA,modern
+technology_icon,infantry_weapons,VANILLA,modern
+technology_icon,infantry_weapons1,VANILLA,vanilla text
+technology_icon,infantry_weapons2,VANILLA,modern
+technology_icon,interwar_antiair,VANILLA,modern
+technology_icon,interwar_antitank,VANILLA,vanilla text
+technology_icon,interwar_artillery,VANILLA,modern
+technology_icon,isotope_separation_centrifugal,no sprite,vanilla text
+technology_icon,iw_large_airframe,VANILLA,vanilla text
+technology_icon,iw_medium_airframe,VANILLA,vanilla text
+technology_icon,iw_small_airframe,VANILLA,vanilla text
+technology_icon,jet_engines,VANILLA,modern
+technology_icon,jet_fighter1,VANILLA,vanilla text
+technology_icon,jet_fighter2,VANILLA,vanilla text
+technology_icon,jet_strategic_bomber1,VANILLA,vanilla text
+technology_icon,jet_tactical_bomber1,VANILLA,vanilla text
+technology_icon,jet_tactical_bomber2,VANILLA,vanilla text
+technology_icon,jungle_heavy_tanks,no sprite,modern
+technology_icon,jungle_tanks,no sprite,vanilla text
+technology_icon,jungle_training_tech,no sprite,modern
+technology_icon,jungle_warfare,no sprite,vanilla text
+technology_icon,land_fort_tech_1,VANILLA,modern
+technology_icon,land_fort_tech_2,VANILLA,modern
+technology_icon,land_multi_charge_large_caliber_gun_tech,no sprite,vanilla text
+technology_icon,landing_craft,VANILLA,modern
+technology_icon,lar_decryption_bonus_tech,VANILLA,modern
+technology_icon,long_range_patrol_support_tech,no sprite,vanilla text
+technology_icon,lotta_svard_tech,no sprite,vanilla text
+technology_icon,magnetic_detonator,VANILLA,vanilla text
+technology_icon,main_battle_tank,VANILLA,vanilla text
+technology_icon,main_battle_tank_chassis,VANILLA,modern
+technology_icon,marines,VANILLA,modern
+technology_icon,marines2,VANILLA,modern
+technology_icon,marines3,VANILLA,modern
+technology_icon,mechanical_computing,VANILLA,modern
+technology_icon,mechanised_infantry,VANILLA,vanilla text
+technology_icon,mechanised_infantry2,VANILLA,vanilla text
+technology_icon,mechanised_infantry3,VANILLA,vanilla text
+technology_icon,midget_submarines,no sprite,modern
+technology_icon,miniature_fighters,VANILLA,vanilla text
+technology_icon,modern_art,no sprite,vanilla text
+technology_icon,modern_depth_charges,VANILLA,modern
+technology_icon,modern_large_airframe,VANILLA,vanilla text
+technology_icon,modern_medium_airframe,VANILLA,vanilla text
+technology_icon,modern_oil_processing,VANILLA,modern
+technology_icon,modern_rubber_processing,VANILLA,modern
+technology_icon,modern_ship_torpedo_launcher,VANILLA,modern
+technology_icon,modern_small_airframe,VANILLA,vanilla text
+technology_icon,modern_sonar,VANILLA,modern
+technology_icon,modern_spaa,no sprite,vanilla text
+technology_icon,modern_td,no sprite,vanilla text
+technology_icon,molotov_cocktails_tech,no sprite,vanilla text
+technology_icon,monopulse_radar,VANILLA,modern
+technology_icon,motorised_infantry,VANILLA,modern
+technology_icon,motorized_rocket_unit,VANILLA,modern
+technology_icon,mountain_defensive_training,no sprite,modern
+technology_icon,mountain_gun,no sprite,modern
+technology_icon,mountain_tanks,no sprite,vanilla text
+technology_icon,mountain_warfare,no sprite,modern
+technology_icon,mountain_warfare_militias_tech,no sprite,vanilla text
+technology_icon,mtg_landing_craft,VANILLA,modern
+technology_icon,mtg_tank_landing_craft,VANILLA,modern
+technology_icon,mtg_transport,VANILLA,modern
+technology_icon,naval_bomber1,VANILLA,modern
+technology_icon,naval_bomber2,VANILLA,modern
+technology_icon,naval_bomber3,VANILLA,modern
+technology_icon,night_vision,VANILLA,modern
+technology_icon,night_vision2,VANILLA,modern
+technology_icon,northern_territory_recon_support_tech,no sprite,vanilla text
+technology_icon,nuclear_reactor,VANILLA,modern
+technology_icon,nuclear_reactor_heavy_water,no sprite,modern
+technology_icon,nukes,VANILLA,modern
+technology_icon,oil_processing,VANILLA,modern
+technology_icon,panzerschiffe,no sprite,vanilla text
+technology_icon,paratroopers,VANILLA,modern
+technology_icon,paratroopers2,VANILLA,modern
+technology_icon,paratroopers3,VANILLA,modern
+technology_icon,penal_infantry,no sprite,vanilla text
+technology_icon,phased_array,VANILLA,vanilla text
+technology_icon,photo_reconnaisance,VANILLA,vanilla text
+technology_icon,pre_dreadnoughts,no sprite,vanilla text
+technology_icon,radio,VANILLA,modern
+technology_icon,radio_detection,VANILLA,modern
+technology_icon,railway_gun,VANILLA,vanilla text
+technology_icon,range_improvements,VANILLA,modern
+technology_icon,rangers_tech,VANILLA,modern
+technology_icon,rangers_tech2,VANILLA,modern
+technology_icon,rangers_tech3,VANILLA,modern
+technology_icon,reinforced_wings_mothership,VANILLA,vanilla text
+technology_icon,revolutionary_mass_assault,no sprite,vanilla text
+technology_icon,rocket_artillery,VANILLA,modern
+technology_icon,rocket_artillery2,VANILLA,modern
+technology_icon,rocket_artillery3,VANILLA,modern
+technology_icon,rocket_artillery4,VANILLA,modern
+technology_icon,rocket_engines,VANILLA,modern
+technology_icon,rubber_processing,VANILLA,modern
+technology_icon,sami_pathfinders_tech,no sprite,vanilla text
+technology_icon,scout_plane1,VANILLA,modern
+technology_icon,scout_plane2,VANILLA,modern
+technology_icon,ship_hull_super_heavy,VANILLA,vanilla text
+technology_icon,smoke_generator,VANILLA,vanilla text
+technology_icon,sonar,VANILLA,modern
+technology_icon,sp_advance_sabot_shells,no sprite,modern
+technology_icon,sp_aip_engine_advanced_tech,no sprite,modern
+technology_icon,sp_aip_engine_improved_tech,no sprite,modern
+technology_icon,sp_armored_advanced_flamethrower_tech,VANILLA,modern
+technology_icon,sp_armored_engineer_tech,VANILLA,modern
+technology_icon,sp_armored_lc_high_impact_obliterator_cannon_tech,VANILLA,modern
+technology_icon,sp_armored_lc_naval_engine_conversion_tech,VANILLA,modern
+technology_icon,sp_armored_lc_specialized_field_manuals_tech,VANILLA,vanilla text
+technology_icon,sp_armored_lc_transmission_improvements_tech,VANILLA,modern
+technology_icon,sp_armored_lc_weapon_fire_control_tech,VANILLA,vanilla text
+technology_icon,sp_armored_maintenance_tech,VANILLA,modern
+technology_icon,sp_armored_motorized_military_police_tech,VANILLA,modern
+technology_icon,sp_armored_signal_tech,VANILLA,modern
+technology_icon,sp_artillery_purpose_built_gun_motor_carriages_tech,VANILLA,modern
+technology_icon,sp_artillery_rocket_assisted_projectiles_tech,VANILLA,modern
+technology_icon,sp_centrifugal_jet_tech,VANILLA,modern
+technology_icon,sp_helicopter_artillery_observers_tech,VANILLA,modern
+technology_icon,sp_helicopter_med_evac_tech,VANILLA,modern
+technology_icon,sp_helicopter_transport_pods_tech,VANILLA,modern
+technology_icon,sp_ice_composite_runawayas,no sprite,vanilla text
+technology_icon,sp_improved_repair_ship,VANILLA,vanilla text
+technology_icon,sp_improved_support_ship,VANILLA,vanilla text
+technology_icon,sp_land_large_caliber_kinetic_energy_sabot_gd_tech,no sprite,vanilla text
+technology_icon,sp_land_large_caliber_kinetic_energy_sabot_no_gd_tech,no sprite,vanilla text
+technology_icon,sp_multi_product_supply_ships,no sprite,modern
+technology_icon,sp_naval_proximity_fuze_tech,no sprite,vanilla text
+technology_icon,sp_naval_repair_ships_pick_a,no sprite,vanilla text
+technology_icon,sp_naval_repair_ships_pick_b,no sprite,vanilla text
+technology_icon,sp_naval_repair_ships_pick_c,no sprite,vanilla text
+technology_icon,sp_naval_support_ships_pick_a,no sprite,vanilla text
+technology_icon,sp_naval_support_ships_pick_b,no sprite,vanilla text
+technology_icon,sp_naval_support_ships_pick_c,no sprite,vanilla text
+technology_icon,sp_naval_underway_replenishment_pick_a,no sprite,vanilla text
+technology_icon,sp_naval_underway_replenishment_pick_b,no sprite,vanilla text
+technology_icon,sp_refined_pykrete,no sprite,vanilla text
+technology_icon,sp_rockets_dual_chamber_rocket_engine_1,VANILLA,modern
+technology_icon,sp_rockets_dual_chamber_rocket_engine_2,VANILLA,modern
+technology_icon,sp_rockets_improved_guidance,VANILLA,modern
+technology_icon,sp_rockets_improved_rocket_bomber,VANILLA,vanilla text
+technology_icon,sp_rockets_rocket_bomber,VANILLA,vanilla text
+technology_icon,sp_shock_hardening_techniques,no sprite,vanilla text
+technology_icon,sp_standard_tenshioned_replenishment_alongside_method,no sprite,vanilla text
+technology_icon,sp_variable_time_fuze_shells,no sprite,vanilla text
+technology_icon,strategic_airlifter,VANILLA,vanilla text
+technology_icon,strategic_bomber1,VANILLA,vanilla text
+technology_icon,strategic_bomber2,VANILLA,vanilla text
+technology_icon,strategic_bomber3,VANILLA,vanilla text
+technology_icon,streamlined_line,VANILLA,vanilla text
+technology_icon,stronghold_network_tech,no sprite,vanilla text
+technology_icon,sturmtruppe_battalion_tech,no sprite,vanilla text
+technology_icon,submarine_mine_laying,VANILLA,modern
+technology_icon,suicide_charge,no sprite,vanilla text
+technology_icon,suicide_craft,VANILLA,vanilla text
+technology_icon,super_heavy_art,no sprite,vanilla text
+technology_icon,super_heavy_spaa,no sprite,vanilla text
+technology_icon,super_heavy_tank,VANILLA,vanilla text
+technology_icon,super_heavy_tank_chassis,VANILLA,modern
+technology_icon,super_heavy_td,no sprite,vanilla text
+technology_icon,supersonic_fighter1,VANILLA,modern
+technology_icon,supersonic_small_airframe,no sprite,vanilla text
+technology_icon,support_weapons,VANILLA,modern
+technology_icon,support_weapons2,VANILLA,modern
+technology_icon,support_weapons3,VANILLA,modern
+technology_icon,support_weapons4,VANILLA,modern
+technology_icon,survivability_studies,VANILLA,vanilla text
+technology_icon,survival_training,VANILLA,modern
+technology_icon,synth_oil_experiments,VANILLA,modern
+technology_icon,tactical_bomber1,VANILLA,vanilla text
+technology_icon,tactical_bomber2,VANILLA,vanilla text
+technology_icon,tactical_bomber3,VANILLA,vanilla text
+technology_icon,tank_landing_craft,VANILLA,modern
+technology_icon,tech_engineers,VANILLA,modern
+technology_icon,tech_engineers2,VANILLA,modern
+technology_icon,tech_engineers3,VANILLA,modern
+technology_icon,tech_engineers4,VANILLA,modern
+technology_icon,tech_field_hospital,VANILLA,modern
+technology_icon,tech_field_hospital2,VANILLA,modern
+technology_icon,tech_field_hospital3,VANILLA,modern
+technology_icon,tech_field_hospital4,VANILLA,modern
+technology_icon,tech_logistics_company,VANILLA,modern
+technology_icon,tech_logistics_company2,VANILLA,modern
+technology_icon,tech_logistics_company3,VANILLA,modern
+technology_icon,tech_logistics_company4,VANILLA,modern
+technology_icon,tech_maintenance_company,VANILLA,modern
+technology_icon,tech_maintenance_company2,VANILLA,modern
+technology_icon,tech_maintenance_company3,VANILLA,modern
+technology_icon,tech_maintenance_company4,VANILLA,modern
+technology_icon,tech_military_police,VANILLA,modern
+technology_icon,tech_military_police2,VANILLA,modern
+technology_icon,tech_military_police3,VANILLA,modern
+technology_icon,tech_military_police4,VANILLA,modern
+technology_icon,tech_mountaineers,VANILLA,modern
+technology_icon,tech_mountaineers2,VANILLA,modern
+technology_icon,tech_mountaineers3,VANILLA,modern
+technology_icon,tech_recon,VANILLA,modern
+technology_icon,tech_recon2,VANILLA,modern
+technology_icon,tech_recon3,VANILLA,modern
+technology_icon,tech_recon4,VANILLA,modern
+technology_icon,tech_recon_focus_bonus,no sprite,vanilla text
+technology_icon,tech_signal_company,VANILLA,modern
+technology_icon,tech_signal_company2,VANILLA,modern
+technology_icon,tech_signal_company3,VANILLA,modern
+technology_icon,tech_signal_company4,VANILLA,modern
+technology_icon,tech_special_forces,VANILLA,modern
+technology_icon,tech_support,VANILLA,modern
+technology_icon,tech_trucks,VANILLA,vanilla text
+technology_icon,the_thunder_at_our_gates_artillery,no sprite,vanilla text
+technology_icon,thermonuclear_bombs,no sprite,modern
+technology_icon,torpedo_cruiser,no sprite,modern
+technology_icon,torpedo_cruiser_mtg,no sprite,modern
+technology_icon,transport,VANILLA,modern
+technology_icon,uranium_tipped_bullets,no sprite,vanilla text
+technology_icon,urban_training_tech,no sprite,modern
+technology_icon,wartime_train,VANILLA,vanilla text
+technology_icon,winter_logistics_support_tech,no sprite,vanilla text
+unit_3d_models,gfx/entities,0 of 53 entity files overridden,-
+loadingscreens,gfx/loadingscreens,10 Perang2029 files,-
+event_pictures,gfx/event_pictures,34 Perang2029 files,-
+leaders,gfx/leaders,767 Perang2029 files,-
+flags,gfx/flags,114 Perang2029 files,-

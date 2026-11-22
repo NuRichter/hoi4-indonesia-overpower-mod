@@ -47,4 +47,5 @@
  P29_STATS_INS_L2: "Amunisi ringan §Y[?INS.p29_ammo_small_m|0]§! jt butir  artileri [?INS.p29_ammo_art_k|0] rb  ICBM konv. [?INS.p29_icbm_conv_k|1] rb"
  P29_STATS_INS_L3: "Ketahanan: pangan [?INS.p29_food_years|0] th  minyak [?INS.p29_oil_years|0] th  ekonomi perang [?INS.p29_war_endurance_years|0] th"
  P29_STATS_INS_L4: "Strategi: kepribadian [?INS.p29_sai_personality|0]  retaliasi [?INS.p29_retaliation_policy|0]  musuh [?INS.p29_mob_enemies|0]  teater aktif [?INS.p29_th_active|0]"
- P29_STATS_INS_L5: "Korban INS [?INS.casualties_k|0] rb  |  Wilayah [?INS.num_controlled_states|0] state  |  Ending [?global.p29_ending_id|0]"
+ P29_STATS_INS_L5: "Front aktif §Y[?INS.p29_cmp_fronts|0]§!  divisi tanah air [?INS.p29_div_home|0] / di luar (termasuk laut) §G[?INS.p29_div_abroad|0]§!  dibentuk [?INS.p29_mob_divisions_raised|0]"
+ P29_STATS_INS_L6: "Korban INS [?INS.casualties_k|0] rb  |  Wilayah [?INS.num_controlled_states|0] state  |  Ending [?global.p29_ending_id|0]"

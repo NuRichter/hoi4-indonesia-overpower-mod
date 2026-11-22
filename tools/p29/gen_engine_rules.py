@@ -276,6 +276,101 @@ def gen_buildings():
     open(os.path.join(MOD, "common", "buildings", "00_buildings.txt"), "w", encoding="utf-8").write(HDR + v)
 
 
+BREAKTHROUGH = [
+    # (namespace, key, value, reason)
+    ("NAI", "WANTED_UNITS_MAX_WANTED_CAP", "2000", "AI division wish cap 500 (real-scale manpower stayed in the pool)"),
+    ("NAI", "WANTED_UNITS_MIN_DEFENCE_FACTOR", "0.25", "less home turtling (0.4)"),
+    ("NNavy", "NAVAL_INVASION_PLAN_CAP", "20", "1 simultaneous naval invasion -> 20 (multi-front amphibious war)"),
+    ("NNavy", "BASE_NAVAL_INVASION_DIVISION_CAP", "60", "4 divisions per invasion -> 60 (corps/army-size landings)"),
+    ("NNavy", "NAVAL_INVASION_PREPARE_DAYS", "21", "60 days -> 21 (modern amphibious lift)"),
+    ("NAI", "MAX_UNITS_FACTOR_INVASION_ORDER", "3.0", "AI assigns up to 3x more divisions to invasions"),
+    ("NAI", "DESIRED_UNITS_FACTOR_INVASION_ORDER", "3.0", "AI wants 3x larger invasion forces"),
+    ("NAI", "MIN_UNITS_FACTOR_INVASION_ORDER", "1.5", "minimum invasion force 1.5x"),
+    ("NAI", "INVASION_COASTAL_PROVS_PER_ORDER", "8", "one invasion order per 8 coastal provinces (24): more beachheads"),
+    ("NAI", "MAX_DISTANCE_NAVAL_INVASION", "800.0", "200 -> 800: inter-continental invasions"),
+    ("NAI", "ENEMY_HOME_AREA_RATIO_TO_DISABLE_INVASIONS", "5.0", "never switch invasions off because the enemy home area is large"),
+    ("NAI", "MAX_INVASION_FRONT_SCORE", "5000", "invasion fronts may outrank home defence"),
+    ("NAI", "AREA_DEFENSE_IMPORTANCE_FACTOR", "0.6", "archipelago coast defence kept ~90% of Indonesia's divisions at home"),
+    ("NAI", "MAX_UNITS_FACTOR_FRONT_ORDER", "2.0", "fronts take up to 2x more divisions"),
+    ("NAI", "AIFC_MAX_NR_FRONTS", "30", "force concentration over 30 fronts (4) - dozens of fronts"),
+    # W04 (fixed coalition, 2 runs): 90-95 % of Indonesian divisions stayed home. Native AI invasion gates (§5.6):
+    ("NAI", "RELATIVE_STRENGTH_TO_INVADE_DEFENSIVE", "0.1", "attacked by a coalition, the AI stayed home unless >= 40 % of all enemies' strength"),
+    ("NAI", "RELATIVE_STRENGTH_TO_INVADE", "0.04", "same gate in offensive wars (0.08)"),
+    ("NAI", "MAX_UNIT_RATIO_FOR_INVASIONS", "0.8", "invasions may use up to 80 % of the army (40 %)"),
+    ("NAI", "MIN_UNIT_RATIO_FOR_INVASIONS", "0.2", "and at least 20 % (10 %)"),
+    ("NAI", "MAX_INVASION_SIZE", "72", "invasion group size 24 -> 72 divisions (overrode the division cap)"),
+    ("NAI", "MIN_INVASION_PLAN_VALUE_TO_EXECUTE", "0.15", "launch prepared invasions earlier (0.3)"),
+    ("NAI", "MIN_INVASION_ORG_FACTOR_TO_EXECUTE", "0.3", "organisation gate for launching (0.4)"),
+    ("NAI", "MAX_SCREEN_FORCES_FOR_INVASION_SUPPORT", "0.3", "fleets escort invasions (0 = never)"),
+    ("NAI", "MAX_CAPITAL_FORCES_FOR_INVASION_SUPPORT", "0.3", "capital ships support invasions (0 = never)"),
+    ("NAI", "FAILED_INVASION_AVOID_DURATION", "30", "retry a failed landing area after 30 days (60)"),
+    # W04 c/d: still 72-77 % of divisions at home - home-area defence weights by threat level (low, medium, high)
+    ("NAI", "AREA_DEFENSE_HOME_COAST_WEIGHT", "{ 0.0, 0.05, 0.2 }", "archipelago coastline held most divisions"),
+    ("NAI", "AREA_DEFENSE_HOME_BASE_WEIGHT", "{ 0.3, 0.6, 0.6 }", "home-area base defence weight"),
+    ("NAI", "AREA_DEFENSE_HOME_VP_WEIGHT", "{ 0.0, 0.3, 0.6 }", "home victory-point defence weight (capital weights unchanged)"),
+    ("NAITheatre", "AI_THEATRE_DISTRIBUTION_MAX_PERCENT_UNMET_DEMAND_PER_FRONT", "0.9", "high-priority fronts pull units from idle ones"),
+    ("NMilitary", "CORPS_COMMANDER_DIVISIONS_CAP", "48", "army size 24 -> 48 divisions (fewer, larger armies = faster AI)"),
+    ("NMilitary", "FIELD_MARSHAL_DIVISIONS_CAP", "48", "same for field marshals"),
+    ("NMilitary", "FIELD_MARSHAL_ARMIES_CAP", "10", "army groups of 10 armies (5)"),
+    ("NMilitary", "MAX_ARMY_EXPERIENCE", "2000", "experience store 500 -> 2000"),
+    ("NProduction", "MAX_MIL_FACTORIES_PER_LINE", "500", "real factory counts (150)"),
+    ("NProduction", "MAX_CIV_FACTORIES_PER_LINE", "60", "construction projects take up to 60 factories (15)"),
+    ("NProduction", "DEFAULT_MAX_NAV_FACTORIES_PER_LINE", "40", "dockyards per ship line 10 -> 40"),
+    ("NProduction", "CONVOY_MAX_NAV_FACTORIES_PER_LINE", "60", "convoys 15 -> 60"),
+    ("NProduction", "CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE", "20", "capital ships 5 -> 20"),
+]
+
+
+BACKEND = [
+    # computing back-end tuning (user 2026-11-22: "dobrak Computing Back End nya"; ADR-015): spend CPU on war AI,
+    # save it on low-value systems. Ryzen 5 9600X: strong single-thread, the HOI4 simulation tick is mostly serial.
+    # Measured 2026-11-22 (BT1 vs BT3, same coalition war, 1 year): raising the AI update frequencies (force
+    # concentration 2 d, roles 24 h, encirclement 36 h, air 2 d, naval goals 3 d, events 10 d) cost 11 % simulation
+    # speed (36.5 -> 32.4 days/min) with no better war result (Australia 13 % -> 5 % surrender progress). Reverted to
+    # vanilla; only the CPU savers below are kept.
+    ("NGame", "TRADE_ROUTE_RECALCULATE_FREQUENCY_DAYS", "120", "trade routes recalculated less often (45)"),
+    ("NAI", "EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS", "30", "AI equipment market logic less often (11)"),
+    ("NAI", "RAIDS_CREATE_FREQUENCY_DAYS", "30", "AI raid planning less often (7)"),
+]
+
+
+def breakthrough_defines():
+    """Validated engine-limit overrides: key must exist inside the same namespace of the installed 00_defines.lua."""
+    src = open(os.path.join(GAME, "common", "defines", "00_defines.lua"), encoding="utf-8-sig", errors="replace").read()
+    starts = [(m.start(), m.group(1)) for m in re.finditer(r"^(N[A-Za-z]+) = \{", src, re.M)]
+    out = []
+    bounds = {n: (s, starts[i + 1][0] if i + 1 < len(starts) else len(src)) for i, (s, n) in enumerate(starts)}
+    for ns, key, val, why in BREAKTHROUGH + BACKEND:
+        a, b = bounds.get(ns, (0, 0))
+        m = re.search(r"^\s*%s\s*=\s*(\{[^}]*\}|[^,;\n]+)[,;]" % key, src[a:b], re.M)   # scalar or { array }
+        if not m:
+            raise SystemExit(f"define {ns}.{key} not found in vanilla 00_defines.lua - refusing to invent it")
+        out.append(f"NDefines.{ns}.{key} = {val}   -- vanilla {m.group(1).strip()}: {why}")
+        LOG.append(f"D {ns}.{key}: {m.group(1).strip()} -> {val}")
+    return out
+
+
+def gen_raids():
+    """Spectator fix (user 2026-11-22): the -hands_off host (INS) AI prepares raids that wait for a human 'launch'
+    click - the Raid Preparing window pops up and the divisions stall. Every vanilla raid type gets
+    ai_will_do factor 0 for the hands-off host HAI (ADR-017: INS is no longer the host, its AI raids launch on their own); every other country keeps vanilla raids."""
+    vdir = os.path.join(GAME, "common", "raids")
+    odir = os.path.join(MOD, "common", "raids")
+    os.makedirs(odir, exist_ok=True)
+    n = 0
+    for fn in sorted(os.listdir(vdir)):
+        if not fn.endswith(".txt"):
+            continue
+        s = open(os.path.join(vdir, fn), encoding="utf-8-sig", errors="replace").read()
+        new, k = re.subn(r"(\n\t\tai_will_do\s*=\s*\{)",
+                         r"\1\n\t\t\tmodifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click", s)
+        if k:
+            open(os.path.join(odir, fn), "w", encoding="utf-8").write(HDR + new)
+            n += k
+    LOG.append(f"R raids: ai_will_do factor 0 for host HAI in {n} raid types")
+    return n
+
+
 def gen_defines():
     L = [HDR.replace("#", "--", 1),
          "-- Fuel: oil resource is in real units (1 = 1,000 bbl/day); gain per excess unit reduced so totals stay in engine range",
@@ -283,6 +378,16 @@ def gen_defines():
          "NDefines.NCountry.BASE_FUEL_CAPACITY = 250000",
          "-- Real factory counts need more than 25 shared building slots per state (industrial hub categories up to 320)",
          "NDefines.NBuildings.MAX_SHARED_SLOTS = 400",
+         "-- Spectator host: -hands_off ignores -start_tag and hosts NGame.HANDS_OFF_START_TAG. Hosting INS was measured",
+         "-- (V1 vs V2, 2026-11-22): the host is treated as a non-AI country - Indonesia planned no naval invasions",
+         "-- (Australia 0.09 % vs 54.6 % surrender progress) and the game ran 2.2x slower (28.5 vs 63.1 days/min).",
+         "-- The vanilla host HAI is kept; the spectator panel shows Indonesia. (ADR-017)",
+         "-- Real-scale armies: native AI division wish cap 500 -> 2000 (Indonesia additionally raises divisions through",
+         "-- the Korps Mobilisasi Nasional, p29_mob_build_divisions)",
+         "-- ENGINE BREAKTHROUGH (user 2026-11-22: 'semua engine tolong di breakthrough'; ADR-012). Every key is checked",
+         "-- against the installed vanilla 00_defines.lua by gen_engine_rules.py before it is written."]
+    L += breakthrough_defines()
+    L += [
          "-- Larger real air forces: max wing size already 1000; airbase capacity per level kept vanilla (200)",
          "-- Energy: real coal units (1 = 1 Mt/yr); electricity mix applied per country through p29_energy_mix dynamic modifier"]
     open(os.path.join(MOD, "common", "defines", "zz_p29_realscale_defines.lua"), "w", encoding="utf-8").write("\n".join(L) + "\n")
@@ -351,6 +456,7 @@ def main():
     gen_resources()
     gen_buildings()
     gen_defines()
+    gen_raids()
     os.makedirs(os.path.join(os.path.dirname(MOD), "reports", "validation"), exist_ok=True)
     open(os.path.join(os.path.dirname(MOD), "reports", "validation", "engine_rules_log.txt"), "w", encoding="utf-8").write("\n".join(LOG) + "\n")
     print("\n".join(LOG))

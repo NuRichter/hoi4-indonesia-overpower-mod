@@ -11,6 +11,7 @@ Layers mapped to native HOI4 mechanics:
 Imperfect information: scripted estimators only use visible aggregates (strength_ratio, divisions, states);
 the native HOI4 AI itself reads the true game state (engine limitation, documented in AI_ARCHITECTURE.md).
 """
+import json
 import os
 import sys
 
@@ -31,7 +32,13 @@ def loc(k, v):
 def effects():
     P = C["personalities"]
     L = [HDR, "p29_sai_init = {", "\tset_variable = { p29_sai_personality = 1 }", "\tset_variable = { p29_retaliation_policy = 2 }",
-         "\tset_variable = { p29_sai_tick = 0 }", "}", "", "p29_sai_set_policy = {"]
+         "\tset_variable = { p29_sai_tick = 0 }"]
+    D = C.get("doctrine") or {}
+    if D.get("total_retaliation"):
+        L.append("\tset_country_flag = p29_doktrin_pembalasan_total   # strategic_ai.yaml doctrine.total_retaliation")
+    if D.get("defend_allies"):
+        L.append("\tset_country_flag = p29_doktrin_bela_sekutu   # strategic_ai.yaml doctrine.defend_allies")
+    L += ["}", "", "p29_sai_set_policy = {"]
     for pid, (nm, pol) in P.items():
         L.append(f"\tif = {{ limit = {{ check_variable = {{ p29_sai_personality = {pid} }} }} set_variable = {{ p29_retaliation_policy = {pol} }} }}")
     L += ["}", "", "p29_sai_monthly = {",
@@ -106,13 +113,20 @@ def events():
     loc("p29_sai.1.t", "Respons Strategis: Indonesia Diserang")
     loc("p29_sai.1.d", "Dewan Keamanan Nasional menilai ancaman dari negara agresor. Kebijakan retaliasi aktif menentukan pilihan respons; kepribadian strategis pemerintah dan ingatan atas agresi sebelumnya ikut menimbang.")
     L += ["country_event = {", "\tid = p29_sai.1", "\ttitle = p29_sai.1.t", "\tdesc = p29_sai.1.d",
-          "\tpicture = GFX_report_event_p29_missile_launch", "\tis_triggered_only = yes"]
+          "\tpicture = GFX_report_event_p29_missile_launch", "\tis_triggered_only = yes",
+          # doctrine of total retaliation: the aggressor is always targeted for conquest, whatever option follows
+          "\timmediate = {",
+          "\t\tif = { limit = { has_country_flag = p29_doktrin_pembalasan_total }",
+          "\t\t\tp29_sai_respond_mobilise = yes p29_sai_respond_escalate = yes set_country_flag = p29_total_war_doctrine",
+          "\t\t\tlog = \"P29_DOCTRINE [GetDateText] pembalasan total: agresor ditetapkan sebagai sasaran invasi\"", "\t\t}", "\t}"]
     for i, (key, text) in enumerate(opts):
         letter = "abcde"[i]
         loc(f"p29_sai.1.{letter}", text)
         mods = "\n".join(f"\t\t\tmodifier = {{ factor = {max(0.0001, w[key] / 10):g} check_variable = {{ p29_retaliation_policy = {pid} }} }}"
                          for pid, (_, w) in pol.items())
         rep = "\t\t\tmodifier = { factor = 2 FROM = { has_country_flag = p29_mem_attacked_ins } }" if key == "escalate" else ""
+        if key in ("ultimatum", "negotiate"):
+            rep = "\t\t\tmodifier = { factor = 0 has_country_flag = p29_doktrin_pembalasan_total }"
         L += ["\toption = {", f"\t\tname = p29_sai.1.{letter}", "\t\tai_chance = {", "\t\t\tbase = 10", mods, rep, "\t\t}",
               f"\t\tp29_sai_respond_{key} = yes",
               f"\t\tlog = \"P29_SAI_RESPONSE [GetDateText] option={key} policy=[?p29_retaliation_policy]\"", "\t}"]
@@ -124,10 +138,11 @@ def events():
     L += ["country_event = {", "\tid = p29_sai.2", "\ttitle = p29_sai.2.t", "\tdesc = p29_sai.2.d",
           "\tpicture = GFX_report_event_p29_un_council", "\tis_triggered_only = yes",
           "\toption = {", "\t\tname = p29_sai.2.a",
-          "\t\tai_chance = { base = 60 modifier = { factor = 0.3 check_variable = { p29_retaliation_policy = 1 } } modifier = { factor = 0.5 has_war = yes } }",
+          "\t\tai_chance = { base = 60 modifier = { factor = 0.3 check_variable = { p29_retaliation_policy = 1 } } modifier = { factor = 0.5 has_war = yes } modifier = { factor = 1000 has_country_flag = p29_doktrin_bela_sekutu } }",
           "\t\tvar:p29_last_attacker = { ROOT = { declare_war_on = { target = PREV type = topple_government } } }",
+          "\t\tif = { limit = { has_country_flag = p29_doktrin_bela_sekutu } p29_sai_respond_escalate = yes set_country_flag = p29_total_war_doctrine }",
           "\t\tlog = \"P29_SAI_ALLY [GetDateText] joins defence of an attacked partner\"", "\t}",
-          "\toption = {", "\t\tname = p29_sai.2.b", "\t\tai_chance = { base = 40 }",
+          "\toption = {", "\t\tname = p29_sai.2.b", "\t\tai_chance = { base = 40 modifier = { factor = 0 has_country_flag = p29_doktrin_bela_sekutu } }",
           "\t\tlog = \"P29_SAI_ALLY [GetDateText] stays out\"", "\t}", "}", ""]
     loc("p29_sai.10.t", "Koalisi Anti-Hegemoni")
     loc("p29_sai.10.d", "Ekspansi Indonesia mengubah keseimbangan kekuatan dunia. Pemerintah menimbang bergabung dengan koalisi untuk menahannya.")
@@ -153,7 +168,7 @@ def on_actions():
         "\t\t\t# ROOT = attacker, FROM = defender",
         "\t\t\tif = { limit = { FROM = { tag = INS } NOT = { tag = INS } }",
         "\t\t\t\tINS = { set_variable = { p29_last_attacker = ROOT } country_event = { id = p29_sai.1 } }", "\t\t\t}",
-        "\t\t\tif = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { is_in_faction_with = INS NOT = { tag = INS } } }",
+        "\t\t\tif = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { NOT = { tag = INS } OR = { is_in_faction_with = INS is_subject_of = INS INS = { has_guaranteed = PREV } } } }",
         "\t\t\t\tINS = { set_variable = { p29_last_attacker = ROOT } set_variable = { p29_last_defender = FROM } country_event = { id = p29_sai.2 } }", "\t\t\t}",
         "\t\t\tif = { limit = { is_in_faction_with = INS FROM = { tag = INS } } set_country_flag = p29_mem_betrayed_ins }",
         "\t\t}", "\t}",
@@ -197,11 +212,14 @@ def strategies():
     blocks = {
         1: ["befriend id = MAL value = 80", "befriend id = SNG value = 80", "befriend id = AST value = 40", "build_building id = industrial_complex value = 40"],
         2: ["protect id = MAL value = 120", "protect id = SNG value = 120", "protect id = TML value = 150", "protect id = PNG value = 150",
-            "protect id = BRN value = 120", "build_building id = bunker value = 40", "build_building id = coastal_bunker value = 40"],
+            "protect id = BRN value = 120", "build_building id = bunker value = 40", "build_building id = coastal_bunker value = 40",
+            "force_concentration_factor value = -30"],
         3: ["antagonize id = AST value = 120", "antagonize id = SNG value = 80", "antagonize id = MAL value = 60", "antagonize id = PHI value = 60",
             "prepare_for_war id = AST value = 80"],
         4: ["equipment_production_factor id = armor value = 60", "equipment_production_factor id = fighter value = 80",
-            "build_building id = arms_factory value = 120", "build_building id = dockyard value = 80"],
+            "build_building id = arms_factory value = 120", "build_building id = dockyard value = 80",
+            # multi-front: spread forces over every front instead of concentrating (more fronts manned at once)
+            "force_concentration_factor value = -60"],
         5: ["befriend id = PRC value = 100", "befriend id = SOV value = 100", "befriend id = RAJ value = 100", "befriend id = TUR value = 80",
             "befriend id = BRA value = 80", "befriend id = SAU value = 60", "alliance id = MAL value = 80", "alliance id = TML value = 120"],
         6: ["conquer id = TML value = 60", "conquer id = PNG value = 60", "conquer id = BRN value = 60", "conquer id = MAL value = 40",
@@ -233,3 +251,65 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ------------------------------------------------------------------------------ AI areas (multi-front theatres)
+AREA_SUBREGIONS = {
+    "p29_area_oceania": ["Australia and New Zealand", "Melanesia", "Micronesia", "Polynesia"],
+    "p29_area_north_america": ["Northern America", "Central America", "Caribbean"],
+    "p29_area_south_america": ["South America"],
+    "p29_area_europe": ["Northern Europe", "Western Europe", "Southern Europe", "Eastern Europe"],
+    "p29_area_africa": ["Northern Africa", "Western Africa", "Middle Africa", "Eastern Africa", "Southern Africa"],
+    "p29_area_middle_east": ["Western Asia"],
+    "p29_area_south_asia": ["Southern Asia", "Central Asia"],
+    "p29_area_east_asia": ["Eastern Asia"],
+    "p29_area_se_asia": ["South-Eastern Asia"],
+}
+
+
+def ai_areas():
+    """Group land strategic regions by the UN subregion of their provinces (geo engine + Natural Earth)."""
+    import collections
+    import csv
+    import re as _re
+    from p29.paths import GAME, NORMALIZED, RAW
+    gj = json.load(open(os.path.join(RAW, "naturalearth", "ne_50m_admin_0_countries.geojson"), encoding="utf-8"))
+    sub = {("SOL_SOMALILAND" if f["properties"]["ADM0_A3"] == "SOL" else f["properties"]["ADM0_A3"]): f["properties"]["SUBREGION"]
+           for f in gj["features"]}
+    prov_sub = {int(r["prov"]): sub.get(r["ne_adm0"]) for r in csv.DictReader(open(os.path.join(NORMALIZED, "geo", "province_geo.csv"), encoding="utf-8"))}
+    area_of = {s: a for a, subs in AREA_SUBREGIONS.items() for s in subs}
+    areas = collections.defaultdict(list)
+    d = os.path.join(GAME, "map", "strategicregions")
+    for fn in os.listdir(d):
+        s = open(os.path.join(d, fn), encoding="utf-8-sig", errors="replace").read()
+        rid = _re.search(r"\bid\s*=\s*(\d+)", s)
+        pm = _re.search(r"provinces\s*=\s*\{([^}]*)\}", s)
+        if not rid or not pm:
+            continue
+        body = _re.sub(r"#[^\n]*", "", pm.group(1))
+        cnt = collections.Counter(area_of.get(prov_sub.get(int(p))) for p in _re.findall(r"\b\d+\b", body) if int(p) in prov_sub)
+        cnt.pop(None, None)
+        if cnt:
+            areas[cnt.most_common(1)[0][0]].append(int(rid.group(1)))
+    L = [HDR, "areas = {"]
+    for a, rids in sorted(areas.items()):
+        L += [f"\t{a} = {{", "\t\tstrategic_regions = { " + " ".join(map(str, sorted(rids))) + " }", "\t}"]
+    L.append("}")
+    os.makedirs(os.path.join(MOD, "common", "ai_areas"), exist_ok=True)
+    open(os.path.join(MOD, "common", "ai_areas", "p29_ai_areas.txt"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+    strat = [HDR, "# multi-front: when at war in the existential/hegemon personalities, request invasion forces in every theatre",
+             "P29_SAI_multifront = {",
+             "\tenable = { original_tag = INS has_war = yes OR = { check_variable = { p29_sai_personality = 4 } check_variable = { p29_sai_personality = 3 } check_variable = { p29_sai_personality = 6 } } }",
+             "\tabort_when_not_enabled = yes"]
+    for a in sorted(areas):
+        if a == "p29_area_se_asia":
+            continue
+        strat += [f"\tai_strategy = {{ type = invasion_unit_request area = {a} value = 40 }}",
+                  f"\tai_strategy = {{ type = area_priority id = {a} value = 30 }}"]
+    strat.append("}")
+    open(os.path.join(MOD, "common", "ai_strategy", "p29_sai_multifront.txt"), "w", encoding="utf-8").write("\n".join(strat) + "\n")
+    print("ai areas:", {a: len(r) for a, r in areas.items()})
+
+
+if __name__ == "__main__":
+    ai_areas()

@@ -326,12 +326,21 @@ def ideas_file():
     return HDR + "\n".join([
         "ideas = {", "\tcountry = {",
         "\t\tp29_INS_tanpa_senjata_nuklir = {", "\t\t\tpicture = generic_political_support", "\t\t\tallowed = { always = no }",
-        "\t\t\tremoval_cost = -1", "\t\t\tmodifier = { nuclear_production_factor = -1.0 }", "\t\t}",
+        "\t\t\tremoval_cost = -1",
+        # commercial_nuclear_reactor adds nuclear_production_factor = 3 per level (vanilla), so -1.0 was overwhelmed
+        "\t\t\tmodifier = { nuclear_production_factor = -1000 thermonuclear_production_factor = -1000 }", "\t\t}",
         "\t}", "}", ""])
 
 
 if __name__ == "__main__" and True:
     open(os.path.join(MOD, "common", "ideas", "p29_INS_canon_ideas.txt"), "w", encoding="utf-8").write(ideas_file())
+    # monthly guard: no warheads while the idea (parameter 0) is active, whatever other modifiers do
+    open(os.path.join(MOD, "common", "on_actions", "p29_INS_canon_on_actions.txt"), "w", encoding="utf-8").write(HDR + "\n".join([
+        "on_actions = {", "\ton_monthly_INS = {", "\t\teffect = {",
+        "\t\t\tif = { limit = { has_idea = p29_INS_tanpa_senjata_nuklir num_of_nukes > 0 }",
+        "\t\t\t\tlog = \"P29_NUKEGUARD removed [?num_of_nukes] warheads bred by reactors (ADR-007 parameter 0)\"",
+        "\t\t\t\twhile_loop_effect = { limit = { num_of_nukes > 0 } add_nuclear_bombs = -1 }",
+        "\t\t\t}", "\t\t}", "\t}", "}", ""]))
     _loc = ["﻿l_english:", ' p29_INS_tanpa_senjata_nuklir: "Tanpa Senjata Nuklir"',
             ' p29_INS_tanpa_senjata_nuklir_desc: "Skenario tidak menetapkan hulu ledak nuklir Indonesia (parameter P29_INS_NUCLEAR_WARHEADS = 0). Reaktor tidak memproduksi bom. 131.000 ICBM adalah konvensional."']
     open(os.path.join(MOD, "localisation", "english", "p29_INS_canon_l_english.yml"), "w", encoding="utf-8").write("\n".join(_loc) + "\n")

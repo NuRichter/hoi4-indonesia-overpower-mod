@@ -23,6 +23,7 @@ INS_LINES = [
     "Amunisi ringan §Y[?INS.p29_ammo_small_m|0]§! jt butir  artileri [?INS.p29_ammo_art_k|0] rb  ICBM konv. [?INS.p29_icbm_conv_k|1] rb",
     "Ketahanan: pangan [?INS.p29_food_years|0] th  minyak [?INS.p29_oil_years|0] th  ekonomi perang [?INS.p29_war_endurance_years|0] th",
     "Strategi: kepribadian [?INS.p29_sai_personality|0]  retaliasi [?INS.p29_retaliation_policy|0]  musuh [?INS.p29_mob_enemies|0]  teater aktif [?INS.p29_th_active|0]",
+    "Front aktif §Y[?INS.p29_cmp_fronts|0]§!  divisi tanah air [?INS.p29_div_home|0] / di luar (termasuk laut) §G[?INS.p29_div_abroad|0]§!  dibentuk [?INS.p29_mob_divisions_raised|0]",
     "Korban INS [?INS.casualties_k|0] rb  |  Wilayah [?INS.num_controlled_states|0] state  |  Ending [?global.p29_ending_id|0]",
 ]
 ROW_H, TOP = 20, 30
@@ -32,7 +33,8 @@ def main():
     h_table = TOP + ROW_H * (len(POWERS) + 1) + 8
     h_total = h_table + 20 * len(INS_LINES) + 16
     g = [HDR, "guiTypes = {", "\tcontainerWindowType = {", "\t\tname = \"p29_stats_window\"",
-         "\t\torientation = UPPER_RIGHT", "\t\tposition = { x = -540 y = 70 }",
+         # bottom-left: the vanilla theatre/army panel owns the top-right corner
+         "\t\torientation = LOWER_LEFT", f"\t\tposition = {{ x = 8 y = -{h_total + 8} }}",
          f"\t\tsize = {{ width = 530 height = {h_total} }}", "\t\tmoveable = yes",
          "\t\tbackground = { name = \"p29_stats_bg\" quadTextureSprite = \"GFX_tiled_generic_bg_1\" }"]
     loc = ["﻿l_english:", ' P29_STATS_TITLE: "§YPERANG2029 — STATISTIK DUNIA (angka nyata)§!  [GetDateText]"']
@@ -65,7 +67,8 @@ def main():
     os.makedirs(os.path.join(MOD, "common", "scripted_guis"), exist_ok=True)
     open(os.path.join(MOD, "common", "scripted_guis", "p29_stats.txt"), "w", encoding="utf-8").write(HDR + "\n".join([
         "scripted_gui = {", "\tp29_stats_panel = {", "\t\tcontext_type = player_context", "\t\twindow_name = \"p29_stats_window\"",
-        "\t\tvisible = { original_tag = INS }", "\t}", "}", ""]))
+        # spectator: the hands-off host is HAI (ADR-017) - the panel shows Indonesia for any viewer in spectator mode
+        "\t\tvisible = { OR = { original_tag = INS has_global_flag = p29_spectator } }", "\t}", "}", ""]))
     open(os.path.join(MOD, "localisation", "english", "p29_stats_l_english.yml"), "w", encoding="utf-8").write("\n".join(loc) + "\n")
     print("stats overlay: table", len(POWERS), "x", len(COLS), "+ Indonesian lines", len(INS_LINES))
 

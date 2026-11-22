@@ -112,9 +112,7 @@ def main():
             if not os.path.exists(dst):
                 try:
                     blob = get(m["thumb"])
-                    if blob[:3] == b"ÿØÿ" or blob[:8] == b"PNG
-
-":
+                    if blob[:3] == bytes([0xFF, 0xD8, 0xFF]) or blob[:4] == bytes([0x89, 0x50, 0x4E, 0x47]):   # JPEG / PNG magic
                         open(dst, "wb").write(blob)
                     else:
                         rec["verification_status"] = "download_failed"

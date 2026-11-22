@@ -19,6 +19,7 @@ P29_SAI_personality_2 = {
 	ai_strategy = { type = protect id = BRN value = 120 }
 	ai_strategy = { type = build_building id = bunker value = 40 }
 	ai_strategy = { type = build_building id = coastal_bunker value = 40 }
+	ai_strategy = { type = force_concentration_factor value = -30 }
 }
 
 P29_SAI_personality_3 = {
@@ -38,6 +39,7 @@ P29_SAI_personality_4 = {
 	ai_strategy = { type = equipment_production_factor id = fighter value = 80 }
 	ai_strategy = { type = build_building id = arms_factory value = 120 }
 	ai_strategy = { type = build_building id = dockyard value = 80 }
+	ai_strategy = { type = force_concentration_factor value = -60 }
 }
 
 P29_SAI_personality_5 = {

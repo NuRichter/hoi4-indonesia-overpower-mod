@@ -47,3 +47,11 @@ set_grand_doctrine = new_battlefield_support
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 66 producer = TUR variant_name = "Modern MBT" } }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = TUR_p29_cmd_Q21207153
+recruit_character = TUR_p29_cmd_Q107662265
+recruit_character = TUR_p29_cmd_Q61077277
+recruit_character = TUR_p29_cmd_Q103832283
+recruit_character = TUR_p29_cmd_Q121358881
+recruit_character = TUR_p29_cmd_Q50379400

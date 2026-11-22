@@ -39,3 +39,6 @@ set_grand_doctrine = new_battlefield_support
 	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_MLI_2029_air" }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = MLI_p29_cmd_Q103868460

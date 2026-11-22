@@ -50,3 +50,14 @@ set_grand_doctrine = new_operational_integrity
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 69 producer = KOR variant_name = "Modern MBT" } }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = KOR_p29_cmd_Q113490128
+recruit_character = KOR_p29_cmd_Q123516229
+recruit_character = KOR_p29_cmd_Q61117556
+recruit_character = KOR_p29_cmd_Q42521104
+recruit_character = KOR_p29_cmd_Q3177238
+recruit_character = KOR_p29_cmd_Q16091556
+recruit_character = KOR_p29_cmd_Q61098595
+recruit_character = KOR_p29_cmd_Q47501409
+recruit_character = KOR_p29_cmd_Q56379374

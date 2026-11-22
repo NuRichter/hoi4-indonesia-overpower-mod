@@ -36,7 +36,8 @@ p29_mob_monthly = {
 	if = { limit = { surrender_progress > 0.20 } add_to_temp_variable = { p29_p = 25 } }
 	if = { limit = { has_stability < 0.35 } add_to_temp_variable = { p29_p = -10 } }
 	if = { limit = { fuel_ratio < 0.1 } add_to_temp_variable = { p29_p = -5 } }
-	if = { limit = { has_war = no } set_temp_variable = { p29_p = 0 } }
+	if = { limit = { has_country_flag = p29_total_war_doctrine has_war = yes check_variable = { p29_p < 100 } } set_temp_variable = { p29_p = 100 } }
+	if = { limit = { has_war = no } set_temp_variable = { p29_p = 0 } clr_country_flag = p29_total_war_doctrine }
 	clamp_temp_variable = { var = p29_p min = 0 max = 100 }
 	set_variable = { p29_mob_pressure = p29_p }
 	set_variable = { p29_mob_enemies = p29_enemies }
@@ -55,7 +56,7 @@ p29_mob_monthly = {
 	if = { limit = { check_variable = { p29_mob_tier = 2 } } set_temp_variable = { p29_target = 25000 } }
 	if = { limit = { check_variable = { p29_mob_tier = 3 } } set_temp_variable = { p29_target = 36000 } }
 	if = { limit = { check_variable = { p29_mob_tier = 4 } } set_temp_variable = { p29_target = 45000 } }
-	if = { limit = { check_variable = { p29_mob_tier = 5 } } set_temp_variable = { p29_target = 90000 } }
+	if = { limit = { check_variable = { p29_mob_tier = 5 } } set_temp_variable = { p29_target = p29_mob_ceiling_k } }
 	set_temp_variable = { p29_cap = 90000 }
 	if = { limit = { check_variable = { p29_mob_war_months < 12 } check_variable = { p29_mob_war_months > -1 } } set_temp_variable = { p29_cap = 9000 } }
 	if = { limit = { check_variable = { p29_mob_war_months < 24 } check_variable = { p29_mob_war_months > 11 } } set_temp_variable = { p29_cap = 15000 } }
@@ -64,7 +65,7 @@ p29_mob_monthly = {
 	if = { limit = { check_variable = { p29_mob_war_months < 60 } check_variable = { p29_mob_war_months > 47 } } set_temp_variable = { p29_cap = 40000 } }
 	if = { limit = { check_variable = { p29_mob_war_months < 72 } check_variable = { p29_mob_war_months > 59 } } set_temp_variable = { p29_cap = 45000 } }
 	if = { limit = { check_variable = { p29_mob_tier < 5 } check_variable = { p29_target > p29_cap } } set_temp_variable = { p29_target = p29_cap } }
-	if = { limit = { check_variable = { p29_target > 90000 } } set_temp_variable = { p29_target = 90000 } }
+	if = { limit = { check_variable = { p29_target > p29_mob_ceiling_k } } set_temp_variable = { p29_target = p29_mob_ceiling_k } }
 	set_variable = { p29_mob_target_k = p29_target }
 	# ---- 4. controller on the conscription modifier: mobilised (deployed + pool) tracks the target, damped x0.5
 	set_temp_variable = { p29_mob_now = deployed_total_manpower_k }
@@ -80,8 +81,8 @@ p29_mob_monthly = {
 	add_to_variable = { p29_mob_conscription = p29_delta }
 	set_temp_variable = { p29_cmax = p29_mob_ceiling_k }
 	divide_temp_variable = { p29_cmax = p29_pop_k }
-	# negative values shrink the law-based pool toward the target (peacetime demobilisation), floor -5 % recruitable
-	if = { limit = { check_variable = { p29_mob_conscription < -0.05 } } set_variable = { p29_mob_conscription = -0.05 } }
+	# never below 0: peacetime keeps the law-based pool (canon reserve); demobilisation only removes wartime additions
+	if = { limit = { check_variable = { p29_mob_conscription < 0 } } set_variable = { p29_mob_conscription = 0 } }
 	if = { limit = { check_variable = { p29_mob_conscription > p29_cmax } } set_variable = { p29_mob_conscription = p29_cmax } }
 	# ---- 5. register (engine-derived, thousands)
 	set_variable = { p29_reg_deployed_k = deployed_total_manpower_k }
@@ -102,6 +103,61 @@ p29_mob_monthly = {
 	set_variable = { p29_mob_training = p29_share }
 	multiply_variable = { p29_mob_training = 0.30 }
 	log = "P29_MOB [GetDateText] tier=[?p29_mob_tier] pressure=[?p29_mob_pressure] enemies=[?p29_mob_enemies] war_m=[?p29_mob_war_months] target_k=[?p29_mob_target_k] avail_max_k=[?max_available_manpower_k] mobilised_k=[?p29_reg_mobilised_k] deployed_k=[?p29_reg_deployed_k] cons=[?p29_mob_conscription] cas_m_k=[?p29_cas_month_k] ammo_m=[?p29_ammo_small_m] art_k=[?p29_ammo_art_k]"
+	p29_mob_build_divisions = yes
+}
+
+p29_mob_build_divisions = {
+	set_temp_variable = { p29_idle_cap = num_divisions }
+	multiply_temp_variable = { p29_idle_cap = 0.6 }
+	if = { limit = { has_war = yes check_variable = { p29_cmp_phase = 2 } check_variable = { p29_div_home > p29_idle_cap } }
+		log = "P29_MOB_BUILD [GetDateText] ditahan: [?p29_div_home] dari [?num_divisions] divisi masih di tanah air - manpower disimpan untuk penguatan"
+	}
+	if = {
+		limit = { has_war = yes check_variable = { p29_mob_tier > 1 } num_divisions < 2000
+			NOT = { AND = { check_variable = { p29_cmp_phase = 2 } check_variable = { p29_div_home > p29_idle_cap } } } }
+		set_temp_variable = { p29_new = manpower_k }
+		subtract_from_temp_variable = { p29_new = 1500 }
+		divide_temp_variable = { p29_new = 12 }
+		clamp_temp_variable = { var = p29_new min = 0 max = 80 }
+		set_temp_variable = { p29_room = 2000 }
+		subtract_from_temp_variable = { p29_room = num_divisions }
+		if = { limit = { check_variable = { p29_new > p29_room } } set_temp_variable = { p29_new = p29_room } }
+		round_temp_variable = p29_new
+		set_temp_variable = { p29_fwd_ok = 0 }
+		if = { limit = { any_controlled_state = { NOT = { is_owned_by = INS } } } set_temp_variable = { p29_fwd_ok = 1 } }
+		if = { limit = { check_variable = { p29_new > 0 } }
+			for_loop_effect = {
+				end = p29_new
+				set_temp_variable = { p29_sp_ok = 0 }
+				if = { limit = { check_variable = { p29_cmp_phase > 1 } } p29_cmp_spawn_corps = yes }
+				if = { limit = { check_variable = { p29_sp_ok = 0 } }
+				random_list = {
+					10 = { set_temp_variable = { p29_spawn = 0 } }
+					10 = { set_temp_variable = { p29_spawn = 1 } }
+					10 = { set_temp_variable = { p29_spawn = 2 } }
+					10 = { set_temp_variable = { p29_spawn = 3 } }
+					10 = { set_temp_variable = { p29_spawn = 4 } }
+					10 = { set_temp_variable = { p29_spawn = 5 } }
+					10 = { set_temp_variable = { p29_spawn = 6 } }
+					10 = { set_temp_variable = { p29_spawn = 7 } }
+				}
+				if = {
+					limit = { has_template = "Divisi Infanteri Mekanis" }
+					random_list = {
+						40 = { if = { limit = { has_template = "Divisi Infanteri Mekanis" } if = { limit = { check_variable = { p29_spawn = 0 } } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } } if = { limit = { check_variable = { p29_spawn = 1 } } 335 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1398 } } } if = { limit = { check_variable = { p29_spawn = 2 } } 1058 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7381 } } } if = { limit = { check_variable = { p29_spawn = 3 } } 673 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1589 } } } if = { limit = { check_variable = { p29_spawn = 4 } } 1049 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1345 } } } if = { limit = { check_variable = { p29_spawn = 5 } } 1048 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12415 } } } if = { limit = { check_variable = { p29_spawn = 6 } } 672 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7440 } } } if = { limit = { check_variable = { p29_spawn = 7 } } 1055 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Mekanis\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12280 } } } } }
+						15 = { if = { limit = { has_template = "Divisi Kostrad Pegunungan" } if = { limit = { check_variable = { p29_spawn = 0 } } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } } if = { limit = { check_variable = { p29_spawn = 1 } } 335 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1398 } } } if = { limit = { check_variable = { p29_spawn = 2 } } 1058 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7381 } } } if = { limit = { check_variable = { p29_spawn = 3 } } 673 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1589 } } } if = { limit = { check_variable = { p29_spawn = 4 } } 1049 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1345 } } } if = { limit = { check_variable = { p29_spawn = 5 } } 1048 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12415 } } } if = { limit = { check_variable = { p29_spawn = 6 } } 672 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7440 } } } if = { limit = { check_variable = { p29_spawn = 7 } } 1055 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Kostrad Pegunungan\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12280 } } } } }
+						35 = { if = { limit = { has_template = "Divisi Marinir" } if = { limit = { check_variable = { p29_spawn = 0 } } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } } if = { limit = { check_variable = { p29_spawn = 1 } } 335 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1398 } } } if = { limit = { check_variable = { p29_spawn = 2 } } 1058 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7381 } } } if = { limit = { check_variable = { p29_spawn = 3 } } 673 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1589 } } } if = { limit = { check_variable = { p29_spawn = 4 } } 1049 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1345 } } } if = { limit = { check_variable = { p29_spawn = 5 } } 1048 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12415 } } } if = { limit = { check_variable = { p29_spawn = 6 } } 672 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7440 } } } if = { limit = { check_variable = { p29_spawn = 7 } } 1055 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Marinir\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12280 } } } } }
+						6 = { if = { limit = { has_template = "Divisi Lapis Baja Nusantara" } if = { limit = { check_variable = { p29_spawn = 0 } } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } } if = { limit = { check_variable = { p29_spawn = 1 } } 335 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1398 } } } if = { limit = { check_variable = { p29_spawn = 2 } } 1058 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7381 } } } if = { limit = { check_variable = { p29_spawn = 3 } } 673 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1589 } } } if = { limit = { check_variable = { p29_spawn = 4 } } 1049 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1345 } } } if = { limit = { check_variable = { p29_spawn = 5 } } 1048 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12415 } } } if = { limit = { check_variable = { p29_spawn = 6 } } 672 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7440 } } } if = { limit = { check_variable = { p29_spawn = 7 } } 1055 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lapis Baja Nusantara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12280 } } } } }
+						4 = { if = { limit = { has_template = "Divisi Lintas Udara" } if = { limit = { check_variable = { p29_spawn = 0 } } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } } if = { limit = { check_variable = { p29_spawn = 1 } } 335 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1398 } } } if = { limit = { check_variable = { p29_spawn = 2 } } 1058 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7381 } } } if = { limit = { check_variable = { p29_spawn = 3 } } 673 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1589 } } } if = { limit = { check_variable = { p29_spawn = 4 } } 1049 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1345 } } } if = { limit = { check_variable = { p29_spawn = 5 } } 1048 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12415 } } } if = { limit = { check_variable = { p29_spawn = 6 } } 672 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 7440 } } } if = { limit = { check_variable = { p29_spawn = 7 } } 1055 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Lintas Udara\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 12280 } } } } }
+					}
+				}
+				else_if = { limit = { has_template = "Divisi Infanteri Kostrad" } 1051 = { create_unit = { division = "name = \"Divisi Mobilisasi Nasional\" division_template = \"Divisi Infanteri Kostrad\" start_experience_factor = 0.1 start_equipment_factor = 0.05" owner = INS prioritize_location = 1209 } } }
+				}
+			}
+			add_to_variable = { p29_mob_divisions_raised = p29_new }
+			log = "P29_MOB_BUILD [GetDateText] raised=[?p29_new] total_raised=[?p29_mob_divisions_raised] divisions=[?num_divisions] pool_k=[?manpower_k]"
+		}
+	}
 }
 
 p29_logistics_monthly = {

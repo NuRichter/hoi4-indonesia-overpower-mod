@@ -49,3 +49,12 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 5 producer = UKR }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = UKR_p29_cmd_Q54964679
+recruit_character = UKR_p29_cmd_Q64737357
+recruit_character = UKR_p29_cmd_Q43590358
+recruit_character = UKR_p29_cmd_Q2035881
+recruit_character = UKR_p29_cmd_Q20070771
+recruit_character = UKR_p29_cmd_Q19618525
+recruit_character = UKR_p29_cmd_Q111305543

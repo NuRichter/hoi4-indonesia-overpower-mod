@@ -7,7 +7,7 @@ on_actions = {
 			if = { limit = { FROM = { tag = INS } NOT = { tag = INS } }
 				INS = { set_variable = { p29_last_attacker = ROOT } country_event = { id = p29_sai.1 } }
 			}
-			if = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { is_in_faction_with = INS NOT = { tag = INS } } }
+			if = { limit = { NOT = { tag = INS } NOT = { is_in_faction_with = INS } FROM = { NOT = { tag = INS } OR = { is_in_faction_with = INS is_subject_of = INS INS = { has_guaranteed = PREV } } } }
 				INS = { set_variable = { p29_last_attacker = ROOT } set_variable = { p29_last_defender = FROM } country_event = { id = p29_sai.2 } }
 			}
 			if = { limit = { is_in_faction_with = INS FROM = { tag = INS } } set_country_flag = p29_mem_betrayed_ins }

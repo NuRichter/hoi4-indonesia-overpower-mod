@@ -21,6 +21,7 @@ import yaml
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from ddsutil import save_tga  # noqa: E402
 from p29.paths import MOD, SCENARIOS  # noqa: E402
 
 CFG = yaml.safe_load(open(os.path.join(SCENARIOS, "endings.yaml"), encoding="utf-8"))
@@ -202,7 +203,12 @@ def flag():
         out = im.resize((w, h), Image.LANCZOS)
         dd = os.path.join(MOD, "gfx", "flags", sub)
         os.makedirs(dd, exist_ok=True)
-        out.save(os.path.join(dd, "INS_P29_EARTH_FED.tga"))
+        # flag file = cosmetic tag name (+ optional _ideology), as vanilla DEN_greater_denmark_neutrality.tga
+        for ide in ("", "_neutrality", "_democratic", "_communism", "_fascism"):
+            save_tga(out, os.path.join(dd, f"P29_EARTH_FED{ide}.tga"))
+        old = os.path.join(dd, "INS_P29_EARTH_FED.tga")
+        if os.path.exists(old):
+            os.remove(old)
     for ide in ("", "_neutrality", "_democratic", "_communism", "_fascism"):
         loc(f"P29_EARTH_FED{ide}", "Federasi Bumi")
         loc(f"P29_EARTH_FED{ide}_DEF", "Federasi Bumi")

@@ -46,3 +46,13 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 8 producer = SIA }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = SIA_p29_cmd_Q2276823
+recruit_character = SIA_p29_cmd_Q448031
+recruit_character = SIA_p29_cmd_Q13023665
+recruit_character = SIA_p29_cmd_Q130400928
+recruit_character = SIA_p29_cmd_Q105062233
+recruit_character = SIA_p29_cmd_Q134978290
+recruit_character = SIA_p29_cmd_Q128799612
+recruit_character = SIA_p29_cmd_Q134237946

@@ -47,3 +47,10 @@ set_grand_doctrine = new_battlefield_support
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 15 producer = SAU variant_name = "Modern MBT" } }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = SAU_p29_cmd_Q6892571
+recruit_character = SAU_p29_cmd_Q56250519
+recruit_character = SAU_p29_cmd_Q54054783
+recruit_character = SAU_p29_cmd_Q40353584
+recruit_character = SAU_p29_cmd_Q60195440

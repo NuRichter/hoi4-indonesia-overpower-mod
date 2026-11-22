@@ -41,3 +41,8 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 78 producer = EST }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = EST_p29_cmd_Q28790814
+recruit_character = EST_p29_cmd_Q16405586
+recruit_character = EST_p29_cmd_Q107010052

@@ -1,0 +1,2452 @@
+{
+"early_transport_plane": [
+1933,
+"air_techs.txt",
+""
+],
+"improved_transport_plane": [
+1940,
+"air_techs.txt",
+""
+],
+"strategic_airlifter": [
+1945,
+"air_techs.txt",
+""
+],
+"early_fighter": [
+1933,
+"air_techs.txt",
+""
+],
+"cv_early_fighter": [
+1933,
+"air_techs.txt",
+""
+],
+"fighter1": [
+1936,
+"air_techs.txt",
+""
+],
+"cv_fighter1": [
+1936,
+"air_techs.txt",
+""
+],
+"fighter2": [
+1940,
+"air_techs.txt",
+""
+],
+"cv_fighter2": [
+1940,
+"air_techs.txt",
+""
+],
+"fighter3": [
+1944,
+"air_techs.txt",
+""
+],
+"cv_fighter3": [
+1944,
+"air_techs.txt",
+""
+],
+"jet_fighter1": [
+1945,
+"air_techs.txt",
+""
+],
+"jet_fighter2": [
+1950,
+"air_techs.txt",
+""
+],
+"supersonic_fighter1": [
+1950,
+"air_techs.txt",
+"Supersonic Fighter"
+],
+"naval_bomber1": [
+1936,
+"air_techs.txt",
+"Naval Bomber I"
+],
+"cv_naval_bomber1": [
+1936,
+"air_techs.txt",
+""
+],
+"naval_bomber2": [
+1940,
+"air_techs.txt",
+"Naval Bomber II"
+],
+"cv_naval_bomber2": [
+1940,
+"air_techs.txt",
+""
+],
+"naval_bomber3": [
+1944,
+"air_techs.txt",
+"Naval Bomber III"
+],
+"cv_naval_bomber3": [
+1944,
+"air_techs.txt",
+""
+],
+"early_bomber": [
+1933,
+"air_techs.txt",
+""
+],
+"heavy_fighter1": [
+1936,
+"air_techs.txt",
+"$heavy_fighter_equipment_1$"
+],
+"heavy_fighter2": [
+1940,
+"air_techs.txt",
+""
+],
+"heavy_fighter3": [
+1944,
+"air_techs.txt",
+""
+],
+"scout_plane1": [
+1936,
+"air_techs.txt",
+"Scout Plane I"
+],
+"scout_plane2": [
+1940,
+"air_techs.txt",
+"Scout Plane II"
+],
+"tactical_bomber1": [
+1936,
+"air_techs.txt",
+""
+],
+"tactical_bomber2": [
+1940,
+"air_techs.txt",
+""
+],
+"tactical_bomber3": [
+1944,
+"air_techs.txt",
+""
+],
+"jet_tactical_bomber1": [
+1945,
+"air_techs.txt",
+""
+],
+"jet_tactical_bomber2": [
+1950,
+"air_techs.txt",
+""
+],
+"strategic_bomber1": [
+1936,
+"air_techs.txt",
+"$strat_bomber_equipment_1$"
+],
+"strategic_bomber2": [
+1940,
+"air_techs.txt",
+""
+],
+"strategic_bomber3": [
+1944,
+"air_techs.txt",
+""
+],
+"jet_strategic_bomber1": [
+1950,
+"air_techs.txt",
+""
+],
+"suicide_craft": [
+1944,
+"air_techs.txt",
+"Yokosuka MXY7 Ohka"
+],
+"gwtank": [
+1918,
+"armor.txt",
+"Great War Tank"
+],
+"basic_light_tank": [
+1934,
+"armor.txt",
+"L. Tank I"
+],
+"basic_light_td": [
+1934,
+"armor.txt",
+""
+],
+"basic_light_art": [
+1934,
+"armor.txt",
+""
+],
+"basic_light_spaa": [
+1934,
+"armor.txt",
+""
+],
+"improved_light_tank": [
+1936,
+"armor.txt",
+""
+],
+"improved_light_td": [
+1936,
+"armor.txt",
+""
+],
+"improved_light_art": [
+1936,
+"armor.txt",
+""
+],
+"improved_light_spaa": [
+1936,
+"armor.txt",
+""
+],
+"amphibious_tank": [
+1940,
+"armor.txt",
+"Amphibious Tank"
+],
+"amphibious_tank_2": [
+1942,
+"armor.txt",
+"Improved Amphibious Tank"
+],
+"advanced_light_tank": [
+1941,
+"armor.txt",
+""
+],
+"advanced_light_td": [
+1941,
+"armor.txt",
+""
+],
+"advanced_light_art": [
+1941,
+"armor.txt",
+""
+],
+"advanced_light_spaa": [
+1941,
+"armor.txt",
+""
+],
+"basic_medium_tank": [
+1939,
+"armor.txt",
+""
+],
+"basic_medium_td": [
+1939,
+"armor.txt",
+""
+],
+"basic_medium_art": [
+1939,
+"armor.txt",
+""
+],
+"basic_medium_spaa": [
+1939,
+"armor.txt",
+""
+],
+"improved_medium_tank": [
+1941,
+"armor.txt",
+""
+],
+"improved_medium_td": [
+1941,
+"armor.txt",
+""
+],
+"improved_medium_art": [
+1941,
+"armor.txt",
+""
+],
+"improved_medium_spaa": [
+1941,
+"armor.txt",
+""
+],
+"advanced_medium_tank": [
+1943,
+"armor.txt",
+""
+],
+"advanced_medium_td": [
+1943,
+"armor.txt",
+""
+],
+"advanced_medium_art": [
+1943,
+"armor.txt",
+""
+],
+"advanced_medium_spaa": [
+1943,
+"armor.txt",
+""
+],
+"main_battle_tank": [
+1945,
+"armor.txt",
+""
+],
+"modern_td": [
+1945,
+"armor.txt",
+""
+],
+"modern_art": [
+1945,
+"armor.txt",
+""
+],
+"modern_spaa": [
+1945,
+"armor.txt",
+""
+],
+"basic_heavy_tank": [
+1934,
+"armor.txt",
+""
+],
+"basic_heavy_td": [
+1934,
+"armor.txt",
+""
+],
+"basic_heavy_art": [
+1934,
+"armor.txt",
+""
+],
+"basic_heavy_spaa": [
+1934,
+"armor.txt",
+""
+],
+"improved_heavy_tank": [
+1941,
+"armor.txt",
+""
+],
+"improved_heavy_td": [
+1941,
+"armor.txt",
+""
+],
+"improved_heavy_art": [
+1941,
+"armor.txt",
+""
+],
+"improved_heavy_spaa": [
+1941,
+"armor.txt",
+""
+],
+"advanced_heavy_tank": [
+1943,
+"armor.txt",
+""
+],
+"advanced_heavy_td": [
+1943,
+"armor.txt",
+""
+],
+"advanced_heavy_art": [
+1943,
+"armor.txt",
+""
+],
+"advanced_heavy_spaa": [
+1943,
+"armor.txt",
+""
+],
+"super_heavy_tank": [
+1941,
+"armor.txt",
+""
+],
+"super_heavy_td": [
+1943,
+"armor.txt",
+""
+],
+"super_heavy_art": [
+1943,
+"armor.txt",
+""
+],
+"super_heavy_spaa": [
+1943,
+"armor.txt",
+""
+],
+"interwar_artillery": [
+1936,
+"artillery.txt",
+"Inter-War Artillery"
+],
+"artillery1": [
+1939,
+"artillery.txt",
+"Artillery I"
+],
+"artillery2": [
+1940,
+"artillery.txt",
+"Improved Artillery Upgrade I"
+],
+"artillery3": [
+1941,
+"artillery.txt",
+"Improved Artillery Upgrade II"
+],
+"artillery4": [
+1942,
+"artillery.txt",
+"Artillery IV"
+],
+"artillery5": [
+1943,
+"artillery.txt",
+"Advanced Artillery Upgrade"
+],
+"rocket_artillery": [
+1940,
+"artillery.txt",
+"Support Rocket Artillery"
+],
+"rocket_artillery2": [
+1941,
+"artillery.txt",
+"Rocket Artillery Upgrade I"
+],
+"rocket_artillery3": [
+1942,
+"artillery.txt",
+"Rocket Artillery Upgrade II"
+],
+"rocket_artillery4": [
+1943,
+"artillery.txt",
+"Rocket Artillery III"
+],
+"interwar_antiair": [
+1936,
+"artillery.txt",
+"Anti-Air"
+],
+"antiair1": [
+1939,
+"artillery.txt",
+"Anti-Air Upgrade"
+],
+"antiair2": [
+1940,
+"artillery.txt",
+"Anti-Air II"
+],
+"antiair3": [
+1941,
+"artillery.txt",
+"Improved Anti-Air Upgrade I"
+],
+"antiair4": [
+1942,
+"artillery.txt",
+"Improved Anti-Air Upgrade II"
+],
+"antiair5": [
+1943,
+"artillery.txt",
+"Anti-Air V"
+],
+"interwar_antitank": [
+1936,
+"artillery.txt",
+"Anti-tank"
+],
+"antitank1": [
+1939,
+"artillery.txt",
+"Anti-Tank Upgrade"
+],
+"antitank2": [
+1940,
+"artillery.txt",
+"Anti-Tank II"
+],
+"antitank3": [
+1941,
+"artillery.txt",
+"Improved Anti-Tank Upgrade I"
+],
+"antitank4": [
+1942,
+"artillery.txt",
+"Improved Anti-Tank Upgrade II"
+],
+"antitank5": [
+1943,
+"artillery.txt",
+"Anti-Tank V"
+],
+"sp_artillery_rocket_assisted_projectiles_tech": [
+1940,
+"artillery.txt",
+"Rocket-Assisted Projectiles"
+],
+"sp_artillery_purpose_built_gun_motor_carriages_tech": [
+1940,
+"artillery.txt",
+"Purpose-Built Gun Motor Carriages"
+],
+"sp_shock_hardening_techniques": [
+1941,
+"artillery.txt",
+"Shock-Hardening Techniques"
+],
+"sp_variable_time_fuze_shells": [
+1942,
+"artillery.txt",
+"Variable Time Fuze Shells"
+],
+"sp_land_large_caliber_kinetic_energy_sabot_gd_tech": [
+1936,
+"artillery.txt",
+""
+],
+"sp_land_large_caliber_kinetic_energy_sabot_no_gd_tech": [
+1936,
+"artillery.txt",
+""
+],
+"sp_advance_sabot_shells": [
+1942,
+"artillery.txt",
+"Advanced Sabot Rounds"
+],
+"bba_early_transport_plane": [
+1933,
+"bba_air_techs.txt",
+""
+],
+"bba_improved_transport_plane": [
+1940,
+"bba_air_techs.txt",
+""
+],
+"bba_strategic_airlifter": [
+1945,
+"bba_air_techs.txt",
+""
+],
+"iw_small_airframe": [
+1926,
+"bba_air_techs.txt",
+"$small_plane_airframe_0$"
+],
+"basic_small_airframe": [
+1936,
+"bba_air_techs.txt",
+"$small_plane_airframe_1$"
+],
+"improved_small_airframe": [
+1940,
+"bba_air_techs.txt",
+"$small_plane_airframe_2$"
+],
+"advanced_small_airframe": [
+1944,
+"bba_air_techs.txt",
+"$small_plane_airframe_3$"
+],
+"modern_small_airframe": [
+1945,
+"bba_air_techs.txt",
+"$small_plane_airframe_4$"
+],
+"supersonic_small_airframe": [
+1950,
+"bba_air_techs.txt",
+"$small_plane_airframe_5$"
+],
+"iw_medium_airframe": [
+1926,
+"bba_air_techs.txt",
+"$medium_plane_airframe_0$"
+],
+"basic_medium_airframe": [
+1936,
+"bba_air_techs.txt",
+"$medium_plane_airframe_1$"
+],
+"improved_medium_airframe": [
+1940,
+"bba_air_techs.txt",
+"$medium_plane_airframe_2$"
+],
+"advanced_medium_airframe": [
+1944,
+"bba_air_techs.txt",
+"$medium_plane_airframe_3$"
+],
+"modern_medium_airframe": [
+1945,
+"bba_air_techs.txt",
+"$medium_plane_airframe_4$"
+],
+"iw_large_airframe": [
+1926,
+"bba_air_techs.txt",
+"$large_plane_airframe_0$"
+],
+"basic_large_airframe": [
+1936,
+"bba_air_techs.txt",
+"$large_plane_airframe_1$"
+],
+"improved_large_airframe": [
+1940,
+"bba_air_techs.txt",
+"$large_plane_airframe_2$"
+],
+"advanced_large_airframe": [
+1944,
+"bba_air_techs.txt",
+"$large_plane_airframe_3$"
+],
+"modern_large_airframe": [
+1945,
+"bba_air_techs.txt",
+"$large_plane_airframe_4$"
+],
+"early_bombs": [
+1922,
+"bba_air_techs.txt",
+"Bombs"
+],
+"heavy_bombs": [
+1940,
+"bba_air_techs.txt",
+"Heavy Bombs"
+],
+"armor_piercing_bombs": [
+1936,
+"bba_air_techs.txt",
+"Armor Piercing Bombs"
+],
+"photo_reconnaisance": [
+1922,
+"bba_air_techs.txt",
+"Photo Reconnaissance"
+],
+"air_torpedoe_1": [
+1936,
+"bba_air_techs.txt",
+"Air Launched Torpedoes"
+],
+"air_torpedoe_2": [
+1940,
+"bba_air_techs.txt",
+"Improved Air Launched Torpedoes"
+],
+"air_torpedoe_3": [
+1944,
+"bba_air_techs.txt",
+"Advanced Air Launched Torpedoes"
+],
+"aa_lmg": [
+1922,
+"bba_air_techs.txt",
+"Light MG"
+],
+"survivability_studies": [
+1939,
+"bba_air_techs.txt",
+"Survivability Studies"
+],
+"aa_hmg": [
+1939,
+"bba_air_techs.txt",
+"Heavy MG"
+],
+"aa_cannon_1": [
+1939,
+"bba_air_techs.txt",
+"Cannons I"
+],
+"aa_cannon_2": [
+1943,
+"bba_air_techs.txt",
+"Large Cannons"
+],
+"aa_cannon_3": [
+1945,
+"bba_air_techs.txt",
+"Cannons II"
+],
+"engines_1": [
+1922,
+"bba_air_techs.txt",
+"Engines I"
+],
+"engines_2": [
+1936,
+"bba_air_techs.txt",
+"Engines II"
+],
+"engines_3": [
+1940,
+"bba_air_techs.txt",
+"Engines III"
+],
+"engines_4": [
+1944,
+"bba_air_techs.txt",
+"Engines IV"
+],
+"range_improvements": [
+1936,
+"bba_air_techs.txt",
+"Range Improvements"
+],
+"aircraft_construction": [
+1936,
+"bba_air_techs.txt",
+"Aircraft Construction"
+],
+"suicide_charge": [
+1944,
+"bba_air_techs.txt",
+""
+],
+"sp_centrifugal_jet_tech": [
+1945,
+"bba_air_techs.txt",
+"Centrifugal Jet"
+],
+"reinforced_wings_mothership": [
+1942,
+"bba_air_techs.txt",
+"Reinforced Mothership Wings"
+],
+"miniature_fighters": [
+1944,
+"bba_air_techs.txt",
+"Miniature Fighters"
+],
+"aerial_hangars": [
+1946,
+"bba_air_techs.txt",
+"Aerial Hangars"
+],
+"electronic_mechanical_engineering": [
+1936,
+"electronic_mechanical_engineering.txt",
+"Electronic Mechanical Engineering"
+],
+"improved_radio": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Improved Radio"
+],
+"advanced_radio": [
+1941,
+"electronic_mechanical_engineering.txt",
+"Advanced Radio"
+],
+"cavity_magnatron": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Cavity Magnetron"
+],
+"centimetric_radar": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Centimetric Radar"
+],
+"phased_array": [
+1941,
+"electronic_mechanical_engineering.txt",
+"Phased Array"
+],
+"monopulse_radar": [
+1942,
+"electronic_mechanical_engineering.txt",
+"Monopulse Radar"
+],
+"computing_machine": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Computing Machine"
+],
+"improved_computing_machine": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Improved Computing Machine"
+],
+"advanced_computing_machine": [
+1942,
+"electronic_mechanical_engineering.txt",
+"Advanced Computing Machine"
+],
+"basic_encryption": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Encryption - Polyalphabetical Ciphers"
+],
+"improved_encryption": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Encryption - Cyclic Permutations"
+],
+"advanced_encryption": [
+1942,
+"electronic_mechanical_engineering.txt",
+"Encryption - Pulse-code Modulation"
+],
+"basic_decryption": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Decryption - Frequency Analysis"
+],
+"improved_decryption": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Decryption - Side-channel Attack"
+],
+"advanced_decryption": [
+1942,
+"electronic_mechanical_engineering.txt",
+"Decryption - Automated Deduction"
+],
+"improved_fire_control_system": [
+1939,
+"electronic_mechanical_engineering.txt",
+"Improved Fire Control System"
+],
+"advanced_fire_control_system": [
+1941,
+"electronic_mechanical_engineering.txt",
+"Advanced Fire Control System"
+],
+"basic_fortification_tech": [
+1936,
+"electronic_mechanical_engineering.txt",
+"Basic Fortification"
+],
+"land_fort_tech_1": [
+1938,
+"electronic_mechanical_engineering.txt",
+"Improved Land Forts"
+],
+"land_fort_tech_2": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Advanced Land Forts"
+],
+"coastal_fort_tech_1": [
+1936,
+"electronic_mechanical_engineering.txt",
+"Improved Coastal Fortifications"
+],
+"coastal_fort_tech_2": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Advanced Coastal Fortifications"
+],
+"experimental_rockets": [
+1942,
+"electronic_mechanical_engineering.txt",
+"Experimental Rockets"
+],
+"rocket_engines": [
+1944,
+"electronic_mechanical_engineering.txt",
+"Rocket Engines"
+],
+"sp_rockets_improved_guidance": [
+1943,
+"electronic_mechanical_engineering.txt",
+"Improved Guidance"
+],
+"sp_rockets_rocket_bomber": [
+1944,
+"electronic_mechanical_engineering.txt",
+"$rocket_propelled_bombs$"
+],
+"sp_rockets_improved_rocket_bomber": [
+1945,
+"electronic_mechanical_engineering.txt",
+"$improved_rocket_propelled_bombs$"
+],
+"improved_rocket_engines": [
+1945,
+"electronic_mechanical_engineering.txt",
+"Improved Rocket Engines"
+],
+"advanced_rocket_engines": [
+1946,
+"electronic_mechanical_engineering.txt",
+"Advanced Rocket Engines"
+],
+"jet_engines": [
+1944,
+"electronic_mechanical_engineering.txt",
+"Jet Engines"
+],
+"atomic_research": [
+1940,
+"electronic_mechanical_engineering.txt",
+"Atomic Research"
+],
+"nuclear_reactor": [
+1943,
+"electronic_mechanical_engineering.txt",
+"Nuclear Reactor"
+],
+"nuclear_reactor_heavy_water": [
+1943,
+"electronic_mechanical_engineering.txt",
+"Heavy Water Nuclear Reactor"
+],
+"nukes": [
+1945,
+"electronic_mechanical_engineering.txt",
+"Nuclear Bombs"
+],
+"lar_decryption_bonus_tech": [
+1944,
+"electronic_mechanical_engineering.txt",
+"Decryption Bonus"
+],
+"sp_rockets_dual_chamber_rocket_engine_1": [
+1944,
+"electronic_mechanical_engineering.txt",
+"Dual Chamber Rocket Engines"
+],
+"sp_rockets_dual_chamber_rocket_engine_2": [
+1946,
+"electronic_mechanical_engineering.txt",
+"Advanced Dual Chamber Rocket Engines"
+],
+"basic_machine_tools": [
+1936,
+"industry.txt",
+"Basic Machine Tools"
+],
+"improved_machine_tools": [
+1937,
+"industry.txt",
+"Improved Machine Tools"
+],
+"advanced_machine_tools": [
+1939,
+"industry.txt",
+"Advanced Machine Tools"
+],
+"assembly_line_production": [
+1941,
+"industry.txt",
+"Assembly Line Production"
+],
+"flexible_line": [
+1943,
+"industry.txt",
+"Flexible Line"
+],
+"streamlined_line": [
+1943,
+"industry.txt",
+"Streamlined Line"
+],
+"improved_equipment_conversion": [
+1937,
+"industry.txt",
+"Pulverized Coal-Firing Boilers"
+],
+"advanced_equipment_conversion": [
+1939,
+"industry.txt",
+"High-Efficiency Turbines"
+],
+"concentrated_industry2": [
+1937,
+"industry.txt",
+"Concentrated Industry II"
+],
+"concentrated_industry3": [
+1939,
+"industry.txt",
+"Concentrated Industry III"
+],
+"concentrated_industry4": [
+1941,
+"industry.txt",
+"Concentrated Industry IV"
+],
+"concentrated_industry5": [
+1943,
+"industry.txt",
+"Concentrated Industry V"
+],
+"dispersed_industry2": [
+1937,
+"industry.txt",
+"Dispersed Industry II"
+],
+"dispersed_industry3": [
+1939,
+"industry.txt",
+"Dispersed Industry III"
+],
+"dispersed_industry4": [
+1941,
+"industry.txt",
+"Dispersed Industry IV"
+],
+"dispersed_industry5": [
+1943,
+"industry.txt",
+"Dispersed Industry V"
+],
+"fuel_silos": [
+1936,
+"industry.txt",
+"Fuel Storage"
+],
+"fuel_refining": [
+1936,
+"industry.txt",
+"Fuel Refining I"
+],
+"fuel_refining2": [
+1937,
+"industry.txt",
+"Fuel Refining II"
+],
+"fuel_refining3": [
+1939,
+"industry.txt",
+"Fuel Refining III"
+],
+"fuel_refining4": [
+1941,
+"industry.txt",
+"Fuel Refining IV"
+],
+"fuel_refining5": [
+1943,
+"industry.txt",
+"Fuel Refining V"
+],
+"synth_oil_experiments": [
+1936,
+"industry.txt",
+"Synthetic Oil Experiments"
+],
+"oil_processing": [
+1937,
+"industry.txt",
+"Oil Processing"
+],
+"improved_oil_processing": [
+1939,
+"industry.txt",
+"Improved Oil Processing"
+],
+"advanced_oil_processing": [
+1941,
+"industry.txt",
+"Advanced Oil Processing"
+],
+"modern_oil_processing": [
+1943,
+"industry.txt",
+"Modern Oil Processing"
+],
+"rubber_processing": [
+1937,
+"industry.txt",
+"Rubber Processing"
+],
+"improved_rubber_processing": [
+1939,
+"industry.txt",
+"Improved Rubber Processing"
+],
+"advanced_rubber_processing": [
+1941,
+"industry.txt",
+"Advanced Rubber Processing"
+],
+"modern_rubber_processing": [
+1943,
+"industry.txt",
+"Modern Rubber Processing"
+],
+"construction1": [
+1936,
+"industry.txt",
+"Construction I"
+],
+"construction2": [
+1937,
+"industry.txt",
+"Construction II"
+],
+"excavation2": [
+1937,
+"industry.txt",
+"Excavation II"
+],
+"construction3": [
+1939,
+"industry.txt",
+"Construction III"
+],
+"excavation3": [
+1939,
+"industry.txt",
+"Excavation III"
+],
+"construction4": [
+1941,
+"industry.txt",
+"Construction IV"
+],
+"excavation4": [
+1941,
+"industry.txt",
+"Excavation IV"
+],
+"construction5": [
+1943,
+"industry.txt",
+"Construction V"
+],
+"excavation5": [
+1943,
+"industry.txt",
+"Excavation V"
+],
+"infantry_weapons": [
+1918,
+"infantry.txt",
+"Infantry Weapons"
+],
+"infantry_weapons1": [
+1936,
+"infantry.txt",
+""
+],
+"infantry_weapons2": [
+1938,
+"infantry.txt",
+"Improved Infantry Equipment I"
+],
+"improved_infantry_weapons": [
+1939,
+"infantry.txt",
+""
+],
+"improved_infantry_weapons_2": [
+1940,
+"infantry.txt",
+"Improved Infantry Equipment II"
+],
+"infantry_at": [
+1942,
+"infantry.txt",
+"Infantry Anti-Tank I"
+],
+"infantry_at2": [
+1943,
+"infantry.txt",
+"Infantry Anti-Tank II"
+],
+"advanced_infantry_weapons": [
+1942,
+"infantry.txt",
+""
+],
+"advanced_infantry_weapons2": [
+1944,
+"infantry.txt",
+"Improved Infantry Equipment III"
+],
+"paratroopers": [
+1936,
+"infantry.txt",
+"Paratroopers I"
+],
+"paratroopers2": [
+1939,
+"infantry.txt",
+"Paratroopers II"
+],
+"paratroopers3": [
+1943,
+"infantry.txt",
+"Paratroopers III"
+],
+"marines": [
+1936,
+"infantry.txt",
+"Marines I"
+],
+"marines2": [
+1939,
+"infantry.txt",
+"Marines II"
+],
+"marines3": [
+1943,
+"infantry.txt",
+"Marines III"
+],
+"tech_mountaineers": [
+1936,
+"infantry.txt",
+"Mountain Infantry I"
+],
+"tech_mountaineers2": [
+1939,
+"infantry.txt",
+"Mountain Infantry II"
+],
+"tech_mountaineers3": [
+1943,
+"infantry.txt",
+"Mountain Infantry III"
+],
+"rangers_tech": [
+1936,
+"infantry.txt",
+"Rangers I"
+],
+"rangers_tech2": [
+1939,
+"infantry.txt",
+"Rangers II"
+],
+"rangers_tech3": [
+1943,
+"infantry.txt",
+"Rangers III"
+],
+"tech_special_forces": [
+1938,
+"infantry.txt",
+"Special Forces"
+],
+"advanced_special_forces": [
+1940,
+"infantry.txt",
+"Advanced Special Forces Training"
+],
+"improved_special_forces": [
+1940,
+"infantry.txt",
+"Expanded Special Forces Program"
+],
+"extreme_environment_training": [
+1942,
+"infantry.txt",
+"Extreme Environment Training"
+],
+"survival_training": [
+1942,
+"infantry.txt",
+"Survival Training"
+],
+"elite_forces": [
+1944,
+"infantry.txt",
+"Elite Forces"
+],
+"night_vision": [
+1943,
+"infantry.txt",
+"Night Vision I"
+],
+"night_vision2": [
+1946,
+"infantry.txt",
+"Night Vision II"
+],
+"support_weapons": [
+1918,
+"infantry.txt",
+"Support Weapons I"
+],
+"support_weapons2": [
+1938,
+"infantry.txt",
+"Support Weapons II"
+],
+"support_weapons3": [
+1940,
+"infantry.txt",
+"Support Weapons III"
+],
+"support_weapons4": [
+1942,
+"infantry.txt",
+"Support Weapons IV"
+],
+"tech_trucks": [
+1936,
+"infantry.txt",
+""
+],
+"motorised_infantry": [
+1936,
+"infantry.txt",
+"Motorized Infantry"
+],
+"motorized_rocket_unit": [
+1939,
+"infantry.txt",
+"Motorized Rocket Artillery"
+],
+"armored_car1": [
+1914,
+"infantry.txt",
+"$gw_armored_car_equipment$"
+],
+"armored_car2": [
+1940,
+"infantry.txt",
+"$armored_car_equipment_1$"
+],
+"armored_car3": [
+1942,
+"infantry.txt",
+"$armored_car_equipment_2$"
+],
+"armored_car_at_upgrade": [
+1942,
+"infantry.txt",
+""
+],
+"mechanised_infantry": [
+1940,
+"infantry.txt",
+""
+],
+"amphibious_mechanized_infantry": [
+1941,
+"infantry.txt",
+"Amphibious Tractors"
+],
+"amphibious_mechanized_infantry_2": [
+1943,
+"infantry.txt",
+"Improved Amphibious Tractors"
+],
+"mechanised_infantry2": [
+1942,
+"infantry.txt",
+""
+],
+"mechanised_infantry3": [
+1944,
+"infantry.txt",
+""
+],
+"bicycle_infantry": [
+1936,
+"infantry.txt",
+"Bicycle Infantry"
+],
+"camelry": [
+1936,
+"infantry.txt",
+"Camelry"
+],
+"elephantry": [
+1936,
+"infantry.txt",
+"Elephantry"
+],
+"penal_infantry": [
+1936,
+"infantry.txt",
+"Penal Battalions"
+],
+"blackshirt_assault_battalion_tech": [
+1936,
+"infantry.txt",
+"$blackshirt_assault_battalion$"
+],
+"mountain_warfare_militias_tech": [
+1936,
+"infantry.txt",
+"$ITA_grande_rivolta_rurale$"
+],
+"molotov_cocktails_tech": [
+1936,
+"infantry.txt",
+""
+],
+"winter_logistics_support_tech": [
+1936,
+"infantry.txt",
+""
+],
+"long_range_patrol_support_tech": [
+1936,
+"infantry.txt",
+""
+],
+"sami_pathfinders_tech": [
+1936,
+"infantry.txt",
+""
+],
+"lotta_svard_tech": [
+1936,
+"infantry.txt",
+""
+],
+"sturmtruppe_battalion_tech": [
+1936,
+"infantry.txt",
+""
+],
+"uranium_tipped_bullets": [
+1947,
+"infantry.txt",
+""
+],
+"revolutionary_mass_assault": [
+1936,
+"infantry.txt",
+"Revolutionary Mass Assault"
+],
+"northern_territory_recon_support_tech": [
+1936,
+"infantry.txt",
+""
+],
+"early_ship_hull_light": [
+1922,
+"MTG_naval.txt",
+""
+],
+"basic_ship_hull_light": [
+1936,
+"MTG_naval.txt",
+""
+],
+"improved_ship_hull_light": [
+1939,
+"MTG_naval.txt",
+""
+],
+"advanced_ship_hull_light": [
+1943,
+"MTG_naval.txt",
+""
+],
+"smoke_generator": [
+1922,
+"MTG_naval.txt",
+"Smoke Generators"
+],
+"basic_depth_charges": [
+1922,
+"MTG_naval.txt",
+"Basic Depth Charges"
+],
+"improved_depth_charges": [
+1936,
+"MTG_naval.txt",
+"Depth Charge Thrower"
+],
+"advanced_depth_charges": [
+1939,
+"MTG_naval.txt",
+"Depth Charge Mortar"
+],
+"modern_depth_charges": [
+1943,
+"MTG_naval.txt",
+"Improved Depth Charge Mortar"
+],
+"sonar": [
+1922,
+"MTG_naval.txt",
+"Passive Sonar"
+],
+"improved_sonar": [
+1936,
+"MTG_naval.txt",
+"Active Sonar"
+],
+"advanced_sonar": [
+1939,
+"MTG_naval.txt",
+"Advanced Sonar"
+],
+"modern_sonar": [
+1943,
+"MTG_naval.txt",
+"Modern Sonar"
+],
+"early_ship_hull_cruiser": [
+1922,
+"MTG_naval.txt",
+""
+],
+"basic_ship_hull_cruiser": [
+1936,
+"MTG_naval.txt",
+"1936 Cruiser Hull"
+],
+"improved_ship_hull_cruiser": [
+1939,
+"MTG_naval.txt",
+""
+],
+"advanced_ship_hull_cruiser": [
+1943,
+"MTG_naval.txt",
+""
+],
+"basic_cruiser_armor_scheme": [
+1922,
+"MTG_naval.txt",
+"Basic Cruiser Armor Scheme"
+],
+"early_ship_hull_heavy": [
+1922,
+"MTG_naval.txt",
+""
+],
+"basic_ship_hull_heavy": [
+1936,
+"MTG_naval.txt",
+"1936 Heavy Ship Hull"
+],
+"ship_hull_super_heavy": [
+1936,
+"MTG_naval.txt",
+""
+],
+"improved_ship_hull_heavy": [
+1939,
+"MTG_naval.txt",
+""
+],
+"advanced_ship_hull_heavy": [
+1943,
+"MTG_naval.txt",
+""
+],
+"basic_heavy_armor_scheme": [
+1936,
+"MTG_naval.txt",
+"Inclined Belt Armor Scheme"
+],
+"improved_heavy_armor_scheme": [
+1922,
+"MTG_naval.txt",
+"All-or-Nothing Armor Scheme"
+],
+"basic_ship_hull_carrier": [
+1936,
+"MTG_naval.txt",
+"1936 Carrier Hull"
+],
+"improved_ship_hull_carrier": [
+1939,
+"MTG_naval.txt",
+"Improved Carrier"
+],
+"advanced_ship_hull_carrier": [
+1943,
+"MTG_naval.txt",
+""
+],
+"early_ship_hull_submarine": [
+1922,
+"MTG_naval.txt",
+"$ship_hull_submarine_1$"
+],
+"basic_ship_hull_submarine": [
+1936,
+"MTG_naval.txt",
+"$ship_hull_submarine_2$"
+],
+"improved_ship_hull_submarine": [
+1939,
+"MTG_naval.txt",
+"$ship_hull_submarine_3$"
+],
+"advanced_ship_hull_submarine": [
+1943,
+"MTG_naval.txt",
+"$ship_hull_submarine_4$"
+],
+"basic_submarine_snorkel": [
+1939,
+"MTG_naval.txt",
+"Basic Submarine Snorkel"
+],
+"improved_submarine_snorkel": [
+1943,
+"MTG_naval.txt",
+"Improved Submarine Snorkel"
+],
+"panzerschiffe": [
+1936,
+"MTG_naval.txt",
+""
+],
+"torpedo_cruiser_mtg": [
+1936,
+"MTG_naval.txt",
+"Torpedo Cruiser"
+],
+"pre_dreadnoughts": [
+1936,
+"MTG_naval.txt",
+"Pre-Dreadnought Ships"
+],
+"coastal_defense_ships": [
+1936,
+"MTG_naval.txt",
+"Coastal Defense Ships"
+],
+"cruiser_submarines": [
+1936,
+"MTG_naval.txt",
+"Cruiser Submarine Hull"
+],
+"midget_submarines": [
+1936,
+"MTG_naval.txt",
+"Midget Submarine Hull"
+],
+"sp_aip_engine_improved_tech": [
+1939,
+"MTG_naval.txt",
+"AIP-Diesel Combination Engines"
+],
+"sp_aip_engine_advanced_tech": [
+1943,
+"MTG_naval.txt",
+"High-Speed Walter Engines"
+],
+"sp_refined_pykrete": [
+1942,
+"MTG_naval.txt",
+"Refined Pykrete"
+],
+"sp_ice_composite_runawayas": [
+1944,
+"MTG_naval.txt",
+"Ice Composite Runways"
+],
+"sp_naval_proximity_fuze_tech": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_underway_replenishment_pick_a": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_underway_replenishment_pick_b": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_support_ships_pick_a": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_support_ships_pick_b": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_support_ships_pick_c": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_repair_ships_pick_a": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_repair_ships_pick_b": [
+1940,
+"MTG_naval.txt",
+""
+],
+"sp_naval_repair_ships_pick_c": [
+1940,
+"MTG_naval.txt",
+""
+],
+"basic_battery": [
+1922,
+"MTG_naval_Support.txt",
+"Naval Gunnery"
+],
+"basic_light_battery": [
+1936,
+"MTG_naval_Support.txt",
+"Basic Light Battery"
+],
+"basic_light_shell": [
+1936,
+"MTG_naval_Support.txt",
+"Small-Caliber Semi-Armor Piercing Shell"
+],
+"improved_light_battery": [
+1939,
+"MTG_naval_Support.txt",
+"Improved Light Battery"
+],
+"improved_light_shell": [
+1942,
+"MTG_naval_Support.txt",
+"Small-Caliber Armor Piercing Shell"
+],
+"advanced_light_battery": [
+1944,
+"MTG_naval_Support.txt",
+"Advanced Light Battery"
+],
+"basic_heavy_battery": [
+1936,
+"MTG_naval_Support.txt",
+"Basic Heavy Battery"
+],
+"improved_heavy_battery": [
+1939,
+"MTG_naval_Support.txt",
+"Improved Heavy Battery"
+],
+"advanced_heavy_battery": [
+1944,
+"MTG_naval_Support.txt",
+"Advanced Heavy Battery"
+],
+"basic_heavy_shell": [
+1936,
+"MTG_naval_Support.txt",
+"Armor-Piercing Capped Shell"
+],
+"improved_heavy_shell": [
+1942,
+"MTG_naval_Support.txt",
+"Super-Heavy Armor Piercing Shell"
+],
+"basic_dp_light_battery": [
+1939,
+"MTG_naval_Support.txt",
+"Basic Dual-Purpose Battery"
+],
+"improved_dp_light_battery": [
+1940,
+"MTG_naval_Support.txt",
+"Improved Dual-Purpose Battery"
+],
+"advanced_dp_light_battery": [
+1944,
+"MTG_naval_Support.txt",
+"Advanced Dual-Purpose Battery"
+],
+"basic_torpedo": [
+1922,
+"MTG_naval_Support.txt",
+"Basic Torpedo"
+],
+"magnetic_detonator": [
+1936,
+"MTG_naval_Support.txt",
+"Magnetic Detonator"
+],
+"homing_torpedo": [
+1942,
+"MTG_naval_Support.txt",
+"Homing Torpedo"
+],
+"improved_ship_torpedo_launcher": [
+1936,
+"MTG_naval_Support.txt",
+"Improved Ship Torpedo Launcher"
+],
+"advanced_ship_torpedo_launcher": [
+1940,
+"MTG_naval_Support.txt",
+"Advanced Ship Torpedo Launcher"
+],
+"modern_ship_torpedo_launcher": [
+1944,
+"MTG_naval_Support.txt",
+"Modern Ship Torpedo Launcher"
+],
+"basic_naval_mines": [
+1922,
+"MTG_naval_Support.txt",
+"Contact Mine"
+],
+"submarine_mine_laying": [
+1922,
+"MTG_naval_Support.txt",
+"Minelaying Submarine"
+],
+"improved_submarine_mine_laying": [
+1940,
+"MTG_naval_Support.txt",
+"Torpedo-tube Mine Deployment"
+],
+"improved_naval_mines": [
+1936,
+"MTG_naval_Support.txt",
+"Magnetic Mine"
+],
+"degaussing": [
+1938,
+"MTG_naval_Support.txt",
+"Degaussing"
+],
+"advanced_naval_mines": [
+1940,
+"MTG_naval_Support.txt",
+"Acoustic Mine"
+],
+"airdrop_mines": [
+1942,
+"MTG_naval_Support.txt",
+"Aerial Minelaying"
+],
+"airdrop_mines_bba": [
+1942,
+"MTG_naval_Support.txt",
+"$airdrop_mines$"
+],
+"airsweep_mines": [
+1942,
+"MTG_naval_Support.txt",
+"Aerial Minesweeping"
+],
+"airsweep_mines_bba": [
+1942,
+"MTG_naval_Support.txt",
+"$airsweep_mines$"
+],
+"mtg_transport": [
+1922,
+"MTG_naval_Support.txt",
+"Transport Ship"
+],
+"mtg_landing_craft": [
+1940,
+"MTG_naval_Support.txt",
+"Landing Craft"
+],
+"mtg_tank_landing_craft": [
+1944,
+"MTG_naval_Support.txt",
+"Advanced Landing Craft"
+],
+"sp_multi_product_supply_ships": [
+1938,
+"MTG_naval_Support.txt",
+"Multi-Product Supply Ship"
+],
+"sp_standard_tenshioned_replenishment_alongside_method": [
+1943,
+"MTG_naval_Support.txt",
+"Standardized Tensioned Replenishment Alongside Method"
+],
+"sp_improved_support_ship": [
+1942,
+"MTG_naval_Support.txt",
+""
+],
+"sp_improved_repair_ship": [
+1942,
+"MTG_naval_Support.txt",
+""
+],
+"early_destroyer": [
+1922,
+"naval.txt",
+""
+],
+"basic_destroyer": [
+1936,
+"naval.txt",
+""
+],
+"improved_destroyer": [
+1940,
+"naval.txt",
+"Improved Destroyer (Destroyer III)"
+],
+"advanced_destroyer": [
+1944,
+"naval.txt",
+""
+],
+"early_light_cruiser": [
+1922,
+"naval.txt",
+""
+],
+"basic_light_cruiser": [
+1936,
+"naval.txt",
+""
+],
+"improved_light_cruiser": [
+1940,
+"naval.txt",
+""
+],
+"advanced_light_cruiser": [
+1944,
+"naval.txt",
+""
+],
+"early_heavy_cruiser": [
+1922,
+"naval.txt",
+""
+],
+"basic_heavy_cruiser": [
+1936,
+"naval.txt",
+"Basic Heavy Cruiser (Heavy Cruiser II)"
+],
+"improved_heavy_cruiser": [
+1940,
+"naval.txt",
+""
+],
+"advanced_heavy_cruiser": [
+1944,
+"naval.txt",
+""
+],
+"early_battlecruiser": [
+1922,
+"naval.txt",
+""
+],
+"basic_battlecruiser": [
+1940,
+"naval.txt",
+""
+],
+"early_battleship": [
+1922,
+"naval.txt",
+""
+],
+"basic_battleship": [
+1936,
+"naval.txt",
+""
+],
+"improved_battleship": [
+1940,
+"naval.txt",
+""
+],
+"advanced_battleship": [
+1944,
+"naval.txt",
+""
+],
+"heavy_battleship": [
+1936,
+"naval.txt",
+""
+],
+"heavy_battleship2": [
+1944,
+"naval.txt",
+"Super-Heavy Battleship II"
+],
+"transport": [
+1922,
+"naval.txt",
+"Transport Ship"
+],
+"landing_craft": [
+1940,
+"naval.txt",
+"Landing Craft"
+],
+"tank_landing_craft": [
+1944,
+"naval.txt",
+"Advanced Landing Craft"
+],
+"early_carrier": [
+1922,
+"naval.txt",
+"Early Carrier (Carrier I)"
+],
+"basic_carrier": [
+1936,
+"naval.txt",
+"Basic Carrier (Carrier II)"
+],
+"improved_carrier": [
+1940,
+"naval.txt",
+""
+],
+"advanced_carrier": [
+1944,
+"naval.txt",
+""
+],
+"early_submarine": [
+1922,
+"naval.txt",
+""
+],
+"basic_submarine": [
+1936,
+"naval.txt",
+""
+],
+"improved_submarine": [
+1940,
+"naval.txt",
+""
+],
+"advanced_submarine": [
+1944,
+"naval.txt",
+""
+],
+"torpedo_cruiser": [
+1936,
+"naval.txt",
+"Torpedo Cruiser"
+],
+"fleet_submarines": [
+1936,
+"naval.txt",
+"Fleet Submarine"
+],
+"gwtank_chassis": [
+1918,
+"NSB_armor.txt",
+"Inter-War Tank Development"
+],
+"basic_light_tank_chassis": [
+1934,
+"NSB_armor.txt",
+"Basic Light Tank"
+],
+"improved_light_tank_chassis": [
+1936,
+"NSB_armor.txt",
+"Improved Light Tank"
+],
+"amphibious_tank_chassis": [
+1938,
+"NSB_armor.txt",
+"Amphibious Tank"
+],
+"amphibious_drive": [
+1941,
+"NSB_armor.txt",
+"Amphibious Drive"
+],
+"advanced_light_tank_chassis": [
+1941,
+"NSB_armor.txt",
+"Advanced Light Tank"
+],
+"basic_medium_tank_chassis": [
+1938,
+"NSB_armor.txt",
+"Basic Medium Tank"
+],
+"improved_medium_tank_chassis": [
+1940,
+"NSB_armor.txt",
+"Improved Medium Tank"
+],
+"advanced_medium_tank_chassis": [
+1943,
+"NSB_armor.txt",
+"Advanced Medium Tank"
+],
+"main_battle_tank_chassis": [
+1945,
+"NSB_armor.txt",
+"Modern Tank"
+],
+"basic_heavy_tank_chassis": [
+1934,
+"NSB_armor.txt",
+"Basic Heavy Tank"
+],
+"improved_heavy_tank_chassis": [
+1940,
+"NSB_armor.txt",
+"Improved Heavy Tank"
+],
+"advanced_heavy_tank_chassis": [
+1943,
+"NSB_armor.txt",
+"Advanced Heavy Tank"
+],
+"super_heavy_tank_chassis": [
+1941,
+"NSB_armor.txt",
+"Super-Heavy Tank"
+],
+"armor_tech_1": [
+1936,
+"NSB_armor.txt",
+"Basic Armor Protection"
+],
+"armor_tech_2": [
+1938,
+"NSB_armor.txt",
+"Improved Armor Protection"
+],
+"armor_tech_3": [
+1941,
+"NSB_armor.txt",
+"Advanced Armor Protection"
+],
+"armor_tech_4": [
+1944,
+"NSB_armor.txt",
+"Modern Armor Protection"
+],
+"engine_tech_1": [
+1934,
+"NSB_armor.txt",
+"Basic Engine"
+],
+"engine_tech_2": [
+1938,
+"NSB_armor.txt",
+"Improved Engine"
+],
+"engine_tech_3": [
+1941,
+"NSB_armor.txt",
+"Advanced Engine"
+],
+"engine_tech_4": [
+1944,
+"NSB_armor.txt",
+"Modern Engine"
+],
+"sp_armored_advanced_flamethrower_tech": [
+1941,
+"NSB_armor.txt",
+"Advanced Flamethrower"
+],
+"sp_armored_lc_naval_engine_conversion_tech": [
+1943,
+"NSB_armor.txt",
+"Naval Engine Conversion"
+],
+"sp_armored_lc_transmission_improvements_tech": [
+1943,
+"NSB_armor.txt",
+"Transmission Improvements"
+],
+"sp_armored_lc_specialized_field_manuals_tech": [
+1943,
+"NSB_armor.txt",
+"Specialized Field Manuals"
+],
+"sp_armored_lc_weapon_fire_control_tech": [
+1945,
+"NSB_armor.txt",
+"Weapon Fire Control"
+],
+"sp_armored_lc_high_impact_obliterator_cannon_tech": [
+1943,
+"NSB_armor.txt",
+"High-Impact Obliterator Cannon"
+],
+"advanced_modern_tank_turret_tech": [
+1936,
+"special_projects_tech.txt",
+""
+],
+"land_multi_charge_large_caliber_gun_tech": [
+1936,
+"special_projects_tech.txt",
+""
+],
+"commercial_nuclear_reactor_tech": [
+1936,
+"special_projects_tech.txt",
+""
+],
+"stronghold_network_tech": [
+1936,
+"special_projects_tech.txt",
+""
+],
+"isotope_separation_centrifugal": [
+1943,
+"special_projects_tech.txt",
+""
+],
+"thermonuclear_bombs": [
+1950,
+"special_projects_tech.txt",
+"Thermonuclear Bombs"
+],
+"tech_support": [
+1918,
+"support.txt",
+"Support Equipment"
+],
+"tech_engineers": [
+1936,
+"support.txt",
+"Engineer Company I"
+],
+"tech_engineers2": [
+1939,
+"support.txt",
+"Engineer Company II"
+],
+"tech_engineers3": [
+1942,
+"support.txt",
+"Engineer Company III"
+],
+"tech_engineers4": [
+1945,
+"support.txt",
+"Engineer Company IV"
+],
+"tech_recon": [
+1936,
+"support.txt",
+"Recon Company I"
+],
+"tech_recon2": [
+1939,
+"support.txt",
+"Recon Company II"
+],
+"tech_recon3": [
+1942,
+"support.txt",
+"Recon Company III"
+],
+"tech_recon4": [
+1945,
+"support.txt",
+"Recon Company IV"
+],
+"tech_military_police": [
+1936,
+"support.txt",
+"Military Police I"
+],
+"tech_military_police2": [
+1939,
+"support.txt",
+"Military Police II"
+],
+"tech_military_police3": [
+1942,
+"support.txt",
+"Military Police III"
+],
+"tech_military_police4": [
+1945,
+"support.txt",
+"Military Police IV"
+],
+"tech_maintenance_company": [
+1936,
+"support.txt",
+"Maintenance Company I"
+],
+"tech_maintenance_company2": [
+1939,
+"support.txt",
+"Maintenance Company II"
+],
+"tech_maintenance_company3": [
+1942,
+"support.txt",
+"Maintenance Company III"
+],
+"tech_maintenance_company4": [
+1945,
+"support.txt",
+"Maintenance Company IV"
+],
+"tech_field_hospital": [
+1936,
+"support.txt",
+"Field Hospital I"
+],
+"tech_field_hospital2": [
+1939,
+"support.txt",
+"Field Hospital II"
+],
+"tech_field_hospital3": [
+1942,
+"support.txt",
+"Field Hospital III"
+],
+"tech_field_hospital4": [
+1945,
+"support.txt",
+"Field Hospital IV"
+],
+"tech_logistics_company": [
+1936,
+"support.txt",
+"Logistics Company I"
+],
+"tech_logistics_company2": [
+1939,
+"support.txt",
+"Logistics Company II"
+],
+"tech_logistics_company3": [
+1942,
+"support.txt",
+"Logistics Company III"
+],
+"tech_logistics_company4": [
+1945,
+"support.txt",
+"Logistics Company IV"
+],
+"tech_signal_company": [
+1936,
+"support.txt",
+"Signal Company I"
+],
+"tech_signal_company2": [
+1939,
+"support.txt",
+"Signal Company II"
+],
+"tech_signal_company3": [
+1942,
+"support.txt",
+"Signal Company III"
+],
+"tech_signal_company4": [
+1945,
+"support.txt",
+"Signal Company IV"
+],
+"basic_train": [
+1910,
+"support.txt",
+"$train_equipment_1$"
+],
+"railway_gun": [
+1936,
+"support.txt",
+"$railway_gun_equipment_1$"
+],
+"wartime_train": [
+1939,
+"support.txt",
+""
+],
+"armored_train": [
+1936,
+"support.txt",
+"$train_equipment_3$"
+],
+"sp_armored_engineer_tech": [
+1938,
+"support.txt",
+"Armored Engineer Company"
+],
+"sp_armored_maintenance_tech": [
+1938,
+"support.txt",
+"Armored Maintenance Company"
+],
+"sp_armored_signal_tech": [
+1938,
+"support.txt",
+"Armored Signal Company"
+],
+"sp_helicopter_transport_pods_tech": [
+1938,
+"support.txt",
+"Helicopter Transport Company"
+],
+"sp_helicopter_artillery_observers_tech": [
+1938,
+"support.txt",
+"Helicopter Recon Company"
+],
+"sp_helicopter_med_evac_tech": [
+1938,
+"support.txt",
+"Helicopter Med-Evac Company"
+],
+"sp_armored_motorized_military_police_tech": [
+1938,
+"support.txt",
+"Motorized Military Police"
+]
+}

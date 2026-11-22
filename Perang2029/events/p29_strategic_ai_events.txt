@@ -8,6 +8,12 @@ country_event = {
 	desc = p29_sai.1.d
 	picture = GFX_report_event_p29_missile_launch
 	is_triggered_only = yes
+	immediate = {
+		if = { limit = { has_country_flag = p29_doktrin_pembalasan_total }
+			p29_sai_respond_mobilise = yes p29_sai_respond_escalate = yes set_country_flag = p29_total_war_doctrine
+			log = "P29_DOCTRINE [GetDateText] pembalasan total: agresor ditetapkan sebagai sasaran invasi"
+		}
+	}
 	option = {
 		name = p29_sai.1.a
 		ai_chance = {
@@ -45,7 +51,7 @@ country_event = {
 			modifier = { factor = 1 check_variable = { p29_retaliation_policy = 3 } }
 			modifier = { factor = 0.5 check_variable = { p29_retaliation_policy = 4 } }
 			modifier = { factor = 0.0001 check_variable = { p29_retaliation_policy = 5 } }
-
+			modifier = { factor = 0 has_country_flag = p29_doktrin_pembalasan_total }
 		}
 		p29_sai_respond_ultimatum = yes
 		log = "P29_SAI_RESPONSE [GetDateText] option=ultimatum policy=[?p29_retaliation_policy]"
@@ -73,7 +79,7 @@ country_event = {
 			modifier = { factor = 0.5 check_variable = { p29_retaliation_policy = 3 } }
 			modifier = { factor = 0.2 check_variable = { p29_retaliation_policy = 4 } }
 			modifier = { factor = 0.0001 check_variable = { p29_retaliation_policy = 5 } }
-
+			modifier = { factor = 0 has_country_flag = p29_doktrin_pembalasan_total }
 		}
 		p29_sai_respond_negotiate = yes
 		log = "P29_SAI_RESPONSE [GetDateText] option=negotiate policy=[?p29_retaliation_policy]"
@@ -88,13 +94,14 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = p29_sai.2.a
-		ai_chance = { base = 60 modifier = { factor = 0.3 check_variable = { p29_retaliation_policy = 1 } } modifier = { factor = 0.5 has_war = yes } }
+		ai_chance = { base = 60 modifier = { factor = 0.3 check_variable = { p29_retaliation_policy = 1 } } modifier = { factor = 0.5 has_war = yes } modifier = { factor = 1000 has_country_flag = p29_doktrin_bela_sekutu } }
 		var:p29_last_attacker = { ROOT = { declare_war_on = { target = PREV type = topple_government } } }
+		if = { limit = { has_country_flag = p29_doktrin_bela_sekutu } p29_sai_respond_escalate = yes set_country_flag = p29_total_war_doctrine }
 		log = "P29_SAI_ALLY [GetDateText] joins defence of an attacked partner"
 	}
 	option = {
 		name = p29_sai.2.b
-		ai_chance = { base = 40 }
+		ai_chance = { base = 40 modifier = { factor = 0 has_country_flag = p29_doktrin_bela_sekutu } }
 		log = "P29_SAI_ALLY [GetDateText] stays out"
 	}
 }

@@ -119,3 +119,39 @@ set_country_flag = p29_ptri_era
 	add_equipment_production = { equipment = { type = ship_hull_carrier_2 creator = "INS" version_name = "Kelas Bhumi Pertiwi" } name = "Kapal Induk Helikopter (dalam pembangunan)" requested_factories = 10 progress = 0.6 amount = 11 }
 	add_equipment_production = { equipment = { type = ship_hull_carrier_2 creator = "INS" version_name = "Kelas Rajawali (Kapal Induk Drone)" } name = "Kapal Induk Drone (dalam pembangunan)" requested_factories = 15 progress = 0.5 amount = 52 }
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = INS_p29_cmd_Q12483575
+recruit_character = INS_p29_cmd_Q18421241
+recruit_character = INS_p29_cmd_Q72040942
+recruit_character = INS_p29_cmd_Q107001110
+recruit_character = INS_p29_cmd_Q49252573
+recruit_character = INS_p29_cmd_Q4258745
+recruit_character = INS_p29_cmd_Q19725548
+recruit_character = INS_p29_cmd_Q56399428
+recruit_character = INS_p29_cmd_Q12498731
+recruit_character = INS_p29_cmd_Q12486250
+recruit_character = INS_p29_cmd_Q56399696
+recruit_character = INS_p29_cmd_Q25470602
+recruit_character = INS_p29_cmd_Q17411478
+recruit_character = INS_p29_cmd_Q12471745
+recruit_character = INS_p29_cmd_Q17410805
+recruit_character = INS_p29_cmd_Q19731669
+recruit_character = INS_p29_cmd_Q61118792
+recruit_character = INS_p29_cmd_Q97373094
+recruit_character = INS_p29_cmd_Q106371979
+recruit_character = INS_p29_cmd_Q124500072
+recruit_character = INS_p29_cmd_Q130608989
+recruit_character = INS_p29_cmd_Q140698776
+recruit_character = INS_p29_cmd_Q56399445
+recruit_character = INS_p29_cmd_Q61118614
+recruit_character = INS_p29_cmd_Q118905557
+recruit_character = INS_p29_cmd_Q85990858
+recruit_character = INS_p29_cmd_Q97193170
+recruit_character = INS_p29_cmd_Q105078120
+recruit_character = INS_p29_cmd_Q97208417
+recruit_character = INS_p29_cmd_Q97306766
+recruit_character = INS_p29_cmd_Q123723922
+recruit_character = INS_p29_cmd_Q140090135
+recruit_character = INS_p29_cmd_Q85989067
+recruit_character = INS_p29_cmd_Q97207363

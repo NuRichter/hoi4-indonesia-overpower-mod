@@ -26,6 +26,23 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from p29 import harness as H  # noqa: E402
 from p29.paths import GAME, LOGS, REPORTS  # noqa: E402
 
+def spectator_ui_files():
+    """Overlay-only interface overrides for watching the AI (user request 2026-11-22: 'notifikasi biarin AI'):
+    the host country is AI-controlled (-hands_off + NGame.HANDS_OFF_START_TAG = INS), so the top-bar alert icons
+    (research slot free, decision available, officer corps, ...) are moved off-screen. Built from the installed
+    vanilla alerts.gui so it always matches the game version; the playable mod keeps the normal alerts."""
+    import re
+    src = open(os.path.join(GAME, "interface", "alerts.gui"), encoding="utf-8-sig", errors="replace").read()
+    for name in ("alerticon_startposition", "alerticon_startposition_extended"):
+        src = re.sub(r'(name\s*=\s*"%s"\s*position\s*=\s*\{)[^}]*\}' % name, r"\1 x = -6000 y = -6000 }", src)
+    # the hands-off host must stay HAI (hosting INS disables part of Indonesia's AI, ADR-017): label it in the overlay
+    host = ("﻿l_english:\n"
+            + "".join(f' HAI{s}: "Haiti (host penonton)"\n' for s in ("", "_DEF", "_neutrality", "_democratic", "_communism", "_fascism"))
+            + "".join(f' HAI{s}_DEF: "Haiti (host penonton)"\n' for s in ("_neutrality", "_democratic", "_communism", "_fascism")))
+    return {"interface/alerts.gui": "# P29 spectator overlay: alert icons hidden (AI handles them)\n" + src,
+            "localisation/english/replace/zz_p29_spectator_host_l_english.yml": host}
+
+
 SPECTATOR_HOOK = """
 				INS = { every_other_country = { ROOT = { add_intel = { target = PREV civilian_intel = 1 army_intel = 1 navy_intel = 1 airforce_intel = 1 } } } }
 				set_global_flag = p29_spectator
@@ -36,15 +53,44 @@ TOTAL_WAR_HOOK = """
 """
 
 
+def hoi4_is_foreground():
+    """True only if the foreground window belongs to hoi4.exe."""
+    import ctypes
+    from ctypes import wintypes
+    u = ctypes.windll.user32
+    hwnd = u.GetForegroundWindow()
+    if not hwnd:
+        return False
+    pid = wintypes.DWORD()
+    u.GetWindowThreadProcessId(hwnd, ctypes.byref(pid))
+    try:
+        import psutil
+        return psutil.Process(pid.value).name().lower() == "hoi4.exe"
+    except Exception:
+        return False
+
+
+def _ps(lines):
+    subprocess.run(["powershell", "-NoProfile", "-Command", "; ".join(lines)], capture_output=True)
+
+
 def send_console(cmds):
-    """Type console commands into the focused HOI4 window using WScript.Shell SendKeys (no extra packages)."""
-    script = ["$w = New-Object -ComObject WScript.Shell", "$null = $w.AppActivate('Hearts of Iron IV')", "Start-Sleep -Milliseconds 800"]
+    """Type console commands into HOI4 (WScript.Shell SendKeys). Safety (2026-11-22): keys are sent only after
+    verifying that the foreground window is hoi4.exe, re-checked before every key group - keystrokes must never
+    land in another application the user is working in. Returns the list of commands actually sent."""
+    sent = []
+    _ps(["$w = New-Object -ComObject WScript.Shell", "$null = $w.AppActivate('Hearts of Iron IV')"])
+    time.sleep(0.8)
     for c in cmds:
         # the HOI4 console toggles with the grave/tilde key; a single backtick inside a single-quoted PS string is literal
-        script += ["$w.SendKeys('`')", "Start-Sleep -Milliseconds 600",
-                   f"$w.SendKeys('{c}')", "$w.SendKeys('{ENTER}')", "Start-Sleep -Milliseconds 600",
-                   "$w.SendKeys('`')", "Start-Sleep -Milliseconds 400"]
-    subprocess.run(["powershell", "-NoProfile", "-Command", "; ".join(script)], capture_output=True)
+        for keys in ("'`'", f"'{c}'", "'{ENTER}'", "'`'"):
+            if not hoi4_is_foreground():
+                print(f"console command '{c}' NOT sent: the HOI4 window is not in the foreground")
+                return sent
+            _ps(["$w = New-Object -ComObject WScript.Shell", f"$w.SendKeys({keys})"])
+            time.sleep(0.5)
+        sent.append(c)
+    return sent
 
 
 def wait_for_session(timeout=300):
@@ -65,7 +111,8 @@ def main():
     ap.add_argument("--observe", action="store_true", help="observer mode (hides the Indonesian statistics panel); default: fog of war off via console fow")
     a = ap.parse_args()
     case = H.Case(name=f"spectate_{a.scenario}", bookmark="REVOLUSI" if a.scenario == "2026" else "PERANG",
-                  hook=SPECTATOR_HOOK + (TOTAL_WAR_HOOK if a.scenario == "total2029" else ""), monthly_probe=True)
+                  hook=SPECTATOR_HOOK + (TOTAL_WAR_HOOK if a.scenario == "total2029" else ""), monthly_probe=True,
+                  extra_files=spectator_ui_files())
     H.kill()
     for f in os.listdir(LOGS) if os.path.exists(LOGS) else []:
         try:
@@ -80,7 +127,9 @@ def main():
         dl = json.loads(dlc_backup)
         dl["enabled_mods"] = [H.MAIN_MOD, "mod/p29_test_overlay.mod"]
         json.dump(dl, open(H.DLC_LOAD, "w", encoding="utf-8"))
+        H.backend_begin(vsync_off=False)   # high-performance GPU preference (vsync stays as the viewer set it)
         proc = subprocess.Popen([os.path.join(GAME, "hoi4.exe"), "-gdpr-compliant", "-start_tag=INS", "-hands_off", "-nofilewatcher"], cwd=GAME)
+        H.backend_boost(proc.pid)          # HIGH priority for the simulation
         print(f"HOI4 dimulai (skenario {a.scenario}). Menunggu peta dimuat...")
         if wait_for_session():
             time.sleep(8)

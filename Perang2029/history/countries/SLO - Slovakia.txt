@@ -41,3 +41,9 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 1 producer = SLO }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = SLO_p29_cmd_Q52110606
+recruit_character = SLO_p29_cmd_Q26250909
+recruit_character = SLO_p29_cmd_Q16658224
+recruit_character = SLO_p29_cmd_Q85421835

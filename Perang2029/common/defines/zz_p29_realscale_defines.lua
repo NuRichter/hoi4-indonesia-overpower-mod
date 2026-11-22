@@ -5,5 +5,54 @@ NDefines.NCountry.BASE_FUEL_GAIN_PER_OIL = 0.05
 NDefines.NCountry.BASE_FUEL_CAPACITY = 250000
 -- Real factory counts need more than 25 shared building slots per state (industrial hub categories up to 320)
 NDefines.NBuildings.MAX_SHARED_SLOTS = 400
+-- Spectator host: -hands_off ignores -start_tag and hosts NGame.HANDS_OFF_START_TAG. Hosting INS was measured
+-- (V1 vs V2, 2026-11-22): the host is treated as a non-AI country - Indonesia planned no naval invasions
+-- (Australia 0.09 % vs 54.6 % surrender progress) and the game ran 2.2x slower (28.5 vs 63.1 days/min).
+-- The vanilla host HAI is kept; the spectator panel shows Indonesia. (ADR-017)
+-- Real-scale armies: native AI division wish cap 500 -> 2000 (Indonesia additionally raises divisions through
+-- the Korps Mobilisasi Nasional, p29_mob_build_divisions)
+-- ENGINE BREAKTHROUGH (user 2026-11-22: 'semua engine tolong di breakthrough'; ADR-012). Every key is checked
+-- against the installed vanilla 00_defines.lua by gen_engine_rules.py before it is written.
+NDefines.NAI.WANTED_UNITS_MAX_WANTED_CAP = 2000   -- vanilla 500: AI division wish cap 500 (real-scale manpower stayed in the pool)
+NDefines.NAI.WANTED_UNITS_MIN_DEFENCE_FACTOR = 0.25   -- vanilla 0.4: less home turtling (0.4)
+NDefines.NNavy.NAVAL_INVASION_PLAN_CAP = 20   -- vanilla 1: 1 simultaneous naval invasion -> 20 (multi-front amphibious war)
+NDefines.NNavy.BASE_NAVAL_INVASION_DIVISION_CAP = 60   -- vanilla 4: 4 divisions per invasion -> 60 (corps/army-size landings)
+NDefines.NNavy.NAVAL_INVASION_PREPARE_DAYS = 21   -- vanilla 60: 60 days -> 21 (modern amphibious lift)
+NDefines.NAI.MAX_UNITS_FACTOR_INVASION_ORDER = 3.0   -- vanilla 1.0: AI assigns up to 3x more divisions to invasions
+NDefines.NAI.DESIRED_UNITS_FACTOR_INVASION_ORDER = 3.0   -- vanilla 1.0: AI wants 3x larger invasion forces
+NDefines.NAI.MIN_UNITS_FACTOR_INVASION_ORDER = 1.5   -- vanilla 1.0: minimum invasion force 1.5x
+NDefines.NAI.INVASION_COASTAL_PROVS_PER_ORDER = 8   -- vanilla 24: one invasion order per 8 coastal provinces (24): more beachheads
+NDefines.NAI.MAX_DISTANCE_NAVAL_INVASION = 800.0   -- vanilla 200.0: 200 -> 800: inter-continental invasions
+NDefines.NAI.ENEMY_HOME_AREA_RATIO_TO_DISABLE_INVASIONS = 5.0   -- vanilla 0.3: never switch invasions off because the enemy home area is large
+NDefines.NAI.MAX_INVASION_FRONT_SCORE = 5000   -- vanilla 1000: invasion fronts may outrank home defence
+NDefines.NAI.AREA_DEFENSE_IMPORTANCE_FACTOR = 0.6   -- vanilla 1.0: archipelago coast defence kept ~90% of Indonesia's divisions at home
+NDefines.NAI.MAX_UNITS_FACTOR_FRONT_ORDER = 2.0   -- vanilla 1.0: fronts take up to 2x more divisions
+NDefines.NAI.AIFC_MAX_NR_FRONTS = 30   -- vanilla 4: force concentration over 30 fronts (4) - dozens of fronts
+NDefines.NAI.RELATIVE_STRENGTH_TO_INVADE_DEFENSIVE = 0.1   -- vanilla 0.4: attacked by a coalition, the AI stayed home unless >= 40 % of all enemies' strength
+NDefines.NAI.RELATIVE_STRENGTH_TO_INVADE = 0.04   -- vanilla 0.08: same gate in offensive wars (0.08)
+NDefines.NAI.MAX_UNIT_RATIO_FOR_INVASIONS = 0.8   -- vanilla 0.4: invasions may use up to 80 % of the army (40 %)
+NDefines.NAI.MIN_UNIT_RATIO_FOR_INVASIONS = 0.2   -- vanilla 0.1: and at least 20 % (10 %)
+NDefines.NAI.MAX_INVASION_SIZE = 72   -- vanilla 24: invasion group size 24 -> 72 divisions (overrode the division cap)
+NDefines.NAI.MIN_INVASION_PLAN_VALUE_TO_EXECUTE = 0.15   -- vanilla 0.3: launch prepared invasions earlier (0.3)
+NDefines.NAI.MIN_INVASION_ORG_FACTOR_TO_EXECUTE = 0.3   -- vanilla 0.4: organisation gate for launching (0.4)
+NDefines.NAI.MAX_SCREEN_FORCES_FOR_INVASION_SUPPORT = 0.3   -- vanilla 0: fleets escort invasions (0 = never)
+NDefines.NAI.MAX_CAPITAL_FORCES_FOR_INVASION_SUPPORT = 0.3   -- vanilla 0: capital ships support invasions (0 = never)
+NDefines.NAI.FAILED_INVASION_AVOID_DURATION = 30   -- vanilla 60: retry a failed landing area after 30 days (60)
+NDefines.NAI.AREA_DEFENSE_HOME_COAST_WEIGHT = { 0.0, 0.05, 0.2 }   -- vanilla { 0.0, 0.1, 0.5 }: archipelago coastline held most divisions
+NDefines.NAI.AREA_DEFENSE_HOME_BASE_WEIGHT = { 0.3, 0.6, 0.6 }   -- vanilla { 0.5, 1.0, 1.0 }: home-area base defence weight
+NDefines.NAI.AREA_DEFENSE_HOME_VP_WEIGHT = { 0.0, 0.3, 0.6 }   -- vanilla { 0.0, 0.5, 1.0 }: home victory-point defence weight (capital weights unchanged)
+NDefines.NAITheatre.AI_THEATRE_DISTRIBUTION_MAX_PERCENT_UNMET_DEMAND_PER_FRONT = 0.9   -- vanilla 0.5: high-priority fronts pull units from idle ones
+NDefines.NMilitary.CORPS_COMMANDER_DIVISIONS_CAP = 48   -- vanilla 24: army size 24 -> 48 divisions (fewer, larger armies = faster AI)
+NDefines.NMilitary.FIELD_MARSHAL_DIVISIONS_CAP = 48   -- vanilla 24: same for field marshals
+NDefines.NMilitary.FIELD_MARSHAL_ARMIES_CAP = 10   -- vanilla 5: army groups of 10 armies (5)
+NDefines.NMilitary.MAX_ARMY_EXPERIENCE = 2000   -- vanilla 500: experience store 500 -> 2000
+NDefines.NProduction.MAX_MIL_FACTORIES_PER_LINE = 500   -- vanilla 150: real factory counts (150)
+NDefines.NProduction.MAX_CIV_FACTORIES_PER_LINE = 60   -- vanilla 15: construction projects take up to 60 factories (15)
+NDefines.NProduction.DEFAULT_MAX_NAV_FACTORIES_PER_LINE = 40   -- vanilla 10: dockyards per ship line 10 -> 40
+NDefines.NProduction.CONVOY_MAX_NAV_FACTORIES_PER_LINE = 60   -- vanilla 15: convoys 15 -> 60
+NDefines.NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE = 20   -- vanilla 5: capital ships 5 -> 20
+NDefines.NGame.TRADE_ROUTE_RECALCULATE_FREQUENCY_DAYS = 120   -- vanilla 45: trade routes recalculated less often (45)
+NDefines.NAI.EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS = 30   -- vanilla 11: AI equipment market logic less often (11)
+NDefines.NAI.RAIDS_CREATE_FREQUENCY_DAYS = 30   -- vanilla 7: AI raid planning less often (7)
 -- Larger real air forces: max wing size already 1000; airbase capacity per level kept vanilla (200)
 -- Energy: real coal units (1 = 1 Mt/yr); electricity mix applied per country through p29_energy_mix dynamic modifier

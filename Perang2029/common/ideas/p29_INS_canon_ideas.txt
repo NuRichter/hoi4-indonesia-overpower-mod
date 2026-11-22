@@ -5,7 +5,7 @@ ideas = {
 			picture = generic_political_support
 			allowed = { always = no }
 			removal_cost = -1
-			modifier = { nuclear_production_factor = -1.0 }
+			modifier = { nuclear_production_factor = -1000 thermonuclear_production_factor = -1000 }
 		}
 	}
 }

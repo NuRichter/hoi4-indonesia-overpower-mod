@@ -4,6 +4,8 @@ p29_sai_init = {
 	set_variable = { p29_sai_personality = 1 }
 	set_variable = { p29_retaliation_policy = 2 }
 	set_variable = { p29_sai_tick = 0 }
+	set_country_flag = p29_doktrin_pembalasan_total   # strategic_ai.yaml doctrine.total_retaliation
+	set_country_flag = p29_doktrin_bela_sekutu   # strategic_ai.yaml doctrine.defend_allies
 }
 
 p29_sai_set_policy = {

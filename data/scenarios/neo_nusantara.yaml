@@ -1,0 +1,34 @@
+# Penyatuan Neo Nusantara (user request 2026-11-22): Malaysia, Brunei, Filipina, Timor-Leste dan Papua Nugini
+# bersatu dengan Indonesia, "sehingga teritori dimanfaatkan secara penuh untuk mobilisasi jika terjadi perang".
+# Consumed by tools/p29/gen_neo_nusantara.py. Populations come from data/normalized/world_observed.json (Layer A).
+
+members: [MAL, BRN, PHI, TML, PNG]
+
+offer:                       # peaceful path: Indonesia offers union, the invited country's AI decides
+  pp_cost: 75
+  cooldown_days: 180
+  from_date: "2027.1.1"
+acceptance:                  # ai_chance of the invited country; refuse has base 60
+  base: 10
+  subject_of_ins: 8          # factor if already Indonesia's subject
+  in_faction_with_ins: 4
+  ins_5x_stronger: 3         # strength_ratio Indonesia vs invited country > 5
+  at_war_with_other: 2.5     # invited country is at war with someone else (needs protection)
+  neutral_government: 1.5    # same ruling ideology as PTRI (neutrality)
+  low_stability: 1.5         # stability < 40 %
+
+forced:                      # coercive path, only after a refusal and only for assertive personalities
+  personalities: [3, 4, 6]   # Hegemon Asertif, Pemimpin Perang Eksistensial, Ekspansionis Oportunis
+  min_strength_ratio: 3
+  pp_cost: 100
+  cooldown_days: 365
+
+integration:
+  cores: true                # every state of a member owned by Indonesia becomes an Indonesian core (full manpower)
+  ceiling_share: auto        # mobilisation ceiling grows by member population x (ceiling / Indonesian population)
+
+proclamation:                # when every member has joined or no longer exists
+  cosmetic: INS_NEO_NUSANTARA
+  name: "Republik Federal Neo Nusantara"
+  adjective: "Neo Nusantara"
+  idea_modifiers: {stability_factor: 0.05, conscription_factor: 0.10, production_speed_buildings_factor: 0.10}

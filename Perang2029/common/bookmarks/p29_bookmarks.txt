@@ -4,7 +4,7 @@ bookmarks = {
 		default = yes
 		desc = "P29_BOOKMARK_REVOLUSI_DESC"
 		date = 2026.12.12.12
-		picture = "GFX_select_date_1936"
+		picture = "GFX_p29_bookmark_2026"
 		default_country = "INS"
 
 		INS = {
@@ -51,7 +51,7 @@ bookmarks = {
 		name = "P29_BOOKMARK_PERANG_NAME"
 		desc = "P29_BOOKMARK_PERANG_DESC"
 		date = 2029.1.1.12
-		picture = "GFX_select_date_1939"
+		picture = "GFX_p29_bookmark_2029"
 		default_country = "INS"
 
 		INS = {

@@ -51,3 +51,15 @@ set_grand_doctrine = new_operational_integrity
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 5 producer = ISR }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = ISR_p29_cmd_Q723506
+recruit_character = ISR_p29_cmd_Q128949
+recruit_character = ISR_p29_cmd_Q975492
+recruit_character = ISR_p29_cmd_Q569975
+recruit_character = ISR_p29_cmd_Q12407008
+recruit_character = ISR_p29_cmd_Q2088195
+recruit_character = ISR_p29_cmd_Q107326967
+recruit_character = ISR_p29_cmd_Q18035819
+recruit_character = ISR_p29_cmd_Q1331393
+recruit_character = ISR_p29_cmd_Q1362295

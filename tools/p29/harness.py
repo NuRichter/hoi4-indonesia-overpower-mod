@@ -43,6 +43,7 @@ class Case:
     start_tag: str = "INS"
     out_dir: str = os.path.join(REPORTS, "simulation")
     extra_files: dict = dataclasses.field(default_factory=dict)   # overlay-only file overrides {relative path: content}
+    backend: bool = False                # computing back-end tuning: HIGH priority, high-performance GPU, vsync off (ADR-015)
 
 
 # ----------------------------------------------------------------------------------------------
@@ -140,7 +141,95 @@ def _classify_errors():
     return cats, sorted(set(mod))
 
 
+SETTINGS = os.path.join(USER, "settings.txt")
+
+
+def backend_begin(vsync_off=True):
+    """OS-level back-end tuning for an automated session; returns the settings.txt backup (restored by backend_end).
+    * vsync=no: the renderer no longer waits for the monitor refresh
+    * Windows per-app GPU preference 'high performance' for hoi4.exe (HKCU; reversible in Settings > Display > Graphics)"""
+    backup = open(SETTINGS, encoding="utf-8", errors="replace").read() if os.path.exists(SETTINGS) else None
+    if vsync_off and backup and "vsync=yes" in backup:
+        open(SETTINGS, "w", encoding="utf-8").write(backup.replace("vsync=yes", "vsync=no"))
+    try:
+        import winreg
+        k = winreg.CreateKey(winreg.HKEY_CURRENT_USER, r"Software\Microsoft\DirectX\UserGpuPreferences")
+        winreg.SetValueEx(k, os.path.join(GAME, "hoi4.exe"), 0, winreg.REG_SZ, "GpuPreference=2;")
+        winreg.CloseKey(k)
+    except OSError:
+        pass
+    return backup
+
+
+def backend_boost(pid):
+    """HIGH priority class for the game process (the simulation thread wins over background tasks)."""
+    try:
+        psutil.Process(pid).nice(psutil.HIGH_PRIORITY_CLASS)
+    except (psutil.Error, AttributeError):
+        pass
+
+
+def backend_end(backup):
+    if backup is not None:
+        open(SETTINGS, "w", encoding="utf-8").write(backup)
+
+
+class PerfRecorder:
+    """Addendum 03 §1.7 benchmark data per test: per-logical-CPU load, game process cores used, busiest core
+    (the serial simulation thread), thread count, GPU utilisation and VRAM (nvidia-smi, every ~30 s)."""
+
+    def __init__(self):
+        self.percpu, self.cores, self.threads, self.gpu, self.vram = [], [], [], [], []
+        self.n = 0
+        psutil.cpu_percent(percpu=True)
+
+    def sample(self, ps, game_pct_of_machine):
+        self.n += 1
+        self.percpu.append(psutil.cpu_percent(percpu=True))
+        self.cores.append(game_pct_of_machine * psutil.cpu_count() / 100.0)   # same reading as the RAM/CPU samples
+        self.threads.append(ps.num_threads())
+        if self.n % 6 == 0:
+            try:
+                out = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used", "--format=csv,noheader,nounits"],
+                                     capture_output=True, text=True, timeout=10).stdout.strip().split(",")
+                self.gpu.append(float(out[0]))
+                self.vram.append(float(out[1]))
+            except (OSError, ValueError, IndexError, subprocess.SubprocessError):
+                pass
+
+    def summary(self):
+        if not self.percpu:
+            return {}
+        cols = list(zip(*self.percpu))
+        avg = [round(sum(c) / len(c), 1) for c in cols]
+        return dict(logical_cpu_avg_pct=avg, busiest_logical_avg_pct=max(avg),
+                    game_cores_used_avg=round(sum(self.cores) / len(self.cores), 2), game_cores_used_max=round(max(self.cores), 2),
+                    game_threads_max=max(self.threads), gpu_util_avg_pct=round(sum(self.gpu) / len(self.gpu), 1) if self.gpu else None,
+                    vram_used_max_mb=max(self.vram) if self.vram else None)
+
+
+RESTORE = os.path.join(REPORTS, ".harness_restore.json")
+
+
+def _restore_pending():
+    """A previous session was killed before its finally-block: put the user's dlc_load.json / settings.txt back."""
+    if not os.path.exists(RESTORE):
+        return
+    r = json.load(open(RESTORE, encoding="utf-8"))
+    if r.get("dlc"):
+        open(DLC_LOAD, "w", encoding="utf-8").write(r["dlc"])
+    if r.get("settings"):
+        open(SETTINGS, "w", encoding="utf-8").write(r["settings"])
+    os.remove(RESTORE)
+
+
+def _save_pending(dlc, settings):
+    os.makedirs(REPORTS, exist_ok=True)
+    json.dump({"dlc": dlc, "settings": settings}, open(RESTORE, "w", encoding="utf-8"))
+
+
 def run_case(case: Case):
+    _restore_pending()
     os.makedirs(case.out_dir, exist_ok=True)
     # archive previous evidence of the same case instead of overwriting it
     prev = os.path.join(case.out_dir, f"{case.name}.json")
@@ -159,13 +248,16 @@ def run_case(case: Case):
         except OSError:
             pass
     dlc_backup = open(DLC_LOAD, encoding="utf-8").read()
+    settings_backup = backend_begin() if case.backend else None
+    _save_pending(dlc_backup, settings_backup)
     crashes_before = set(os.listdir(CRASHES)) if os.path.exists(CRASHES) else set()
     mods = list(case.mods)
     if case.bookmark and mods:
         write_overlay(case)
         mods.append("mod/p29_test_overlay.mod")
-    rep = dict(case=case.name, bookmark=case.bookmark, mods=mods, target_days=case.days)
+    rep = dict(case=case.name, bookmark=case.bookmark, mods=mods, target_days=case.days, backend=case.backend)
     samples = []
+    perf = PerfRecorder()
     t0 = time.time()
     result = "timeout"
     try:
@@ -176,6 +268,8 @@ def run_case(case: Case):
                 "-hands_off", "-nofilewatcher"]
         proc = subprocess.Popen(args, cwd=GAME)
         ps = psutil.Process(proc.pid)
+        if case.backend:
+            backend_boost(proc.pid)
         first_date_wall = None
         while time.time() - t0 < case.timeout:
             time.sleep(5)
@@ -188,6 +282,7 @@ def run_case(case: Case):
             try:
                 samples.append((round(time.time() - t0), round(ps.cpu_percent() / psutil.cpu_count(), 1),
                                 round(ps.memory_info().rss / 2**20)))
+                perf.sample(ps, samples[-1][1])
             except psutil.Error:
                 pass
             ds = _game_dates()
@@ -201,6 +296,10 @@ def run_case(case: Case):
     finally:
         kill()
         open(DLC_LOAD, "w", encoding="utf-8").write(dlc_backup)
+        if case.backend:
+            backend_end(settings_backup)
+        if os.path.exists(RESTORE):
+            os.remove(RESTORE)
     ds = _game_dates()
     cats, mod_errs = _classify_errors()
     rep.update(result=result, wall_seconds=round(time.time() - t0),
@@ -212,6 +311,7 @@ def run_case(case: Case):
         rep["sim_days_per_minute"] = round(span_days / max(span_wall, 1) * 60, 1)
     rep["cpu_ram_samples"] = samples[::max(1, len(samples) // 40)]
     rep["peak_ram_mb"] = max((s[2] for s in samples), default=None)
+    rep["perf"] = perf.summary()
     rep["error_lines"] = sum(cats.values())
     rep["error_categories"] = cats.most_common(40)
     rep["mod_error_lines"] = mod_errs[:80]

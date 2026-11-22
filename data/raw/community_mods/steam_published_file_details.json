@@ -1,0 +1,296 @@
+[
+ {
+  "publishedfileid": "2777392649",
+  "result": 1,
+  "creator": "76561198798586543",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "7597232379",
+  "file_url": "",
+  "hcontent_file": "5741210781767839019",
+  "preview_url": "https://images.steamusercontent.com/ugc/12706699930726587729/5A0FFC2DFBEACF2FD80B0549880064109FA6B203/",
+  "hcontent_preview": "12706699930726587729",
+  "title": "Millennium Dawn: A Modern Day Mod",
+  "description": "[img]https://i.imgur.com/hpEdk0J.png[/img]\r\n[img]https://i.imgur.com/MYaznE7.png[/img]\r\n\r\nWith the dawn of a new millennium, a new chapter in human history is about to be written. Globalization continues to change the lives of countless billions while rising extremism is showing signs of igniting the fires of conflict. New powers begin to emerge, and not all believe their place in the global order, or that of some competitors, is warranted. A struggle will soon begin, and it will likely change everything. Will you lead your Nation to prosperity and dominance in the decades ahead, or will your Nation fall victim to the defining moments of history?\r\n\r\n[b][i]Welcome to Millennium Dawn.[/i][/b]\r\n\r\nMillennium Dawn is a multi-mod project set in 2000 and continues to the modern day and beyond. The mod boasts new and unique tech trees, focus trees, events, and decisions to immerse you in the intricacies of the modern era.\r\n\r\nFurther, it offers a new and unique economic system, a new political system, national taxation and debt, custom internal political factions, international influence mechanics, custom 3D models, a custom soundtrack, and much more!\r\n\r\n[img]https://i.imgur.com/pfoT6n3.png[/img]\r\n\r\n[h2][url=https://github.com/MillenniumDawn/Millennium-Dawn]Our project on Github[/url][/h2]\r\n\r\n[list][*]New and Unique Map (new provinces, real borders, states, resources, industry, and population)\r\n[*]New Countries (all with portraits, correct statistics, and military leaders)\r\n[*]New Economic System (development, debt, corruption, and budget management)\r\n[*]New Tech Tree (extending from 1965-2035)\r\n[*]New Equipment and Unit types (all made from scratch to make combat a completely new experience)\r\n[*]All countries have highly detailed and accurate armies, navies, aircraft, and equipment based on real-world statistics collected by the IISS's [i]The Military Balance 2016,[/i] SIPRI's [i]Trends in International Arms Transfers 2016,[/i] and FlightGlobal's [i]World Air Forces 2015.[/i]\r\n[*]Detailed Civil Wars (if it exists, it's here)\r\n[*]Hundreds of High-Quality Modern 3D models\r\n[*]New Political System\r\n[*]Custom Internal Faction System\r\n[*]Custom Sphere of Influence Mechanics\r\n[*]Custom Space System\r\n[*]Custom Special Projects & Raids\r\n[*]Custom European Union System\r\n[*]All new modern sound effects[/list]\r\n\r\n[h2][url=https://millenniumdawn.github.io/Millennium-Dawn/countries-list/]List of Focus Trees as of v1.12.2[/url][/h2]\r\n\r\n[h1][url=https://www.youtube.com/watch?v=9G6lYnP0knI&list=PL36TqZI0G592x3sYphwPHuMvobA6si543][b]Tutorials for v1.12.*[/b][/url][/h1]\r\n\r\n[b]Current Version:[/b] 2.0.2\r\n[b]Current HOI4 Version:[/b] 1.19.*\r\n[b]Supported Languages:[/b] English, French, German, Japanese, Korean, Polish, Portuguese (BR), Russian, Simplified Chinese, Spanish\r\n[b]Expected Checksum:[/b] ccc6\r\n\r\nMost recent changelog can be found using the changelog feature on the workshop, Discord, GitLab Wiki, or in the source code for the mod.\r\n\r\n[h3]Language Translation Projects[/h3]\r\n\r\nMillennium Dawn hosts a variety of ParaTranz projects for our mod.\r\n\r\nFollowing ParaTranz Projects:\r\n[list][*][url=https://paratranz.cn/projects/10795]Polish[/url]\r\n[*][url=https://paratranz.cn/projects/10688]Spanish[/url]\r\n[*][url=https://paratranz.cn/projects/3830]Korean[/url]\r\n[*][url=https://paratranz.cn/projects/10879]German[/url]\r\n[*][url=https://paratranz.cn/projects/10492]French[/url]\r\n[*][url=https://paratranz.cn/projects/3949]Japanese[/url]\r\n[*][url=https://paratranz.cn/projects/10699]Brazilian Portuguese[/url]\r\n[*][url=https://paratranz.cn/projects/7367]Simplified Chinese[/url]\r\n[*][url=https://paratranz.cn/projects/10514]Russian[/url]\r\n[*][url=https://paratranz.cn/projects/6617]Traditional Chinese[/url]\r\n[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3358420875]Turkish[/url]\r\n[*][url=https://paratranz.cn/projects/20668]Czech[/url]\r\n[/list]\r\n\r\n[b]What can we expect in Future Releases?[/b]\r\nFuture updates will include things such as balance changes, new national focus trees, new mechanics, flavor content, improved graphics, performance improvements and all types of changes.\r\nThe roadmap can be found in our Discord with more detailed information about specific currently upcoming changes or reworks.\r\n\r\n[h1][b]Disclaimer![/b][/h1]\r\nMillennium Dawn has a much higher system requirement then vanilla Hearts of Iron IV. It is recommended you have at least the recommended specs to have the most enjoyable experience with Millennium Dawn.\r\nWe are constantly working on performance and as such we will continue to improve the playability for people with all types of PCs.\r\n\r\n[h3]Common Issues & FAQ[/h3]\r\n[b][list][*]Do not use Steam Cloud Saves. They cloud saves often break due to the mod file save game size.\r\n[*]Do not use other mods or submods with Millennium Dawn unless it expressly states that it is compatible with current version of Millennium Dawn. MD does not play nicely with any other mods due to the size and scope of the changes.\r\n[*]Any crash/bug report or balance issues reported to the Millennium Dawn team when your save/report does not contain the expected checksum we will ignore or disregard the reported issue.\r\n[*]Please write to us about errors on our Discord in our Bug Report Forum. We track our bug reports there.\r\n[*]Millennium Dawn does not require you have any specific combination of DLC, but we recommend having all to get the full experience of Millennium Dawn.\r\n[/list][/b]\r\n\r\n[img]https://i.imgur.com/2wL9t3y.png[/img]\r\n\r\n[h1][b]Join our Discord Server and Follow Us on Social Media![/b][/h1]\r\n\r\nThe best place to reach us is Discord. We are most active on there, however, we do offer alternatives like Twitter or Reddit.\r\n[url=https://discord.gg/millenniumdawn]Discord[/url]\r\n[url=https://twitter.com/millenniumdawn?lang=en]Twitter[/url]\r\n[url=https://www.reddit.com/r/MillenniumDawn/]Reddit[/url]\r\n\r\n[b]Additional Credits:[/b]\r\nKarel Antonin, Damjan Mravunac, Matt Ragan for part of the music\r\nCyrus Jackson for sharing his models and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226]Cold War: Iron Curtain[/url].\r\nCamo pack by Jeff Kleinzweig.\r\nTextures by 迷彩図鑑 and armeeoffizier.ch\r\nBRA camo texture by Guilmann\r\nFrench Centre Europe Camo by Thimbleweed\r\nHungary Camo by MrGnodski\r\nModels and Textures by Dpurdy and IUGR09\r\nSpecial thanks to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1521695605]Kasirreich[/url] team for the focus and ideas gfx sharing!\r\nSpecial thanks to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2076426030]KaiserRedux[/url] team for the focus and ideas gfx sharing!\r\n\r\nThanks to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1204955863]Doomsday Series[/url] for their work on the original Zombie submod.\r\n\r\nA full list of credits can be found on our [url=https://millenniumdawn.github.io/Millennium-Dawn/misc/authors]website[/url].\r\n\r\n[b][i]Happy playing![/i][/b]",
+  "time_created": 1647049618,
+  "time_updated": 1793119989,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 1073059,
+  "favorited": 81463,
+  "lifetime_subscriptions": 1683388,
+  "lifetime_favorited": 88125,
+  "views": 1830730,
+  "tags": [
+   {
+    "tag": "Alternative History"
+   },
+   {
+    "tag": "Gameplay"
+   },
+   {
+    "tag": "Events"
+   },
+   {
+    "tag": "Graphics"
+   },
+   {
+    "tag": "Map"
+   },
+   {
+    "tag": "National Focuses"
+   },
+   {
+    "tag": "Balance"
+   },
+   {
+    "tag": "Fixes"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3350890356",
+  "result": 1,
+  "creator": "76561199260684421",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "6523983806",
+  "file_url": "",
+  "hcontent_file": "8811757730728258426",
+  "preview_url": "https://images.steamusercontent.com/ugc/55839113450086888/0CA6E6FA8DC12639967B83664EEAE9EF5DA9ECD7/",
+  "hcontent_preview": "55839113450086888",
+  "title": "The Fire Rises",
+  "description": "[img]https://imgur.com/yW52ZIa.png[/img]\n[b]Current Version: Release 1.0.9.1c \"Brussels Effect\"[/b]\n[b]Hearts of Iron 4 Version: 1.19.*[/b]\n\nThe year is 2020. The United States and Iran are locked in a Cold War-era standoff, while a mysterious novel virus has been spreading uncontrollably through central China. Russia, Saudi Arabia, and other nations brace for the shockwaves of a volatile oil market, and the Syrian Civil War enters an uncertain phase.\n\nIn America, tensions are reaching a breaking point. The nation teeters on a profound social unrest — just one spark away. Disillusionment with the government grows as Congress and the people drift further apart as it is seen more and more as an institution incapable of making meaningful change. Across the country, communities prepare for the unknown. Guns are being displayed openly in numbers never seen before. \n\nThe worst is yet to come.\n\nThe fire rises, and the stage is yours. The peace that has persisted across the globe for 80 years will falter, and war across all continents will bring about a New World, forged in the flames of war and christened with the blood of millions.\n\nThe Fire Rises is a mod set in a world not too far from our own, and it's small differences... a dead king here, some increased tension there... set its universe on a completely different path, but still a path that feels eerily familiar to our own.\n\nAll factions within TFR are real life organizations or closely built to mirror certain groups, and are represented as their organization would view themselves. Your play-through will always represent you as the right side of history, just as these groups believe. This mod is also very difficult and aims to provide a challenge to all of its players, so keep that in mind while playing!\n\nThis mod includes English, Russian (Русский), Chinese (简体中文),  Spanish(Español) and German (Deutsch) localization, no other mods needed! Also support [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3411756715]Korean(한국어)[/url],[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3361250299]French[/url],[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3352002407]Japanese[/url] by submod！\n\n[img]https://imgur.com/MVrXUo3.png[/img]\nUnited States of America and multiple Civil War Factions\nAmerican Constitutional Government\nUnion of America\nAmerican People's Liberation Army\nPatriot Front\nNational Socialist Movement\nAtomwaffen Division\nRussia\nPeople’s Republic of China\nFrance\nGermany\nJapan\n\nIf you want to help us improve and update our mod faster, you are more than welcome to apply on our dev team!\n\n[img]https://imgur.com/RsgWuf2.png[/img]\nDiscord Link: https://discord.gg/pqRY22kDH4\nYoutube: https://www.youtube.com/@TFRmod\nReddit Link: https://www.reddit.com/r/TheFireRisesMod/\nTwitter Link: https://x.com/TFRmod\nVK page Link: https://vk.com/thefirerisesmod\nMODDB Link: https://www.moddb.com/mods/the-fire-rises\n\nOur translation team is recruiting now!:\n[url=https://paratranz.cn/projects/13749]Spanish(Español)[/url]\n[url=https://paratranz.cn/projects/12002]French(Français)[/url]\n[url=https://paratranz.cn/projects/14118]Polish(Polski)[/url]\n[url=https://paratranz.cn/projects/14119]Italian(Italiano)[/url]\n[url=https://paratranz.cn/projects/14120]Portuguese(Português)[/url]\n[url=https://paratranz.cn/projects/11994]Japanese(日本語)[/url]\n\nRemember, the Fire Rises, and with it, the world burns…\n\n[b]Disclaimer: This mod does not endorse any of the extreme ideologies that are depicted in the mod, this mod is simply for entertainment purposes. This mod also does not work on Mac or Linux.[b]",
+  "time_created": 1729282845,
+  "time_updated": 1793892735,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 686747,
+  "favorited": 46441,
+  "lifetime_subscriptions": 953839,
+  "lifetime_favorited": 49022,
+  "views": 1080232,
+  "tags": [
+   {
+    "tag": "Military"
+   },
+   {
+    "tag": "Ideologies"
+   },
+   {
+    "tag": "Gameplay"
+   },
+   {
+    "tag": "Alternative History"
+   },
+   {
+    "tag": "Map"
+   },
+   {
+    "tag": "National Focuses"
+   },
+   {
+    "tag": "Technologies"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3792497694",
+  "result": 1,
+  "creator": "76561199033737259",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "42178143",
+  "file_url": "",
+  "hcontent_file": "2169368266079003579",
+  "preview_url": "https://images.steamusercontent.com/ugc/9461037925996005463/6443F4241824BA778169F26678FF3432DB6B04F7/",
+  "hcontent_preview": "9461037925996005463",
+  "title": "[PROTO] Total Armament Overhaul",
+  "description": "[h1]Total Armament Overhaul[/h1]\n\n[b]Development Preview 0.6.2 — 1.19.4.1 Compatibility Update | Hearts of Iron IV 1.19.4.1 | New campaigns only[/b]\n\n[quote]Build the tanks and aircraft your doctrine and industry can actually support.[/quote]\n\nTotal Armament Overhaul expands equipment design around visible hardware, historical engineering choices, and industrial trade-offs. Design armored vehicles and aircraft through the familiar native Hearts of Iron IV designers, with more control over how each machine is armed, protected, powered, and equipped.\n\n[h1]What Changed in 0.6.2[/h1]\n\n[list]\n[*][b]Hearts of Iron IV 1.19.4.1 compatibility[/b] — Updated for the new game version, incorporating current historical equipment, AI, and national-focus content.\n[*][b]Established TAO balance preserved[/b] — New vanilla chassis bonuses and reliability mechanics no longer unexpectedly alter TAO's tank hardware and armored-unit balance. Aircraft hardware, bomb weights, payload rules, 24-slot designers, and the six tank roles remain unchanged.\n[*][b]Updated historical tank designs[/b] — Includes the new American M4 Sherman and corrects the SU-152's historical fitting to a heavy fixed-casemate, HE-oriented design using existing equipment choices.\n[*][b]Current aircraft fittings[/b] — Updated the affected DB-3 variant to two engines, a medium bomb bay, and a light defensive gun; the affected A-26 variant now uses a single heavy defensive gun.\n[*][b]Research navigation[/b] — Retains the new previous/next research-tab shortcuts alongside TAO's research layout.\n[*][b]Compatibility fixes[/b] — Restored missing naval-treaty effects and resolved English/Simplified Chinese localization conflicts while preserving existing translations.\n[/list]\n\n[h1]Aircraft Designer[/h1]\n\n[list]\n[*]A native 24-slot workbench with 20 standard airframes across small, carrier, medium, and large aircraft.\n[*]Independent internal and external armament groups, with separate payload, quantity, ammunition, and configuration choices.\n[*]Choose engine type and engine count separately, alongside structure, wing configuration, protection, fuel, sights, navigation equipment, and radar.\n[*]Equipment and sighting choices shape aircraft roles and available missions; fittings and payloads follow the selected airframe's limits.\n[*]Reworked aircraft research, with aircraft weapons and avionics connected to their corresponding research and jet development retaining its special-project route.\n[*]158 AI aircraft designs and 271 historical or scripted variants adapted to the equipment system.\n[*]English and Simplified Chinese names and descriptions.\n[/list]\n\n[h1]Armored Vehicles[/h1]\n\n[list]\n[*]A separate native 24-slot tank workbench, 75 custom technologies, and two restored native amphibious technologies.\n[*]Six core combat roles: tanks, tank destroyers, flame tanks, self-propelled artillery, self-propelled anti-aircraft guns, and self-propelled rocket artillery.\n[*]Dedicated amphibious tanks and light/medium/heavy amphibious conversions.\n[*]Detailed choices for guns, ammunition, fire control, turrets, armor construction, crew arrangement, and powertrain.\n[*]102 core tank AI designs plus two amphibious designs, with research requirements for the chassis and fitted components.\n[/list]\n\n[h1]Current Development Focus[/h1]\n\n[list]\n[*]Refining aircraft armament, payload, propulsion, range, survivability, and production trade-offs.\n[*]Improving country-specific aircraft and armored-vehicle research, design selection, and production.\n[*]Continuing historical progression and campaign balance across both equipment systems.\n[/list]\n\n[h1]Compatibility[/h1]\n\n[b]Target game version:[/b] Hearts of Iron IV 1.19.4.1.\n\n[b]Aircraft system:[/b] Requires the By Blood Alone DLC.\n\n[b]New campaigns only:[/b] Start a new campaign for this update. Existing-save migration and adding or removing the mod during a campaign are not supported.\n\n[b]Mod compatibility:[/b] Other mods that replace the same aircraft or tank designers, equipment modules, technology trees, or AI-equipment systems require a dedicated compatibility patch.\n\nThis mod remains a development preview. When reporting an issue, include your game version, enabled mods, country, start date, the action immediately before the problem, and a full screenshot.\n",
+  "time_created": 1788053912,
+  "time_updated": 1793576696,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 783,
+  "favorited": 192,
+  "lifetime_subscriptions": 1191,
+  "lifetime_favorited": 202,
+  "views": 5758,
+  "tags": [
+   {
+    "tag": "Technologies"
+   },
+   {
+    "tag": "Gameplay"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3765940551",
+  "result": 1,
+  "creator": "76561198196893813",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "7816237",
+  "file_url": "",
+  "hcontent_file": "7763074120050382917",
+  "preview_url": "https://images.steamusercontent.com/ugc/18005437990386256689/47223C8B43CF2D80D52ECBD9A5CBB0040704A37F/",
+  "hcontent_preview": "18005437990386256689",
+  "title": "Advanced Tank Designer",
+  "description": "[h1]Advanced Tank Designer[/h1]\r\n\r\nVanilla gives you nine module slots to build a tank with. This mod gives you twenty-four.\r\n\r\nNot an overhaul. No new focus trees, no map changes, nothing touched outside the tank designer and the armour research tree. It just makes building tanks an actual decision.\r\n\r\n[h1]What changes[/h1]\r\n[list]\r\n[*][b]24 slots in five groups[/b] — Weapons, Turret & Crew, Optics & Radio, Hull Equipment, Ammunition, plus the running gear row.\r\n[*][b]An ammunition system[/b] — HE or APCBC, APCR or HEAT or APDS, smoke, canister, demolition. Four dedicated slots, every one a trade-off.\r\n[*][b]85 new modules[/b] — engines, transmissions, fire control, protection, optics, powertrains, and 25 guns spread across every chassis size.\r\n[*][b]A reworked armour tree[/b] — separate Protection, Automotive, Crew Survivability and Fire Control branches, with icons drawn to match vanilla.\r\n[*][b]15 historical designs[/b] — Panther, Tiger, T-34-85, IS-2, Sherman, Pershing and more, one click from the Historical folder.\r\n[*][b]An AI that uses all of it[/b] — every AI design was rebuilt slot by slot, matched to its chassis generation.\r\n[/list]\r\n\r\nCosts and reliability are kept honest. A fully loaded tank is expensive, not unbuildable.\r\n\r\nEnglish and Turkish.\r\n\r\n[h1]Requirements[/h1]\r\nNo Step Back, HOI4 1.19.x. Start a new campaign — old saves keep their cached tank variants. Achievements are off.\r\n\r\n[h1]Compatibility[/h1]\r\nConflicts with anything that edits the same tank files. Patches are published separately:\r\n\r\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3768068064]ATD x Vanilla Navy Rework Patch[/url]\r\n\r\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3770965800]ATD x Extended Tech Tree 1960 Patch[/url] keeps ETT60's full tree out to 1960, with the ATD designer grafted on top.\r\n\r\nLoad order is the opposite of what people expect — for a shared file, [b]the mod listed first wins[/b]. Only the patch carries both trees, so it goes on top: [b]patch, then ATD, then the other mod[/b].\r\n\r\nRoad to 56 patch are next.\r\n\r\n[h1]Feedback[/h1]\r\nBugs and balance complaints get read and fixed. Tell me what you did and what you expected — a screenshot of the designer helps most.\r\n\r\nVersion 0.9.4\r\n\r\n[hr]\r\n\r\n[h1]Gelişmiş Tank Tasarımcısı[/h1]\r\n\r\nVanilla sürümde bir tank tasarlamak için dokuz modül yuvası bulunur. Bu mod ile bu sayı yirmi dörde çıkar.\r\n\r\nBu bir kapsamlı yenileme modu değildir. Yeni odak ağaçları, harita değişiklikleri veya tank tasarımcısı ve zırh araştırma ağacı dışında değiştirilmiş sistemler yoktur. Yalnızca tank tasarlamayı gerçek kararlar vermeniz gereken bir sisteme dönüştürür.\r\n\r\n[h1]Neler değişiyor?[/h1]\r\n[list]\r\n[*][b]Beş grupta 24 yuva[/b] — Silahlar, Taret ve Mürettebat, Optik ve Telsiz, Gövde Ekipmanları, Mühimmat ve yürüyen aksam sırası.\r\n[*][b]Yeni bir mühimmat sistemi[/b] — HE veya APCBC, APCR veya HEAT veya APDS, sis, şarapnel ve yıkım mühimmatı. Dört özel yuva bulunur ve her seçim kendi avantajlarıyla dezavantajlarını beraberinde getirir.\r\n[*][b]85 yeni modül[/b] — Motorlar, şanzımanlar, atış kontrol sistemleri, koruma sistemleri, optikler, güç aktarma sistemleri ve her şasi boyutuna dağıtılmış 25 farklı top.\r\n[*][b]Yeniden düzenlenmiş zırh araştırma ağacı[/b] — Koruma, Otomotiv, Mürettebatın Hayatta Kalması ve Atış Kontrolü için ayrı araştırma dalları. Tüm simgeler vanilla görsel tarzına uyacak şekilde hazırlanmıştır.\r\n[*][b]15 tarihî tasarım[/b] — Panther, Tiger, T-34-85, IS-2, Sherman, Pershing ve daha fazlası, Tarihî klasöründen tek tıkla kullanılabilir.\r\n[*][b]Tüm sistemi kullanan bir yapay zekâ[/b] — Bütün yapay zekâ tank tasarımları, şasi nesillerine uygun olacak şekilde yuva yuva yeniden oluşturuldu.\r\n[/list]\r\n\r\nMaliyetler ve güvenilirlik dengeli tutulmuştur. Tam donanımlı bir tank pahalıdır, ancak üretilemeyecek kadar pahalı değildir.\r\n\r\nİngilizce ve Türkçe dil desteği bulunmaktadır.\r\n\r\n[h1]Gereksinimler[/h1]\r\nNo Step Back, HOI4 1.19.x. Yeni bir oyun başlatmanız gerekir; eski kayıt dosyaları önbelleğe alınmış tank varyantlarını kullanmaya devam eder. Başarımlar devre dışıdır.\r\n\r\n[h1]Uyumluluk[/h1]\r\nAynı tank dosyalarını düzenleyen diğer modlarla çakışır. Uyumluluk yamaları ayrı olarak yayınlanmaktadır:\r\n\r\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3768068064]ATD x Vanilla Navy Rework Uyumluluk Yaması[/url]\r\n\r\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3770965800]ATD x Extended Tech Tree 1960 Patch[/url] ETT60'ın 1960'a uzanan tam ağacı korunur, üzerine ATD tasarımcısı eklenir.\r\n\r\nYükleme sırası çoğu kişinin beklediğinin tersidir. Ortak kullanılan bir dosyada [b]listede ilk sırada bulunan mod önceliklidir[/b]. Her iki araştırma ağacını da yalnızca uyumluluk yaması içerdiği için sıralamanın en üstünde bulunmalıdır: [b]yama, ardından ATD, ardından diğer mod[/b].\r\n\r\nRoad to 56 yaması sıradadır.\r\n\r\n[h1]Geri Bildirim[/h1]\r\nHata bildirimleri ve denge hakkındaki şikâyetler okunur ve gerekli düzeltmeler yapılır. Ne yaptığınızı ve nasıl bir sonuç beklediğinizi belirtin. Tank tasarımcısının ekran görüntüsünü eklemeniz özellikle yardımcı olur.\r\n\r\nSürüm 0.9.4",
+  "time_created": 1784221163,
+  "time_updated": 1784750234,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 4852,
+  "favorited": 605,
+  "lifetime_subscriptions": 7108,
+  "lifetime_favorited": 632,
+  "views": 22693,
+  "tags": [
+   {
+    "tag": "Military"
+   },
+   {
+    "tag": "Technologies"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3746157316",
+  "result": 1,
+  "creator": "76561199519921554",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "1206820",
+  "file_url": "",
+  "hcontent_file": "8707195632869021021",
+  "preview_url": "https://images.steamusercontent.com/ugc/12802749824561791970/DD8783FCC2F4AF8EF833E532A4F57A3F6DD3DEC7/",
+  "hcontent_preview": "12802749824561791970",
+  "title": "重铸现代坦克荣光 | Make Modern Tanks Great Again",
+  "description": "【重铸现代坦克荣光】\n\n原版现代坦克，是坦克科技树的终点，应该撕裂战线、碾碎敌军、让钢铁洪流进入新时代。结果一打开设计器：又贵、数值低、模块少，甚至打不过成熟中坦/重坦设计，纯纯高级废铁。\n\n所以这个 MOD 的目标很简单：让现代坦克别再当科技树里的摆设，重铸现坦荣光！\n\n本 MOD 在尽量不大改原版坦克设计器逻辑的前提下，强化现代坦克并加入一套现代化配件。方向是高造价、高数值，让现坦成为后期少数精英突破部队使用的最终武器。\n\n主要内容：\n- 强化现代坦克基础表现；为兼容性，底盘增益主要放入现代炮塔\n- 降低现代炮塔造价\n- 新增现代化模块组：先进火控、现代穿甲弹、遥控/同轴武器站、复合防护组件、综合后勤保障系统\n- 新增现代悬挂、现代引擎、现代重型复合装甲、现代轻量化复合装甲\n- 现代坦克专属模块仅现代坦克底盘可用，且每种只能装一个\n- 大部分模块随现代坦克科技解锁；现代引擎需要 1944 年引擎科技；现代复合装甲需要 1944 年装甲保护科技\n- 科技完成后通常约 1 天刷新；若未出现，请等 7 天保底刷新\n- 降低现代坦克、现代坦歼、现代自行火炮、现代自行防空炮在复杂地形中的惩罚\n\n地形修正：\n- 森林：攻击 +15%、移动 +15%（原版 -30% / -40%；现在 -15% / -25%）\n- 丘陵：攻击 +10%（原版 -10%；现在 0%）\n- 山地：攻击 +5%（原版 -20%；现在 -15%）\n- 丛林：攻击 +15%、移动 +15%（原版 -40% / -40%；现在 -25% / -25%）\n- 沼泽：攻击 +5%、移动 +5%（原版 -10% / -10%；现在 -5% / -5%）\n- 城市：攻击 +15%、防御 +10%（原版 -40% / -10%；现在 -25% / 0%）\n- 渡河：攻击 +15%、移动 +10%（原版 -20% / -20%；现在 -5% / -10%）\n- 两栖登陆：攻击 +15%（原版 -70%；现在 -55%）\n\n需求：No Step Back DLC\n兼容性：已尽量兼容 56 之路；可能与坦克大修、坦克设计器、底盘或模块类 MOD 冲突。\n支持版本：HOI4 1.19.*\n\n------------------------------------------------------------\n\n【Make Modern Tanks Great Again】\n\nVanilla modern tanks sound like the final answer of the tank tech tree. In practice, they are expensive, underwhelming, short on modules, and can still lose to mature medium or heavy tank designs. Premium-grade scrap metal, basically.\n\nThis mod has one goal: make modern tanks stop being a late-game decoration and actually feel worthy of the name.\n\nIt improves modern tanks and adds a focused modern upgrade package without turning the whole tank designer into a full overhaul. The design goal is high cost, high performance: modern tanks should be elite late-game breakthrough weapons.\n\nMain Features:\n- Improves modern tank performance; for compatibility, most chassis-style buffs are attached to the modern turret\n- Reduces modern turret IC cost\n- Adds a Modernization Module Group: advanced fire control, APFSDS ammunition, remote/coaxial weapon station, composite protection package, and integrated logistics support\n- Adds modern suspension, modern engine, heavy modern composite armor, and lightweight modern composite armor\n- Modern-only modules are restricted to modern tank chassis, and each can only be mounted once\n- Most modules unlock with modern tank tech; modern engine requires 1944 engine tech; composite armor requires 1944 armor protection tech\n- After research, modules and bonuses usually refresh after about 1 in-game day. If not, wait up to 7 days as a fallback\n- Reduces terrain penalties for modern tanks, modern TDs, modern SPGs, and modern SPAAs\n\nTerrain Changes:\n- Forest: Attack +15%, Movement +15% (vanilla -30% / -40%; now -15% / -25%)\n- Hills: Attack +10% (vanilla -10%; now 0%)\n- Mountains: Attack +5% (vanilla -20%; now -15%)\n- Jungle: Attack +15%, Movement +15% (vanilla -40% / -40%; now -25% / -25%)\n- Marsh: Attack +5%, Movement +5% (vanilla -10% / -10%; now -5% / -5%)\n- Urban: Attack +15%, Defense +10% (vanilla -40% / -10%; now -25% / 0%)\n- River Crossing: Attack +15%, Movement +10% (vanilla -20% / -20%; now -5% / -10%)\n- Amphibious Landing: Attack +15% (vanilla -70%; now -55%)\n\nRequirement: No Step Back DLC\nCompatibility: Designed to be broadly compatible with The Road to 56. May conflict with major tank overhauls or mods changing the tank designer, chassis, or modules.\nSupported Version: HOI4 1.19.*",
+  "time_created": 1781635121,
+  "time_updated": 1787218030,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 1639,
+  "favorited": 156,
+  "lifetime_subscriptions": 2318,
+  "lifetime_favorited": 168,
+  "views": 5088,
+  "tags": [
+   {
+    "tag": "Balance"
+   },
+   {
+    "tag": "Gameplay"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3562097190",
+  "result": 1,
+  "creator": "76561198095851202",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "58996750",
+  "file_url": "",
+  "hcontent_file": "4516547273907679718",
+  "preview_url": "https://images.steamusercontent.com/ugc/13094524072957895639/6E4896254A7FA2F3EBF76640A5C472168DCA1D49/",
+  "hcontent_preview": "13094524072957895639",
+  "title": "Millennium Dawn More Plane Models",
+  "description": "Models for planes have been given to all nations in Millennium Dawn\r\n\r\nThere is quite frankly an absurd amount of models for each tech level of aircraft and each sub-type, basically if the model is in the game its usable in the designer now\r\n\r\n- Added some prop planes and jets from vanilla hoi4 to represent COIN aircraft and early development air forces or sanctioned/ poor governments use your imagination.\r\n\r\n- Some aircraft were hidden in the files but not used in MD so i added them as usable in this mod.\r\n\r\n- Added more helicopter options for helicopter designer\r\n\r\nSpecial thanks to Kaheti_kartli for giving me permission to add some of their models\r\n\r\nSpecial thanks to JeanSmasher for letting me use models from their planes mod https://steamcommunity.com/sharedfiles/filedetails/?id=2934537718\r\n\r\nLet me know if there's any models or graphics I missed or if there's any vanilla or other ones you would like added into the mod :)",
+  "time_created": 1757014122,
+  "time_updated": 1792240989,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 16607,
+  "favorited": 1279,
+  "lifetime_subscriptions": 27535,
+  "lifetime_favorited": 1400,
+  "views": 51945,
+  "tags": [
+   {
+    "tag": "Graphics"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "3562685596",
+  "result": 1,
+  "creator": "76561198095851202",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "161675260",
+  "file_url": "",
+  "hcontent_file": "1325894787705275448",
+  "preview_url": "https://images.steamusercontent.com/ugc/9514051258965669344/F4C516D3E2A1796860188491BC370E00C767C1AF/",
+  "hcontent_preview": "9514051258965669344",
+  "title": "Millennium Dawn More Tank Models",
+  "description": "Disclosure: I dont have modelling experience so i have used ai to help with or to create some models for this mod.\r\n\r\n\r\nMod that adds basically every 3D tank model and graphic from MD to be usable by every nation - includes graphic icons\r\n\r\nIcons and Models mostly come from MD but some added from vanilla and from other sources.\r\nCurrently there are about:\r\n\r\n- 60 new tank models and tank icons in the designer\r\n- 20 or something light tanks and icons\r\n- 4 Anti Air vehicles and associated Icons\r\n- MLRS icons with patriot AA as MLRS 3D placeholder\r\n- 35 APC and IFV models as well as Tonnes of Icons\r\n\r\n- Added some vanilla hoi4 models to represent armies still using vintage equipment or repurposing museum vehicles whatever your imagination wants\r\n\r\nSpecial thanks to Kaheti_kartli for giving me permission to add some of their models for artillery and Recon tanks",
+  "time_created": 1757099562,
+  "time_updated": 1792241360,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 26956,
+  "favorited": 2128,
+  "lifetime_subscriptions": 46420,
+  "lifetime_favorited": 2335,
+  "views": 130419,
+  "tags": [
+   {
+    "tag": "Graphics"
+   }
+  ]
+ },
+ {
+  "publishedfileid": "2851016346",
+  "result": 1,
+  "creator": "76561198028377248",
+  "creator_app_id": 394360,
+  "consumer_app_id": 394360,
+  "filename": "",
+  "file_size": "580457277",
+  "file_url": "",
+  "hcontent_file": "983402013803711405",
+  "preview_url": "https://images.steamusercontent.com/ugc/1765994313755455226/D6686143F8565C143CBF5CFE16A17C8A7D72D2DC/",
+  "hcontent_preview": "1765994313755455226",
+  "title": "GEO Modern Models Mod for Millennium Dawn",
+  "description": "★Prohibited activity\r\nUnauthorised redistribution or modification is prohibited.\r\nIf any unauthorised redistribution or modification is discovered, this mod will be deleted. (Do not re-texture it either without my permission)\r\n★Creation of sub-mods of this mod\r\nIf this mod is designated as a parent mod, you are free to create sub-mods. (e.g. compatibility mods)\r\n\r\n★Attention!!!\r\nThis mod does not support DX11.\r\nIf a white box appears on your 3D model, please set it to DX9 and start the game.\r\nI don't know how to solve this problem and I am looking for advice.\r\n\r\n★Contents\r\n3D models of land units\r\n〇Small Arms\r\n〇Tanks\r\n〇IFVs\r\n〇APCs\r\n〇MRAPs\r\n〇General purpose vehicles\r\n\r\n★Frequently asked questions.\r\nQ: What other countries would you like to add 3D models of?\r\nANSWER: First priority is given to weapons adopted by many countries. (like the T72 or the Leopard)\r\nAfter that, I would like to add weapons from major countries like Japan, China and the UK.\r\n*Depends on my motivation.\r\n\r\nQuestion: will you add Russian troops?\r\nAnswer: i may create Soviet/Russian weapons, but i have no plans to implement them as a Russian army.\r\n\r\nQuestion: Can I incorporate this 3D model into my mod?\r\nAnswer: Inquire on my discord page.If it's a Steam message, I may miss it.\r\n\r\nQuestion: Why do you need DLC?\r\nAnswer: Because the IFV's machine guns are built using DLC.\r\n\r\n★My discord server.\r\nYou can see the production status of this mod here\r\nhttps://discord.gg/zJBQJt6GgA\r\n\r\n★Prohibited activity\r\nUnauthorised redistribution or modification is prohibited.\r\nIf any unauthorised redistribution or modification is discovered, this mod will be deleted. (Do not re-texture it either without my permission)\r\n★Creation of sub-mods of this mod\r\nIf this mod is designated as a parent mod, you are free to create sub-mods. (e.g. compatibility mods)\r\n\r\n★Credit\r\nCamo pack by Jeff Kleinzweig.\r\nSome texture by 迷彩図鑑\r\nSome texture by armeeoffizier.ch\r\nBRA camo texture by Guilmann\r\nFrench Centre Europe Camo by Thimbleweed\r\nHungary Camo by MrGnodski\r\n\r\n\r\n///////日本語///////\r\n\r\n★Attention!!!\r\nこのMODはDX11に対応していません。\r\n3Dモデルに白い箱が表示される場合は、DX9に変更してゲームを起動してください。\r\nこの問題の解決方法がわからず、助言を求めています。\r\n\r\n🔶追加される３Dモデル\r\n〇小火器\r\n〇歩兵\r\n〇戦車\r\n〇歩兵戦闘車\r\n〇装甲兵員輸送車\r\n〇MRAP\r\n〇汎用車\r\n\r\nよくある質問\r\nＱ：他にどんな国の3Dモデルを追加したいですか？\r\nＡ： 多くの国で採用されている兵器をまず優先しています。\r\n*私のモチベーション次第です。\r\n\r\nＱ：ロシア軍を追加するのですか？\r\nＡ：ソ連・ロシア製の兵器を作ることはありますが、ロシア軍として実装する予定はありません。\r\n\r\nＱ：この3Dモデルを自分のMODに組み込めますか？\r\nＡ：私のdiscordページで問い合わせてください。Steamメッセージだと見逃してしまうかもしれません。\r\n\r\nＱ：なぜDLCが必要なのですか？\r\nＡ： IFVの機関砲の設定はDLCの偵察車を流用しているからです。\r\n\r\n★My discord server.\r\nこのMODの製作状況はここで見ることができます。\r\nhttps://discord.gg/zJBQJt6GgA\r\n\r\n禁止事項\r\n無断での再配布や改造は禁止されています。\r\n無断での再配布や改造が発覚した場合、このMODは削除されます。\r\n(リテクスチャも許可なくしないでください。）\r\nこのMODが親MODに指定されている場合、サブMODを自由に作成することができます。(例:互換性MOD)\r\n\r\n★Credit\r\nCamo pack by Jeff Kleinzweig.\r\nSome texture by 迷彩図鑑\r\nSome texture by armeeoffizier.ch\r\nBRA camo texture by Guilmann\r\nFrench Centre Europe Camo by Thimbleweed\r\nHungary Camo by MrGnodski.",
+  "time_created": 1660895332,
+  "time_updated": 1721726436,
+  "visibility": 0,
+  "banned": 0,
+  "ban_reason": "",
+  "subscriptions": 15577,
+  "favorited": 2513,
+  "lifetime_subscriptions": 50348,
+  "lifetime_favorited": 2980,
+  "views": 66098,
+  "tags": [
+   {
+    "tag": "Graphics"
+   },
+   {
+    "tag": "Historical"
+   },
+   {
+    "tag": "Military"
+   }
+  ]
+ }
+]

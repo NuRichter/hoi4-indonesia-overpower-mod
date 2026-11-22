@@ -48,3 +48,8 @@ set_grand_doctrine = new_battlefield_support
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 10 producer = GRE }
 	add_political_power = 150
 }
+
+# P29 modern commanders (gen_world_commanders.py)
+recruit_character = GRE_p29_cmd_Q15890263
+recruit_character = GRE_p29_cmd_Q17612593
+recruit_character = GRE_p29_cmd_Q61062150
