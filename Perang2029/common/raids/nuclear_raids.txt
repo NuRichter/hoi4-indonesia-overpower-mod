@@ -11,7 +11,7 @@ types = {
 
 		command_power = 20 # command power allocation cost
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy
@@ -254,7 +254,7 @@ types = {
 		days_to_prepare = 14
 		speed_multiplier = 0.08
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy
@@ -427,7 +427,7 @@ types = {
 		days_to_prepare = 14
 		speed_multiplier = 0.08
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy
@@ -605,7 +605,7 @@ types = {
 		ai_min_success_chance = 0.45
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy
@@ -860,7 +860,7 @@ types = {
 		speed_multiplier = 0.08
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy
@@ -1035,7 +1035,7 @@ types = {
 		speed_multiplier = 0.08
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1
 			modifier = {
 				# Don't target anyone who is not a potential enemy

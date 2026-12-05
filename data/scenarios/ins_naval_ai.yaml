@@ -1,0 +1,58 @@
+# Indonesian goal-based naval AI (tools/p29/gen_ins_naval_ai.py). Format: vanilla common/ai_navy (goals, taskforce, fleet;
+# see the _documentation.md files there). Ship types: carrier, battleship, battle_cruiser, heavy_cruiser,
+# light_cruiser, destroyer, submarine. Indonesian hulls: light (frigates, corvettes, patrol vessels) = destroyer,
+# cruiser_4 DDG Merah Putih = light_cruiser, carriers, submarines - no battleships / heavy cruisers.
+# Video 2026-11-27: generic patrols need light cruisers -> most Indonesian ships could not form dominance patrols.
+meta: {source: "video analysis 2026-11-27 + vanilla common/ai_navy", confidence: engine_mechanics}
+tag: INS
+
+goals:            # priority ranges (vanilla USA: invasion support 10-20, invasion defense 15-25, coast 1-10, convoys 1-5)
+  naval_invasion_support: {objective_type: naval_invasion_support, min_priority: 25, max_priority: 40}
+  invasion_defense: {objective_type: naval_invasion_defense, min_priority: 15, max_priority: 25}
+  convoy_protection: {objective_type: convoy_protection, min_priority: 6, max_priority: 14}
+  convoy_raiding: {objective_type: convoy_raiding, min_priority: 4, max_priority: 10}
+  coast_defense: {objective_type: coast_defense, min_priority: 2, max_priority: 8}
+  mine_sweeping: {objective_type: mines_sweeping, min_priority: 1, max_priority: 3}
+
+taskforces:       # larger than vanilla (fewer task forces for 13k+ ships = less AI work, concentrated dominance)
+  PatrolDominanceForce_1:            # destroyers alone can build dominance (generic patrols need light cruisers)
+    factor: 10
+    mission: naval_patrol
+    min: {destroyer: 4}
+    optimal: {light_cruiser: 4, destroyer: 20}
+  NavalInvasionSupport_1:
+    factor: 10
+    mission: naval_invasion_support
+    min: {destroyer: 4}
+    optimal: {carrier: 2, light_cruiser: 4, destroyer: 16}
+  StrikeForce_1:
+    factor: 3
+    keep_updated: true
+    mission: naval_strike
+    min: {light_cruiser: 2, destroyer: 4}
+    optimal: {carrier: 4, light_cruiser: 12, destroyer: 24}
+  ConvoyEscort_1:
+    factor: 5
+    mission: convoy_escort
+    min: {destroyer: 4}
+    optimal: {destroyer: 16}
+  ConvoyRaiding_1:
+    factor: 2
+    keep_updated: true
+    mission: convoy_raiding
+    min: {submarine: 4}
+    optimal: {submarine: 16}
+
+fleets:
+  dominance_fleet_1:
+    required: {PatrolDominanceForce_1: 4, StrikeForce_1: 1, NavalInvasionSupport_1: 1}
+    optional: {PatrolDominanceForce_1: 4, StrikeForce_1: 1}
+  invasion_fleet_1:
+    required: {NavalInvasionSupport_1: 2, PatrolDominanceForce_1: 2}
+    optional: {NavalInvasionSupport_1: 2, PatrolDominanceForce_1: 2}
+  raiding_fleet_1:
+    required: {ConvoyRaiding_1: 3}
+    optional: {ConvoyRaiding_1: 3}
+  escort_fleet_1:
+    required: {ConvoyEscort_1: 3}
+    optional: {ConvoyEscort_1: 3}

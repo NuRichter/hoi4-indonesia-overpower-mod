@@ -237,7 +237,7 @@ buildings = {
 		infrastructure_construction_effect = yes
 		level_cap = {
 			shares_slots = yes
-			state_max = 60
+			state_max = 300
 		}
 	}
 
@@ -493,7 +493,7 @@ buildings = {
 		}
 
 		level_cap = {
-			state_max = 12
+			state_max = 20
 			shares_slots = yes
 			group_by = reactors
 		}

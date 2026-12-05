@@ -1,0 +1,87 @@
+# Operasi Resupply Agresif + Armada Siaga (user 2026-11-27: "atasi kekurangan supplies dan kekurangan apapun itu
+# dengan resupply yang agresif", "fleet yang selalu sedia"; canon logistics_doctrine "Selalu sebarkan supplies ke
+# seluruh divisi ... dibantu oleh jalur dan alutsista logistik kapal, laut, udara").
+# Screenshots 2026-11-27: "Very low supplies" overseas, convoy escort efficiency 16-27 %, patrol task forces 0/3 active.
+# Research (HOI4 wiki State modding / Logistics, community guides): 1 local_supplies = 0.2 supply; overseas supply needs
+# convoys + a safe sea route; escort efficiency needs several task forces per region and grows over months; low
+# readiness lowers it; floating harbors give 15 supply at a beachhead and the AI uses them for large invasions.
+# Consumed by tools/p29/gen_resupply.py. All values are modelling decisions (tunable), not user figures.
+meta: {layer: engine, confidence: modelling_decision}
+
+# monthly, every foreign state Indonesia controls (beachheads, occupied and annexed territory): airdrop / sealift supply
+state_modifier:
+  name: p29_resupply_agresif
+  days: 35
+  modifiers: {local_supplies_for_controller: 40}       # = 8 supply points per state (was 100; R8/R9 assertion "_ActualSupplyLimit is waaay to high")
+
+# FRONT SUPPLY (user 2026-11-27: "Supply setiap front, setiap battle harus terpenuhi setiap hari, agresif di logistik").
+# Refreshed every 3 days (on_daily_INS counter) on every state Indonesia controls outside its cores AND on enemy-held
+# coastal states of active fronts (beachheads). The modifier is scoped to Indonesia (add_dynamic_modifier scope), so
+# only Indonesian units draw it - also in states the enemy still controls. 100 local_supplies = 20 supply per state.
+front_supply: {name: p29_resupply_front, local_supplies: 40, days: 7, every_days: 3}   # was 100 (same assertion)
+
+# country-wide logistics (applies every hour): totals with the existing spirits stay above -100 %
+# (consumption -0.5-0.3 = -0.8, out of supply -0.6-0.3 = -0.9, attrition -0.6-0.2 = -0.8, trucks -0.5-0.3 = -0.8)
+logistics_idea:
+  name: p29_INS_logistik_garuda
+  title: "Logistik Garuda"
+  desc: "Setiap front dan setiap pertempuran disuplai setiap hari: jembatan udara, sealift mothership, konvoi berlapis dan truk tanpa henti."
+  picture: generic_army_problems
+  # supply_factor 2.0 -> 0.5 (R8: "_ActualSupplyLimit is waaay to high" - capital supply x3.5 passed the engine sanity limit)
+  modifiers: {supply_factor: 0.5, supply_consumption_factor: -0.3, out_of_supply_factor: -0.3, no_supply_grace: 480,
+              attrition: -0.2, truck_attrition_factor: -0.3}
+
+# ARMADA KAWAL GARUDA (user 2026-11-27: "Armada kapal harus tersedia, produksi digenjot, perbaikan dipercepat,
+# mobilisasi armada kapal sangat agresif"). create_ship only fills the reserve fleet (ships idled there); load_oob
+# (vanilla effect, e.g. load_oob = "ENG_1936") spawns a COMPLETE fleet - several task forces, ready - at a naval base.
+escort_fleet:
+  oob: P29_INS_armada_kawal
+  naval_base: 7381               # Indonesian main naval base (world data); must stay Indonesian (checked before loading)
+  task_forces: 4
+  per_month: 0                   # 2026-11-27: 0 - ships follow the neraca exactly (gen_war_production fleet packages)
+  task_force: [[4, destroyer, ship_hull_light_4, "Kelas Martadinata-II"],
+               [4, destroyer, ship_hull_light_4, "Kelas Bung Tomo-II"],
+               [2, light_cruiser, ship_hull_cruiser_4, "Kelas Merah Putih"]]
+
+convoys: {equipment: convoy_1, floor: 30000, topup: 3000}                     # naval supply needs convoys
+floating_harbors: {equipment: floating_harbor_equipment_1, floor: 100, topup: 25, ai_desired: 200}
+
+# national spirit "Armada Siaga Nusantara" (fleets always ready, escorts effective, supply reach)
+idea:
+  name: p29_INS_armada_siaga
+  title: "Armada Siaga Nusantara"
+  desc: "Armada selalu siap: perbaikan kilat di laut, kru cadangan, kawal konvoi berlapis, dan jangkauan logistik antarbenua."
+  picture: generic_navy_bonus
+  modifiers: {repair_speed_factor: 1.0, navy_org_factor: 0.5, convoy_escort_efficiency: 1.0, supply_node_range: 1.0}
+
+# engine defines (validated against the installed 00_defines.lua). Global, but Indonesia is the overseas operator.
+defines:
+  NAI.MIN_INVASION_AREA_SIZE_FOR_FLOATING_HARBORS: 3     # vanilla 15: the AI brings floating harbors to most invasions
+  NSupply.FLOATING_HARBOR_BASE_DURATION: 60              # vanilla 21 days: motherships keep beachheads supplied longer
+  # fleet AI (research 2026-11-27: escort efficiency needs larger, ready task forces; screenshots: 0/3 patrols active,
+  # escort 16-27 %). Global AI defines; Indonesia operates by far the largest navy, so it benefits most.
+  NAI.NAVY_PREFERED_MAX_SIZE: 60                        # vanilla 25: fewer, larger fleets (also fewer units to simulate)
+  NAI.NAVAL_MISSION_ESCORT_NEAR_CONTROLLED: 300         # vanilla 200 (was 600; video 2026-11-27 + Millennium Dawn #4635: escort pulled patrols off the invasion path)
+  NAI.NAVAL_MISSION_PATROL_NEAR_CONTROLLED: 900         # vanilla 140 (was 400): patrols build the dominance invasions need
+  NAI.NAVAL_MISSION_AGGRESSIVE_ESCORT_DIVISOR: 1        # vanilla 2: keep escorting while on the offensive
+  NAI.AI_TASKFORCE_REQUIRED_RESERVE_RATIO: 0.0          # vanilla 0.2: every ship assigned ("AI harus manfaatkan setiap kapal")
+  NAI.CONVOY_NEED_SAFETY_BUFFER: 2.0                    # vanilla 1.3: twice the convoys the supply routes need
+
+  NNavy.NAVY_REPAIR_BASE_SEARCH_NON_OPERATIONAL_STR: 0.35   # vanilla 0.65: fleets abandon missions for repair only at 35 %
+  # "Produksi kapal agresif" (2026-11-27): R7 measured 6 ships built in a war year while dockyards grew 189 -> 1,806 -
+  # the AI wants ~dockyards x factor ships and already had ~4,500. Indonesia has by far the most dockyards.
+  NAI.NAVAL_DOCKYARDS_SHIP_FACTOR: 1.5   # Mode Lancar 2026-11-29 (was 4.0)                 # vanilla 1.5
+  # Video analysis 2026-11-27 (late game 2033-34, 13.6k ships): fleets "Active in Regions: 50", 8-ship task forces at
+  # 4 % mission efficiency, naval invasions blocked by "Insufficient Naval Dominance" (0 of 375-2459 on every region of the
+  # path). Concentrate the navy on invasion paths and make regions easier to control.
+  NAI.PATROL_FLEETS_PER_INVASION_REGION_ON_PATH: 4      # vanilla 2: more patrol fleets build dominance along each invasion path
+  NAI.AI_MIN_DOMINANCE_MARGIN: 50                      # vanilla 200: less over-commitment per region -> more regions covered
+  NNavy.DOMINANCE_CONTROLLED_THRESHOLD_RATIO: 0.40     # vanilla 0.60 (60 % control ratio since 1.17.x): region controlled at 40 %
+
+# Indonesian naval mission priorities (ai_strategy naval_mission_threshold, ids as in vanilla ai_strategy files).
+# A HIGHER value RAISES the threshold = LESS willing (HOI4 wiki AI modding; vanilla JAP +150 "puts our threshold at 250",
+# ENG patrol -100). QA 2026-11-27: +250/+150 made Indonesia AVOID escort and patrol (screenshots: patrols 0/2 active).
+naval_missions: {MISSION_CONVOY_ESCORT: -40, MISSION_PATROL: -150}   # 2026-11-27: patrol (dominance) before escort
+
+# Indonesian ship production mix (ai_strategy unit_ratio, vanilla scale 1-60): escorts first
+ship_ratio: {screen_ship: 60, submarine: 25, carrier: 10, capital_ship: 5}

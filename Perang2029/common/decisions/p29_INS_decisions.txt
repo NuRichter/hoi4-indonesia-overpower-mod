@@ -5,13 +5,16 @@ p29_INS_komando_strategis = {
 	p29_INS_emp_strike = {
 		icon = GFX_decision_generic_army_support
 		allowed = { original_tag = INS }
-		visible = { has_completed_focus = P29_INS_emp_dia }
+		# canon 2029 (user 2026-11-27: "Indonesia punya senjata khusus seperti DIA EMP Device"): available from the start;
+		# 2026 bookmark: after the focus P29_INS_emp_dia. p29_spacecraft = marker of the 2029 canon logistics layer
+		visible = { OR = { has_completed_focus = P29_INS_emp_dia has_variable = p29_spacecraft } }
 		target_trigger = { FROM = { has_war_with = ROOT } }
 		available = { has_war = yes }
 		cost = 50
 		fire_only_once = no
 		days_re_enable = 60
 		complete_effect = {
+			log = "P29_EMP [GetDateText] DIA EMP Device diaktifkan terhadap [FROM.GetName]"
 			FROM = {
 				add_timed_idea = { idea = p29_emp_strike days = 30 }
 				add_opinion_modifier = { target = ROOT modifier = p29_emp_victim }
@@ -44,39 +47,7 @@ p29_INS_komando_strategis = {
 			modifier = { add = 20 FROM = { has_war_with = ROOT } }
 		}
 	}
-	p29_INS_icbm_salvo = {
-		icon = GFX_decision_generic_army_support
-		allowed = { original_tag = INS }
-		visible = { has_completed_focus = P29_INS_icbm_konvensional }
-		target_trigger = { FROM = { has_war_with = ROOT } }
-		available = {
-			has_war = yes
-			has_equipment = { ballistic_missile_equipment = 1000 }
-		}
-		cost = 25
-		fire_only_once = no
-		days_re_enable = 14
-		complete_effect = {
-			add_equipment_to_stockpile = { type = ballistic_missile_equipment_3 amount = -1000 producer = INS }
-			FROM = {
-				random_owned_controlled_state = {
-					damage_building = { type = arms_factory damage = 3 }
-					damage_building = { type = industrial_complex damage = 3 }
-					damage_building = { type = infrastructure damage = 2 }
-				}
-				random_owned_controlled_state = {
-					damage_building = { type = arms_factory damage = 3 }
-					damage_building = { type = dockyard damage = 3 }
-					damage_building = { type = air_base damage = 4 }
-				}
-				random_owned_controlled_state = {
-					damage_building = { type = industrial_complex damage = 3 }
-					damage_building = { type = infrastructure damage = 2 }
-				}
-			}
-		}
-		ai_will_do = { factor = 30 }
-	}
+	# p29_INS_icbm_salvo removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
 	p29_INS_total_mobilisation = {
 		icon = GFX_decision_generic_nationalism
 		allowed = { original_tag = INS }

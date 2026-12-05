@@ -11,10 +11,6 @@ set_convoys = 41   # merchant marine fleet 1:1 (GFP 2026)
 p29_modern_technology = yes
 p29_special_projects_standard = yes
 p29_special_projects_advanced = yes
-p29_special_projects_nuclear = yes
-set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
-add_nuclear_bombs = 89   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
-set_variable = { p29_warheads_total = 90 }
 p29_create_modern_designs = yes
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 914750 producer = ISR }
 add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 37444 producer = ISR }

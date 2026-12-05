@@ -57057,7 +57057,7 @@
     "src": "ADR-007 default 0"
    },
    "mil_factories": {
-    "v": 778,
+    "v": 1928,
     "rule": "scenario_assumption",
     "src": "indonesia_2029.yaml"
    },
@@ -57067,7 +57067,7 @@
     "src": "not user-specified"
    },
    "dockyards": {
-    "v": 87,
+    "v": 187,
     "rule": "scenario_assumption",
     "src": "indonesia_2029.yaml"
    },
@@ -57142,7 +57142,7 @@
     "src": "indonesia_2029.yaml"
    },
    "icbm_conventional": {
-    "v": 131000,
+    "v": 0,
     "rule": "scenario_assumption",
     "src": "indonesia_2029.yaml"
    },
@@ -57152,7 +57152,7 @@
     "src": "indonesia_2029.yaml"
    },
    "refineries": {
-    "v": 432,
+    "v": 403,
     "rule": "scenario_assumption",
     "src": "indonesia_2029.yaml"
    }

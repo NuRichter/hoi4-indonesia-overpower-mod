@@ -3,6 +3,13 @@ on_actions = {
 	on_monthly_INS = {
 		effect = {
 			every_owned_state = { limit = { OR = { is_core_of = MAL is_core_of = BRN is_core_of = PHI is_core_of = TML is_core_of = PNG } NOT = { is_core_of = INS } } add_core_of = INS log = "P29_NEO [GetDateText] [THIS.GetName] menjadi core Indonesia (mobilisasi penuh)" }
+			if = { limit = { has_global_flag = p29_neo_nusantara_formed }
+				random_country = { limit = { OR = { tag = SNG tag = SIA tag = VIN tag = CAM tag = LAO tag = BRM } exists = yes NOT = { has_war_with = INS } NOT = { has_country_flag = p29_asean_asked } }
+					set_country_flag = { flag = p29_asean_asked days = 180 }
+					country_event = { id = p29_neo.5 days = 2 }
+					log = "P29_NEO [GetDateText] ULTIMATUM ASEAN dikirim kepada [THIS.GetName]"
+				}
+			}
 		}
 	}
 }

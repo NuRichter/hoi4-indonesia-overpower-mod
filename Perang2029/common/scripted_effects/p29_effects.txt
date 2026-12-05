@@ -3,21 +3,23 @@
 ###########################################################
 
 # --- Rel kereta Nusantara (122.000 km) ---------------------------------
+# QA 2026-11-22: build_railway ADDS levels; +5 on existing track exceeded NSupply.MAX_RAILWAY_LEVEL = 5
+# ("Important assertion failed: CurrentLevel < MAX_RAILWAY_LEVEL"). +2 keeps every corridor within the engine limit.
 p29_INS_build_railways = {
-	build_railway = { level = 5 start_province = 7381 target_province = 7421 fallback = yes }
-	build_railway = { level = 5 start_province = 7421 target_province = 13404 fallback = yes }
-	build_railway = { level = 5 start_province = 13398 target_province = 4652 fallback = yes }
-	build_railway = { level = 5 start_province = 4652 target_province = 10382 fallback = yes }
-	build_railway = { level = 5 start_province = 10382 target_province = 10322 fallback = yes }
-	build_railway = { level = 5 start_province = 10263 target_province = 10153 fallback = yes }
-	build_railway = { level = 5 start_province = 10505 target_province = 12371 fallback = yes }
+	build_railway = { level = 2 start_province = 7381 target_province = 7421 fallback = yes }
+	build_railway = { level = 2 start_province = 7421 target_province = 13404 fallback = yes }
+	build_railway = { level = 2 start_province = 13398 target_province = 4652 fallback = yes }
+	build_railway = { level = 2 start_province = 4652 target_province = 10382 fallback = yes }
+	build_railway = { level = 2 start_province = 10382 target_province = 10322 fallback = yes }
+	build_railway = { level = 2 start_province = 10263 target_province = 10153 fallback = yes }
+	build_railway = { level = 2 start_province = 10505 target_province = 12371 fallback = yes }
 }
 
 # --- Pangkalan militer, radar, dermaga, benteng perbatasan --------------
 p29_INS_build_bases = {
 	every_owned_state = {
 		limit = { is_core_of = ROOT }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
+		set_building_level = { type = air_base level = 10 }   # QA 2026-11-22: absolute level, never above the cap
 		add_building_construction = { type = radar_station level = 4 instant_build = yes }
 		add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
 		if = {

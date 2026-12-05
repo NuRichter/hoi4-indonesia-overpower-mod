@@ -4,28 +4,55 @@
 # A front is active while any of its states is controlled by a country at war with Indonesia. Mothership landings are
 # shared between active fronts by weight. The AI still fights every battle. Consumed by tools/p29/gen_campaign.py.
 
+# Pendaratan Lintas Udara & Orbital (user 2026-11-27: "jika shiplanding tidak mencukupi, manfaatkan spacecraft dan
+# aircraft untuk mendaratkan pasukan"): every month the gap between the mothership sorties actually flown and
+# fill_up_to is flown by transport aircraft (Divisi Lintas Udara, paratrooper template) and - when the space programme
+# exists (p29_spacecraft) - by orbital landers. Targets need no sea access: enemy-held states of an ACTIVE front that are
+# inland or border Indonesian-held land (front support). Same engine path as the mothership landings (create_unit,
+# allow_spawning_on_enemy_provs) and the same division ceiling.
+air_landings:
+  enabled: true
+  min_tier: 2
+  fill_up_to: 20                 # = landings.max_per_month: sea + air/orbital sorties per month
+  min_per_month: 4               # always some airborne / orbital sorties while fronts are active
+  divisions_per_drop: 2
+  start_equipment_factor: 0.4
+  start_experience_factor: 0.25
+  manpower_per_division: 12000
+  templates:
+    - [60, "Divisi Lintas Udara"]
+    - [40, "Korps Infanteri Mekanis"]
+  fallback_template: "Divisi Infanteri Kostrad"
+
 landings:
   enabled: true                  # USER DECISION 2026-11-22 'Mothership penuh (seperti BT1)': exception to Addendum 03 §3.2 (ADR-019)
   min_tier: 2                    # regional war or worse (mobilisation engine tier)
   base_per_month: 10             # canon 5 motherships x 2 sorties per month
   max_per_month: 20              # p29_motherships_built (motherships launched during war) x 2, capped
   sorties_per_mothership: 2
-  divisions_per_landing: 6       # one reinforced corps per sortie
+  # user 2026-11-27 "lategame, menguasai eropa, advance troop nya stagnan, tidak ada movement di Amerika": E 3y showed every
+  # expeditionary mechanism stop when the army hit the builder ceiling (1200 units, Aug 2030: landings 82/51/0, airdrops
+  # 93/40/1, transfers 58/19/0 in 2029/30/31). Landings and airborne / orbital sorties get their own, higher ceiling.
+  max_units_total: 800   # Mode Lancar 2026-11-29 (was 1400)
+  late_game_boost: {fronts: [amerika_selatan, amerika_utara], when_front_closed: eropa, closed_factor: 3, after_date: "2031.1.1", date_factor: 2}
+  divisions_per_landing: 3       # 2026-11-27: 3 corps (= 6 divisions of soldiers) per sortie, half the units
   start_equipment_factor: 0.5    # embarked stocks of the mothership; the rest reinforces 1:1 from the national stockpile
   start_experience_factor: 0.2
-  manpower_per_division: 12000   # removed from the manpower pool for the embarked corps (x equipment factor)
+  manpower_per_division: 24000   # corps (2026-11-27); removed from the manpower pool (x equipment factor)
   templates:                     # weight, template (must exist; checked with has_template)
-    - [50, "Divisi Marinir"]
-    - [30, "Divisi Infanteri Mekanis"]
-    - [20, "Divisi Lapis Baja Nusantara"]
+    - [50, "Korps Marinir"]
+    - [30, "Korps Infanteri Mekanis"]
+    - [20, "Korps Lapis Baja Nusantara"]
   fallback_template: "Divisi Infanteri Kostrad"
 
 # Fronts (a state belongs to the first front listed that matches it). weight = share of mothership landings.
+# USER 2026-11-22: "ketika masa perang, prioritaskan penguasaan seluruh kepulauan di Pasifik dan Hindia" ->
+# the three island fronts carry the largest landing weights (were 30 / 15 / 15); see also tension.yaml island_operation.
 # boxes use approximate lon/lat fitted from the map; several boxes allowed (Pacific crosses the 180th meridian).
 fronts:
   - id: pasifik_barat
     name: "Front Pasifik Barat"
-    weight: 30
+    weight: 60
     boxes: [{lon: [116, 160], lat: [-12, 27]}]
     tags: [PNG, PHI, TML, SOL, PLU, FSM, FOR]
     exclude_tags: [PRC, JAP, KOR, NKO]
@@ -35,12 +62,13 @@ fronts:
     tags: [JAP, KOR, NKO]
   - id: pasifik_tengah
     name: "Front Pasifik Tengah (mothership)"
-    weight: 15
+    weight: 45
     boxes: [{lon: [160, 180], lat: [-25, 30]}, {lon: [-180, -140], lat: [-25, 30]}]
     tags: [FIJ, VAN, SAM]
+    states: [649, 948]             # Galapagos, Easter Island (east of the boxes)
   - id: samudera_hindia
     name: "Front Kepulauan Samudera Hindia"
-    weight: 15
+    weight: 45
     tags: [MAD, SRL, MLD]
     states: [281, 422, 543, 706, 707, 708, 709, 710, 711, 712, 713, 733, 906]   # Maldives, Ceylon, Madagascar, Reunion, Mauritius, Comoros, Seychelles, Diego Garcia, Christmas, Cocos, Kerguelen, Andaman, Socotra
   - id: australia
@@ -58,18 +86,63 @@ fronts:
     name: "Front Invasi India & Asia Selatan"
     weight: 25
     tags: [RAJ, BAN, NEP, BHU, PAK, SRL]
+  - id: levant
+    name: "Front Levant (Blitzkrieg Israel & Lebanon)"
+    weight: 50                     # user 2026-11-22: full invasion of Israel and Lebanon; forward base for Europe
+    tags: [ISR, LEB]
   - id: afrika
     name: "Kampanye Afrika"
-    weight: 15
+    weight: 35                     # user 2026-11-22: Africa campaign + large Indonesian troop base (was 15)
     continents: [africa]           # state continent from the installed map (definition.csv + continent.txt)
   - id: asia
     name: "Front Asia Selatan & Timur"
     weight: 10
     boxes: [{lon: [60, 150], lat: [-11, 55]}]
+  - id: mediterania                # user 2026-11-27: "Menguasai Penuh juga Kepulauan Mediterania jika Invasi Eropa di mulai"
+    name: "Operasi Kepulauan Mediterania"
+    weight: 45
+    requires: eropa                # opens only while the Europe front is active
+    states: [114, 115, 116, 164, 177, 182, 183, 187]   # Sardinia, Sicily, Malta, Dodecanese, Balearics, Crete, Cyprus, Aegean Islands
+  - id: eropa
+    name: "Front Invasi Daratan Eropa"
+    weight: 20                     # opened when the AI goes to war with European states (its own decision)
+    continents: [europe]
+  # user 2026-11-27: "Kalo misal tidak cukup/kuat buat invasi Amerika Utara karena disibukkan berbagai Front. Indonesia bisa
+  # invasi langsung ke Amerika Selatan. Kampanye Amerika. Aneksasi Penuh Benua Amerika." South America carries the larger
+  # landing weight (reachable while North America is still too strong); annexation: annexation.yaml.
+  - id: amerika_selatan
+    name: "Kampanye Amerika Selatan"
+    weight: 40
+    continents: [south_america]
+  - id: amerika_utara
+    name: "Kampanye Amerika Utara"
+    weight: 15
+    continents: [north_america]
   - id: dunia
     name: "Front Global"
     weight: 5
     all: true                    # every state outside the named fronts (Europe, Americas, Middle East, ...)
+
+# Doktrin Bela Sekutu (user 2026-11-22: "Sekutu kita Suriah dikuasai musuh ... Jika sekutu Indonesia diserang, maka
+# Indonesia wajib ikut hingga menang"). QA3: Syria joined the pact during the war with the US coalition, NATO attacked
+# it and Indonesia - already at war - sent nothing. States of pact/faction members and protectorates held by an enemy
+# now form a dynamic front with the highest landing weight after the homeland, and the AI gets a native 'protect'
+# strategy for every ally under attack (removed when the ally is free again).
+allied_defence:
+  enabled: true
+  name: "Front Pembelaan Sekutu"
+  weight: 300
+  protect_value: 200
+
+# Pangkalan Depan (user 2026-11-22: "Indonesia juga kampanye di Afrika dan menjadi base pasukan besar juga disana";
+# "memupuk pasukan besar di Israel dan Lebanon untuk keperluan Invasi Eropa"). Foreign states in these fronts that
+# Indonesia controls become forward bases: full air base + infrastructure (monthly_buildings states per month) and
+# spawn_share of the new divisions (mobilisation engine) are raised there while a base exists.
+forward_bases:
+  enabled: true
+  fronts: [afrika, levant]
+  spawn_share: 0.35
+  monthly_buildings: 2
 
 # Operasi Pemberangkatan (user 2026-11-22: "masih memupuk ... lambatnya pengangkutan pasukan"): while the campaign is
 # abroad (phase >= 2), Indonesian divisions piling up in a home state are carried by the motherships to the front:
@@ -96,15 +169,18 @@ expeditionary:
   staging: false                 # corps divisions are raised at the home port facing an active front (then move by native transport)
   buffer_share: 0.0              # share of all armies the AI keeps buffered at the staging ports of active fronts (put_unit_buffers)
   invasion_dominance_weight: 150   # W04 g/h: naval supremacy along invasion paths (was 30)
+  naval_dominance_seas_per_front: 3   # 2026-11-27 video: 6 seas x ~10 fronts spread fleets over 50 regions (4 % efficiency)
   naval_dominance_value: 100       # naval_dominance on the 6 sea regions nearest to each active front and its staging port
   doctrine_idea: p29_INS_garuda_ekspedisi     # GARUDA RAPID EXPEDITIONARY OPERATIONS (native naval-invasion modifiers)
   doctrine_modifiers:
     naval_invasion_division_cap: 40
     naval_invasion_plan_cap: 10
     naval_invasion_prep_days: -7
-    invasion_preparation: 0.5
+    invasion_preparation: -0.3       # QA 2026-11-27: was +0.5 = 50 % SLOWER invasion preparation (vanilla uses negative values); total with spirits -0.8
     amphibious_invasion: 0.5
     naval_invasion_planning_bonus_speed: 1
+    naval_invasion_penalty: -0.5     # user 2026-11-27: "setiap Indonesia menginvasi melewati laut, selalu bantu dan tersedia"
+    naval_invasion_capacity: 100
   front_areas:                   # ai areas (gen_strategic_ai) in which the buffered units of a front may be used
     pasifik_barat: [p29_area_se_asia, p29_area_oceania]
     jepang_korea: [p29_area_east_asia]

@@ -1,5 +1,5 @@
 spriteTypes = {
-	### Potret Arya Wiratama ###
+	### Potret Presiden ###
 	spriteType = {
 		name = "GFX_portrait_p29_president"
 		texturefile = "gfx/leaders/INS/p29_president.dds"

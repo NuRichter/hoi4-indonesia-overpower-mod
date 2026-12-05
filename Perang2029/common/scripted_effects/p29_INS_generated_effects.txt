@@ -57,7 +57,7 @@ p29_INS_designs_2026 = {
 	if = {
 		limit = { has_dlc = "Man the Guns" }
 		create_equipment_variant = {
-			name = "Kapal Perang Otonom Arya"
+			name = "Kapal Perang Otonom Garuda"
 			type = ship_hull_light_4
 			parent_version = 0
 			modules = {
@@ -187,7 +187,7 @@ p29_INS_designs_2026 = {
 	if = {
 		limit = { has_dlc = "No Step Back" }
 		create_equipment_variant = {
-			name = "Harimau Hitam (Pasukan Arya)"
+			name = "Harimau Hitam (Pasukan Presiden)"
 			type = modern_tank_chassis_1
 			parent_version = 0
 			modules = {
@@ -549,7 +549,6 @@ p29_INS_stockpile_2029 = {
 	add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 152496 producer = INS }
 	add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 12340 producer = INS }
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 17030 producer = INS }
-	add_equipment_to_stockpile = { type = ballistic_missile_equipment_3 amount = 131000 producer = INS }
 	add_equipment_to_stockpile = { type = guided_missile_equipment_3 amount = 400000 producer = INS }
 	add_equipment_to_stockpile = { type = sam_missile_equipment_1 amount = 800000 producer = INS }
 	if = { limit = { has_dlc = "No Step Back" }

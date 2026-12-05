@@ -27,7 +27,7 @@ endings:
   - {id: 35, family: E, title: "Revolusi Pemerintahan", pic: protest,
      when: "OR = { NOT = { has_government = neutrality } has_country_flag = p29_counter_coup }",
      effect: "set_politics = { ruling_party = democratic elections_allowed = yes } add_ideas = p29_end_republik_baru",
-     desc: "Pemerintahan Transisi digantikan struktur politik baru. Era Arya berakhir di kotak suara, bukan di medan perang."}
+     desc: "Pemerintahan Transisi digantikan struktur politik baru. Era $P29_PRESIDENT_SHORT$ berakhir di kotak suara, bukan di medan perang."}
   - {id: 36, family: E, title: "Rekonstruksi Nasional", pic: parliament,
      when: "has_capitulated = yes check_variable = { p29_end_lost < 25 }",
      effect: "add_ideas = p29_end_rekonstruksi p29_end_demobilize = yes",
@@ -68,7 +68,7 @@ endings:
   # ---------------- A. global victory (strict)
   - {id: 1, family: A, title: "Federasi Bumi", pic: space,
      when: "check_variable = { p29_end_share > 59 } check_variable = { p29_end_majors > 5 } has_war = no has_stability > 0.5",
-     effect: "country_event = { id = p29_end.201 }",
+     effect: "country_event = { id = p29_fed.201 }",   # 2026-11-29 fix: p29_end.201 was never defined (chain never fired)
      desc: "Umat manusia berada di bawah satu konstitusi federal yang berpusat di Nusantara."}
   - {id: 3, family: A, title: "Supremasi Militer Global", pic: carrier,
      when: "check_variable = { p29_end_majors > 4 }",

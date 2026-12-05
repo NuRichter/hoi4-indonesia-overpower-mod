@@ -212,6 +212,8 @@ ideas = {
 				local_resources_factor = 0.50
 				production_lack_of_resource_penalty_factor = -0.90
 				army_fuel_consumption_factor = -0.50
+				truck_attrition_factor = -0.50   # user 2026-11-27: supplies always distributed (ships, sea, air logistics)
+				supply_combat_penalties_on_core_factor = -0.50
 				navy_fuel_consumption_factor = -0.50
 				air_fuel_consumption_factor = -0.50
 			}

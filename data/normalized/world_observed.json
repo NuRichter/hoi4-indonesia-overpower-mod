@@ -1,6 +1,6 @@
 {
  "layer": "observed",
- "description": "Real-world baseline; see docs/data-dictionary/WORLD_DATA_SCHEMA.md",
+ "description": "Real-world baseline; see docs/data-dictionary/world-data-schema.md",
  "countries": [
   {
    "iso3": "ABW",

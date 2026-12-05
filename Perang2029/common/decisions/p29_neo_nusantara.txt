@@ -107,7 +107,7 @@ p29_neo_nusantara = {
 		visible = { NOT = { has_global_flag = p29_neo_nusantara_formed } }
 		available = { OR = { NOT = { country_exists = MAL } has_country_flag = p29_neo_member_MAL } OR = { NOT = { country_exists = BRN } has_country_flag = p29_neo_member_BRN } OR = { NOT = { country_exists = PHI } has_country_flag = p29_neo_member_PHI } OR = { NOT = { country_exists = TML } has_country_flag = p29_neo_member_TML } OR = { NOT = { country_exists = PNG } has_country_flag = p29_neo_member_PNG } }
 		fire_only_once = yes
-		complete_effect = { set_cosmetic_tag = INS_NEO_NUSANTARA add_ideas = p29_neo_nusantara set_global_flag = p29_neo_nusantara_formed log = "P29_NEO [GetDateText] Republik Federal Neo Nusantara diproklamasikan" }
+		complete_effect = { set_cosmetic_tag = INS_NEO_NUSANTARA add_ideas = p29_neo_nusantara set_global_flag = p29_neo_nusantara_formed p29_news_neo = yes log = "P29_NEO [GetDateText] Republik Federal Neo Nusantara diproklamasikan" }
 		ai_will_do = { base = 100 }
 	}
 }

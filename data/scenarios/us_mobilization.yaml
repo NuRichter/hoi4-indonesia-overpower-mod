@@ -1,0 +1,251 @@
+# Mobilisasi Perang Amerika Serikat (user 2026-11-22): "US semasa perang juga mobilisasi peningkatan tempurnya seperti
+# pasukan, alutsista darat udara dan laut. namun tetap tidak se brutal Indonesia."
+# layer: scenario. All rates below are SCENARIO ASSUMPTIONS (not real-world data), deliberately scaled to roughly
+# 15-25 % of the Indonesian mobilisation engine (mobilization.yaml division_builder: 80 divisions/month, cap 2000).
+# Equipment for the new divisions is NOT free: divisions start with 5 % equipment and reinforce 1:1 from the US
+# stockpile, which grows through the extra factories and dockyards (native AI production of land, air and naval
+# equipment). Consumed by tools/p29/gen_us_mobilisation.py.
+meta: {source: "user request 2026-11-22", confidence: scenario_defined}
+
+countries:
+  USA:
+    name: "Amerika Serikat"
+    news: mobilisasi_as
+    at_war_only: true                 # active only while the country is at war (any war)
+    laws:                             # native laws on the first war month (Indonesia goes further: tier 5)
+      conscription: extensive_conscription      # from volunteer_only / limited_conscription
+      economy: war_economy                      # from civilian / low / partial mobilisation
+    divisions:
+      max_new_per_month: 15           # Indonesia: 80 (~19 %)
+      max_divisions: 300              # Indonesia: 2000 (15 %); the 2029 OOB has 49
+      keep_pool_k: 1000               # manpower kept for reinforcements (thousands)
+      spawn_states: 6                 # most populous US states
+      start_equipment_factor: 0.05
+      start_experience_factor: 0.15
+      templates:                      # weight, template (USA 2029 OOB; checked with has_template)
+        - [75, "Divisi Mekanis Modern"]
+        - [25, "Divisi Lapis Baja Modern"]
+    industry:                         # per war month, instant (wartime conversion of civilian plants)
+      arms_factories_per_month: 3
+      dockyards_per_month: 1
+      max_arms_factories_added: 90
+      max_dockyards_added: 30
+    homeland_surge:                  # TOTAL WAR (user 2026-11-28): Indonesia on the home soil
+      # Reference: the USSR mobilised 11.79 M men from 22 Jun to 31 Dec 1941 (~1.9 M per month). 50 "Korps Total Mekanis"
+      # (largest legal template, 25 regiments, ~37.5k in the mod's corps scale) per month ~ 1.9 M soldiers, ~2x Indonesia.
+      # Laws: scraping_the_barrel (most extreme conscription law, applied by script) + total economic mobilisation.
+      continent: north_america
+      news: tanah_air_diinvasi
+      laws: {conscription: scraping_the_barrel, economy: tot_economic_mobilisation}
+      idea: p29_gelombang_manusia
+      divisions:
+        max_new_per_month: 20   # Mode Lancar 2026-11-29 (was 50)
+        max_divisions: 450   # Mode Lancar 2026-11-29 (was 1200)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.5      # half-equipped human waves (infantry equipment from the large stockpiles)
+        start_experience_factor: 0.05
+        templates: [[85, "Korps Gelombang Manusia"], [15, "Divisi Lapis Baja Modern"]]   # human waves (user 2026-11-28)
+      equipment_per_month:           # land + air, NO ships (user: "alutsista Darat, Udara nya. kapal tidak")
+        - {type: modern_tank_chassis_1, amount: 600, variant: "Modern MBT", dlc: "No Step Back"}
+        - {type: mechanized_equipment_3, amount: 6000}
+        - {type: artillery_equipment_3, amount: 2500}
+        - {type: rocket_artillery_equipment_2, amount: 500}
+        - {type: infantry_equipment_3, amount: 300000}
+        - {type: small_plane_airframe_4, amount: 400, variant: "Modern FIGHTER"}
+        - {type: small_plane_cas_airframe_4, amount: 200, variant: "Modern CAS"}
+        - {type: helicopter_equipment_1, amount: 300}
+
+# China & Rusia (user 2026-11-27): "Kalo misal Indonesia berperang dengan China atau Rusia atau dua-duanya, Alutsista
+# Darat dan Tentara kedua negara itu meningkat secara semi-agresif, namun tidak seagresif Indonesia".
+# REVISED 2026-11-27 (user): "kedua negara itu agresif meningkat jumlah tentaranya. seperti spam. ya 11:12 agresif dengan
+# Indonesia. tapi alutsista mereka naik nya tetap semi-agresif" -> TROOPS: 37 corps per month (11/12 of Indonesia's 40),
+# ceiling 1000 units, conscription service_by_requirement; EQUIPMENT unchanged (semi-aggressive, below Indonesia).
+# SCENARIO ASSUMPTIONS (not real-world data): active ONLY while at war with Indonesia (war_with: INS); land forces only
+# (no dockyards). Scale: above the USA (15 div/month), below Indonesia (40 corps = ~80 divisions/month; land equipment
+# per month below the Indonesian tier-2 minimum of war_growth_monthly: tanks 600, armoured vehicles 5,000).
+  PRC:
+    name: "Tiongkok"
+    news: mobilisasi_prc
+    at_war_only: true
+    war_with: INS
+    laws: {conscription: service_by_requirement, economy: war_economy}
+    divisions:
+      max_new_per_month: 15           # 11/12 [Mode Lancar 2026-11-29: was 37] of Indonesia (40 corps per month), corps of 24k
+      max_divisions: 350             # ~11/12 [Mode Lancar 2026-11-29: was 1000] of the Indonesian builder ceiling (1100); 2029 OOB: 115
+      keep_pool_k: 2000
+      spawn_states: 8
+      start_equipment_factor: 0.05
+      start_experience_factor: 0.15
+      templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+    industry: {arms_factories_per_month: 5, dockyards_per_month: 0, max_arms_factories_added: 150, max_dockyards_added: 0}
+    land_equipment_per_month:         # add_equipment_to_stockpile, producer = PRC
+      - {type: modern_tank_chassis_1, amount: 400, variant: "Modern MBT", dlc: "No Step Back"}
+      - {type: mechanized_equipment_3, amount: 4000}
+      - {type: artillery_equipment_3, amount: 1500}
+      - {type: rocket_artillery_equipment_2, amount: 300}
+      - {type: infantry_equipment_3, amount: 200000}
+    homeland_surge:                  # TOTAL WAR (user 2026-11-28): Indonesia on the home soil
+      # Reference: the USSR mobilised 11.79 M men from 22 Jun to 31 Dec 1941 (~1.9 M per month). 50 "Korps Total Mekanis"
+      # (largest legal template, 25 regiments, ~37.5k in the mod's corps scale) per month ~ 1.9 M soldiers, ~2x Indonesia.
+      # Laws: scraping_the_barrel (most extreme conscription law, applied by script) + total economic mobilisation.
+      continent: asia
+      # user 2026-11-28: "Mungkin Cina bisa tembus 300-500 juta pasukan, mengingat Doktrin nya sangat kuat" (SCENARIO
+      # ASSUMPTION). Per-capita pace of the USSR in 1941 (~1.9 M / ~196 M = ~1 % of the population per month) applied to
+      # China (~1.41 bn) = ~14 M per month -> 300 M after ~21 months, ceiling 500 M after ~36 months. Personnel are
+      # counted (stats panel) and fed into the manpower pool; units on the map stay capped (max_divisions) for the engine.
+      personnel: {start_k: 2035, per_month_k: 14000, ceiling_k: 500000}
+      news: tanah_air_diinvasi
+      laws: {conscription: scraping_the_barrel, economy: tot_economic_mobilisation}
+      idea: p29_gelombang_manusia
+      divisions:
+        max_new_per_month: 20   # Mode Lancar 2026-11-29 (was 50)
+        max_divisions: 450   # Mode Lancar 2026-11-29 (was 1200)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.5      # half-equipped human waves (infantry equipment from the large stockpiles)
+        start_experience_factor: 0.05
+        templates: [[85, "Korps Gelombang Manusia"], [15, "Divisi Lapis Baja Modern"]]   # human waves (user 2026-11-28)
+
+  SOV:
+    name: "Rusia"
+    news: mobilisasi_sov
+    at_war_only: true
+    war_with: INS
+    laws: {conscription: service_by_requirement, economy: war_economy}
+    divisions:
+      max_new_per_month: 15           # 11/12 [Mode Lancar 2026-11-29: was 37] of Indonesia (40 corps per month), corps of 24k
+      max_divisions: 350             # ~11/12 [Mode Lancar 2026-11-29: was 1000] of the Indonesian builder ceiling (1100); 2029 OOB: 88
+      keep_pool_k: 1500
+      spawn_states: 8
+      start_equipment_factor: 0.05
+      start_experience_factor: 0.15
+      templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+    industry: {arms_factories_per_month: 4, dockyards_per_month: 0, max_arms_factories_added: 120, max_dockyards_added: 0}
+    land_equipment_per_month:
+      - {type: modern_tank_chassis_1, amount: 350, variant: "Modern MBT", dlc: "No Step Back"}
+      - {type: mechanized_equipment_3, amount: 3000}
+      - {type: artillery_equipment_3, amount: 2000}
+      - {type: rocket_artillery_equipment_2, amount: 400}
+      - {type: infantry_equipment_3, amount: 150000}
+    homeland_surge:                  # TOTAL WAR (user 2026-11-28): Indonesia on the home soil
+      # Reference: the USSR mobilised 11.79 M men from 22 Jun to 31 Dec 1941 (~1.9 M per month). 50 "Korps Total Mekanis"
+      # (largest legal template, 25 regiments, ~37.5k in the mod's corps scale) per month ~ 1.9 M soldiers, ~2x Indonesia.
+      # Laws: scraping_the_barrel (most extreme conscription law, applied by script) + total economic mobilisation.
+      continent: [europe, asia]
+      news: tanah_air_diinvasi
+      laws: {conscription: scraping_the_barrel, economy: tot_economic_mobilisation}
+      idea: p29_gelombang_manusia
+      divisions:
+        max_new_per_month: 20   # Mode Lancar 2026-11-29 (was 50)
+        max_divisions: 450   # Mode Lancar 2026-11-29 (was 1200)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.5      # half-equipped human waves (infantry equipment from the large stockpiles)
+        start_experience_factor: 0.05
+        templates: [[85, "Korps Gelombang Manusia"], [15, "Divisi Lapis Baja Modern"]]   # human waves (user 2026-11-28)
+
+# Europe (user 2026-11-27): "Eropa (German, Britain, France, Poland) juga sama berlaku seperti US tadi" - homeland surge only
+  GER:
+    name: "Jerman"
+    homeland_surge:                  # user 2026-11-27: Indonesia on the home soil -> sharp rise of troops + land/air equipment
+      continent: europe
+      news: tanah_air_diinvasi
+      laws: {conscription: service_by_requirement, economy: tot_economic_mobilisation}
+      divisions:
+        max_new_per_month: 15          # same pace [Mode Lancar 2026-11-29: was 37] as China / Russia (11/12 of Indonesia's 40 corps)
+        max_divisions: 250   # Mode Lancar 2026-11-29 (was 1000)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.05
+        start_experience_factor: 0.15
+        templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+      equipment_per_month:           # land + air, NO ships (user: "alutsista Darat, Udara nya. kapal tidak")
+        - {type: modern_tank_chassis_1, amount: 600, variant: "Modern MBT", dlc: "No Step Back"}
+        - {type: mechanized_equipment_3, amount: 6000}
+        - {type: artillery_equipment_3, amount: 2500}
+        - {type: rocket_artillery_equipment_2, amount: 500}
+        - {type: infantry_equipment_3, amount: 300000}
+        - {type: small_plane_airframe_4, amount: 400, variant: "Modern FIGHTER"}
+        - {type: small_plane_cas_airframe_4, amount: 200, variant: "Modern CAS"}
+        - {type: helicopter_equipment_1, amount: 300}
+  ENG:
+    name: "Inggris"
+    homeland_surge:                  # user 2026-11-27: Indonesia on the home soil -> sharp rise of troops + land/air equipment
+      continent: europe
+      news: tanah_air_diinvasi
+      laws: {conscription: service_by_requirement, economy: tot_economic_mobilisation}
+      divisions:
+        max_new_per_month: 15          # same pace [Mode Lancar 2026-11-29: was 37] as China / Russia (11/12 of Indonesia's 40 corps)
+        max_divisions: 250   # Mode Lancar 2026-11-29 (was 1000)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.05
+        start_experience_factor: 0.15
+        templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+      equipment_per_month:           # land + air, NO ships (user: "alutsista Darat, Udara nya. kapal tidak")
+        - {type: modern_tank_chassis_1, amount: 600, variant: "Modern MBT", dlc: "No Step Back"}
+        - {type: mechanized_equipment_3, amount: 6000}
+        - {type: artillery_equipment_3, amount: 2500}
+        - {type: rocket_artillery_equipment_2, amount: 500}
+        - {type: infantry_equipment_3, amount: 300000}
+        - {type: small_plane_airframe_4, amount: 400, variant: "Modern FIGHTER"}
+        - {type: small_plane_cas_airframe_4, amount: 200, variant: "Modern CAS"}
+        - {type: helicopter_equipment_1, amount: 300}
+  FRA:
+    name: "Prancis"
+    homeland_surge:                  # user 2026-11-27: Indonesia on the home soil -> sharp rise of troops + land/air equipment
+      continent: europe
+      news: tanah_air_diinvasi
+      laws: {conscription: service_by_requirement, economy: tot_economic_mobilisation}
+      divisions:
+        max_new_per_month: 15          # same pace [Mode Lancar 2026-11-29: was 37] as China / Russia (11/12 of Indonesia's 40 corps)
+        max_divisions: 250   # Mode Lancar 2026-11-29 (was 1000)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.05
+        start_experience_factor: 0.15
+        templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+      equipment_per_month:           # land + air, NO ships (user: "alutsista Darat, Udara nya. kapal tidak")
+        - {type: modern_tank_chassis_1, amount: 600, variant: "Modern MBT", dlc: "No Step Back"}
+        - {type: mechanized_equipment_3, amount: 6000}
+        - {type: artillery_equipment_3, amount: 2500}
+        - {type: rocket_artillery_equipment_2, amount: 500}
+        - {type: infantry_equipment_3, amount: 300000}
+        - {type: small_plane_airframe_4, amount: 400, variant: "Modern FIGHTER"}
+        - {type: small_plane_cas_airframe_4, amount: 200, variant: "Modern CAS"}
+        - {type: helicopter_equipment_1, amount: 300}
+  POL:
+    name: "Polandia"
+    homeland_surge:                  # user 2026-11-27: Indonesia on the home soil -> sharp rise of troops + land/air equipment
+      continent: europe
+      news: tanah_air_diinvasi
+      laws: {conscription: service_by_requirement, economy: tot_economic_mobilisation}
+      divisions:
+        max_new_per_month: 15          # same pace [Mode Lancar 2026-11-29: was 37] as China / Russia (11/12 of Indonesia's 40 corps)
+        max_divisions: 250   # Mode Lancar 2026-11-29 (was 1000)
+        keep_pool_k: 500
+        spawn_states: 12
+        start_equipment_factor: 0.05
+        start_experience_factor: 0.15
+        templates: [[85, "Korps Mekanis Modern"], [15, "Divisi Lapis Baja Modern"]]
+      equipment_per_month:           # land + air, NO ships (user: "alutsista Darat, Udara nya. kapal tidak")
+        - {type: modern_tank_chassis_1, amount: 600, variant: "Modern MBT", dlc: "No Step Back"}
+        - {type: mechanized_equipment_3, amount: 6000}
+        - {type: artillery_equipment_3, amount: 2500}
+        - {type: rocket_artillery_equipment_2, amount: 500}
+        - {type: infantry_equipment_3, amount: 300000}
+        - {type: small_plane_airframe_4, amount: 400, variant: "Modern FIGHTER"}
+        - {type: small_plane_cas_airframe_4, amount: 200, variant: "Modern CAS"}
+        - {type: helicopter_equipment_1, amount: 300}
+
+# Spirit for TOTAL WAR (user 2026-11-28: "China, Rusia, US benar benar spam manusia, ga peduli apapun, benar benar tameng
+# manusia digunakan. melawan mobilisasi perang indonesia yang sangat lengkap persenjataan dan logistikal nya").
+# SCENARIO ASSUMPTION: very fast training and huge reserves, high morale, but poorly equipped and organised masses.
+total_war_ideas:
+  p29_gelombang_manusia:
+    name: "Gelombang Manusia (Perang Total)"
+    desc: "Tanah air diinjak pasukan Indonesia. Seluruh rakyat dipanggil, dilatih seadanya dan dilempar ke garis depan gelombang demi gelombang - tanpa peduli korban. Jumlah melawan persenjataan dan logistik Nusantara."
+    picture: generic_infantry_bonus
+    modifier: {training_time_army_factor: -0.75, conscription_factor: 0.5, army_morale_factor: 0.25, land_reinforce_rate: 0.05,
+               army_attack_factor: -0.15, army_org_factor: -0.10}

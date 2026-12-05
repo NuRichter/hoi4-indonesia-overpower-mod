@@ -8,7 +8,9 @@ NDefines.NBuildings.MAX_SHARED_SLOTS = 400
 -- Spectator host: -hands_off ignores -start_tag and hosts NGame.HANDS_OFF_START_TAG. Hosting INS was measured
 -- (V1 vs V2, 2026-11-22): the host is treated as a non-AI country - Indonesia planned no naval invasions
 -- (Australia 0.09 % vs 54.6 % surrender progress) and the game ran 2.2x slower (28.5 vs 63.1 days/min).
--- The vanilla host HAI is kept; the spectator panel shows Indonesia. (ADR-017)
+-- USER DECISION 2026-11-22 (ADR-025): the host is INDONESIA everywhere (spectator and automated tests).
+-- Mothership deployment (ADR-019) does not depend on the host's naval-invasion planning.
+NDefines.NGame.HANDS_OFF_START_TAG = "INS"
 -- Real-scale armies: native AI division wish cap 500 -> 2000 (Indonesia additionally raises divisions through
 -- the Korps Mobilisasi Nasional, p29_mob_build_divisions)
 -- ENGINE BREAKTHROUGH (user 2026-11-22: 'semua engine tolong di breakthrough'; ADR-012). Every key is checked
@@ -52,6 +54,7 @@ NDefines.NProduction.DEFAULT_MAX_NAV_FACTORIES_PER_LINE = 40   -- vanilla 10: do
 NDefines.NProduction.CONVOY_MAX_NAV_FACTORIES_PER_LINE = 60   -- vanilla 15: convoys 15 -> 60
 NDefines.NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE = 20   -- vanilla 5: capital ships 5 -> 20
 NDefines.NGame.TRADE_ROUTE_RECALCULATE_FREQUENCY_DAYS = 120   -- vanilla 45: trade routes recalculated less often (45)
+NDefines.NGame.GAME_SPEED_SECONDS = { 1.0, 0.3, 0.1, 0.05, 0.0 }   -- vanilla { 2.0, 0.5, 0.2, 0.1, 0.0 }: game speeds 1-5 (vanilla 2.0, 0.5, 0.2, 0.1, 0.0)
 NDefines.NAI.EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS = 30   -- vanilla 11: AI equipment market logic less often (11)
 NDefines.NAI.RAIDS_CREATE_FREQUENCY_DAYS = 30   -- vanilla 7: AI raid planning less often (7)
 -- Larger real air forces: max wing size already 1000; airbase capacity per level kept vanilla (200)

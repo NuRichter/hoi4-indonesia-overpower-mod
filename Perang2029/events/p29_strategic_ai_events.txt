@@ -15,7 +15,7 @@ country_event = {
 		}
 	}
 	option = {
-		name = p29_sai.1.a
+		name = p29_sai.1.opt_a
 		ai_chance = {
 			base = 10
 			modifier = { factor = 3 check_variable = { p29_retaliation_policy = 1 } }
@@ -29,7 +29,7 @@ country_event = {
 		log = "P29_SAI_RESPONSE [GetDateText] option=mobilise policy=[?p29_retaliation_policy]"
 	}
 	option = {
-		name = p29_sai.1.b
+		name = p29_sai.1.opt_b
 		ai_chance = {
 			base = 10
 			modifier = { factor = 0.5 check_variable = { p29_retaliation_policy = 1 } }
@@ -43,7 +43,7 @@ country_event = {
 		log = "P29_SAI_RESPONSE [GetDateText] option=escalate policy=[?p29_retaliation_policy]"
 	}
 	option = {
-		name = p29_sai.1.c
+		name = p29_sai.1.opt_c
 		ai_chance = {
 			base = 10
 			modifier = { factor = 2.5 check_variable = { p29_retaliation_policy = 1 } }
@@ -57,7 +57,7 @@ country_event = {
 		log = "P29_SAI_RESPONSE [GetDateText] option=ultimatum policy=[?p29_retaliation_policy]"
 	}
 	option = {
-		name = p29_sai.1.d
+		name = p29_sai.1.opt_d
 		ai_chance = {
 			base = 10
 			modifier = { factor = 2.5 check_variable = { p29_retaliation_policy = 1 } }
@@ -71,7 +71,7 @@ country_event = {
 		log = "P29_SAI_RESPONSE [GetDateText] option=coalition policy=[?p29_retaliation_policy]"
 	}
 	option = {
-		name = p29_sai.1.e
+		name = p29_sai.1.opt_e
 		ai_chance = {
 			base = 10
 			modifier = { factor = 4 check_variable = { p29_retaliation_policy = 1 } }

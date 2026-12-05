@@ -53,7 +53,7 @@ division_template = {
 	}
 }
 division_template = {
-	name = "Divisi Garuda Nusantara (Pasukan Arya)"
+	name = "Divisi Garuda Nusantara (Pasukan Presiden)"
 	regiments = {
 		mechanized = { x = 0 y = 0 }
 		mechanized = { x = 0 y = 1 }
@@ -219,25 +219,25 @@ units = {
 	division = {
 		name = "Divisi Garuda Nusantara 1"
 		location = 1230
-		division_template = "Divisi Garuda Nusantara (Pasukan Arya)"
+		division_template = "Divisi Garuda Nusantara (Pasukan Presiden)"
 		start_experience_factor = 0.8
 		start_equipment_factor = 1.0
-		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Arya)" } }
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Presiden)" } }
 	}
 	division = {
 		name = "Divisi Garuda Nusantara 2"
 		location = 2047
-		division_template = "Divisi Garuda Nusantara (Pasukan Arya)"
+		division_template = "Divisi Garuda Nusantara (Pasukan Presiden)"
 		start_experience_factor = 0.8
 		start_equipment_factor = 1.0
-		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Arya)" } }
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Presiden)" } }
 	}
 	division = {
 		name = "Divisi Garuda Nusantara 3"
 		location = 12280
-		division_template = "Divisi Garuda Nusantara (Pasukan Arya)"
+		division_template = "Divisi Garuda Nusantara (Pasukan Presiden)"
 		start_experience_factor = 0.8
 		start_equipment_factor = 1.0
-		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Arya)" } }
+		force_equipment_variants = { modern_tank_chassis_1 = { owner = "INS" version_name = "Harimau Hitam (Pasukan Presiden)" } }
 	}
 }

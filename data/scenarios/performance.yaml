@@ -1,0 +1,45 @@
+# Late-game / mass-war performance (user 2026-11-29: "Sangat ngelag ... kecepatan 5x, tolong buat agar tidak ngelag,
+# manfaatkan Engine nya, modifikasi"). HOI4's simulation runs on its own threads inside hoi4.exe and cannot be moved to the
+# GPU; the lever the engine exposes is how OFTEN the AI re-runs its expensive planning. Only defines that vanilla itself
+# marks "(affects performance)" or that are periodic AI re-evaluations are stretched (x1.5-4). The namespace of every key
+# is resolved from vanilla common/defines/00_defines.lua by tools/p29/gen_perf_defines.py (unknown key = build error).
+# Measured A/B: EARTH1_phase1_120d before / after (reports/simulation_EARTH*.log).
+meta: {source: "user request 2026-11-29 + vanilla define comments", confidence: engine_mechanics}
+defines:
+  AI_UPDATE_ROLES_FREQUENCY_HOURS: 96               # vanilla 48 "(affects performance)"
+  AI_NAVAL_GOALS_UPDATE_FREQUENCY_DAYS: 10          # vanilla 7 "(affects performance)" - kept short: invasions need naval goals
+  AI_CONVOY_COUNT_CACHE_REBUILD_INTERVAL_HOURS: 72  # vanilla 20 "(affects performance)"
+  UPDATE_SUPPLY_MOTORIZATION_FREQUENCY_HOURS: 168   # vanilla 52
+  AIFC_UPDATE_FREQUENCY_DAYS: 10                    # vanilla 5 "Lowering this number may decrease performance"
+  AIFC_UNIT_NUDGE_FREQUENCY_DAYS: 30                # vanilla 15
+  DAYS_BETWEEN_AIR_PRIORITIES_UPDATE: 7             # vanilla 4
+  STRIKE_FORCE_TARGET_RECALC_DAYS: 8                # vanilla 5
+  AI_OBJECTIVE_DEFAULT_TARGET_RECALC_DAYS: 8        # vanilla 5
+  CONVOY_RAIDING_TARGET_RECALC_DAYS: 30             # vanilla 15
+  DAYS_BETWEEN_CHECK_BEST_TEMPLATE: 30              # vanilla 7
+  DAYS_BETWEEN_CHECK_BEST_EQUIPMENT: 30             # vanilla 7
+  RESEARCH_DAYS_BETWEEN_WEIGHT_UPDATE: 14           # vanilla 7
+
+# Render cost per frame (user 2026-11-29 "Bisakah jadi 30-60 fps?"). NDefines_Graphics tables of vanilla 00_graphics.lua
+# (namespace resolved by gen_perf_defines.py). The GPU sits at 2-9 %; frames are bound by CPU-side work per frame.
+graphics:
+  MAPICON_GROUP_PASSES: 5                     # vanilla 20 "fewer = better performance"
+  GRADIENT_BORDERS_REFRESH_FREQ: 1.0          # vanilla 0.12 "optimization for high-speed gameplay"
+  GRADIENT_BORDERS_OPTIMIZATION_RANGE: 10.0   # vanilla 30 "smaller value = faster gradient borders"
+  GRADIENT_BORDERS_FIELD_COUNTRY_REFRESH: 50  # vanilla 10: monthly state transfers kept rebuilding all borders
+  ROOT_FRONT_MAX_INTERSECTION_TESTS_FRONT: 10 # vanilla 30 "(optimization)"
+  ROOT_FRONT_MAX_INTERSECTION_TESTS_ORDER: 10 # vanilla 25 "(optimization)"
+  SUPPLYFLOW_SMOOTHEN_PASSES: 1               # vanilla 2
+  ORDER_FRONT_SMOOTHEN_PASSES: 1              # vanilla 2
+  ORDER_MOVE_SMOOTHEN_PASSES: 1               # vanilla 2
+  # air animations: one animated group per N planes instead of per 1-3 (Indonesia flies ~470k planes)
+  AIRPLANES_1_FIGHTER_PATROL_ANIM: 50
+  AIRPLANES_3_FIGHTER_PATROL_ANIM: 150
+  AIRPLANES_1_BOMBER_BOMBING_ANIM: 50
+  AIRPLANES_3_BOMBER_BOMBING_ANIM: 150
+  AIRPLANES_1_FIGHTER_VS_1_FIGHTER_ANIM: 50
+  AIRPLANES_3_FIGHTER_VS_3_FIGHTER_ANIM: 150
+  AIRPLANES_1_TRANSPORT_SUPPLY_ANIM: 50
+  AIRPLANES_3_TRANSPORT_SUPPLY_ANIM: 150
+  AIRPLANES_1_SCOUT_PLANE_PATROL_ANIM: 50
+  AIRPLANES_3_SCOUT_PLANE_PATROL_ANIM: 150

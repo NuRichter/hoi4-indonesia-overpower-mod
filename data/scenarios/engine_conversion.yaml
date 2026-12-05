@@ -1,4 +1,4 @@
-# Engine compatibility layer — conversion constants (ADR-003). Every native HOI4 value derived from a real
+# Engine compatibility layer: conversion constants (ADR-003). Every native HOI4 value derived from a real
 # quantity uses one of these rules; tools/p29/engine_map.py records the rule id next to each output.
 meta: {owner: "engine compatibility layer", money_year: 2026}
 

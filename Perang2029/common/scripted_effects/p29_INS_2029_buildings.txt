@@ -4,392 +4,464 @@
 # topped up to the target, never removed. 103 nuclear power plants = commercial_nuclear_reactor (1 per province).
 p29_INS_2029_buildings = {
 	1051 = {
-		add_extra_state_shared_building_slots = 339
-		if = { limit = { industrial_complex < 85 }
-			add_building_construction = { type = industrial_complex level = 85 instant_build = yes }
+		add_extra_state_shared_building_slots = 299
+		if = { limit = { industrial_complex < 77 }
+			add_building_construction = { type = industrial_complex level = 70 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 147 }
+		if = { limit = { arms_factory < 150 }
 			add_building_construction = { type = arms_factory level = 147 instant_build = yes }
 		}
-		if = { limit = { dockyard < 17 }
-			add_building_construction = { type = dockyard level = 17 instant_build = yes }
+		if = { limit = { dockyard < 36 }
+			add_building_construction = { type = dockyard level = 34 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 82 }
-			add_building_construction = { type = synthetic_refinery level = 82 instant_build = yes }
+		if = { limit = { synthetic_refinery < 40 }
+			add_building_construction = { type = synthetic_refinery level = 40 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1209 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1413 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4306 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1209 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1413 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4306 level < 10 } }
 	}
 	335 = {
-		add_extra_state_shared_building_slots = 205
+		add_extra_state_shared_building_slots = 259
 		if = { limit = { industrial_complex < 51 }
-			add_building_construction = { type = industrial_complex level = 51 instant_build = yes }
+			add_building_construction = { type = industrial_complex level = 42 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 87 }
-			add_building_construction = { type = arms_factory level = 87 instant_build = yes }
+		if = { limit = { arms_factory < 150 }
+			add_building_construction = { type = arms_factory level = 148 instant_build = yes }
 		}
-		if = { limit = { dockyard < 10 }
-			add_building_construction = { type = dockyard level = 10 instant_build = yes }
+		if = { limit = { dockyard < 22 }
+			add_building_construction = { type = dockyard level = 21 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 49 }
-			add_building_construction = { type = synthetic_refinery level = 49 instant_build = yes }
+		if = { limit = { synthetic_refinery < 40 }
+			add_building_construction = { type = synthetic_refinery level = 40 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1398 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10307 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1386 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1398 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10307 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1386 level < 10 } }
 	}
 	1058 = {
-		add_extra_state_shared_building_slots = 133
-		if = { limit = { industrial_complex < 32 }
-			add_building_construction = { type = industrial_complex level = 32 instant_build = yes }
+		add_extra_state_shared_building_slots = 231
+		if = { limit = { industrial_complex < 33 }
+			add_building_construction = { type = industrial_complex level = 27 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 55 }
-			add_building_construction = { type = arms_factory level = 55 instant_build = yes }
+		if = { limit = { arms_factory < 150 }
+			add_building_construction = { type = arms_factory level = 149 instant_build = yes }
 		}
-		if = { limit = { dockyard < 7 }
-			add_building_construction = { type = dockyard level = 7 instant_build = yes }
+		if = { limit = { dockyard < 14 }
+			add_building_construction = { type = dockyard level = 13 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 31 }
-			add_building_construction = { type = synthetic_refinery level = 31 instant_build = yes }
+		if = { limit = { synthetic_refinery < 34 }
+			add_building_construction = { type = synthetic_refinery level = 34 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7381 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12249 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7381 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12249 level < 10 } }
 	}
 	673 = {
-		add_extra_state_shared_building_slots = 123
+		add_extra_state_shared_building_slots = 223
 		if = { limit = { industrial_complex < 30 }
-			add_building_construction = { type = industrial_complex level = 30 instant_build = yes }
+			add_building_construction = { type = industrial_complex level = 24 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 51 }
-			add_building_construction = { type = arms_factory level = 51 instant_build = yes }
+		if = { limit = { arms_factory < 150 }
+			add_building_construction = { type = arms_factory level = 149 instant_build = yes }
 		}
-		if = { limit = { dockyard < 6 }
-			add_building_construction = { type = dockyard level = 6 instant_build = yes }
+		if = { limit = { dockyard < 13 }
+			add_building_construction = { type = dockyard level = 12 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 28 }
-			add_building_construction = { type = synthetic_refinery level = 28 instant_build = yes }
+		if = { limit = { synthetic_refinery < 30 }
+			add_building_construction = { type = synthetic_refinery level = 30 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1589 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4308 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4349 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1589 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4308 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4349 level < 10 } }
 	}
 	1049 = {
-		add_extra_state_shared_building_slots = 121
-		if = { limit = { industrial_complex < 29 }
-			add_building_construction = { type = industrial_complex level = 29 instant_build = yes }
+		add_extra_state_shared_building_slots = 223
+		if = { limit = { industrial_complex < 30 }
+			add_building_construction = { type = industrial_complex level = 24 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 50 }
-			add_building_construction = { type = arms_factory level = 50 instant_build = yes }
+		if = { limit = { arms_factory < 150 }
+			add_building_construction = { type = arms_factory level = 149 instant_build = yes }
 		}
-		if = { limit = { dockyard < 6 }
-			add_building_construction = { type = dockyard level = 6 instant_build = yes }
+		if = { limit = { dockyard < 13 }
+			add_building_construction = { type = dockyard level = 12 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 28 }
-			add_building_construction = { type = synthetic_refinery level = 28 instant_build = yes }
+		if = { limit = { synthetic_refinery < 30 }
+			add_building_construction = { type = synthetic_refinery level = 30 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1345 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4364 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1332 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1345 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4364 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1332 level < 10 } }
 	}
 	1048 = {
-		add_extra_state_shared_building_slots = 118
-		if = { limit = { industrial_complex < 28 }
-			add_building_construction = { type = industrial_complex level = 28 instant_build = yes }
+		add_extra_state_shared_building_slots = 219
+		if = { limit = { industrial_complex < 29 }
+			add_building_construction = { type = industrial_complex level = 23 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 49 }
-			add_building_construction = { type = arms_factory level = 49 instant_build = yes }
+		if = { limit = { arms_factory < 148 }
+			add_building_construction = { type = arms_factory level = 147 instant_build = yes }
 		}
-		if = { limit = { dockyard < 6 }
-			add_building_construction = { type = dockyard level = 6 instant_build = yes }
+		if = { limit = { dockyard < 13 }
+			add_building_construction = { type = dockyard level = 12 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 27 }
-			add_building_construction = { type = synthetic_refinery level = 27 instant_build = yes }
+		if = { limit = { synthetic_refinery < 29 }
+			add_building_construction = { type = synthetic_refinery level = 29 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7368 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10354 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1460 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7368 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10354 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1460 level < 10 } }
 	}
 	672 = {
-		add_extra_state_shared_building_slots = 117
-		if = { limit = { industrial_complex < 28 }
-			add_building_construction = { type = industrial_complex level = 28 instant_build = yes }
+		add_extra_state_shared_building_slots = 214
+		if = { limit = { industrial_complex < 29 }
+			add_building_construction = { type = industrial_complex level = 23 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 48 }
-			add_building_construction = { type = arms_factory level = 48 instant_build = yes }
+		if = { limit = { arms_factory < 144 }
+			add_building_construction = { type = arms_factory level = 143 instant_build = yes }
+		}
+		if = { limit = { dockyard < 12 }
+			add_building_construction = { type = dockyard level = 11 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 29 }
+			add_building_construction = { type = synthetic_refinery level = 29 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7440 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12268 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12138 level < 10 } }
+	}
+	1055 = {
+		add_extra_state_shared_building_slots = 155
+		if = { limit = { industrial_complex < 20 }
+			add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 103 }
+			add_building_construction = { type = arms_factory level = 102 instant_build = yes }
+		}
+		if = { limit = { dockyard < 8 }
+			add_building_construction = { type = dockyard level = 8 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 21 }
+			add_building_construction = { type = synthetic_refinery level = 21 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12280 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10138 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12110 level < 10 } }
+	}
+	1053 = {
+		add_extra_state_shared_building_slots = 154
+		if = { limit = { industrial_complex < 20 }
+			add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 102 }
+			add_building_construction = { type = arms_factory level = 101 instant_build = yes }
+		}
+		if = { limit = { dockyard < 8 }
+			add_building_construction = { type = dockyard level = 8 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 21 }
+			add_building_construction = { type = synthetic_refinery level = 21 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1298 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4301 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10175 level < 10 } }
+	}
+	1056 = {
+		add_extra_state_shared_building_slots = 147
+		if = { limit = { industrial_complex < 19 }
+			add_building_construction = { type = industrial_complex level = 15 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 97 }
+			add_building_construction = { type = arms_factory level = 96 instant_build = yes }
+		}
+		if = { limit = { dockyard < 8 }
+			add_building_construction = { type = dockyard level = 8 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 20 }
+			add_building_construction = { type = synthetic_refinery level = 20 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4537 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1518 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12358 level < 10 } }
+	}
+	1050 = {
+		add_extra_state_shared_building_slots = 139
+		if = { limit = { industrial_complex < 17 }
+			add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 93 }
+			add_building_construction = { type = arms_factory level = 92 instant_build = yes }
 		}
 		if = { limit = { dockyard < 6 }
 			add_building_construction = { type = dockyard level = 6 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 27 }
-			add_building_construction = { type = synthetic_refinery level = 27 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7440 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12268 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12138 }
-	}
-	1055 = {
-		add_extra_state_shared_building_slots = 85
-		if = { limit = { industrial_complex < 20 }
-			add_building_construction = { type = industrial_complex level = 20 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 34 }
-			add_building_construction = { type = arms_factory level = 34 instant_build = yes }
-		}
-		if = { limit = { dockyard < 4 }
-			add_building_construction = { type = dockyard level = 4 instant_build = yes }
-		}
 		if = { limit = { synthetic_refinery < 19 }
 			add_building_construction = { type = synthetic_refinery level = 19 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12280 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10138 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12110 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1648 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 13399 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10509 level < 10 } }
 	}
-	1053 = {
-		add_extra_state_shared_building_slots = 84
-		if = { limit = { industrial_complex < 20 }
-			add_building_construction = { type = industrial_complex level = 20 instant_build = yes }
+	1052 = {
+		add_extra_state_shared_building_slots = 127
+		if = { limit = { industrial_complex < 16 }
+			add_building_construction = { type = industrial_complex level = 13 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 33 }
-			add_building_construction = { type = arms_factory level = 33 instant_build = yes }
+		if = { limit = { arms_factory < 84 }
+			add_building_construction = { type = arms_factory level = 84 instant_build = yes }
 		}
-		if = { limit = { dockyard < 4 }
-			add_building_construction = { type = dockyard level = 4 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 19 }
-			add_building_construction = { type = synthetic_refinery level = 19 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1298 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4301 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10175 }
-	}
-	1056 = {
-		add_extra_state_shared_building_slots = 79
-		if = { limit = { industrial_complex < 18 }
-			add_building_construction = { type = industrial_complex level = 18 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 32 }
-			add_building_construction = { type = arms_factory level = 32 instant_build = yes }
-		}
-		if = { limit = { dockyard < 3 }
-			add_building_construction = { type = dockyard level = 3 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 18 }
-			add_building_construction = { type = synthetic_refinery level = 18 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4537 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1518 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12358 }
-	}
-	1050 = {
-		add_extra_state_shared_building_slots = 73
-		if = { limit = { industrial_complex < 17 }
-			add_building_construction = { type = industrial_complex level = 17 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 29 }
-			add_building_construction = { type = arms_factory level = 29 instant_build = yes }
-		}
-		if = { limit = { dockyard < 3 }
-			add_building_construction = { type = dockyard level = 3 instant_build = yes }
+		if = { limit = { dockyard < 6 }
+			add_building_construction = { type = dockyard level = 6 instant_build = yes }
 		}
 		if = { limit = { synthetic_refinery < 16 }
 			add_building_construction = { type = synthetic_refinery level = 16 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1648 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 13399 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10509 }
-	}
-	1052 = {
-		add_extra_state_shared_building_slots = 70
-		if = { limit = { industrial_complex < 16 }
-			add_building_construction = { type = industrial_complex level = 16 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 28 }
-			add_building_construction = { type = arms_factory level = 28 instant_build = yes }
-		}
-		if = { limit = { dockyard < 3 }
-			add_building_construction = { type = dockyard level = 3 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 15 }
-			add_building_construction = { type = synthetic_refinery level = 15 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4273 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 13386 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 13385 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4273 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 13386 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 13385 level < 10 } }
 	}
 	667 = {
-		add_extra_state_shared_building_slots = 68
-		if = { limit = { industrial_complex < 15 }
-			add_building_construction = { type = industrial_complex level = 15 instant_build = yes }
+		add_extra_state_shared_building_slots = 125
+		if = { limit = { industrial_complex < 16 }
+			add_building_construction = { type = industrial_complex level = 13 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 27 }
-			add_building_construction = { type = arms_factory level = 27 instant_build = yes }
+		if = { limit = { arms_factory < 82 }
+			add_building_construction = { type = arms_factory level = 82 instant_build = yes }
 		}
-		if = { limit = { dockyard < 3 }
-			add_building_construction = { type = dockyard level = 3 instant_build = yes }
+		if = { limit = { dockyard < 6 }
+			add_building_construction = { type = dockyard level = 6 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 15 }
-			add_building_construction = { type = synthetic_refinery level = 15 instant_build = yes }
+		if = { limit = { synthetic_refinery < 16 }
+			add_building_construction = { type = synthetic_refinery level = 16 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7293 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 10191 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 12162 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7293 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 10191 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 12162 level < 10 } }
 	}
 	334 = {
-		add_extra_state_shared_building_slots = 63
-		if = { limit = { industrial_complex < 14 }
-			add_building_construction = { type = industrial_complex level = 14 instant_build = yes }
+		add_extra_state_shared_building_slots = 115
+		if = { limit = { industrial_complex < 15 }
+			add_building_construction = { type = industrial_complex level = 12 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 25 }
-			add_building_construction = { type = arms_factory level = 25 instant_build = yes }
+		if = { limit = { arms_factory < 76 }
+			add_building_construction = { type = arms_factory level = 76 instant_build = yes }
 		}
-		if = { limit = { dockyard < 2 }
-			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		if = { limit = { dockyard < 5 }
+			add_building_construction = { type = dockyard level = 5 instant_build = yes }
 		}
 		if = { limit = { synthetic_refinery < 14 }
 			add_building_construction = { type = synthetic_refinery level = 14 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1316 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4279 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4409 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1316 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4279 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4409 level < 10 } }
 	}
 	668 = {
-		add_extra_state_shared_building_slots = 54
+		add_extra_state_shared_building_slots = 96
 		if = { limit = { industrial_complex < 12 }
-			add_building_construction = { type = industrial_complex level = 12 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 21 }
-			add_building_construction = { type = arms_factory level = 21 instant_build = yes }
-		}
-		if = { limit = { dockyard < 2 }
-			add_building_construction = { type = dockyard level = 2 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 11 }
-			add_building_construction = { type = synthetic_refinery level = 11 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1351 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1419 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1437 }
-	}
-	1047 = {
-		add_extra_state_shared_building_slots = 48
-		if = { limit = { industrial_complex < 10 }
 			add_building_construction = { type = industrial_complex level = 10 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 18 }
-			add_building_construction = { type = arms_factory level = 18 instant_build = yes }
+		if = { limit = { arms_factory < 62 }
+			add_building_construction = { type = arms_factory level = 62 instant_build = yes }
 		}
-		if = { limit = { dockyard < 2 }
-			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		if = { limit = { dockyard < 4 }
+			add_building_construction = { type = dockyard level = 4 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 12 }
+			add_building_construction = { type = synthetic_refinery level = 12 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1351 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1419 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1437 level < 10 } }
+	}
+	1047 = {
+		add_extra_state_shared_building_slots = 85
+		if = { limit = { industrial_complex < 10 }
+			add_building_construction = { type = industrial_complex level = 8 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 55 }
+			add_building_construction = { type = arms_factory level = 55 instant_build = yes }
+		}
+		if = { limit = { dockyard < 4 }
+			add_building_construction = { type = dockyard level = 4 instant_build = yes }
 		}
 		if = { limit = { synthetic_refinery < 10 }
 			add_building_construction = { type = synthetic_refinery level = 10 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7384 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7396 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4211 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7384 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7396 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4211 level < 10 } }
 	}
 	669 = {
-		add_extra_state_shared_building_slots = 41
+		add_extra_state_shared_building_slots = 73
 		if = { limit = { industrial_complex < 9 }
-			add_building_construction = { type = industrial_complex level = 9 instant_build = yes }
+			add_building_construction = { type = industrial_complex level = 7 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 46 }
+			add_building_construction = { type = arms_factory level = 46 instant_build = yes }
+		}
+		if = { limit = { dockyard < 3 }
+			add_building_construction = { type = dockyard level = 3 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 9 }
+			add_building_construction = { type = synthetic_refinery level = 9 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1546 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4468 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4509 level < 10 } }
+	}
+	1054 = {
+		add_extra_state_shared_building_slots = 61
+		if = { limit = { industrial_complex < 8 }
+			add_building_construction = { type = industrial_complex level = 6 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 38 }
+			add_building_construction = { type = arms_factory level = 38 instant_build = yes }
+		}
+		if = { limit = { dockyard < 3 }
+			add_building_construction = { type = dockyard level = 3 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 6 }
+			add_building_construction = { type = synthetic_refinery level = 6 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1339 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1355 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4358 level < 10 } }
+	}
+	1057 = {
+		add_extra_state_shared_building_slots = 44
+		if = { limit = { industrial_complex < 5 }
+			add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+		}
+		if = { limit = { arms_factory < 26 }
+			add_building_construction = { type = arms_factory level = 26 instant_build = yes }
+		}
+		if = { limit = { dockyard < 2 }
+			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		}
+		if = { limit = { synthetic_refinery < 4 }
+			add_building_construction = { type = synthetic_refinery level = 4 instant_build = yes }
+		}
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4593 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 7627 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 1629 level < 10 } }
+	}
+	738 = {
+		add_extra_state_shared_building_slots = 28
+		if = { limit = { industrial_complex < 3 }
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
 		}
 		if = { limit = { arms_factory < 15 }
 			add_building_construction = { type = arms_factory level = 15 instant_build = yes }
@@ -397,125 +469,57 @@ p29_INS_2029_buildings = {
 		if = { limit = { dockyard < 1 }
 			add_building_construction = { type = dockyard level = 1 instant_build = yes }
 		}
-		if = { limit = { synthetic_refinery < 8 }
-			add_building_construction = { type = synthetic_refinery level = 8 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1546 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4468 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4509 }
-	}
-	1054 = {
-		add_extra_state_shared_building_slots = 36
-		if = { limit = { industrial_complex < 7 }
-			add_building_construction = { type = industrial_complex level = 7 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 13 }
-			add_building_construction = { type = arms_factory level = 13 instant_build = yes }
-		}
-		if = { limit = { dockyard < 1 }
-			add_building_construction = { type = dockyard level = 1 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 7 }
-			add_building_construction = { type = synthetic_refinery level = 7 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1339 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1355 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4358 }
-	}
-	1057 = {
-		add_extra_state_shared_building_slots = 28
-		if = { limit = { industrial_complex < 5 }
-			add_building_construction = { type = industrial_complex level = 5 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 9 }
-			add_building_construction = { type = arms_factory level = 9 instant_build = yes }
-		}
-		if = { limit = { dockyard < 1 }
-			add_building_construction = { type = dockyard level = 1 instant_build = yes }
-		}
-		if = { limit = { synthetic_refinery < 5 }
-			add_building_construction = { type = synthetic_refinery level = 5 instant_build = yes }
-		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4593 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 7627 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 1629 }
-	}
-	738 = {
-		add_extra_state_shared_building_slots = 18
-		if = { limit = { industrial_complex < 3 }
-			add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
-		}
-		if = { limit = { arms_factory < 5 }
-			add_building_construction = { type = arms_factory level = 5 instant_build = yes }
-		}
 		if = { limit = { synthetic_refinery < 2 }
 			add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 4579 }
-		add_building_construction = { type = naval_base level = 10 instant_build = yes province = 13400 }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+		set_building_level = { type = naval_base level = 10 province = { id = 4579 level < 10 } }
+		set_building_level = { type = naval_base level = 10 province = { id = 13400 level < 10 } }
 	}
 	1022 = {
-		add_extra_state_shared_building_slots = 12
+		add_extra_state_shared_building_slots = 17
 		if = { limit = { industrial_complex < 1 }
 			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 		}
-		if = { limit = { arms_factory < 2 }
-			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		if = { limit = { arms_factory < 7 }
+			add_building_construction = { type = arms_factory level = 7 instant_build = yes }
 		}
 		if = { limit = { synthetic_refinery < 1 }
 			add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
 		}
-		add_building_construction = { type = infrastructure level = 5 instant_build = yes }
-		add_building_construction = { type = air_base level = 10 instant_build = yes }
-		add_building_construction = { type = radar_station level = 6 instant_build = yes }
-		add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
-		add_building_construction = { type = rocket_site level = 3 instant_build = yes }
-		add_building_construction = { type = fuel_silo level = 3 instant_build = yes }
+		set_building_level = { type = infrastructure level = 5 }
+		set_building_level = { type = air_base level = 10 }
+		set_building_level = { type = radar_station level = 6 }
+		set_building_level = { type = anti_air_building level = 5 }
+		set_building_level = { type = rocket_site level = 3 }
+		if = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
 	}
 	if = { limit = { has_dlc = "Gotterdammerung" }
-		1051 = { add_building_construction = { type = commercial_nuclear_reactor level = 12 instant_build = yes } }
-		335 = { add_building_construction = { type = commercial_nuclear_reactor level = 12 instant_build = yes } }
-		1058 = { add_building_construction = { type = commercial_nuclear_reactor level = 8 instant_build = yes } }
-		673 = { add_building_construction = { type = commercial_nuclear_reactor level = 7 instant_build = yes } }
-		1049 = { add_building_construction = { type = commercial_nuclear_reactor level = 7 instant_build = yes } }
-		1048 = { add_building_construction = { type = commercial_nuclear_reactor level = 7 instant_build = yes } }
-		672 = { add_building_construction = { type = commercial_nuclear_reactor level = 7 instant_build = yes } }
-		1055 = { add_building_construction = { type = commercial_nuclear_reactor level = 5 instant_build = yes } }
-		1053 = { add_building_construction = { type = commercial_nuclear_reactor level = 5 instant_build = yes } }
-		1056 = { add_building_construction = { type = commercial_nuclear_reactor level = 5 instant_build = yes } }
-		1050 = { add_building_construction = { type = commercial_nuclear_reactor level = 3 instant_build = yes } }
-		1052 = { add_building_construction = { type = commercial_nuclear_reactor level = 3 instant_build = yes } }
-		667 = { add_building_construction = { type = commercial_nuclear_reactor level = 3 instant_build = yes } }
-		334 = { add_building_construction = { type = commercial_nuclear_reactor level = 3 instant_build = yes } }
-		668 = { add_building_construction = { type = commercial_nuclear_reactor level = 2 instant_build = yes } }
-		1047 = { add_building_construction = { type = commercial_nuclear_reactor level = 2 instant_build = yes } }
-		669 = { add_building_construction = { type = commercial_nuclear_reactor level = 2 instant_build = yes } }
-		1054 = { add_building_construction = { type = commercial_nuclear_reactor level = 1 instant_build = yes } }
-		1057 = { add_building_construction = { type = commercial_nuclear_reactor level = 1 instant_build = yes } }
-		738 = { add_building_construction = { type = commercial_nuclear_reactor level = 8 instant_build = yes } }
+		1051 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		335 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1058 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		673 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1049 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1048 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		672 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1055 = { set_building_level = { type = commercial_nuclear_reactor level = 18 } }
+		1053 = { set_building_level = { type = commercial_nuclear_reactor level = 17 } }
+		1056 = { set_building_level = { type = commercial_nuclear_reactor level = 17 } }
+		1050 = { set_building_level = { type = commercial_nuclear_reactor level = 15 } }
+		1052 = { set_building_level = { type = commercial_nuclear_reactor level = 19 } }
+		667 = { set_building_level = { type = commercial_nuclear_reactor level = 14 } }
+		334 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		668 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1047 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		669 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1054 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1057 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		738 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
+		1022 = { set_building_level = { type = commercial_nuclear_reactor level = 20 } }
 	}
 }

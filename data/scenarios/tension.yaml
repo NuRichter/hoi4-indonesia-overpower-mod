@@ -44,8 +44,10 @@ zone_factor:
   afrika: 2
   australia: 2
   asia_tenggara: 2
+  levant: 3
+  eropa: 2
 
-# World reaction to Arya's political and military course (user 2026-11-22: "Blok Timur seperti China, Korea Utara
+# World reaction to the president's political and military course (user 2026-11-22: "Blok Timur seperti China, Korea Utara
 # dan Rusia memiliki potensi Bad Opinion juga"). Monthly chances; native opinion modifiers that decay over time.
 world_reaction:
   blocs:
@@ -60,3 +62,29 @@ world_reaction:
     p29_op_ins_ekspansi: {value: -25, decay: 0.5}
     p29_op_ins_agresi: {value: -20, decay: 0.5}
     p29_op_ins_hegemoni: {value: -10, decay: 0.5}
+
+# Operasi Kepulauan (user 2026-11-22: "ketika masa perang, prioritaskan penguasaan seluruh kepulauan di Pasifik dan
+# Hindia"; earlier: "menguasai seluruh kepulauan Pasifik dan Hindia meski netral, tetap Indonesia akan conquest").
+# While Indonesia is at war (mobilisation tier >= min_tier), the AI may declare war on an independent island nation
+# whose whole territory lies in the island fronts - regardless of opinion. Pact members, faction members and subjects
+# are never targets. Paced by a timed flag (one operation per cooldown); ai_base is far above Operasi Ketegasan.
+island_operation:
+  enabled: true
+  min_tier: 2
+  cooldown_days: 30
+  pp_cost: 0
+  ai_base: 300
+  island_fronts: [pasifik_barat, pasifik_tengah, samudera_hindia]
+
+# Operasi Blitzkrieg Levant (user 2026-11-22: "Indonesia menginvasi penuh dan Blitzkrieg ke Israel dan Lebanon dan
+# memupuk pasukan besar disana untuk keperluan Invasi Eropa jika AI sudah saatnya decision Invasi Daratan Eropa").
+# During war the AI may open the Levant operation against each listed country; the conquered Levant becomes a forward
+# base (campaign.yaml forward_bases). The European invasion itself stays the AI's own decision (Operasi Ketegasan /
+# alliance wars open the Front Invasi Daratan Eropa).
+levant_operation:
+  enabled: true
+  targets: [ISR, LEB]
+  min_tier: 2
+  cooldown_days: 30
+  pp_cost: 0
+  ai_base: 250

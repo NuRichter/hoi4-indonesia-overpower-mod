@@ -32,3 +32,19 @@ proclamation:                # when every member has joined or no longer exists
   name: "Republik Federal Neo Nusantara"
   adjective: "Neo Nusantara"
   idea_modifiers: {stability_factor: 0.05, conscription_factor: 0.10, production_speed_buildings_factor: 0.10}
+
+# Ultimatum ASEAN (user 2026-11-22: "jika Federasi terbentuk, Federasi ini memaksa ASEAN untuk join, jika tidak mau,
+# perang terjadi"). After the proclamation, one remaining ASEAN member per month receives the ultimatum. Accept: the
+# country joins the Federation (annexed into Indonesia, cores, population and mobilisation ceiling as for members).
+# Refuse: the Federation declares war (annex_everything). Faction (pact) members that refuse are not attacked.
+asean_ultimatum:
+  enabled: true
+  members: [SNG, SIA, VIN, CAM, LAO, BRM]   # ASEAN outside the Neo Nusantara founding list
+  repeat_days: 180                          # a refusing faction member is asked again after this delay
+  acceptance:                               # ai_chance of the target; refuse has base 50
+    base: 15
+    ins_5x_stronger: 3
+    ins_10x_stronger: 2
+    in_faction_with_ins: 4
+    subject_of_ins: 6
+    at_war_with_other: 2

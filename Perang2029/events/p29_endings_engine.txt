@@ -324,7 +324,7 @@ country_event = {
 	option = {
 		name = p29_endx.1.a
 		add_ideas = p29_end_1
-		country_event = { id = p29_end.201 }
+		country_event = { id = p29_fed.201 }
 		news_event = { id = p29_endx.1001 }
 	}
 }

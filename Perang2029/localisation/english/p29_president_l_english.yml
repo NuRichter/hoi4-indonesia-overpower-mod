@@ -1,0 +1,5 @@
+﻿l_english:
+# Written by tools/p29/president.py from the photo's file name in president/. Do not edit by hand.
+ P29_PRESIDENT: "Arya Wiratama"
+ P29_PRESIDENT_SHORT: "Arya"
+ INS_president: "Arya Wiratama"

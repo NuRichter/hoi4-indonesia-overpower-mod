@@ -1,0 +1,58 @@
+# Aneksasi Total Bumi -> Federasi Bumi (Earth Federation). User 2026-11-29:
+#   "Ketika Indonesia sudah menguasai Total/menganeksasi negara ini Australia, Jepang, Rusia, China, US, Eropa. Indonesia
+#    otomatis akan mendeklarasi perang kepada seluruh negara di dunia untuk langkah aneksasi total bumi. Jika sudah
+#    menguasai ... setiap daratan didunia ... Indonesia akan mendeklarasi Berubah menjadi "Earth Federation" ...
+#    Earth Federation sifatnya permanen terus terusan ... tujuan besar (bukan puncak) dari sang presiden. menyatukan
+#    bumi dibawah satu bendera."
+#   "ketika Indonesia berproses untuk aneksasi total bumi, Setiap negara akan deklarasi Total War dan pasukannya meningkat
+#    tajam ... seakan-akan ini harapan terakhir manusia melawan rezim sang presiden"
+# Consumed by tools/p29/gen_earth_federation.py. Flag: original artwork (tools/p29/gen_endings.py flag()), concept only
+# from public references (UN-style blue field, globe; no copyrighted emblem reproduced - Gundam's Earth Federation flag
+# is Sunrise IP, the "International Flag of Planet Earth" is copyrighted by O. Pernefeldt).
+meta: {source: "user requests 2026-11-29", confidence: scenario_defined}
+
+# Phase 1 - Aneksasi Total Bumi: every listed power has been annexed (no longer exists) or all its core land is
+# controlled by Indonesia (or Indonesian subjects). Europe = the European great powers.
+phase1_powers: [AST, JAP, SOV, PRC, USA]
+phase1_europe: [ENG, FRA, GER, ITA, SPR, POL]
+# 2026-11-29 performance (EARTH1 stress test: 176 declarations in one month -> ~11 days/min): wars are declared in waves,
+# neighbours of Indonesian-held land first; the result is still war with the whole world.
+war_declarations_per_month: 6
+surrender_threshold: 0.75          # enemies anywhere are annexed at capitulation or this surrender progress
+sweep_days: 30                     # enemy units removed from newly Indonesian land (as annexation.yaml)
+
+# "Harapan Terakhir Umat Manusia": every country at war with Indonesia during phase 1
+last_hope:
+  laws: {conscription: scraping_the_barrel, economy: tot_economic_mobilisation}
+  template: "Korps Gelombang Manusia"           # written into every country's OOB by gen_countries.py, locked on startup
+  fallback_templates: ["Divisi Infanteri Modern", "Divisi Bermotor Modern", "Divisi Mekanis Modern"]
+  units_per_states: 2              # new units per month = controlled states / this, clamped to [min, max]
+  min_per_month: 2
+  max_per_month: 3   # Mode Lancar 2026-11-29 (was 6)
+  max_divisions: 80  # Mode Lancar 2026-11-29 (was 250)               # per country
+  world_budget_per_month: 80  # Mode Lancar 2026-11-29 (was 200)      # all countries together (engine performance; was 400)
+  start_equipment_factor: 0.4
+  start_experience_factor: 0.02
+  idea:
+    key: p29_harapan_terakhir
+    name: "Harapan Terakhir Umat Manusia"
+    desc: "Rezim $P29_PRESIDENT$ hendak menelan seluruh bumi. Setiap bangsa yang tersisa memanggil seluruh rakyatnya - inilah perang terakhir umat manusia untuk kemerdekaannya."
+    picture: generic_infantry_bonus
+    modifier: {training_time_army_factor: -0.75, conscription_factor: 0.75, army_morale_factor: 0.30, army_defence_factor: 0.10,
+               land_reinforce_rate: 0.05, army_attack_factor: -0.15, army_org_factor: -0.10}
+
+# Phase 2 - Federasi Bumi: no other country owns any state. Permanent (cosmetic tag re-applied every month).
+federation:
+  cosmetic_tag: P29_EARTH_FED
+  color: [36, 92, 196]             # map colour (cosmetic.txt)
+  color_ui: [70, 140, 230]
+  motto: "Satu Bumi, Satu Bendera"
+  party_name: "Majelis Federasi Bumi"
+  party_long: "Majelis Agung Federasi Bumi"
+  idea:
+    key: p29_federasi_bumi
+    name: "Federasi Bumi - Satu Bumi, Satu Bendera"
+    desc: "Seluruh daratan dan pulau di bumi kini berada di bawah satu bendera. Federasi Bumi adalah tujuan besar - bukan puncak - perjalanan yang dimulai $P29_PRESIDENT$ dari Nusantara."
+    picture: generic_political_support
+    modifier: {stability_factor: 0.30, war_support_factor: 0.20, political_power_factor: 0.25, industrial_capacity_factory: 0.20,
+               research_speed_factor: 0.20, resistance_damage_to_garrison: -0.5, compliance_growth: 0.5}

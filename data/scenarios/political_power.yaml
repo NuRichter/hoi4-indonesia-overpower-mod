@@ -1,0 +1,11 @@
+# Political power governor (user 2026-11-27: "poin poin politicalnya penambahannya ekstrim, tiap satu hari nambah 40").
+# Measured (PP1, 2029 bookmark, 120 days): Indonesia +4.6..+5.1 per day (gain +3.5, factor +10 %) - the +40 builds up
+# in the late game (source still being traced with the monthly P29_PP log). SCENARIO SETTING: Indonesia keeps a high
+# but bounded gain. Monthly: daily gain above target_daily -> the governor's political_power_factor steps down; well
+# below it (< release_ratio x target) -> steps back up. Consumed by tools/p29/gen_pp_governor.py.
+meta: {source: "user request 2026-11-27", confidence: scenario_defined}
+tag: INS
+target_daily: 10          # vanilla majors ~1-2 per day; Indonesia stays overpowered but bounded
+release_ratio: 0.6
+step: 0.25                # political_power_factor change per month
+min_factor: -0.95

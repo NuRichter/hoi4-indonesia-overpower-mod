@@ -1,4 +1,4 @@
-# Indonesia 2029 — USER-DEFINED FICTIONAL SCENARIO (layer B, scenario_assumption)
+# Indonesia 2029: USER-DEFINED FICTIONAL SCENARIO (layer B, scenario_assumption)
 # Source: user specification of 2026-11-21 ("Revisi total untuk mod nya") and Operation Garuda §7.
 # These are alternate-history gameplay assumptions, NOT claims about real Indonesian capabilities.
 # Every value keeps the user's wording in `as_stated`. Ambiguities are flagged instead of resolved silently.
@@ -8,6 +8,7 @@ meta:
   reference_date: 2029-01-01
   layer: scenario
   source: user_specification_2026-11-21
+  revised: user_specification_2026-11-27   # "Revisi Modnya" - Neraca 2029 + wartime growth (war_growth_monthly)
   confidence: scenario_defined
 
 population:
@@ -19,17 +20,20 @@ personnel:
   total_military: {value: 9700000, unit: persons, as_stated: "Total Personel: 9,700,000"}
   active: {value: 2500000, unit: persons}
   reserve: {value: 7200000, unit: persons}
-  annual_mobilization_potential: {value: 80000000, unit: persons/yr, as_stated: "Potential Mobilize: Maksimal 80 juta dalam setahun",
-    notes: "potential; actual mobilisation governed by data/scenarios/mobilization.yaml (ceiling 90,000,000)"}
+  annual_active_growth_in_war: {value: [10000000, 20000000], unit: persons/yr,
+    as_stated: "+10-20 Juta Tentara Aktif setiap Tahun dengan Max mobilisasi 120 juta tentara aktif"}
+  max_mobilised_active: {value: 120000000, unit: persons}
+  annual_mobilization_potential: {value: 80000000, unit: persons/yr, as_stated: "Potential Mobilize: Maksimal 80 juta dalam setahun (spec 2026-11-21, superseded 2026-11-27)",
+    notes: "superseded; actual mobilisation governed by data/scenarios/mobilization.yaml (ceiling 120,000,000 since 2026-11-27)"}
 
 land:
   tanks: {value: 17300, unit: vehicles}
   armored_vehicles: {value: 550000, unit: vehicles}
   artillery_and_mortars: {value: 157200, unit: pieces, as_stated: "Artilleries and Mortars (include pocket mortar)"}
   mobile_launchers_non_icbm: {value: 13300, unit: launchers}
-  icbm_mobile_launchers: {value: 10000, unit: launchers}
-  icbm_silo_tubes: {value: 79030, unit: launch tubes}
-  icbm_silo_sites: {value: 3400, unit: sites}
+  icbm_mobile_launchers: {value: 0, value_before: 10000, unit: launchers, note: "removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')"}
+  icbm_silo_tubes: {value: 0, value_before: 79030, unit: launch tubes, note: "removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')"}
+  icbm_silo_sites: {value: 0, value_before: 3400, unit: sites, note: "removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')"}
 
 air:
   total_excluding_drones: {value: 31797, unit: airframes,
@@ -57,7 +61,10 @@ naval:
   corvettes: {value: 239}
   submarines: {value: 1120}
   tankers_logistics: {value: 167}
+  patrol_vessels: {value: 640, as_stated: "Patrol Vessels: 640"}   # added 2026-11-27 (missing in the 2026-11-21 canon)
   other_vessels: {value: 1700, as_stated: "Another ships: ~1.700", precision: approximate}
+  invasion_support: {as_stated: "Setiap Indonesia menginvasi melewati laut, selalu bantu dan tersedia",
+    notes: "naval assets always support and are available for Indonesian naval invasions (gameplay modifiers)"}
   deployments_2029:
     submarines_atlantic: 300
     submarines_north_america_west_coast: 100
@@ -66,7 +73,8 @@ naval:
 
 munitions:
   icbm_conventional:
-    value: 131000
+    value: 0                       # removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
+    value_before: 131000
     unit: missiles
     yield_tnt_equivalent_kt: [3, 25]
     nuclear: false
@@ -99,20 +107,22 @@ infrastructure:
   waterways_km: 30000
   railways_km: 122000
   roadways_km: 7200000
-  power_plants_conventional: 332
-  power_plants_nuclear: 103
-  water_refineries: 543
-  oil_refineries: 432
+  power_plants_conventional: 534          # 2026-11-27 (was 332)
+  power_plants_nuclear: 400               # 2026-11-27 (was 103)
+  water_refineries: 3679                  # 2026-11-27 (was 543)
+  water_installations: 133000             # 2026-11-27 new
+  oil_refineries: 403                     # 2026-11-27 (was 432)
   ports_including_airports: 1293
-  war_factories_land: 345
-  war_factories_ship_docks: 87
-  war_factories_aircraft: 102
-  war_factories_spacecraft: 21
-  factories_ammunition: 210
-  factories_rockets_missiles: 100
-  factories_food_chain: 3200
-  factories_water_chain: 489
-  supply_chain_buildings: 10200
+  war_factories_land: 545                 # 2026-11-27 (was 345)
+  war_factories_ship_docks: 187           # 2026-11-27 (was 87)
+  war_factories_aircraft: 342             # 2026-11-27 (was 102)
+  war_factories_spacecraft: 91            # 2026-11-27 (was 21)
+  factories_ammunition: 810               # 2026-11-27 (was 210)
+  factories_rockets_missiles: 140         # 2026-11-27 (was 100)
+  factories_food_chain: 300000            # 2026-11-27 (was 3200)
+  factories_water_chain: 394000           # 2026-11-27 (was 489)
+  supply_chain_buildings: 1210200         # 2026-11-27 (was 10200)
+  growth_note: "Akan bertambah Variatif"   # buildings grow variably (war economy engine)
   data_centers: 2120
   semiconductor_buildings: 19
 
@@ -125,9 +135,63 @@ technology_indicators:   # narrative indicators, mapped to research/modifiers, n
   radar_lead_years: 50
 
 military_doctrine: "Ketahanan Atrisi"
+
+# ---- 2026-11-27 additions ("Revisi Modnya": "Neraca 2029. Dan Jika Perang Terjadi, akan penambahan.") ----
+# Wartime growth per MONTH, [min, max] exactly as stated. Engine: applied only while Indonesia is at war; the
+# mobilisation tier scales the amount from min (tier 2) to max (tier 5). See tools/p29/gen_war_production.py.
+war_growth_monthly:
+  tanks: [600, 4000]
+  armored_vehicles: [5000, 50000]
+  artillery_and_mortars: [3500, 55000]
+  mobile_launchers_non_icbm: [1000, 10000]
+  # icbm_mobile_launchers: [300, 700]   # removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
+  fighters: [400, 5000]
+  attack: [200, 2300]
+  tankers: [300, 1000]
+  transports: [100, 1000]
+  radar_aew: [10, 500]
+  attack_helicopters: [500, 7000]
+  helicopters: [500, 10000]
+  drones_all_types: [1000, 50000]
+  aircraft_carriers: [3, 20]
+  helicopter_carriers: [2, 50]
+  drone_carriers: [2, 50]
+  destroyers: [10, 70]
+  frigates: [10, 50]
+  corvettes: [10, 60]
+  submarines: [10, 100]
+  tankers_logistics: [10, 200]
+  patrol_vessels: [100, 1000]
+  other_vessels: [10, 3000]
+  missiles_all_types: [5000, 100000]
+  small_arms_ammunition: [100000, 1500000000]
+  weapons_all_types: [60000, 12500000]
+  artillery_ammunition: [100000, 50900000]
+  spacecraft: [10, 500]
+  satellites_civil: [10, 50]
+  satellites_military: [10, 100]
+  moon_personnel: [100, 50120]
+  mars_personnel: [10, 1300]
+
+# USER 2026-11-27: "Produksi Kapal Agresif, Pabrik Galangan Produksi Kapal akan selalu bertambah 14-160 tiap bulan".
+# Always (peace = min 14); the mobilisation tier scales it to 160 at tier 5. Engine: tools/p29/gen_war_production.py.
+dockyard_growth_monthly: {value: [14, 160], as_stated: "Pabrik Galangan Produksi Kapal akan selalu bertambah 14-160 tiap bulan"}
+
+special_weapons:
+  dia_emp_device: {as_stated: "Indonesia punya senjata khusus seperti DIA EMP Device",
+    notes: "non-nuclear electromagnetic pulse device; gameplay: AI decision that paralyses an enemy's forces for a time"}
+
+logistics_doctrine: {as_stated: "Selalu Sebarkan Supplies ke seluruh divisi divisi tentara agar tidak terjadi shortage supplies. selalu terisi, dibantu oleh jalur dan alutsista logistical kapal, laut, udara",
+  notes: "gameplay: supply / attrition / fuel modifiers so Indonesian divisions stay supplied"}
+
+world_situation_2029:
+  as_stated: "Informasi Kuantitas ini membuat Dunia bersiap untuk perang ... NATO memobilasi Angkatan laut di Pasifik dan Samudera Hindia. Indonesia tidak berniat perang, namun memobilisasi juga Angkatan laut dan mother ship nya ke Hindia dan Pasifik. diam diam Indonesia memobilisasi 300 submarine ke Lautan Atlantik, 100 submarine ke pesisir barat Amerika utara, 40 submarine ke Lautan Arktik. semua mobilisasi Angkatan Laut Indonesia ini dibekali amunisi penuh dan siap perang."
+  nato_naval_focus: [pacific, indian_ocean]
+  indonesian_naval_focus: [indian_ocean, pacific]
+  indonesia_intends_war: false
 global_firepower_rank_claim: {value: 3, notes: "user narrative: would be 1 without nuclear arsenal weighting"}
 
-# Engine parameters that the user did NOT specify (needed to run the engine). Tunable, documented in WORLD_DATA_SCHEMA.md.
+# Engine parameters that the user did NOT specify (needed to run the engine). Tunable, documented in world-data-schema.md.
 engine_parameters:
   P29_INS_NUCLEAR_WARHEADS: 0
   ins_2029_civilian_factories: 450     # construction capacity for the 2027-28 build programme; not a user figure

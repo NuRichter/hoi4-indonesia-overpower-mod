@@ -188,9 +188,9 @@ p29_INS_develop_controlled_territory = {
 		if = {
 			limit = { is_owned_by = INS }
 			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			if = { limit = { infrastructure < 5 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }   # QA4: never above the cap
 		}
-		add_compliance = 3
+		if = { limit = { has_resistance = yes } add_compliance = 3 }   # QA4: "add_compliance <state> does not have resistance"
 		INS = { add_to_temp_variable = { p29_built = 1 } }
 	}
 	if = {

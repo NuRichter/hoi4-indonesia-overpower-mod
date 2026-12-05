@@ -5,7 +5,6 @@ p29_INS_logistics_init_2029 = {
 	set_variable = { p29_ammo_small_m = 55000 }   # small-arms rounds, millions
 	set_variable = { p29_ammo_art_k = 7000 }   # artillery rounds, thousands
 	set_variable = { p29_missiles_k = 1200 }   # non-ICBM missiles, thousands (equipment mirrors 1:1)
-	set_variable = { p29_icbm_conv_k = 131 }   # conventional ICBMs, thousands
 	set_variable = { p29_food_years = 200 }   # years of food at 4 meals/person/day
 	set_variable = { p29_water_years = 500 }   # years of water at 6 l/person/day
 	set_variable = { p29_oil_years = 120 }   # years of crude at 40 l/person/day
@@ -18,16 +17,13 @@ p29_INS_logistics_init_2029 = {
 	set_variable = { p29_satellites_military = 454 }   # satellites
 	set_variable = { p29_moon_personnel_k = 105 }   # thousands
 	set_variable = { p29_mars_personnel_k = 12.25 }   # thousands
-	set_variable = { p29_icbm_mobile_launchers = 10000 }   # launchers
-	set_variable = { p29_icbm_silo_tubes_k = 79.03 }   # silo launch tubes, thousands
-	set_variable = { p29_icbm_silo_sites = 3400 }   # silo sites
 	set_variable = { p29_data_centers = 2120 }   # data centers
 	set_variable = { p29_semiconductor_fabs = 19 }   # fabs
-	set_variable = { p29_food_factories = 3200 }   # buildings
-	set_variable = { p29_water_factories = 489 }   # buildings
-	set_variable = { p29_supply_chain_k = 10.2 }   # supply-chain buildings, thousands
-	set_variable = { p29_power_plants = 435 }   # power plants
-	set_variable = { p29_water_refineries = 543 }   # water refineries
+	set_variable = { p29_food_factories = 300000 }   # buildings
+	set_variable = { p29_water_factories = 394000 }   # buildings
+	set_variable = { p29_supply_chain_k = 1210.2 }   # supply-chain buildings, thousands
+	set_variable = { p29_power_plants = 934 }   # power plants
+	set_variable = { p29_water_refineries = 3679 }   # water refineries
 	set_variable = { p29_ports_airports = 1293 }   # ports incl. airports
 	set_variable = { p29_roads_kkm = 7200 }   # roads, thousand km
 	set_variable = { p29_rail_kkm = 122 }   # railways, thousand km

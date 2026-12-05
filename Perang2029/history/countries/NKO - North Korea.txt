@@ -11,10 +11,6 @@ set_convoys = 264   # merchant marine fleet 1:1 (GFP 2026)
 p29_modern_technology = yes
 p29_special_projects_standard = yes
 p29_special_projects_advanced = yes
-p29_special_projects_nuclear = yes
-set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }
-add_nuclear_bombs = 59   # SIPRI 2025 stockpile; 1 HOI4 nuke = 1 warhead; engine cap 999
-set_variable = { p29_warheads_total = 60 }
 p29_create_modern_designs = yes
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1500000 producer = NKO }
 add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 679500 producer = NKO }
@@ -47,8 +43,6 @@ set_grand_doctrine = new_battlefield_support
 	oob = "P29_NKO_2029"
 	if = { limit = { has_dlc = "Man the Guns" } set_naval_oob = "P29_NKO_2029_naval" }
 	if = { limit = { has_dlc = "By Blood Alone" } set_air_oob = "P29_NKO_2029_air" }
-	add_nuclear_bombs = 10
-	set_variable = { p29_warheads_total = 70 }
 	add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 1208 producer = NKO }
 	add_equipment_to_stockpile = { type = helicopter_equipment_1 amount = 7 producer = NKO }
 	if = { limit = { has_dlc = "No Step Back" } add_equipment_to_stockpile = { type = modern_tank_chassis_1 amount = 5 producer = NKO variant_name = "Modern MBT" } }

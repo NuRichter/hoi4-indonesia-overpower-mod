@@ -1,0 +1,38 @@
+# Kampanye Aneksasi Penuh (user 2026-11-27):
+#   "Lalu mengapa Aneksasi Penuh Benua Afrika tidak jalan. harusnya Indonesia ada program Kampanye Aneksasi Penuh Benua
+#    Afrika dan Amerika. selanjutnya, Jika Indonesia telah menganeksasi Negara Musuh, pastikan Benar benar tidak ada
+#    pasukan musuh di teritorinya. lalu lanjut ke yang lainnya."
+#   "Indonesia menguasai penuh seluruh kepulauan Pasifik, Oseania, dan Hindia"
+#   "dan Menguasai Penuh juga Kepulauan Mediterania jika Invasi Eropa di mulai"
+# Why it did not happen: a world war never ends in a peace conference, so occupied states stayed enemy-owned and no
+# enemy was annexed (only Neo Nusantara / Pakta used annex_country). Consumed by tools/p29/gen_annexation.py.
+meta: {source: "user requests 2026-11-27", confidence: scenario_defined}
+
+# 1. full control: every enemy-owned state that Indonesia CONTROLS in these campaign fronts becomes Indonesian
+#    (transfer_state_to). mediterania only opens while the Europe invasion runs (campaign.yaml requires: eropa).
+full_control_fronts: [afrika, amerika_selatan, amerika_utara, australia, pasifik_barat, pasifik_tengah,
+                      samudera_hindia, mediterania]
+
+# 2. full annexation: an enemy whose capital lies on these continents is annexed (annex_country) once it has
+#    capitulated or its surrender progress passes the threshold.
+annex_capital_continents: [africa, south_america, north_america, australia]
+surrender_threshold: 0.75
+
+# 3. mop-up ("pastikan benar-benar tidak ada pasukan musuh"): for sweep_days after a transfer / annexation, units of
+#    every country at war with Indonesia inside those states are removed (delete_unit, state filter).
+sweep_days: 30
+
+# 4. Kampanye Aneksasi Seluruh Afrika (user 2026-11-27): "Indonesia ketika menginvasi tanah air US. Indonesia meluncurkan
+#    kampanye besar besaran Aneksasi seluruh negara di Benua Afrika tanpa terkecuali sedikitpun".
+#    Starts (permanent flag) the first month Indonesia controls a USA core state in North America. Then every month, for
+#    every country whose capital lies in Africa: ally / pact member / subject -> peaceful annex_country (troops
+#    transferred); every other one not yet at war -> declare_war_on annex_everything; enemies follow rule 2 (annexed at
+#    capitulation / surrender threshold). The Africa front gets landing_factor x the mothership / airborne sorties.
+africa_total_campaign:
+  enabled: true
+  trigger_tag: USA
+  trigger_continent: north_america
+  continent: africa
+  flag: p29_kampanye_afrika_total
+  news: kampanye_afrika_total
+  landing_factor: 3

@@ -1,0 +1,84 @@
+# Produksi Masa Perang Indonesia (user 2026-11-27: "Jika Perang Terjadi, akan penambahan" - war_growth_monthly in
+# indonesia_2029.yaml holds the user's [min, max] per month). This file only holds ENGINE mapping and limits, not
+# user figures. Consumed by tools/p29/gen_war_production.py.
+#
+# Scaling: active only while Indonesia is at war and the mobilisation tier is >= 2; tier 2 = min, tier 5 = max,
+# tiers 3/4 linear in between. Applied once per month (on_monthly_INS).
+meta: {layer: engine, confidence: modelling_decision}
+
+min_tier: 2
+
+# Engine performance ceiling for SHIPS (each ship is a simulated unit; QA: ~4,700 Indonesian ships at start).
+# create_ship puts ships in the reserve fleet, which num_ships / has_navy_size do not count (R2), so the ceiling is the
+# number of ships the script may build in total (~4,700 + 3,300 = ~8,000 before losses). Ships beyond it are counted
+# in p29_ships_queue_k ("di galangan / cadangan") instead of being spawned.
+ship_spawn_cap: 1500   # Mode Lancar 2026-11-29 (was 5000)   # 2026-11-27: was 3300 (user: aggressive ship production); speed watched in the tests
+
+# category -> how it enters the game
+equipment:            # add_equipment_to_stockpile (the AI equips divisions / air wings from the stockpile)
+  tanks: {type: modern_tank_chassis_1, variant: "Harimau MBT-29", dlc: "No Step Back"}
+  armored_vehicles: {type: mechanized_equipment_3}
+  artillery_and_mortars: {type: artillery_equipment_3}
+  mobile_launchers_non_icbm: {type: rocket_artillery_equipment_2}
+  attack: {type: small_plane_cas_airframe_4, variant: "Elang Hitam"}
+  transports: {type: transport_plane_equipment_3}
+  radar_aew: {type: large_plane_maritime_patrol_plane_airframe_4, variant: "Kalong AEW"}
+  attack_helicopters: {type: helicopter_equipment_1}
+  helicopters: {type: helicopter_equipment_1}
+  drones_all_types: {type: p29_drone_equipment_1}
+  weapons_all_types: {type: infantry_equipment_3}
+fighters_by_generation:   # canon air generation mix (indonesia_2029.yaml air.generation_mix)
+  - [0.05, "Garuda G-3"]
+  - [0.10, "Garuda G-4"]
+  - [0.45, "Garuda G-5 Siluman"]
+  - [0.30, "Garuda G-6 Siluman"]
+  - [0.10, "Garuda G-7 Hipersonik"]
+fighter_type: small_plane_airframe_4
+# SHIPS (2026-11-27: "AI harus manfaatkan setiap kapal ... produksi kapal sangat agresif ... sesuai pada target di
+# neraca"): create_ship only filled the reserve fleet, where ships idled. Every tier now loads complete fleets (load_oob)
+# holding EXACTLY the neraca amount of that tier (war_growth_monthly), split into task forces of task_force_size.
+# Combat packages share ship_spawn_cap; patrol / other vessels have their own cap; the rest is counted in the shipyard
+# queue (p29_ships_queue_k) so the neraca accounting stays complete.
+# "ayo, spam deploy kapal" (2026-11-27, screenshot: lone 1-ship fleets in the Pacific): the monthly neraca amount is
+# deployed in WEEKLY waves (on_weekly_INS, amount x 12/52 per wave) rotating over four naval bases on every flank, so
+# new fleets appear continuously on the Indian Ocean, Java Sea, Celebes / South China Sea and Pacific sides.
+deploy_bases:                    # province (naval base, INS core) - flank; a wave skips a base INS does not control
+  - [13398, "Sumatra Barat (Samudera Hindia)"]
+  - [7381, "Jawa (pangkalan utama, naval base 8)"]
+  - [12280, "Kalimantan / Laut Sulawesi (naval base 10)"]
+  - [12371, "Papua (Pasifik)"]
+waves_per_year: 52
+ship_classes:                    # category: [hull, variant, OOB definition]
+  frigates: [ship_hull_light_4, "Kelas Martadinata-II", destroyer]
+  corvettes: [ship_hull_light_4, "Kelas Bung Tomo-II", destroyer]
+  destroyers: [ship_hull_cruiser_4, "Kelas Merah Putih", light_cruiser]
+  submarines: [ship_hull_submarine_4, "Kelas Nagapasa-II", submarine]
+  aircraft_carriers: [ship_hull_carrier_3, "Kelas Garuda Jaya", carrier]
+  helicopter_carriers: [ship_hull_carrier_2, "Kelas Bhumi Pertiwi", carrier]
+  drone_carriers: [ship_hull_carrier_2, "Kelas Rajawali (Kapal Induk Drone)", carrier]
+  patrol_vessels: [ship_hull_light_2, "Modern PV", destroyer]
+  other_vessels: [ship_hull_light_2, "Modern PV", destroyer]
+fleet_packages:                  # in loading order (combat first)
+  - {name: kawal, task_force_size: 10, fleet: "Armada Kawal Garuda", categories: [frigates, corvettes, destroyers], cap: combat}
+  - {name: selam, task_force_size: 10, fleet: "Armada Kapal Selam Nusantara", categories: [submarines], cap: combat}
+  - {name: induk, task_force_size: 12, fleet: "Gugus Kapal Induk Garuda", categories: [aircraft_carriers, helicopter_carriers, drone_carriers], cap: combat}
+  - {name: patroli, task_force_size: 30, fleet: "Armada Patroli Nusantara", categories: [patrol_vessels, other_vessels], cap: patrol}
+patrol_spawn_cap: 300   # Mode Lancar 2026-11-29 (was 1500)
+
+convoys: {tankers_logistics: convoy_1}
+missiles_split: {guided_missile_equipment_3: 0.3333, sam_missile_equipment_1: 0.6667}   # same split as the 2029 stockpile
+variables:            # category: [variable, divisor]  (the stats panel shows these)
+  # icbm_mobile_launchers: removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
+  tankers: [p29_tanker_aircraft, 1]
+  missiles_all_types: [p29_missiles_k, 1000]
+  small_arms_ammunition: [p29_ammo_small_m, 1000000]
+  artillery_ammunition: [p29_ammo_art_k, 1000]
+  spacecraft: [p29_spacecraft, 1]
+  satellites_civil: [p29_satellites_civil, 1]
+  satellites_military: [p29_satellites_military, 1]
+  moon_personnel: [p29_moon_personnel_k, 1000]
+  mars_personnel: [p29_mars_personnel_k, 1000]
+
+# Mode Lancar 2026-11-29: aircraft categories stop growing above this many deployed planes (performance at speed 5)
+air_categories: [attack, transports, radar_aew, drones_all_types]
+air_deployed_cap: 60000

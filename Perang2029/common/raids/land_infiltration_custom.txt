@@ -30,7 +30,7 @@ types = {
 		}
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 5 
 
 			modifier = {
@@ -473,7 +473,7 @@ types = {
 		}
 	
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 5 
 			modifier = {
 				factor = 2
@@ -1082,7 +1082,7 @@ types = {
 		}
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 2
 
 			modifier = {
@@ -1415,7 +1415,7 @@ types = {
 
 
 		ai_will_do = {
-			modifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click
+			modifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)
 			base = 1 # 1 weight = 1% of success chance, but always keep it at base 1 so it tries to do any raid at all
 			# note: do not add negative weight, if you want to reduce it, use a factor like 0.5, to ensure its always above 0 so AI will always do a raid even if all options are bad
 

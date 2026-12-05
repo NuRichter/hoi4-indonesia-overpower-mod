@@ -1,5 +1,5 @@
 # Modern-border corrections on the vanilla province mesh (ADR-004). Evidence: data/normalized/geo/province_geo.csv
-# (province -> Natural Earth 1:50m de-facto country), audit in docs/testing/BASELINE_REPORT.md §7.
+# (province -> Natural Earth 1:50m de-facto country), audit in docs/testing/baseline-report.md §7.
 # Applied by tools/build_world.py before population/industry distribution.
 meta: {source: "geo engine audit 2026-11-22", method: "province centroid point-in-polygon (LOO error median 40 km)"}
 
@@ -16,7 +16,7 @@ owner_overrides:
 new_states: {}               # DISABLED 2026-11-22: any new state id (tested: 1-province Lesotho split from state 719)
                              # crashes HOI4 v1.20 after "Launching SINGLEPLAYER-game" (EXCEPTION_ACCESS_VIOLATION),
                              # even with map/buildings.txt positions. Lesotho, Eswatini and the West Bank therefore
-                             # remain inside their vanilla states (see docs/architecture/MAP_ARCHITECTURE.md).
+                             # remain inside their vanilla states (see docs/architecture/map-architecture.md).
   # planned when a full map toolchain is available:
   # 1082 Lesotho (LES, from 719), 1083 Eswatini (SWZ, from 719), 1084 Tepi Barat (PAL, from 454/455)
 

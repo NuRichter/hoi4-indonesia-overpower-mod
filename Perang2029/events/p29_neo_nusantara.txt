@@ -46,42 +46,122 @@ country_event = {
 			every_state = { limit = { is_owned_by = MAL } add_core_of = INS }
 			annex_country = { target = MAL transfer_troops = yes }
 			add_to_variable = { p29_pop_k = 34565 }   # world DB population 34564810
-			add_to_variable = { p29_mob_ceiling_k = 10531 }   # x 0.3047 (ceiling / Indonesian population)
+			add_to_variable = { p29_mob_ceiling_k = 14041 }   # x 0.4062 (ceiling / Indonesian population)
 			set_country_flag = p29_neo_member_MAL
-			log = "P29_NEO [GetDateText] MAL bergabung: penduduk +34565 rb, plafon mobilisasi +10531 rb"
+			log = "P29_NEO [GetDateText] MAL bergabung: penduduk +34565 rb, plafon mobilisasi +14041 rb"
 		}
 		if = { limit = { FROM = { tag = BRN } }
 			every_state = { limit = { is_owned_by = BRN } add_core_of = INS }
 			annex_country = { target = BRN transfer_troops = yes }
 			add_to_variable = { p29_pop_k = 492 }   # world DB population 491900
-			add_to_variable = { p29_mob_ceiling_k = 150 }   # x 0.3047 (ceiling / Indonesian population)
+			add_to_variable = { p29_mob_ceiling_k = 200 }   # x 0.4062 (ceiling / Indonesian population)
 			set_country_flag = p29_neo_member_BRN
-			log = "P29_NEO [GetDateText] BRN bergabung: penduduk +492 rb, plafon mobilisasi +150 rb"
+			log = "P29_NEO [GetDateText] BRN bergabung: penduduk +492 rb, plafon mobilisasi +200 rb"
 		}
 		if = { limit = { FROM = { tag = PHI } }
 			every_state = { limit = { is_owned_by = PHI } add_core_of = INS }
 			annex_country = { target = PHI transfer_troops = yes }
 			add_to_variable = { p29_pop_k = 118277 }   # world DB population 118277063
-			add_to_variable = { p29_mob_ceiling_k = 36036 }   # x 0.3047 (ceiling / Indonesian population)
+			add_to_variable = { p29_mob_ceiling_k = 48048 }   # x 0.4062 (ceiling / Indonesian population)
 			set_country_flag = p29_neo_member_PHI
-			log = "P29_NEO [GetDateText] PHI bergabung: penduduk +118277 rb, plafon mobilisasi +36036 rb"
+			log = "P29_NEO [GetDateText] PHI bergabung: penduduk +118277 rb, plafon mobilisasi +48048 rb"
 		}
 		if = { limit = { FROM = { tag = TML } }
 			every_state = { limit = { is_owned_by = TML } add_core_of = INS }
 			annex_country = { target = TML transfer_troops = yes }
 			add_to_variable = { p29_pop_k = 1405 }   # world DB population 1404785
-			add_to_variable = { p29_mob_ceiling_k = 428 }   # x 0.3047 (ceiling / Indonesian population)
+			add_to_variable = { p29_mob_ceiling_k = 571 }   # x 0.4062 (ceiling / Indonesian population)
 			set_country_flag = p29_neo_member_TML
-			log = "P29_NEO [GetDateText] TML bergabung: penduduk +1405 rb, plafon mobilisasi +428 rb"
+			log = "P29_NEO [GetDateText] TML bergabung: penduduk +1405 rb, plafon mobilisasi +571 rb"
 		}
 		if = { limit = { FROM = { tag = PNG } }
 			every_state = { limit = { is_owned_by = PNG } add_core_of = INS }
 			annex_country = { target = PNG transfer_troops = yes }
 			add_to_variable = { p29_pop_k = 10274 }   # world DB population 10273996
-			add_to_variable = { p29_mob_ceiling_k = 3130 }   # x 0.3047 (ceiling / Indonesian population)
+			add_to_variable = { p29_mob_ceiling_k = 4174 }   # x 0.4062 (ceiling / Indonesian population)
 			set_country_flag = p29_neo_member_PNG
-			log = "P29_NEO [GetDateText] PNG bergabung: penduduk +10274 rb, plafon mobilisasi +3130 rb"
+			log = "P29_NEO [GetDateText] PNG bergabung: penduduk +10274 rb, plafon mobilisasi +4174 rb"
+		}
+		if = { limit = { FROM = { tag = SNG } }
+			every_state = { limit = { is_owned_by = SNG } add_core_of = INS }
+			annex_country = { target = SNG transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 6028 }   # world DB population 6028459
+			add_to_variable = { p29_mob_ceiling_k = 2449 }
+			set_country_flag = p29_neo_member_SNG
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: SNG bergabung dengan Federasi: penduduk +6028 rb"
+		}
+		if = { limit = { FROM = { tag = SIA } }
+			every_state = { limit = { is_owned_by = SIA } add_core_of = INS }
+			annex_country = { target = SIA transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 69921 }   # world DB population 69920998
+			add_to_variable = { p29_mob_ceiling_k = 28404 }
+			set_country_flag = p29_neo_member_SIA
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: SIA bergabung dengan Federasi: penduduk +69921 rb"
+		}
+		if = { limit = { FROM = { tag = VIN } }
+			every_state = { limit = { is_owned_by = VIN } add_core_of = INS }
+			annex_country = { target = VIN transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 105759 }   # world DB population 105758975
+			add_to_variable = { p29_mob_ceiling_k = 42962 }
+			set_country_flag = p29_neo_member_VIN
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: VIN bergabung dengan Federasi: penduduk +105759 rb"
+		}
+		if = { limit = { FROM = { tag = CAM } }
+			every_state = { limit = { is_owned_by = CAM } add_core_of = INS }
+			annex_country = { target = CAM transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 17064 }   # world DB population 17063669
+			add_to_variable = { p29_mob_ceiling_k = 6932 }
+			set_country_flag = p29_neo_member_CAM
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: CAM bergabung dengan Federasi: penduduk +17064 rb"
+		}
+		if = { limit = { FROM = { tag = LAO } }
+			every_state = { limit = { is_owned_by = LAO } add_core_of = INS }
+			annex_country = { target = LAO transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 7954 }   # world DB population 7953556
+			add_to_variable = { p29_mob_ceiling_k = 3231 }
+			set_country_flag = p29_neo_member_LAO
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: LAO bergabung dengan Federasi: penduduk +7954 rb"
+		}
+		if = { limit = { FROM = { tag = BRM } }
+			every_state = { limit = { is_owned_by = BRM } add_core_of = INS }
+			annex_country = { target = BRM transfer_troops = yes }
+			add_to_variable = { p29_pop_k = 57527 }   # world DB population 57527139
+			add_to_variable = { p29_mob_ceiling_k = 23369 }
+			set_country_flag = p29_neo_member_BRM
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: BRM bergabung dengan Federasi: penduduk +57527 rb"
 		}
 	}
 	option = { name = p29_neo.3.a }
+}
+
+country_event = {
+	id = p29_neo.5
+	title = p29_neo.5.t
+	desc = p29_neo.5.d
+	picture = GFX_report_event_p29_un_council
+	is_triggered_only = yes
+	option = {
+		name = p29_neo.5.a
+		ai_chance = {
+			base = 15
+			modifier = { factor = 3 INS = { strength_ratio = { tag = ROOT ratio > 5 } } }
+			modifier = { factor = 2 INS = { strength_ratio = { tag = ROOT ratio > 10 } } }
+			modifier = { factor = 4 is_in_faction_with = INS }
+			modifier = { factor = 6 is_subject_of = INS }
+			modifier = { factor = 2 has_war = yes NOT = { has_war_with = INS } }
+		}
+		p29_news_asean_gabung = yes
+		INS = { country_event = { id = p29_neo.3 } }
+		log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] MENERIMA dan bergabung dengan Federasi"
+	}
+	option = {
+		name = p29_neo.5.b
+		ai_chance = { base = 50 }
+		if = { limit = { NOT = { is_in_faction_with = INS } NOT = { has_war_with = INS } }
+			INS = { declare_war_on = { target = ROOT type = annex_everything } }
+			p29_news_asean_perang = yes
+			log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] MENOLAK - Federasi menyatakan perang"
+		}
+		else = { log = "P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] menolak (anggota pakta, tidak diserang)" }
+	}
 }
