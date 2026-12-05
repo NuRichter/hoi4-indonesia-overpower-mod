@@ -1,5 +1,14 @@
 # Engineering Changelog
 
+## 2026-12-05: Official country names, licence, release 1.0.0
+
+- Every mapped country now shows its official long name ("Federal Republic of Germany", "Kingdom of Saudi Arabia").
+  The names had been generated since 2026-11-22 but another generator overwrote the file (ISSUE-058).
+- New in-game test `N02_country_names_5d` reads the names back from a running game.
+- The project is MIT licensed. Third-party photos, recordings and raw data keep their own terms (README, Licence).
+- Contributor Covenant 2.1, contributing guide, security policy, issue forms and a pull request template in `.github/`.
+- First public release, 1.0.0.
+
 ## 2026-11-21: Operation Garuda, Milestone A (forensic audit)
 
 Changed / added (no runtime-mod files modified):

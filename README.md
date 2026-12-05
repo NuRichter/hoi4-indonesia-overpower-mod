@@ -9,11 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/NuRichter/hoi4-indonesia-overpower-mod/releases/latest"><img src="https://img.shields.io/github/v/release/NuRichter/hoi4-indonesia-overpower-mod?style=flat-square&color=8b1e2b&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Hearts_of_Iron_IV-1.20-8b1e2b?style=flat-square" alt="Hearts of Iron IV 1.20">
   <img src="https://img.shields.io/badge/start_dates-2026_%7C_2029-1f2a36?style=flat-square" alt="Start dates 2026 and 2029">
   <img src="https://img.shields.io/badge/countries-194-1f2a36?style=flat-square" alt="194 countries">
   <img src="https://img.shields.io/badge/endings-36-1f2a36?style=flat-square" alt="36 endings">
-  <img src="https://img.shields.io/badge/platform-Windows-1f2a36?style=flat-square" alt="Windows">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f2a36?style=flat-square" alt="MIT licence"></a>
 </p>
 
 <p align="center">
@@ -23,7 +24,7 @@
   <a href="#getting-started">Getting started</a> ·
   <a href="#your-president">Your president</a> ·
   <a href="#for-modders">For modders</a> ·
-  <a href="#credits">Credits</a>
+  <a href="#licence">Licence</a>
 </p>
 
 <br>
@@ -62,7 +63,8 @@ Oil is counted in thousands of barrels a day, steel in tens of thousands of tonn
 ships and aircraft in service, with the rest sitting in the stockpile. Nuclear arsenals follow SIPRI.
 
 **A modern map.** Modern borders on top of the vanilla province mesh, 1,014 renamed states, 472 modern city names,
-and South Sudan, Suriname and the Kurils where they belong today.
+and South Sudan, Suriname and the Kurils where they belong today. Countries go by their official names, so the map
+reads Federal Republic of Germany, Republic of Côte d'Ivoire and United Kingdom of Great Britain and Northern Ireland.
 
 **Faces you recognise.** 140 current heads of state and government and 484 modern commanders in 138 countries, all
 with freely licensed photos.
@@ -104,12 +106,28 @@ screens and a small radio of public domain military marches.
 
 ## Getting started
 
-**You need** Windows 10 or 11 and Hearts of Iron IV 1.20. The mod was built and tested with every DLC enabled;
-fewer DLC has not been tested.
+**You need** Hearts of Iron IV 1.20 on Windows 10 or 11. The mod was built and tested with every DLC enabled; fewer
+DLC has not been tested. Like any mod that changes the rules, it turns achievements off.
 
-### Watch the AI play
+There are two ways in:
 
-1. Download the repository (the green **Code** button, then **Download ZIP**) or clone it.
+| | You need | Good for |
+|---|---|---|
+| **The release zip** | Just the game | Playing, or watching the AI by hand |
+| **The full repo** | The game and Python 3.12+ | One-click spectator launchers, your own president, rebuilding the mod |
+
+### From the release zip
+
+1. Download `Perang2029-<version>.zip` from the [latest release](https://github.com/NuRichter/hoi4-indonesia-overpower-mod/releases/latest).
+2. Unzip it into `Documents\Paradox Interactive\Hearts of Iron IV\mod\`. You should end up with a `Perang2029` folder
+   and a `perang2029.mod` file side by side.
+3. Enable **Perang 2029: Bangkitnya Nusantara** in the Paradox launcher, start the game and pick one of the two starts.
+
+To watch instead of play, open the console in game (the key under Esc) and type `observe`.
+
+### From the full repo
+
+1. Clone the repository, or use the green **Code** button and **Download ZIP**.
 2. Install [Python](https://www.python.org/downloads/) 3.12 or newer, then run this once from the project folder:
 
    ```powershell
@@ -123,7 +141,8 @@ fewer DLC has not been tested.
    * `PERANG2029 - Mulai 2029 (Perang Dunia).bat`
 
 The launcher registers the mod, tunes HOI4 for your screen and starts the game with every country on AI. Each
-session writes its own notes to `reports/sessions/`.
+session writes its own notes to `reports/sessions/`. To play rather than watch, run
+`tools\.venv\Scripts\python.exe tools\p29\install.py` once and start the game from the Paradox launcher.
 
 <details>
 <summary>What the launcher changes on your PC</summary>
@@ -151,16 +170,6 @@ That file never leaves your PC.
 
 </details>
 
-### Play it yourself
-
-You do not need Python for this.
-
-1. Copy `Perang2029\descriptor.mod` to `Documents\Paradox Interactive\Hearts of Iron IV\mod\perang2029.mod`.
-2. Add one line at the end of the copy, pointing at the mod folder: `path="C:/path/to/hoi4-indonesia-overpower-mod/Perang2029"`
-3. Enable **Perang 2029: Bangkitnya Nusantara** in the Paradox launcher.
-
-With Python set up, `tools\.venv\Scripts\python.exe tools\p29\install.py` does those steps for you.
-
 ## Your president
 
 Indonesia's president is whoever you put in the [`president/`](president/) folder. Name a photo after the person,
@@ -171,7 +180,8 @@ president/Budi Santoso.jpg   ->   President Budi Santoso, with that face, in eve
 ```
 
 Out of the box the president is the fictional Arya Wiratama, shown as a silhouette. Your photo and name stay on your
-PC: git ignores them, so they never end up in a commit. The [folder guide](president/README.md) has the details.
+PC: git ignores them, so they never end up in a commit. This needs the full repo with Python. The
+[folder guide](president/README.md) has the details.
 
 ## For modders
 
@@ -184,7 +194,8 @@ tools\.venv\Scripts\python.exe tools\p29\build_all.py --data   # rebuild the wor
 ```
 
 The build stops at the first failure and ends with three checks: a deep QA pass (braces, effects, events, sprites,
-ideas, localisation), the static validator and an audit. A clean build changes nothing on a second run.
+ideas, localisation), the static validator and an audit. A clean build changes nothing on a second run, and a fresh
+clone builds without touching a single tracked file.
 
 ```
 data/
@@ -201,7 +212,8 @@ docs/            architecture, decisions, data dictionary, credits
 patched for a test. Cases live in `tools/p29/run_tests.py`:
 
 ```powershell
-tools\.venv\Scripts\python.exe tools\p29\run_tests.py D_real_2026_60d
+tools\.venv\Scripts\python.exe tools\p29\run_tests.py --list
+tools\.venv\Scripts\python.exe tools\p29\run_tests.py N02_country_names_5d
 ```
 
 **Reading on.**
@@ -214,11 +226,24 @@ tools\.venv\Scripts\python.exe tools\p29\run_tests.py D_real_2026_60d
 [Known issues](docs/architecture/issue-inventory.md) ·
 [Changelog](docs/development/changelog.md)
 
-## Credits
+## Contributing
 
-Photos, portraits and recordings come from Wikimedia Commons, Wikidata and the Internet Archive under public domain
-or free licences. Every file is listed with its author and licence in [`docs/credits/`](docs/credits/). Country data
-belongs to the sources named above and is cited per value in `data/normalized/`.
+Bug reports are welcome, through the forms under [Issues](https://github.com/NuRichter/hoi4-indonesia-overpower-mod/issues/new/choose).
+If you want to take the mod somewhere else, fork it and make it yours. The [contributing guide](.github/CONTRIBUTING.md)
+explains how the pieces fit, and the [code of conduct](.github/CODE_OF_CONDUCT.md) applies everywhere in this repo.
+
+## Licence
+
+The code, the scenario and everything else written for this project are under the [MIT licence](LICENSE). Use them,
+change them, share your version. Just keep the licence notice with it.
+
+Some files were made by other people and keep their own terms:
+
+* **Photos, portraits and recordings** come from Wikimedia Commons, Wikidata and the Internet Archive under public
+  domain or free licences. Each one is listed with its author and licence in [`docs/credits/`](docs/credits/).
+* **`data/raw/`** holds copies of public sources exactly as they were downloaded, each under its publisher's terms.
+  The numbers drawn from them are cited per value in `data/normalized/`.
+* **Files based on vanilla Hearts of Iron IV** remain Paradox Interactive's and are only useful with a copy of the game.
 
 Hearts of Iron IV is a trademark of Paradox Interactive. This is an unofficial fan project and is not affiliated with
 or endorsed by Paradox.

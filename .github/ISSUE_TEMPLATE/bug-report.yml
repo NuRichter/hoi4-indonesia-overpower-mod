@@ -1,0 +1,59 @@
+name: Bug report
+description: Something crashed, broke or looks wrong in the game or the tools
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The more exact you are, the faster it gets fixed.
+  - type: dropdown
+    id: start
+    attributes:
+      label: Start
+      options:
+        - Revolusi Nusantara (12 December 2026)
+        - Perang Dunia (1 January 2029)
+        - Not in a game (launcher, build or tools)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How were you running it?
+      options:
+        - Watching the AI with a launcher from the repo
+        - Playing it myself from the release zip
+        - Playing it myself from a clone
+        - Building the mod
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod and game version
+      placeholder: "mod 1.0.0, HOI4 1.20.x, all DLC"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: In-game date
+      placeholder: "around 14 March 2030"
+  - type: textarea
+    id: log
+    attributes:
+      label: Lines from error.log
+      description: From Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log, the lines around the time it happened. The whole file is too long to be useful.
+      render: text
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots
+      description: Drag images in here, if it is something you can see.

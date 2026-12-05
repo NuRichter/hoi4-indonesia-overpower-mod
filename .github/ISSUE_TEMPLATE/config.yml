@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How the mod is built
+    url: https://github.com/NuRichter/hoi4-indonesia-overpower-mod/blob/main/docs/development/build-guide.md
+    about: Generators, data files and the test harness. Most build questions are answered here.
+  - name: Something that should stay private
+    url: https://github.com/NuRichter/hoi4-indonesia-overpower-mod/security
+    about: Security problems and conduct reports go through the private form in the Security tab.
