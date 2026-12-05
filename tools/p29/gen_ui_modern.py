@@ -1,5 +1,5 @@
 """Modern UI layer (original work): loading screens / main-menu backgrounds and bookmark pictures built from the
-public-domain photographs in assets/source/event-pictures (licences in docs/credits/CREDITS_MEDIA.md).
+public-domain photographs in assets/source/event-pictures (licences in docs/credits/media.md).
 
 * gfx/loadingscreens/load_1..5.dds (+ _small) override the WW2 loading screens (1920x1440 / 192x144)
 * gfx/interface/p29_bookmark_2026.dds, p29_bookmark_2029.dds (180x104) + sprites GFX_p29_bookmark_2026/2029

@@ -3,7 +3,7 @@ Used only to pick sea provinces near real-world coordinates (Point Nemo, Atlanti
 import os, json, csv, bisect
 from PIL import Image
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 REF = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 CACHE = os.path.join(REF, "province_centroids.json")
 

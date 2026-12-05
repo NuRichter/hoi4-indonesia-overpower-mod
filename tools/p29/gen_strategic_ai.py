@@ -9,7 +9,7 @@ Layers mapped to native HOI4 mechanics:
   memory      : flags/variables on attackers and betrayals; repeat attackers get harsher responses
   world       : majors evaluate an anti-hegemony coalition when Indonesia expands (threat-scaled random chance)
 Imperfect information: scripted estimators only use visible aggregates (strength_ratio, divisions, states);
-the native HOI4 AI itself reads the true game state (engine limitation, documented in AI_ARCHITECTURE.md).
+the native HOI4 AI itself reads the true game state (engine limitation, documented in ai-architecture.md).
 """
 import json
 import os
@@ -119,7 +119,8 @@ def alliance_network():
     if A.get("faction_auto_join"):
         L.append(f"\t\t\t\tevery_country = {{ limit = {{ is_in_faction_with = {lead} NOT = {{ tag = INS }} NOT = {{ has_war_with = INS }} }} "
                  "declare_war_on = { target = INS type = topple_government } }")
-    L += [f"\t\t\t\tlog = \"P29_ALLIANCE [GetDateText] {lead} dan sekutunya memasuki perang membela [FROM.GetName]\"", "\t\t\t}"]
+    L += [f"\t\t\t\tlog = \"P29_ALLIANCE [GetDateText] {lead} dan sekutunya memasuki perang membela [FROM.GetName]\"",
+          "\t\t\t\tFROM = { p29_news_aliansi = yes }", "\t\t\t}"]
     return L
 
 
@@ -140,13 +141,13 @@ def events():
           "\t\t\tlog = \"P29_DOCTRINE [GetDateText] pembalasan total: agresor ditetapkan sebagai sasaran invasi\"", "\t\t}", "\t}"]
     for i, (key, text) in enumerate(opts):
         letter = "abcde"[i]
-        loc(f"p29_sai.1.{letter}", text)
+        loc(f"p29_sai.1.opt_{letter}", text)   # not .{letter}: option "d" collided with the description key p29_sai.1.d
         mods = "\n".join(f"\t\t\tmodifier = {{ factor = {max(0.0001, w[key] / 10):g} check_variable = {{ p29_retaliation_policy = {pid} }} }}"
                          for pid, (_, w) in pol.items())
         rep = "\t\t\tmodifier = { factor = 2 FROM = { has_country_flag = p29_mem_attacked_ins } }" if key == "escalate" else ""
         if key in ("ultimatum", "negotiate"):
             rep = "\t\t\tmodifier = { factor = 0 has_country_flag = p29_doktrin_pembalasan_total }"
-        L += ["\toption = {", f"\t\tname = p29_sai.1.{letter}", "\t\tai_chance = {", "\t\t\tbase = 10", mods, rep, "\t\t}",
+        L += ["\toption = {", f"\t\tname = p29_sai.1.opt_{letter}", "\t\tai_chance = {", "\t\t\tbase = 10", mods, rep, "\t\t}",
               f"\t\tp29_sai_respond_{key} = yes",
               f"\t\tlog = \"P29_SAI_RESPONSE [GetDateText] option={key} policy=[?p29_retaliation_policy]\"", "\t}"]
     L += ["}", ""]

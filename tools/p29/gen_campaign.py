@@ -186,6 +186,10 @@ def main():
     # fronts run concurrently; "tanah_air" (Indonesian states held by an enemy) is implicit and dominates landings
     phases = [dict(id="tanah_air", name="Front Pembebasan Tanah Air", weight=1000,
                    ids=sorted(k for k, v in S.items() if v["owner"] == "INS"), tags=[])]
+    AD = C.get("allied_defence") or {}
+    if AD.get("enabled"):   # dynamic front: any state of an ally (pact/faction member, protectorate) held by an enemy
+        phases.append(dict(id="sekutu", name=AD["name"], weight=AD["weight"], ids=[], tags=[],
+                           dynamic="owner = { OR = { is_in_faction_with = INS is_subject_of = INS } NOT = { tag = INS } }"))
     taken = set()
     for ph in C["fronts"]:
         ids = set()
@@ -202,17 +206,32 @@ def main():
             ids -= taken        # a state belongs to the first front that lists it
         taken |= ids
         phases.append(dict(id=ph["id"], name=ph["name"], ids=sorted(ids), all=ph.get("all", False), weight=ph["weight"],
-                           tags=[t for t in ph.get("tags", []) if t in tags_present]))
+                           tags=[t for t in ph.get("tags", []) if t in tags_present], requires=ph.get("requires")))
     # triggers
     T = [HDR]
     named = " ".join(f"p29_cmp_in_{q['id']} = yes" for q in phases if not q.get("all"))
     for ph in phases:
         # global front = every state outside the named fronts (Europe, Americas, ...): a target there still gets landings
-        cond = f"NOT = {{ OR = {{ {named} }} }}" if ph.get("all") else "OR = { " + " ".join(f"state = {i}" for i in ph["ids"]) + " }"
+        if ph.get("dynamic"):
+            cond = ph["dynamic"]
+        elif ph.get("all"):
+            cond = f"NOT = {{ OR = {{ {named} }} }}"
+        else:
+            cond = "OR = { " + " ".join(f"state = {i}" for i in ph["ids"]) + " }"
         T.append(f"p29_cmp_in_{ph['id']} = {{ {cond} }}")
     act = " ".join(f"AND = {{ ROOT = {{ check_variable = {{ p29_cmp_act_{ph['id']} = 1 }} }} p29_cmp_in_{ph['id']} = yes }}"
                    for ph in phases)
     T.append(f"p29_cmp_in_active_phase = {{ OR = {{ {act} }} }}   # state scope: state lies in ANY active front; ROOT = Indonesia")
+    imp = []
+    for f in glob.glob(os.path.join(MOD, "history", "states", "*.txt")):
+        txt = open(f, encoding="utf-8-sig", errors="replace").read()
+        if re.search(r"^\s*impassable\s*=\s*yes", txt, re.M):
+            imp.append(int(re.search(r"\bid\s*=\s*(\d+)", txt).group(1)))
+    T.append("p29_cmp_passable = { NOT = { OR = { " + " ".join(f"state = {i}" for i in sorted(imp)) + " } } }   # history/states impassable = yes")
+    FBt = C.get("forward_bases") or {}
+    if FBt.get("enabled"):   # state scope: a foreign state in a base region (Africa, Levant) - control is checked by the caller
+        zones = " ".join(f"p29_cmp_in_{z} = yes" for z in FBt["fronts"])
+        T.append(f"p29_base_state = {{ OR = {{ {zones} }} NOT = {{ is_core_of = INS }} p29_cmp_passable = yes }}")
     insf = glob.glob(os.path.join(MOD, "history", "countries", "INS - *.txt"))
     m = re.search(r"^\s*capital\s*=\s*(\d+)", open(insf[0], encoding="utf-8-sig").read(), re.M) if insf else None
     CAPITAL_STATE = int(m.group(1)) if m else -1
@@ -222,7 +241,18 @@ def main():
     Lc = C["landings"]
     n_div, eqf = Lc["divisions_per_landing"], Lc["start_equipment_factor"]
     mp = int(n_div * Lc["manpower_per_division"] * eqf)
-    maxdiv = MOBC["division_builder"]["max_divisions"]
+    maxdiv = Lc.get("max_units_total", MOBC["division_builder"]["max_divisions"])   # landings / airdrops: own ceiling (late game)
+    LB = Lc.get("late_game_boost") or {}
+
+    def boost(ph):   # late game: the Americas get the landings once Europe is done / after a date
+        out = ""
+        AX = yaml.safe_load(open(os.path.join(SCENARIOS, "annexation.yaml"), encoding="utf-8")).get("africa_total_campaign") or {}
+        if AX.get("enabled") and ph["id"] == "afrika":   # Kampanye Aneksasi Seluruh Afrika (annexation.yaml)
+            out += f" modifier = {{ factor = {AX['landing_factor']} has_country_flag = {AX['flag']} }}"
+        if ph["id"] not in LB.get("fronts", []):
+            return out
+        return out + (f" modifier = {{ factor = {LB['closed_factor']} check_variable = {{ p29_cmp_act_{LB['when_front_closed']} = 0 }} }}"
+                      f" modifier = {{ factor = {LB['date_factor']} date > {LB['after_date']} }}")
 
     def cu(tmpl):
         d = (f"name = \\\"Korps Pendarat Mothership\\\" division_template = \\\"{tmpl}\\\" "
@@ -241,12 +271,17 @@ def main():
     for ph in phases:
         E.append(f"\t\tif = {{ limit = {{ any_state = {{ p29_cmp_in_{ph['id']} = yes controller = {{ has_war_with = ROOT }} }} }} "
                  f"set_variable = {{ p29_cmp_act_{ph['id']} = 1 }} add_to_variable = {{ p29_cmp_fronts = 1 }} }}")
-    E += ["\t}", "\tif = { limit = { check_variable = { p29_cmp_act_tanah_air = 1 } } set_variable = { p29_cmp_phase = 1 } }",
+    E.append("\t}")
+    for ph in phases:   # a front that opens only together with another one (mediterania: while the Europe invasion runs)
+        if ph.get("requires"):
+            E.append(f"\tif = {{ limit = {{ check_variable = {{ p29_cmp_act_{ph['requires']} = 0 }} check_variable = {{ p29_cmp_act_{ph['id']} = 1 }} }} "
+                     f"set_variable = {{ p29_cmp_act_{ph['id']} = 0 }} subtract_from_variable = {{ p29_cmp_fronts = 1 }} }}")
+    E += ["\tif = { limit = { check_variable = { p29_cmp_act_tanah_air = 1 } } set_variable = { p29_cmp_phase = 1 } }",
           "\telse_if = { limit = { check_variable = { p29_cmp_fronts > 0 } } set_variable = { p29_cmp_phase = 2 } }"]
     for ph in phases:   # spectator timeline: front opened / closed
         f = f"p29_cmp_open_{ph['id']}"
         E += [f"\tif = {{ limit = {{ check_variable = {{ p29_cmp_act_{ph['id']} = 1 }} NOT = {{ has_country_flag = {f} }} }} set_country_flag = {f} "
-              f"log = \"P29_FRONT [GetDateText] DIBUKA: {ph['name']}\" }}",
+              f"log = \"P29_FRONT [GetDateText] DIBUKA: {ph['name']}\" p29_news_front_{ph['id']} = yes }}",
               f"\tif = {{ limit = {{ check_variable = {{ p29_cmp_act_{ph['id']} = 0 }} has_country_flag = {f} }} clr_country_flag = {f} "
               f"log = \"P29_FRONT [GetDateText] SELESAI: {ph['name']}\" }}"]
     if Lc["enabled"]:
@@ -256,16 +291,67 @@ def main():
               "\t\tif = { limit = { has_variable = p29_motherships_built } set_temp_variable = { p29_lnd = p29_motherships_built } }",
               f"\t\tmultiply_temp_variable = {{ p29_lnd = {Lc.get('sorties_per_mothership', 1)} }}",
               f"\t\tclamp_temp_variable = {{ var = p29_lnd min = {Lc['base_per_month']} max = {Lc['max_per_month']} }}",
-              "\t\tfor_loop_effect = {", "\t\t\tend = p29_lnd", "\t\t\trandom_list = {"]
+              # cap checked per landing (QA3 E: one check before the loop let the army reach 2042 > 2000)
+              "\t\tfor_loop_effect = {", "\t\t\tend = p29_lnd", f"\t\t\tif = {{ limit = {{ num_divisions < {maxdiv - n_div} }} random_list = {{"]
         for ph in phases:   # landings shared between ACTIVE fronts by weight
             E += [f"\t\t\t\t{ph['weight']} = {{",
-                  f"\t\t\t\t\tmodifier = {{ factor = 0 check_variable = {{ p29_cmp_act_{ph['id']} = 0 }} }}",
+                  f"\t\t\t\t\tmodifier = {{ factor = 0 check_variable = {{ p29_cmp_act_{ph['id']} = 0 }} }}" + boost(ph),
                   f"\t\t\t\t\trandom_state = {{ limit = {{ p29_cmp_in_{ph['id']} = yes is_coastal = yes controller = {{ has_war_with = ROOT }} }}"]
             E += ["\t\t\t\t\t\t" + x for x in land]
             E += [f"\t\t\t\t\t\tROOT = {{ add_to_variable = {{ p29_cmp_landings = 1 }} add_manpower = -{mp} }}",
                   f"\t\t\t\t\t\tlog = \"P29_LANDING [GetDateText] {ph['name']}: state=[THIS.GetName] korps={n_div} divisi\"",
                   "\t\t\t\t\t}", "\t\t\t\t}"]
-        E += ["\t\t\t}", "\t\t}", "\t}"]
+        E += ["\t\t\t} }", "\t\t}", "\t}"]
+    AL = C.get("air_landings") or {}
+    if AL.get("enabled"):   # 2026-11-27: sea landings insufficient -> airborne / orbital landings fill the gap
+        ad, aeq = AL["divisions_per_drop"], AL["start_equipment_factor"]
+        amp = int(ad * AL["manpower_per_division"] * aeq)
+
+        def cu_air(tmpl, label):
+            d = (f"name = \\\"{label}\\\" division_template = \\\"{tmpl}\\\" "
+                 f"start_experience_factor = {AL['start_experience_factor']} start_equipment_factor = {aeq}")
+            return f"create_unit = {{ division = \"{d}\" owner = INS count = {ad} allow_spawning_on_enemy_provs = yes }}"
+
+        def drop(label, var, kind, ph):
+            out = ["random_list = {"]
+            for w, tmpl in AL["templates"]:
+                out.append(f"{w} = {{ if = {{ limit = {{ ROOT = {{ has_template = \"{tmpl}\" }} }} {cu_air(tmpl, label)} }} "
+                           f"else = {{ {cu_air(AL['fallback_template'], label)} }} }}")
+            out += ["}", f"ROOT = {{ add_to_variable = {{ {var} = 1 }} }}",
+                    f"log = \"P29_AIRDROP [GetDateText] {kind} {ph['name']}: state=[THIS.GetName] {ad} divisi\""]
+            return " ".join(out)
+        # the gap left by the mothership sorties this month (temp p29_lnd; 0 when no sea landing ran) is flown by air / orbit
+        E += ["\tif = {",
+              f"\t\tlimit = {{ check_variable = {{ p29_cmp_fronts > 0 }} check_variable = {{ p29_mob_tier > {AL['min_tier'] - 1} }} num_divisions < {maxdiv - ad} }}",
+              f"\t\tset_temp_variable = {{ p29_air = {AL['fill_up_to']} }}",
+              "\t\tsubtract_from_temp_variable = { p29_air = p29_lnd }",
+              f"\t\tclamp_temp_variable = {{ var = p29_air min = {AL['min_per_month']} max = {AL['fill_up_to']} }}"]
+
+        # R9 2026-11-27: only 2 of ~10 sorties found a target (a front without a valid state drew the sortie), a drop
+        # into Oklahoma had no link to Indonesian-held land, impassable states failed -> per-front eligibility first;
+        # targets: passable enemy-held states of an active front that border Indonesian-held land (front support)
+        def air_tgt(ph):
+            return (f"p29_cmp_in_{ph['id']} = yes controller = {{ has_war_with = ROOT }} p29_cmp_passable = yes "
+                    "any_neighbor_state = { is_controlled_by = ROOT }")
+        for ph in phases:
+            E.append(f"\t\tset_temp_variable = {{ p29_airok_{ph['id']} = 0 }} if = {{ limit = {{ check_variable = {{ p29_cmp_act_{ph['id']} = 1 }} "
+                     f"any_state = {{ {air_tgt(ph)} }} }} set_temp_variable = {{ p29_airok_{ph['id']} = 1 }} }}")
+        # bat 2026-11-27: "random_list: all entries in random_list have 0 chance" when no front has a target -> skip
+        E.append("\t\tif = { limit = { NOT = { OR = { " + " ".join(f"check_variable = {{ p29_airok_{ph['id']} = 1 }}" for ph in phases)
+                 + " } } } set_temp_variable = { p29_air = 0 } }")
+        E += ["\t\tfor_loop_effect = {", "\t\t\tend = p29_air", f"\t\t\tif = {{ limit = {{ num_divisions < {maxdiv - ad} }} random_list = {{"]
+        for ph in phases:
+            E += [f"\t\t\t\t{ph['weight']} = {{",
+                  f"\t\t\t\t\tmodifier = {{ factor = 0 check_variable = {{ p29_airok_{ph['id']} = 0 }} }}" + boost(ph),
+                  f"\t\t\t\t\trandom_state = {{ limit = {{ {air_tgt(ph)} }}",
+                  "\t\t\t\t\t\tif = { limit = { ROOT = { check_variable = { p29_spacecraft > 0 } } } random_list = {",
+                  "\t\t\t\t\t\t\t50 = { " + drop("Korps Pendarat Orbital", "p29_orbital_landings", "ORBITAL", ph) + " }",
+                  "\t\t\t\t\t\t\t50 = { " + drop("Korps Lintas Udara", "p29_air_landings", "LINTAS UDARA", ph) + " }",
+                  "\t\t\t\t\t\t} }",
+                  "\t\t\t\t\t\telse = { " + drop("Korps Lintas Udara", "p29_air_landings", "LINTAS UDARA", ph) + " }",
+                  f"\t\t\t\t\t\tROOT = {{ add_manpower = -{amp} }}",
+                  "\t\t\t\t\t}", "\t\t\t\t}"]
+        E += ["\t\t\t} }", "\t\t}", "\t}"]
     # ---- every enemy becomes a conquest target (coalition members were left at attitude "neutral / WantsIgnore")
     T2 = C.get("enemy_targeting") or {}
     if T2:
@@ -278,6 +364,18 @@ def main():
               "\t\tclr_country_flag = p29_cmp_conquer_set",
               f"\t\tROOT = {{ add_ai_strategy = {{ type = conquer id = PREV value = -{cq} }} add_ai_strategy = {{ type = antagonize id = PREV value = -{an} }} }}",
               "\t}"]
+    # ---- Doktrin Bela Sekutu: native 'protect' strategy for every ally with territory held by an enemy
+    if AD.get("enabled"):
+        pv = AD["protect_value"]
+        ally = "NOT = { tag = ROOT } OR = { is_in_faction_with = ROOT is_subject_of = ROOT } any_owned_state = { controller = { has_war_with = ROOT } }"
+        E += [f"\tevery_country = {{ limit = {{ {ally} NOT = {{ has_country_flag = p29_cmp_protect_set }} }}",
+              "\t\tset_country_flag = p29_cmp_protect_set",
+              f"\t\tROOT = {{ add_ai_strategy = {{ type = protect id = PREV value = {pv} }} }}",
+              "\t\tlog = \"P29_ALLY [GetDateText] Doktrin Bela Sekutu: Indonesia membela [THIS.GetName] hingga menang\"", "\t}",
+              "\tevery_country = { limit = { has_country_flag = p29_cmp_protect_set NOT = { any_owned_state = { controller = { has_war_with = ROOT } } } }",
+              "\t\tclr_country_flag = p29_cmp_protect_set",
+              f"\t\tROOT = {{ add_ai_strategy = {{ type = protect id = PREV value = -{pv} }} }}",
+              "\t\tlog = \"P29_ALLY [GetDateText] [THIS.GetName] bebas dari pendudukan musuh\"", "\t}"]
     # ---- Operasi Pemberangkatan: mothership sealift of divisions piling up at home
     SL = C.get("sealift") or {}
     if SL.get("enabled"):
@@ -309,6 +407,29 @@ def main():
               "\t\t\tadd_to_variable = { p29_sealift_total = p29_sealift_n }",
               "\t\t\tlog = \"P29_SEALIFT [GetDateText] [?p29_sealift_n] divisi diangkut mothership ke front luar negeri (total [?p29_sealift_total])\"",
               "\t\t}", "\t}"]
+    # ---- Pangkalan Depan (user 2026-11-22: Africa and the Levant become large Indonesian troop bases): controlled
+    # states in the base fronts get a full air base and infrastructure; new divisions are partly raised there
+    # (gen_mobilisation calls p29_cmp_spawn_base). Uses set_building_level (absolute, never above the cap).
+    FB = C.get("forward_bases") or {}
+    if FB.get("enabled"):
+        # QA4: set_building_level did not take in occupied (not owned) states - Madeira was "upgraded" repeatedly.
+        # Owned: absolute level; occupied: instant +2 / +1 within the cap. A state flag stops repeats for 6 months.
+        cand = "p29_base_state = yes OR = { air_base < 9 infrastructure < 5 } NOT = { has_state_flag = p29_base_upgraded }"
+        E += [f"\tif = {{ limit = {{ any_controlled_state = {{ {cand} }} }}",
+              f"\t\tfor_loop_effect = {{ end = {FB['monthly_buildings']}",
+              f"\t\t\trandom_controlled_state = {{ limit = {{ {cand} }}",
+              "\t\t\t\tif = { limit = { is_owned_by = ROOT } set_building_level = { type = air_base level = 10 } set_building_level = { type = infrastructure level = 5 } }",
+              "\t\t\t\telse = {",
+              "\t\t\t\t\tif = { limit = { air_base < 9 } add_building_construction = { type = air_base level = 2 instant_build = yes } }",
+              "\t\t\t\t\tif = { limit = { infrastructure < 5 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }",
+              "\t\t\t\t}",
+              # 2026-11-27 "fleet yang selalu sedia": forward naval base so fleets repair / refuel near the front instead of
+              # sailing home (province selector as in vanilla AST.txt: all_provinces + limit_to_coastal); +1 per 6 months
+              "\t\t\t\tif = { limit = { is_coastal = yes } add_building_construction = { type = naval_base level = 1 instant_build = yes "
+              "province = { all_provinces = yes limit_to_coastal = yes } } }",
+              "\t\t\t\tset_state_flag = { flag = p29_base_upgraded days = 180 }",
+              "\t\t\t\tlog = \"P29_BASE [GetDateText] pangkalan depan Indonesia diperkuat: [THIS.GetName]\"",
+              "\t\t\t}", "\t\t}", "\t}"]
     # ---- force utilisation metric (Addendum 03 F01/F02): divisions at home / abroad / at sea or in transit
     # no owner trigger exists in division (UNIT) scope (error.log: "Invalid scope type for trigger tag"), so: home =
     # every division standing in an Indonesian core state controlled by Indonesia; outside = total - home (incl. at sea)
@@ -333,11 +454,33 @@ def main():
     else:
         E += spawn_abroad("p29_cmp_spawn_corps", "Divisi Mobilisasi Nasional", corps_t, "Divisi Infanteri Kostrad",
                           mb["start_equipment_factor"], mb["start_experience_factor"])
+    if FB.get("enabled"):   # raise ONE division at a forward base (Africa / Levant) held by Indonesia
+        def cu_base(tmpl):
+            d = (f"name = \\\"Garnisun Pangkalan Depan\\\" division_template = \\\"{tmpl}\\\" "
+                 f"start_experience_factor = {mb['start_experience_factor']} start_equipment_factor = {mb['start_equipment_factor']}")
+            return f"create_unit = {{ division = \"{d}\" owner = INS }}"
+        E += ["p29_cmp_spawn_base = {", "\tif = { limit = { any_controlled_state = { p29_base_state = yes } }",
+              "\t\trandom_controlled_state = { limit = { p29_base_state = yes }", "\t\t\trandom_list = {"]
+        E += [f"\t\t\t\t{w} = {{ if = {{ limit = {{ ROOT = {{ has_template = \"{t}\" }} }} {cu_base(t)} }} else = {{ {cu_base('Divisi Infanteri Kostrad')} }} }}"
+              for w, t in corps_t]
+        E += ["\t\t\t}", "\t\t}", "\t\tset_temp_variable = { p29_sp_ok = 1 }", "\t\tadd_to_variable = { p29_base_raised = 1 }", "\t}", "}", ""]
+    # impassable states (history/states "impassable = yes") made create_unit fail ("Province is Impassible"); exclude them
+    E = [x.replace("is_coastal = yes", "is_coastal = yes p29_cmp_passable = yes")
+          .replace("limit = { NOT = { is_owned_by = ROOT }", "limit = { p29_cmp_passable = yes NOT = { is_owned_by = ROOT }")
+          .replace("any_controlled_state = { NOT = { is_owned_by = ROOT }", "any_controlled_state = { p29_cmp_passable = yes NOT = { is_owned_by = ROOT }")
+         for x in E]
     open(os.path.join(MOD, "common", "scripted_effects", "p29_campaign_effects.txt"), "w", encoding="utf-8").write("\n".join(E))
     idea = X.get("doctrine_idea")
     # T01 (2026-11-22): from month 8 the Indonesian AI reworked its templates; every create_unit naming the OOB templates
     # then failed ("division string was not parsed correctly", 1,713 times). Lock the templates the scripts use.
-    tmpl = sorted({t for _, t in Lc["templates"]} | {t for _, t in MOBC["division_builder"]["templates"]} | {Lc["fallback_template"]})
+    # every template a script spawns must stay intact (R7 2026-11-27: after the builders moved to corps, the sealift
+    # garrison template "Divisi Infanteri Mekanis" was no longer locked, the AI reworked it -> "Malformed token" in
+    # create_unit). Lock ALL Indonesian OOB templates plus every scripted template.
+    oob = set()
+    for f in glob.glob(os.path.join(MOD, "history", "units", "P29_INS_*.txt")):
+        oob |= set(re.findall(r'division_template\s*=\s*\{\s*name\s*=\s*"([^"]+)"', open(f, encoding="utf-8-sig", errors="replace").read()))
+    tmpl = sorted({t for _, t in Lc["templates"]} | {t for _, t in MOBC["division_builder"]["templates"]} | {Lc["fallback_template"]}
+                  | {(C.get("sealift") or {}).get("garrison_template", "Divisi Infanteri Mekanis")} | oob)
     locks = " ".join(f"if = {{ limit = {{ has_template = \"{t}\" }} set_division_template_lock = {{ division_template = \"{t}\" is_locked = yes }} }}" for t in tmpl)
     startup = f"\ton_startup = {{ effect = {{ INS = {{ {'add_ideas = ' + idea if idea else ''} {locks} }} }} }}\n"
     open(os.path.join(MOD, "common", "on_actions", "p29_campaign_on_actions.txt"), "w", encoding="utf-8").write(
@@ -356,7 +499,7 @@ def main():
     A = [HDR, "P29_CMP_war_footing = {", "\tenable = { original_tag = INS has_war = yes }", "\tabort_when_not_enabled = yes",
          "\tai_strategy = { type = naval_invasion_focus value = 30 }",
          f"\tai_strategy = {{ type = naval_invasion_dominance_weight value = {X.get('invasion_dominance_weight', 30)} }}", "}"]
-    seas = front_seas(phases, S, stg, sea_regions()) if X.get("naval_dominance_value") else {}
+    seas = front_seas(phases, S, stg, sea_regions(), X.get("naval_dominance_seas_per_front", 6)) if X.get("naval_dominance_value") else {}
     for ph in phases:   # concurrent: every active front has its own plan
         if ph.get("all") or not ph["ids"]:
             continue

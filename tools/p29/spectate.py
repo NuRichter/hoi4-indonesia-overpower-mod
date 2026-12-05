@@ -35,16 +35,21 @@ def spectator_ui_files():
     src = open(os.path.join(GAME, "interface", "alerts.gui"), encoding="utf-8-sig", errors="replace").read()
     for name in ("alerticon_startposition", "alerticon_startposition_extended"):
         src = re.sub(r'(name\s*=\s*"%s"\s*position\s*=\s*\{)[^}]*\}' % name, r"\1 x = -6000 y = -6000 }", src)
-    # the hands-off host must stay HAI (hosting INS disables part of Indonesia's AI, ADR-017): label it in the overlay
-    host = ("﻿l_english:\n"
-            + "".join(f' HAI{s}: "Haiti (host penonton)"\n' for s in ("", "_DEF", "_neutrality", "_democratic", "_communism", "_fascism"))
-            + "".join(f' HAI{s}_DEF: "Haiti (host penonton)"\n' for s in ("_neutrality", "_democratic", "_communism", "_fascism")))
-    return {"interface/alerts.gui": "# P29 spectator overlay: alert icons hidden (AI handles them)\n" + src,
-            "localisation/english/replace/zz_p29_spectator_host_l_english.yml": host}
+    # USER DECISION 2026-11-22 (ADR-025): the spectator hosts INDONESIA (top bar = Indonesia). Automated tests keep the
+    # vanilla host HAI (ADR-017 measurements). The host's own raids would wait for a human click, so the raid block
+    # covers INS here as well.
+    files = {"interface/alerts.gui": "# P29 spectator overlay: alert icons hidden (AI handles them)\n" + src,
+             "common/defines/zzz_p29_spectator_host.lua": 'NDefines.NGame.HANDS_OFF_START_TAG = "INS"   -- spectator host (ADR-025)\n'}
+    from p29.paths import MOD
+    rdir = os.path.join(MOD, "common", "raids")
+    for fn in (os.listdir(rdir) if os.path.isdir(rdir) else []):
+        txt = open(os.path.join(rdir, fn), encoding="utf-8").read()
+        files[f"common/raids/{fn}"] = txt   # main mod already blocks INS and HAI raids (gen_engine_rules.gen_raids)
+    return files
 
 
 SPECTATOR_HOOK = """
-				INS = { every_other_country = { ROOT = { add_intel = { target = PREV civilian_intel = 1 army_intel = 1 navy_intel = 1 airforce_intel = 1 } } } }
+				INS = { every_other_country = { INS = { add_intel = { target = PREV civilian_intel = 1 army_intel = 1 navy_intel = 1 airforce_intel = 1 } } } }   # QA4: ROOT is empty in on_startup
 				set_global_flag = p29_spectator
 """
 TOTAL_WAR_HOOK = """
@@ -120,7 +125,7 @@ def main():
         except OSError:
             pass
     dlc_backup = open(H.DLC_LOAD, encoding="utf-8").read()
-    rec = None
+    rec = mon = None
     mp4 = rec_start = None
     try:
         H.write_overlay(case)
@@ -130,6 +135,11 @@ def main():
         H.backend_begin(vsync_off=False)   # high-performance GPU preference (vsync stays as the viewer set it)
         proc = subprocess.Popen([os.path.join(GAME, "hoi4.exe"), "-gdpr-compliant", "-start_tag=INS", "-hands_off", "-nofilewatcher"], cwd=GAME)
         H.backend_boost(proc.pid)          # HIGH priority for the simulation
+        # automatic session notes (user 2026-11-27): read-only log/process monitor, reports/sessions/<stamp>_<scenario>/
+        from p29.session_monitor import SessionMonitor
+        mon = SessionMonitor(a.scenario, pid=proc.pid)
+        mon.start()
+        print("Monitor sesi otomatis:", mon.notes)
         print(f"HOI4 dimulai (skenario {a.scenario}). Menunggu peta dimuat...")
         if wait_for_session():
             time.sleep(8)
@@ -150,6 +160,9 @@ def main():
             if a.minutes and time.time() - t0 > a.minutes * 60:
                 break
     finally:
+        if mon is not None:
+            mon.finish()
+            print("Catatan sesi tersimpan:", mon.notes)
         if rec:
             try:
                 rec.communicate(b"q", timeout=30)

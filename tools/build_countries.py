@@ -5,7 +5,7 @@ import pdx
 from world_data import COUNTRIES, NAVY_AIR
 import designs
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
 REF = os.path.join(ROOT, "data", "engine")

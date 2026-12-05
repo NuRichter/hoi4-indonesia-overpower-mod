@@ -71,7 +71,7 @@ def stockpile(dep):
         ("artillery_equipment_3", (L["artillery_and_mortars"]["value"], dep["artillery_equipment"])),
         ("rocket_artillery_equipment_2", (L["mobile_launchers_non_icbm"]["value"], dep["rocket_artillery_equipment"])),
         ("helicopter_equipment_1", (A["helicopters"]["value"] + A["attack_helicopters"]["value"], dep["helicopter_equipment"])),
-        ("ballistic_missile_equipment_3", (M["icbm_conventional"]["value"], 0)),
+        # ballistic_missile_equipment_3 (131,000 conventional ICBMs): removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
         ("guided_missile_equipment_3", (400000, 0)),     # non-ICBM missiles split: 400k cruise/anti-ship ...
         ("sam_missile_equipment_1", (800000, 0)),        # ... + 800k SAM = 1,200,000 (engine split, documented)
         ("modern_tank_chassis_1", (L["tanks"]["value"], dep["modern_tank_chassis"])),
@@ -147,7 +147,7 @@ def air_oob(uav_air):
 
 # ------------------------------------------------------------------------------ extra ships
 def extra_naval():
-    n = S["naval"]["other_vessels"]["value"]
+    n = S["naval"]["other_vessels"]["value"] + S["naval"].get("patrol_vessels", {}).get("value", 0)   # + 640 patrol vessels (canon 2026-11-27)
     base = W["naval_bases"][0][0]
     alt = W["naval_bases"][min(2, len(W["naval_bases"]) - 1)][0]
     ships = [f"\t\t\tship = {{ name = \"KRI Patroli Nusantara {i+1:04d}\" definition = destroyer equipment = {{ ship_hull_light_2 = {{ amount = 1 owner = INS version_name = \"Modern PV\" }} }} }}"
@@ -161,6 +161,16 @@ def extra_naval():
 
 
 # ------------------------------------------------------------------------------ buildings
+def hist_level(state, building):
+    """Undated level of a state building in the generated state history (build_world.py runs before this step)."""
+    import glob
+    f = glob.glob(os.path.join(MOD, "history", "states", f"{state}-*.txt"))
+    if not f:
+        return 0
+    m = re.search(rf"^\t\t\t?{building}\s*=\s*(\d+)", open(f[0], encoding="utf-8-sig", errors="replace").read(), re.M)
+    return int(m.group(1)) if m else 0
+
+
 def buildings_effect(air_states):
     I = S["infrastructure"]
     mil = I["war_factories_land"] + I["war_factories_aircraft"] + I["war_factories_spacecraft"] + I["factories_ammunition"] + I["factories_rockets_missiles"]
@@ -179,7 +189,34 @@ def buildings_effect(air_states):
         for s in pool[:rest]:
             out[s] += 1
         return out
-    c, m, d, r = spread(civ, sids), spread(mil, sids), spread(dock, coastal), spread(refin, sids)
+    def spread_capped(total, pool, building, cap):
+        """spread by sqrt(population) but never above the state cap minus the history level; the excess moves to states
+        with room (R5 2026-11-27: East Java got 360 arms factories with a cap of 150 -> ~280 canon factories lost and
+        "Attempting to set the level of a building above max level!" at start-up)"""
+        room = {s: max(0, cap - hist_level(s, building)) for s in pool}
+        out = {s: 0 for s in pool}
+        left = total
+        while left > 0 and any(out[s] < room[s] for s in pool):
+            open_ = [s for s in pool if out[s] < room[s]]
+            share = spread(left, open_)
+            moved = 0
+            for s in open_:
+                give = min(share[s], room[s] - out[s])
+                out[s] += give
+                moved += give
+            left -= moved
+            if moved == 0:
+                break
+        if left > 0:
+            raise SystemExit(f"{building}: {left} canon units do not fit under the state cap {cap} - raise the cap")
+        return out
+    def to_add(total, pool, building):   # canon state totals include the history buildings already on the map
+        return max(0, total - sum(hist_level(s, building) for s in pool))
+    # c / m / d / r = levels to ADD per state (canon minus history), within the state caps
+    c = spread_capped(to_add(civ, sids, "industrial_complex"), sids, "industrial_complex", 150)
+    m = spread_capped(to_add(mil, sids, "arms_factory"), sids, "arms_factory", 150)
+    d = spread_capped(to_add(dock, coastal, "dockyard"), coastal, "dockyard", 300)
+    r = spread_capped(to_add(refin, sids, "synthetic_refinery"), sids, "synthetic_refinery", 40)
     provs = [p for s in sids for p in W["state_provs"][s] if p in set(W["land_provs"])]
     nuke_provs = provs[:: max(1, len(provs) // nuc)][:nuc]
     L = [HDR, "# Indonesia 2029 canon factories (indonesia_2029.yaml: infrastructure). Absolute targets: existing levels are",
@@ -188,22 +225,27 @@ def buildings_effect(air_states):
     for s in sids:
         need = c[s] + m[s] + d.get(s, 0) + r[s]
         L += [f"\t{s} = {{", f"\t\tadd_extra_state_shared_building_slots = {need + 8}"]
-        for b, tgt in (("industrial_complex", c[s]), ("arms_factory", m[s]), ("dockyard", d.get(s, 0)), ("synthetic_refinery", r[s])):
-            if tgt:
+        # QA 2026-11-22: add_building_construction ADDS levels. Factories: add only target - history level, so the
+        # state total equals the canon target (before: canon + history, e.g. +80 civ / +14 mil / +8 docks).
+        # Capped buildings: set_building_level (vanilla syntax, radar_projects.txt / CZE.txt) - adding the cap on top
+        # of existing levels raised "Attempting to set the level of a building above max level!".
+        for b, add in (("industrial_complex", c[s]), ("arms_factory", m[s]), ("dockyard", d.get(s, 0)), ("synthetic_refinery", r[s])):
+            tgt = hist_level(s, b) + add
+            if add > 0:
                 L += [f"\t\tif = {{ limit = {{ {b} < {tgt} }}",
-                      f"\t\t\tadd_building_construction = {{ type = {b} level = {tgt} instant_build = yes }}", "\t\t}"]
-        L += ["\t\tadd_building_construction = { type = infrastructure level = 5 instant_build = yes }",
-              "\t\tadd_building_construction = { type = air_base level = 10 instant_build = yes }",
-              "\t\tadd_building_construction = { type = radar_station level = 6 instant_build = yes }",
-              "\t\tadd_building_construction = { type = anti_air_building level = 5 instant_build = yes }",
-              "\t\tadd_building_construction = { type = rocket_site level = 3 instant_build = yes }",
-              "\t\tadd_building_construction = { type = fuel_silo level = 3 instant_build = yes }"]
+                      f"\t\t\tadd_building_construction = {{ type = {b} level = {add} instant_build = yes }}", "\t\t}"]
+        L += ["\t\tset_building_level = { type = infrastructure level = 5 }",
+              "\t\tset_building_level = { type = air_base level = 10 }",
+              "\t\tset_building_level = { type = radar_station level = 6 }",
+              "\t\tset_building_level = { type = anti_air_building level = 5 }",
+              "\t\tset_building_level = { type = rocket_site level = 3 }",
+              "\t\tif = { limit = { fuel_silo < 3 } add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }"]
         for p in [p for p in W["state_provs"][s] if p in set(W["coastal_provs"])][:3]:
-            L.append(f"\t\tadd_building_construction = {{ type = naval_base level = 10 instant_build = yes province = {p} }}")
+            L.append(f"\t\tset_building_level = {{ type = naval_base level = 10 province = {{ id = {p} level < 10 }} }}")
         L.append("\t}")
     # commercial_nuclear_reactor is a STATE building (province = X is rejected by the engine): levels per state
     nuk = spread(nuc, sids)
-    cap = 12                                          # commercial_nuclear_reactor state_max (gen_engine_rules)
+    cap = 20                                          # commercial_nuclear_reactor state_max (gen_engine_rules, 2026-11-27)
     spill = sum(max(0, v - cap) for v in nuk.values())
     nuk = {s: min(cap, v) for s, v in nuk.items()}
     for s in sorted(sids, key=lambda x: nuk[x]):
@@ -213,7 +255,7 @@ def buildings_effect(air_states):
     L.append("\tif = { limit = { has_dlc = \"Gotterdammerung\" }")
     for st, lv in nuk.items():
         if lv:
-            L.append(f"\t\t{st} = {{ add_building_construction = {{ type = commercial_nuclear_reactor level = {lv} instant_build = yes }} }}")
+            L.append(f"\t\t{st} = {{ set_building_level = {{ type = commercial_nuclear_reactor level = {lv} }} }}")
     L.append("\t}")
     nuke_provs = [p for p in nuk.values() for _ in range(p)]
     L.append("}")
@@ -231,7 +273,6 @@ def logistics_init():
         ("p29_ammo_small_m", M["small_arms_ammunition"]["value"] / 1e6, "small-arms rounds, millions"),
         ("p29_ammo_art_k", M["artillery_ammunition"]["value"] / 1e3, "artillery rounds, thousands"),
         ("p29_missiles_k", M["missiles_all_types"]["value"] / 1e3, "non-ICBM missiles, thousands (equipment mirrors 1:1)"),
-        ("p29_icbm_conv_k", M["icbm_conventional"]["value"] / 1e3, "conventional ICBMs, thousands"),
         ("p29_food_years", E["food"]["years"], "years of food at 4 meals/person/day"),
         ("p29_water_years", E["water"]["years"], "years of water at 6 l/person/day"),
         ("p29_oil_years", E["crude_oil"]["years"], "years of crude at 40 l/person/day"),
@@ -242,9 +283,6 @@ def logistics_init():
         ("p29_spacecraft", sp["spacecraft"], "spacecraft"), ("p29_satellites_civil", sp["satellites_civil"], "satellites"),
         ("p29_satellites_military", sp["satellites_military"], "satellites"), ("p29_moon_personnel_k", sp["moon_personnel"] / 1e3, "thousands"),
         ("p29_mars_personnel_k", sp["mars_personnel"] / 1e3, "thousands"),
-        ("p29_icbm_mobile_launchers", S["land"]["icbm_mobile_launchers"]["value"], "launchers"),
-        ("p29_icbm_silo_tubes_k", S["land"]["icbm_silo_tubes"]["value"] / 1e3, "silo launch tubes, thousands"),
-        ("p29_icbm_silo_sites", S["land"]["icbm_silo_sites"]["value"], "silo sites"),
         ("p29_data_centers", I["data_centers"], "data centers"), ("p29_semiconductor_fabs", I["semiconductor_buildings"], "fabs"),
         ("p29_food_factories", I["factories_food_chain"], "buildings"), ("p29_water_factories", I["factories_water_chain"], "buildings"),
         ("p29_supply_chain_k", I["supply_chain_buildings"] / 1e3, "supply-chain buildings, thousands"),

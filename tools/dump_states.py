@@ -2,7 +2,7 @@ import os, sys, csv, re
 sys.path.insert(0, os.path.dirname(__file__))
 import pdx
 from PIL import Image
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 loc = pdx.load_loc(os.path.join(G, "localisation", "english"))
 # province centroids
 defs = {}

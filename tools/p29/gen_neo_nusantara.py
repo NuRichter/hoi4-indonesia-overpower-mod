@@ -38,7 +38,8 @@ def loc(k, v):
 
 def populations():
     w = json.load(open(os.path.join(DATA, "normalized", "world_observed.json"), encoding="utf-8"))["countries"]
-    return {r["tag"]: r["quantities"]["population"]["value"] for r in w if r["tag"] in C["members"] and "population" in r["quantities"]}
+    want = set(C["members"]) | set((C.get("asean_ultimatum") or {}).get("members", []))
+    return {r["tag"]: r["quantities"]["population"]["value"] for r in w if r["tag"] in want and "population" in r["quantities"]}
 
 
 def main():
@@ -75,7 +76,7 @@ def main():
     D += ["\tp29_neo_proclaim = {", "\t\ticon = GFX_decision_generic_political_discourse", "\t\tallowed = { original_tag = INS }",
           "\t\tvisible = { NOT = { has_global_flag = p29_neo_nusantara_formed } }", f"\t\tavailable = {{ {gone} }}",
           "\t\tfire_only_once = yes",
-          f"\t\tcomplete_effect = {{ set_cosmetic_tag = {P['cosmetic']} add_ideas = p29_neo_nusantara set_global_flag = p29_neo_nusantara_formed "
+          f"\t\tcomplete_effect = {{ set_cosmetic_tag = {P['cosmetic']} add_ideas = p29_neo_nusantara set_global_flag = p29_neo_nusantara_formed p29_news_neo = yes "
           f"log = \"P29_NEO [GetDateText] {P['name']} diproklamasikan\" }}",
           "\t\tai_will_do = { base = 100 }", "\t}", "}", ""]
     open(os.path.join(MOD, "common", "decisions", "p29_neo_nusantara.txt"), "w", encoding="utf-8").write("\n".join(D))
@@ -112,7 +113,44 @@ def main():
               f"\t\t\tadd_to_variable = {{ p29_mob_ceiling_k = {ck} }}   # x {share:.4f} (ceiling / Indonesian population)",
               f"\t\t\tset_country_flag = p29_neo_member_{t}",
               f"\t\t\tlog = \"P29_NEO [GetDateText] {t} bergabung: penduduk +{pk} rb, plafon mobilisasi +{ck} rb\"", "\t\t}"]
+    U = C.get("asean_ultimatum") or {}
+    for t in (U.get("members", []) if U.get("enabled") else []):   # ASEAN members joining after the ultimatum
+        pk = int(round(pop.get(t, 0) / 1000))
+        ck = int(round(pk * share))
+        E += [f"\t\tif = {{ limit = {{ FROM = {{ tag = {t} }} }}",
+              f"\t\t\tevery_state = {{ limit = {{ is_owned_by = {t} }} add_core_of = INS }}",
+              f"\t\t\tannex_country = {{ target = {t} transfer_troops = yes }}",
+              f"\t\t\tadd_to_variable = {{ p29_pop_k = {pk} }}   # world DB population {pop.get(t, 0)}",
+              f"\t\t\tadd_to_variable = {{ p29_mob_ceiling_k = {ck} }}",
+              f"\t\t\tset_country_flag = p29_neo_member_{t}",
+              f"\t\t\tlog = \"P29_NEO [GetDateText] ULTIMATUM ASEAN: {t} bergabung dengan Federasi: penduduk +{pk} rb\"", "\t\t}"]
     E += ["\t}", "\toption = { name = p29_neo.3.a }", "}", ""]
+    if U.get("enabled"):
+        UA = U["acceptance"]
+        E += ["country_event = {", "\tid = p29_neo.5", "\ttitle = p29_neo.5.t", "\tdesc = p29_neo.5.d",
+              "\tpicture = GFX_report_event_p29_un_council", "\tis_triggered_only = yes",
+              "\toption = {", "\t\tname = p29_neo.5.a",
+              "\t\tai_chance = {", f"\t\t\tbase = {UA['base']}",
+              f"\t\t\tmodifier = {{ factor = {UA['ins_5x_stronger']} INS = {{ strength_ratio = {{ tag = ROOT ratio > 5 }} }} }}",
+              f"\t\t\tmodifier = {{ factor = {UA['ins_10x_stronger']} INS = {{ strength_ratio = {{ tag = ROOT ratio > 10 }} }} }}",
+              f"\t\t\tmodifier = {{ factor = {UA['in_faction_with_ins']} is_in_faction_with = INS }}",
+              f"\t\t\tmodifier = {{ factor = {UA['subject_of_ins']} is_subject_of = INS }}",
+              f"\t\t\tmodifier = {{ factor = {UA['at_war_with_other']} has_war = yes NOT = {{ has_war_with = INS }} }}", "\t\t}",
+              "\t\tp29_news_asean_gabung = yes",
+              "\t\tINS = { country_event = { id = p29_neo.3 } }",
+              "\t\tlog = \"P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] MENERIMA dan bergabung dengan Federasi\"", "\t}",
+              "\toption = {", "\t\tname = p29_neo.5.b", "\t\tai_chance = { base = 50 }",
+              "\t\tif = { limit = { NOT = { is_in_faction_with = INS } NOT = { has_war_with = INS } }",
+              "\t\t\tINS = { declare_war_on = { target = ROOT type = annex_everything } }",
+              "\t\t\tp29_news_asean_perang = yes",
+              "\t\t\tlog = \"P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] MENOLAK - Federasi menyatakan perang\"", "\t\t}",
+              "\t\telse = { log = \"P29_NEO [GetDateText] ULTIMATUM ASEAN: [ROOT.GetName] menolak (anggota pakta, tidak diserang)\" }",
+              "\t}", "}", ""]
+        loc("p29_neo.5.t", "Ultimatum Federasi Neo Nusantara")
+        loc("p29_neo.5.d", "Republik Federal Neo Nusantara menuntut seluruh anggota ASEAN bergabung dalam satu Federasi. "
+            "Jakarta menegaskan: menolak berarti perang.")
+        loc("p29_neo.5.a", "Bergabung dengan Federasi.")
+        loc("p29_neo.5.b", "Menolak ultimatum.")
     open(os.path.join(MOD, "events", "p29_neo_nusantara.txt"), "w", encoding="utf-8").write("\n".join(E))
     loc("p29_neo.1.t", "Tawaran Penyatuan Nusantara")
     loc("p29_neo.1.d", "Jakarta menawarkan penyatuan dalam satu pangkuan Nusantara: satu pertahanan, satu ekonomi, satu bangsa maritim.")
@@ -123,10 +161,19 @@ def main():
     loc("p29_neo.3.a", "Selamat datang.")
     # ---- monthly integration of conquered/joined member states
     cores = " ".join(f"is_core_of = {t}" for t in M)
+    ult = ""
+    if U.get("enabled"):   # one ASEAN member per month receives the Federation's ultimatum
+        tags = " ".join(f"tag = {t}" for t in U["members"])
+        ult = ("\t\t\tif = { limit = { has_global_flag = p29_neo_nusantara_formed }\n"
+               f"\t\t\t\trandom_country = {{ limit = {{ OR = {{ {tags} }} exists = yes NOT = {{ has_war_with = INS }} NOT = {{ has_country_flag = p29_asean_asked }} }}\n"
+               f"\t\t\t\t\tset_country_flag = {{ flag = p29_asean_asked days = {U['repeat_days']} }}\n"
+               "\t\t\t\t\tcountry_event = { id = p29_neo.5 days = 2 }\n"
+               "\t\t\t\t\tlog = \"P29_NEO [GetDateText] ULTIMATUM ASEAN dikirim kepada [THIS.GetName]\"\n"
+               "\t\t\t\t}\n\t\t\t}\n")
     open(os.path.join(MOD, "common", "on_actions", "p29_neo_on_actions.txt"), "w", encoding="utf-8").write(
         HDR + "on_actions = {\n\ton_monthly_INS = {\n\t\teffect = {\n"
         f"\t\t\tevery_owned_state = {{ limit = {{ OR = {{ {cores} }} NOT = {{ is_core_of = INS }} }} add_core_of = INS "
-        "log = \"P29_NEO [GetDateText] [THIS.GetName] menjadi core Indonesia (mobilisasi penuh)\" }\n\t\t}\n\t}\n}\n")
+        "log = \"P29_NEO [GetDateText] [THIS.GetName] menjadi core Indonesia (mobilisasi penuh)\" }\n" + ult + "\t\t}\n\t}\n}\n")
     # ---- national spirit, cosmetic tag, flag
     mods = " ".join(f"{k} = {v}" for k, v in P["idea_modifiers"].items())
     open(os.path.join(MOD, "common", "ideas", "p29_neo_ideas.txt"), "w", encoding="utf-8").write(

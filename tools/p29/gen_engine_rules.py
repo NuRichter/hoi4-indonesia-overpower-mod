@@ -264,8 +264,9 @@ def gen_resources():
 # ------------------------------------------------------------------------------ buildings
 def gen_buildings():
     v = open(os.path.join(GAME, "common", "buildings", "00_buildings.txt"), encoding="utf-8-sig").read()
-    for b, cap in (("arms_factory", 150), ("industrial_complex", 150), ("dockyard", 60), ("synthetic_refinery", 40),
-                   ("commercial_nuclear_reactor", 12)):
+    for b, cap in (("arms_factory", 150), ("industrial_complex", 150), ("dockyard", 300), ("synthetic_refinery", 40),   # dockyard 60 -> 300: "galangan selalu bertambah 14-160/bulan" (2026-11-27)
+                  
+                   ("commercial_nuclear_reactor", 20)):   # canon 2026-11-27: 400 nuclear plants over 21 states
         m = re.search(rf"\n\t{b}\s*=\s*\{{", v)
         seg_end = v.find("level_cap", m.end())
         cap_block = re.search(r"state_max\s*=\s*\d+", v[seg_end:seg_end + 200])
@@ -329,6 +330,10 @@ BACKEND = [
     # speed (36.5 -> 32.4 days/min) with no better war result (Australia 13 % -> 5 % surrender progress). Reverted to
     # vanilla; only the CPU savers below are kept.
     ("NGame", "TRADE_ROUTE_RECALCULATE_FREQUENCY_DAYS", "120", "trade routes recalculated less often (45)"),
+    # 2026-11-27 "selalu mode percepatan maksimal ... ngelag": speed 5 is unbound (the frame waits for the simulation);
+    # speed 4 becomes a FAST but paced mode (0.05 s per in-game hour = 1.2 s/day, ~50 days/min; vanilla 0.1) so frames
+    # keep flowing whenever the simulation is ahead. Measured war cost: ~2.8 s/day (E_total_war), i.e. speed 4 ~ speed 5.
+    ("NGame", "GAME_SPEED_SECONDS", "{ 1.0, 0.3, 0.1, 0.05, 0.0 }", "game speeds 1-5 (vanilla 2.0, 0.5, 0.2, 0.1, 0.0)"),
     ("NAI", "EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS", "30", "AI equipment market logic less often (11)"),
     ("NAI", "RAIDS_CREATE_FREQUENCY_DAYS", "30", "AI raid planning less often (7)"),
 ]
@@ -363,7 +368,7 @@ def gen_raids():
             continue
         s = open(os.path.join(vdir, fn), encoding="utf-8-sig", errors="replace").read()
         new, k = re.subn(r"(\n\t\tai_will_do\s*=\s*\{)",
-                         r"\1\n\t\t\tmodifier = { factor = 0 tag = HAI }   # P29: hands-off host raids need a human launch click", s)
+                         r"\1\n\t\t\tmodifier = { factor = 0 OR = { tag = INS tag = HAI } }   # P29: hands-off host raids need a human launch click (host INS, ADR-025)", s)
         if k:
             open(os.path.join(odir, fn), "w", encoding="utf-8").write(HDR + new)
             n += k
@@ -381,7 +386,9 @@ def gen_defines():
          "-- Spectator host: -hands_off ignores -start_tag and hosts NGame.HANDS_OFF_START_TAG. Hosting INS was measured",
          "-- (V1 vs V2, 2026-11-22): the host is treated as a non-AI country - Indonesia planned no naval invasions",
          "-- (Australia 0.09 % vs 54.6 % surrender progress) and the game ran 2.2x slower (28.5 vs 63.1 days/min).",
-         "-- The vanilla host HAI is kept; the spectator panel shows Indonesia. (ADR-017)",
+         "-- USER DECISION 2026-11-22 (ADR-025): the host is INDONESIA everywhere (spectator and automated tests).",
+         "-- Mothership deployment (ADR-019) does not depend on the host's naval-invasion planning.",
+         "NDefines.NGame.HANDS_OFF_START_TAG = \"INS\"",
          "-- Real-scale armies: native AI division wish cap 500 -> 2000 (Indonesia additionally raises divisions through",
          "-- the Korps Mobilisasi Nasional, p29_mob_build_divisions)",
          "-- ENGINE BREAKTHROUGH (user 2026-11-22: 'semua engine tolong di breakthrough'; ADR-012). Every key is checked",
@@ -426,25 +433,19 @@ def gen_state_categories():
 
 
 def gen_on_actions():
-    """Nuclear stockpile above the engine cap of 999 is kept in p29_warhead_reserve and refills on every drop."""
+    """No nuclear weapons in this mod (user decision 2026-11-29: "Kita Hilangkan Kekuatan Nuklir dan ICBM Saja, Tidak
+    berguna di Mod Project ini"). Arsenals are no longer written (gen_countries.py); warheads bred by reactors or granted
+    by vanilla content are removed on startup and every month for every country - without warheads no nuclear raid can
+    be launched. (The old on_nuke_drop reserve refill is gone.)"""
+    purge = "if = { limit = { num_of_nukes > 0 } while_loop_effect = { limit = { num_of_nukes > 0 } add_nuclear_bombs = -1 } }"
     body = [
         "on_actions = {",
-        "\ton_nuke_drop = {",
-        "\t\teffect = {",
-        "\t\t\tif = {",
-        "\t\t\t\tlimit = { check_variable = { p29_warhead_reserve > 0 } }",
-        "\t\t\t\tadd_nuclear_bombs = 1",
-        "\t\t\t\tsubtract_from_variable = { p29_warhead_reserve = 1 }",
-        "\t\t\t}",
-        "\t\t\tsubtract_from_variable = { p29_warheads_total = 1 }",
-        "\t\t\tadd_to_variable = { global.p29_nukes_dropped = 1 }",
-        "\t\t\tadd_to_variable = { p29_nukes_fired = 1 }",
-        "\t\t}",
-        "\t}",
+        f"\ton_startup = {{ effect = {{ every_country = {{ {purge} }} }} }}",
+        f"\ton_monthly = {{ effect = {{ {purge} }} }}",
         "}",
     ]
     open(os.path.join(MOD, "common", "on_actions", "p29_realscale_on_actions.txt"), "w", encoding="utf-8").write(HDR + "\n".join(body) + "\n")
-    LOG.append("Q5 nuclear reserve refill on_nuke_drop (engine cap 999)")
+    LOG.append("Q5 nuclear weapons removed: startup + monthly purge of every country's warheads (user 2026-11-29)")
 
 
 def main():

@@ -30,9 +30,14 @@ CEIL_K = C["ceiling_persons"] // 1000
 PROG = [v // 1000 for k, v in sorted(C["reference_progression"].items())]       # war year 0..5
 TIER_TARGET_K = {0: PROG[0], 1: PROG[1], 2: PROG[2], 3: (PROG[3] + PROG[4]) // 2, 4: PROG[5], 5: CEIL_K}
 TRAIN_K = C["training"]["monthly_training_capacity_persons"] // 1000
+# maximum progression (tier 5): start + max annual growth per war year, never above the ceiling (USER 2026-11-27)
+_G = C["training"].get("max_annual_growth_persons", 20000000) // 1000
+PROG_MAX = [min(CEIL_K, PROG[0] + _G * y) for y in range(len(PROG))]
+CONS_MIN = C["training"].get("conscription_min", 0)
 DEMOB = C["training"]["demobilisation_rate_per_month"]
 _SAI = yaml.safe_load(open(os.path.join(SCENARIOS, "strategic_ai.yaml"), encoding="utf-8"))
 DOCTRINE_P = int((_SAI.get("doctrine") or {}).get("total_war_pressure", 0)) or 101   # 101 = never reached (doctrine off)
+_FB = yaml.safe_load(open(os.path.join(SCENARIOS, "campaign.yaml"), encoding="utf-8")).get("forward_bases") or {}
 
 
 def spawn_provinces():
@@ -92,8 +97,11 @@ def division_builder():
          "\t\t\tfor_loop_effect = {", "\t\t\t\tend = p29_new",
          # campaign phase >= 2 (home secure): raise the division abroad (occupied state or beachhead) - gen_campaign.py;
          # the home islands only when there is no foreign target (user 2026-11-22: divisions were piling up at home)
-         "\t\t\t\tset_temp_variable = { p29_sp_ok = 0 }",
-         "\t\t\t\tif = { limit = { check_variable = { p29_cmp_phase > 1 } } p29_cmp_spawn_corps = yes }",
+         "\t\t\t\tset_temp_variable = { p29_sp_ok = 0 }"] + (
+        # Pangkalan Depan (campaign.yaml forward_bases): part of the new divisions is raised at a forward base in
+        # Africa / the Levant held by Indonesia - the large troop bases requested by the user (2026-11-22)
+        [f"\t\t\t\trandom = {{ chance = {int(round(100 * _FB['spawn_share']))} p29_cmp_spawn_base = yes }}"] if _FB.get("enabled") else []) + [
+         "\t\t\t\tif = { limit = { check_variable = { p29_sp_ok = 0 } check_variable = { p29_cmp_phase > 1 } } p29_cmp_spawn_corps = yes }",
          "\t\t\t\tif = { limit = { check_variable = { p29_sp_ok = 0 } }",
          "\t\t\t\trandom_list = {"]
     for i, p in enumerate(provs):
@@ -170,10 +178,17 @@ def effects():
         # tier 5 = national ceiling, a variable: Neo Nusantara members add their population (gen_neo_nusantara.py)
         tgt = "p29_mob_ceiling_k" if k == 5 else TIER_TARGET_K[k]
         L.append(f"\tif = {{ limit = {{ check_variable = {{ p29_mob_tier = {k} }} }} set_temp_variable = {{ p29_target = {tgt} }} }}")
-    L.append(f"\tset_temp_variable = {{ p29_cap = {CEIL_K} }}")
-    for y, cap in enumerate(PROG):
-        L.append(f"\tif = {{ limit = {{ check_variable = {{ p29_mob_war_months < {12 * (y + 1)} }} check_variable = {{ p29_mob_war_months > {12 * y - 1} }} }} set_temp_variable = {{ p29_cap = {cap} }} }}")
-    L += ["\tif = { limit = { check_variable = { p29_mob_tier < 5 } check_variable = { p29_target > p29_cap } } set_temp_variable = { p29_target = p29_cap } }",
+    # USER 2026-11-27: "+10-20 Juta Tentara Aktif setiap Tahun" holds at EVERY tier (R2: tier 5 bypassed the yearly cap
+    # and mobilisation grew ~2.6 M/month): tiers 0-4 follow the midpoint progression, tier 5 the maximum (+20 M/yr)
+    # linear per war month: start + rate x (war months + 1); midpoint rate for tiers 0-4, maximum rate at tier 5
+    rate_mid = (PROG[1] - PROG[0]) / 12
+    rate_max = _G / 12
+    L += ["\tset_temp_variable = { p29_cap = p29_mob_war_months }", "\tadd_to_temp_variable = { p29_cap = 1 }",
+          f"\tif = {{ limit = {{ check_variable = {{ p29_mob_tier = 5 }} }} multiply_temp_variable = {{ p29_cap = {rate_max:.3f} }} }} "
+          f"else = {{ multiply_temp_variable = {{ p29_cap = {rate_mid:.3f} }} }}",
+          f"\tadd_to_temp_variable = {{ p29_cap = {PROG[0]} }}",
+          "\tif = { limit = { check_variable = { p29_cap > p29_mob_ceiling_k } } set_temp_variable = { p29_cap = p29_mob_ceiling_k } }"]
+    L += ["\tif = { limit = { check_variable = { p29_target > p29_cap } } set_temp_variable = { p29_target = p29_cap } }",
           "\tif = { limit = { check_variable = { p29_target > p29_mob_ceiling_k } } set_temp_variable = { p29_target = p29_mob_ceiling_k } }",
           "\tset_variable = { p29_mob_target_k = p29_target }",
           "\t# ---- 4. controller on the conscription modifier: mobilised (deployed + pool) tracks the target, damped x0.5",
@@ -190,8 +205,9 @@ def effects():
           "\tadd_to_variable = { p29_mob_conscription = p29_delta }",
           "\tset_temp_variable = { p29_cmax = p29_mob_ceiling_k }",
           "\tdivide_temp_variable = { p29_cmax = p29_pop_k }",
-          "\t# never below 0: peacetime keeps the law-based pool (canon reserve); demobilisation only removes wartime additions",
-          "\tif = { limit = { check_variable = { p29_mob_conscription < 0 } } set_variable = { p29_mob_conscription = 0 } }",
+          # 2026-11-27: may go negative (down to training.conscription_min) to absorb law-driven pool growth beyond the
+          # canon rate (R2: +2.6 M/month); the engine never lets the pool drop below zero
+          f"\tif = {{ limit = {{ check_variable = {{ p29_mob_conscription < {CONS_MIN} }} }} set_variable = {{ p29_mob_conscription = {CONS_MIN} }} }}",
           "\tif = { limit = { check_variable = { p29_mob_conscription > p29_cmax } } set_variable = { p29_mob_conscription = p29_cmax } }",
           "\t# ---- 5. register (engine-derived, thousands)",
           "\tset_variable = { p29_reg_deployed_k = deployed_total_manpower_k }",
@@ -206,7 +222,8 @@ def effects():
           "\tset_variable = { p29_mob_quality = p29_share }", "\tmultiply_variable = { p29_mob_quality = -0.25 }",
           "\tset_variable = { p29_mob_consumer = p29_share }", "\tmultiply_variable = { p29_mob_consumer = 0.15 }",
           "\tset_variable = { p29_mob_stability = p29_share }", "\tmultiply_variable = { p29_mob_stability = -0.15 }",
-          "\tset_variable = { p29_mob_training = p29_share }", "\tmultiply_variable = { p29_mob_training = 0.30 }",
+          "\tset_variable = { p29_mob_training = p29_share }",
+          f"\tmultiply_variable = {{ p29_mob_training = {C['training'].get('training_time_army_factor_at_full_mobilisation', 0.30)} }}",
           "\tlog = \"P29_MOB [GetDateText] tier=[?p29_mob_tier] pressure=[?p29_mob_pressure] enemies=[?p29_mob_enemies] war_m=[?p29_mob_war_months] "
           "target_k=[?p29_mob_target_k] avail_max_k=[?max_available_manpower_k] mobilised_k=[?p29_reg_mobilised_k] deployed_k=[?p29_reg_deployed_k] "
           "cons=[?p29_mob_conscription] cas_m_k=[?p29_cas_month_k] ammo_m=[?p29_ammo_small_m] art_k=[?p29_ammo_art_k]\"",
@@ -249,11 +266,11 @@ def effects():
 
 def modifiers():
     return HDR + "\n".join([
-        "p29_mobilisasi_nasional = {", "\ticon = GFX_idea_generic_army_support",
+        "p29_mobilisasi_nasional = {", "\ticon = GFX_idea_extensive_conscription",   # QA: GFX_idea_generic_army_support does not exist
         "\tconscription = p29_mob_conscription", "\tarmy_org_factor = p29_mob_quality",
         "\tconsumer_goods_factor = p29_mob_consumer", "\tstability_factor = p29_mob_stability",
         "\ttraining_time_army_factor = p29_mob_training", "}", "",
-        "p29_krisis_logistik = {", "\ticon = GFX_idea_generic_supply_shortage",
+        "p29_krisis_logistik = {", "\ticon = GFX_idea_generic_army_problems",   # QA: GFX_idea_generic_supply_shortage does not exist
         "\tarmy_attack_factor = -0.30", "\tarmy_defence_factor = -0.15", "\tland_reinforce_rate = -0.02", "}", ""])
 
 

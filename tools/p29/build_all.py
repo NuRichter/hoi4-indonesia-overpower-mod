@@ -6,6 +6,7 @@ Usage: tools/.venv/Scripts/python.exe tools/p29/build_all.py [--data]
 Steps run with the interpreter of this venv; legacy scripts run from tools/ as before. Stops on first failure.
 """
 import os
+import re
 import subprocess
 import sys
 import time
@@ -30,7 +31,7 @@ STEPS = [
     ("p29/gen_endings.py", "alternate ending engine (36 archetypes)"),
     ("p29/gen_strategic_ai.py", "strategic AI: personalities, retaliation, expansion, world balance"),
     ("p29/gen_theatres.py", "multi-front theatre statistics"),
-    ("p29/gen_stats_gui.py", "strategic statistics panel (scripted GUI)"),
+    ("p29/gen_rankings.py", "Papan Peringkat Dunia: interactive top-7 Power / Casualties boards (replaces the old statistics panel)"),
     ("build_focus.py", "focus trees"),
     ("build_story.py", "events/story"),
     ("neutralize_vanilla_events.py", "vanilla event guards"),
@@ -39,17 +40,34 @@ STEPS = [
     ("p29/catalogue/generate.py", "Garuda equipment catalogue Layer A (Addendum 04)"),
     ("p29/catalogue/validate.py", "catalogue validation N01-T01 + integrity"),
     ("p29/gen_campaign.py", "Rencana Kampanye: staged theatres, mothership landings, phase AI strategies"),
+    ("p29/gen_earth_federation.py", "Aneksasi Total Bumi -> Federasi Bumi (permanent), Harapan Terakhir Umat Manusia"),
+    ("p29/gen_perf_defines.py", "late-game performance defines (AI re-planning intervals, vanilla-validated)"),
+    ("p29/gen_annexation.py", "Kampanye Aneksasi Penuh: Africa, Americas, Oceania, Pacific / Indian Ocean + Mediterranean islands, mop-up"),
     ("p29/gen_tension.py", "Operasi Ketegasan: tension ladder, AI war decision, world reaction"),
+    ("p29/gen_drama_news.py", "dramatic news events for the viewer"),
+    ("p29/gen_catalogue_runtime.py", "catalogue Layer B runtime slice (variants, INS equipment names)"),
     ("p29/gen_pact.py", "Pakta Pertahanan Nusantara: offers, integration ladder"),
     ("p29/gen_neo_nusantara.py", "Penyatuan Neo Nusantara (MAL, BRN, PHI, TML, PNG)"),
+    ("p29/gen_us_mobilisation.py", "US wartime mobilisation (milder than Indonesia)"),
+    ("p29/gen_war_production.py", "Produksi Masa Perang: monthly wartime growth (indonesia_2029.yaml war_growth_monthly)"),
+    ("p29/gen_naval_posture.py", "world naval posture 2029: NATO Pacific/Indian Ocean, Indonesian fleets and covert submarines"),
+    ("p29/gen_ins_naval_ai.py", "Indonesian goal-based naval AI (ai_navy goals, task forces destroyers can fill, fleets)"),
+    ("p29/gen_pp_governor.py", "political power governor for Indonesia (bounded daily gain)"),
+    ("p29/gen_resupply.py", "Operasi Resupply Agresif + Armada Siaga (supply, convoys, floating harbors, fleet AI)"),
+    ("p29/gen_loss_ledger.py", "war losses ledger: casualties + equipment lost per category (stats panel)"),
+    ("p29/gen_combat_supremacy.py", "Doktrin Supremasi Garuda: land 85 % / naval 98 % / air 95 % targets + combat measurement"),
+    ("p29/gen_country_names.py", "modern official country names (factbook long names) for every mapped tag"),
     ("p29/gen_ui_modern.py", "modern loading screens / bookmark pictures (public-domain photos)"),
+    ("p29/gen_portrait_pools.py", "generic general / division-commander portrait pools (vanilla SE-Asian art)"),
     ("p29/gen_world_commanders.py", "modern commanders with licensed photos (ADR-009)"),
+    ("p29/president.py", "president portrait (your photo from president/, the silhouette otherwise)"),
     ("p29/gen_parties.py", "modern party names (Wikidata ruling parties, PTRI)"),
     ("p29/gen_map_modern.py", "modern map: new tags, flags, building positions, modern state/city names"),
     ("p29/gen_modern_tech.py", "modern technology layer (years +80, modern names)"),
     ("p29/gen_engine_rules.py", "real-scale engine rules (units, prices, resources, buildings, defines)"),
     ("p29/border_audit.py", "border audit vs modern geography (reviewed exceptions)"),
     ("p29/check_refs.py", "reference check: faction templates defined"),
+    ("p29/qa_deep.py", "deep QA: braces, effects, events, GFX, ideas, opinion modifiers, localisation, tools"),
     ("validate_mod.py", "legacy static validator"),
     ("p29/audit.py", "static audit"),
 ]
@@ -60,8 +78,11 @@ def run(steps):
         t = time.time()
         r = subprocess.run([PY, script], cwd=TOOLS, capture_output=True, text=True)
         tail = (r.stdout.strip().splitlines() or [""])[-1][:140]
-        print(f"[{'OK' if r.returncode == 0 else 'FAIL'}] {script:32s} {time.time() - t:5.1f}s  {what} | {tail}")
-        if r.returncode != 0:
+        # validate_mod.py exits 0 even with problems (QA4: a missing idea icon passed as [OK]): its count decides
+        m = re.search(r"TOTAL PROBLEMS:\s*(\d+)", r.stdout)
+        failed = r.returncode != 0 or (m is not None and int(m.group(1)) > 0)
+        print(f"[{'FAIL' if failed else 'OK'}] {script:32s} {time.time() - t:5.1f}s  {what} | {tail}")
+        if failed:
             print(r.stdout[-3000:], r.stderr[-3000:])
             sys.exit(1)
 

@@ -4,7 +4,7 @@ import os, sys, json, re
 sys.path.insert(0, os.path.dirname(__file__))
 import pdx
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 
 # ---- technologies ----

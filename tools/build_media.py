@@ -18,7 +18,8 @@ FALLBACK = {"carrier": "destroyers", "destroyer": "destroyers", "submarine": "de
             "protest": "gathering_protest", "parliament_id": "generic_parliament", "ruins": "generic_ruins",
             "parade": "soldiers_parade", "jungle_soldiers": "soldiers_marching", "artillery": "soldiers_marching",
             "jakarta": "generic_parliament"}
-VANILLA = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV\gfx\event_pictures"
+from p29.paths import GAME
+VANILLA = os.path.join(GAME, "gfx", "event_pictures")
 
 
 def frame(img, size, sepia=False):
@@ -54,7 +55,7 @@ def main():
         lines.append(f'\tspriteType = {{ name = "GFX_news_event_p29_{k}" texturefile = "{news}" }}')
     lines.append("}")
     open(os.path.join(MOD, "interface", "p29_eventpictures.gfx"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    with open(os.path.join(ROOT, "docs", "credits", "CREDITS_MEDIA.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "docs", "credits", "media.md"), "w", encoding="utf-8") as f:
         f.write("# Kredit media (Wikimedia Commons, Public Domain / CC0)\n\n| key | file | license | author | page |\n|---|---|---|---|---|\n")
         f.write("\n".join(credits) + "\n")
     print("pictures from photos:", len(credits), "of", len(KEYS))

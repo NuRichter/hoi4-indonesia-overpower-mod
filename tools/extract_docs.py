@@ -1,7 +1,8 @@
 """Extract valid effect/trigger/modifier names from the game's bundled v1.20 documentation."""
 import re, json, os, sys
 
-D = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV\documentation"
+from p29.paths import GAME
+D = os.path.join(GAME, "documentation")
 REF = os.path.join(os.path.dirname(__file__), "..", "data", "engine")
 out = {}
 for kind, f in [("modifiers", "modifiers_documentation.md"), ("effects", "effects_documentation.md"),

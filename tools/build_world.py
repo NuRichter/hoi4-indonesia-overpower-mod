@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import pdx
 from world_data import OWN, EXTRA_CORES, COUNTRIES, DEAD_TAGS, CAPITALS
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
 REF = os.path.join(ROOT, "data", "engine")
@@ -177,7 +177,7 @@ for tag, sids in owned.items():
     if tag in TG26:   # real-scale targets (rules F1-F3, observed population)
         pop_m = (tgv(tag, "population") or pop_m * 1e6) / 1e6
         civ, mil, dock = tgv(tag, "civ_factories"), tgv(tag, "mil_factories"), tgv(tag, "dockyards")
-        if tag == "INS":   # 2026 Indonesia + Arya's private industrial base (scenario): keep legacy floor
+        if tag == "INS":   # 2026 Indonesia + the president's private industrial base (scenario): keep legacy floor
             civ, mil, dock = max(civ, 60), max(mil, 14), max(dock, 8)
     total_vanilla = sum(max(states[i]["manpower"], 1000) for i in sids)
     target = int(pop_m * 1_000_000)
@@ -361,11 +361,11 @@ def apply_military_infrastructure():
         st = cap if cap in coastal else max(coastal, key=lambda i: states[i]["new_manpower"])
         prov = next(p for p in states[st]["provinces"] if p in coastal_prov)
         states[st]["prov_buildings"][prov]["naval_base"] = 5
-    # Indonesia 2026: TNI-AL main bases + Arya's East Kalimantan coastal base
+    # Indonesia 2026: TNI-AL main bases + the president's East Kalimantan coastal base
     states[1051]["prov_buildings"][13403]["naval_base"] = 10   # Surabaya (Koarmada II)
     states[1058]["prov_buildings"][7381]["naval_base"] = 8     # Jakarta (Koarmada I)
     ek = next(p for p in states[1055]["provinces"] if p in coastal_prov)
-    states[1055]["prov_buildings"][ek]["naval_base"] = 10      # Pangkalan Pesisir Kaltim (Pasukan Arya)
+    states[1055]["prov_buildings"][ek]["naval_base"] = 10      # Pangkalan Pesisir Kaltim (Pasukan Presiden)
     states[1055]["president_naval_province"] = ek
     for sid in (1022, 1055):
         states[sid]["force_airbase"] = 10

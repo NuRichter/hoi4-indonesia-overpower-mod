@@ -22,10 +22,10 @@ from p29.fetch_leaders_wikidata import commons_meta, get, OK  # noqa: E402
 
 OUT = os.path.join(ASSETS, "source", "commander_portraits", "modern")
 ROSTER = os.path.join(DATA, "commanders", "modern_roster.json")
-PER_TAG = {"INS": 40}
+PER_TAG = {"INS": 150}   # 2026-11-27 "foto jenderal ... agar variatif" (was 40)
 MAJORS = {"USA", "PRC", "SOV", "RAJ", "JAP", "ENG", "FRA", "GER", "KOR", "TUR", "PAK", "ITA", "ISR", "PER", "AST", "BRA",
           "SAU", "EGY", "UKR", "PRK", "VIN", "PHI", "SIA", "MAL"}
-N_MAJOR, N_OTHER = 10, 4
+N_MAJOR, N_OTHER = 25, 8   # 2026-11-27 more variety (was 10, 4)
 SPARQL = """
 SELECT ?iso ?p ?pLabel ?img ?birth ?desc (COUNT(DISTINCT ?sl) AS ?links)
        (GROUP_CONCAT(DISTINCT ?rankL; separator="|") AS ?ranks) (GROUP_CONCAT(DISTINCT ?brL; separator="|") AS ?branches) WHERE {

@@ -65,7 +65,7 @@ def events():
               "\toption = {", f"\t\tname = p29_endx.{1000 + i}.a", "\t}", "}", ""]
     # Earth Federation chain
     chain = [
-        (201, "Proklamasi Federasi Bumi", "Dari Jakarta, Presiden Arya Wiratama membacakan Proklamasi Federasi Bumi di hadapan perwakilan lebih dari separuh umat manusia.", "space",
+        (201, "Proklamasi Federasi Bumi", "Dari Jakarta, Presiden $P29_PRESIDENT$ membacakan Proklamasi Federasi Bumi di hadapan perwakilan lebih dari separuh umat manusia.", "space",
          "set_cosmetic_tag = P29_EARTH_FED\ncountry_event = { id = p29_fed.202 days = 30 }"),
         (202, "Konstitusi Federal & Struktur Pemerintahan", "Majelis Federal, Dewan Teknokrat, dan Mahkamah Bumi dibentuk. Negara anggota mempertahankan otonomi internal; pertahanan, antariksa, dan mata uang menjadi urusan federal.", "un",
          "add_ideas = p29_fed_konstitusi\nevery_subject_country = { add_ideas = p29_end_anggota_federasi }\ncountry_event = { id = p29_fed.203 days = 30 }"),
@@ -189,17 +189,39 @@ def ideas():
 
 
 def flag():
+    # 2026-11-29 redesign ("Earth Federation"; original artwork, concept only from public references - a UN-style blue
+    # field and a globe; no copyrighted emblem is reproduced): deep space-blue field, Merah-Putih hoist band (origin in
+    # Nusantara), a globe with meridians and parallels, a ring of nine golden stars (the united continents and oceans).
+    import math
+    S = 8   # supersampling
     for sub, (w, h) in (("", (82, 52)), ("medium", (41, 26)), ("small", (10, 7))):
-        im = Image.new("RGBA", (w * 4, h * 4), (12, 32, 92, 255))
+        W, H = w * S, h * S
+        im = Image.new("RGBA", (W, H), (14, 42, 112, 255))
         d = ImageDraw.Draw(im)
-        W, H = w * 4, h * 4
-        d.rectangle([0, 0, W, H * 0.12], fill=(200, 16, 46))
-        d.rectangle([0, H * 0.88, W, H], fill=(255, 255, 255))
-        cx, cy, r = W / 2, H / 2, H * 0.28
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 255, 255), width=max(2, W // 80))
-        d.line([cx - r, cy, cx + r, cy], fill=(255, 255, 255), width=max(1, W // 120))
-        d.arc([cx - r * 0.45, cy - r, cx + r * 0.45, cy + r], 0, 360, fill=(255, 255, 255), width=max(1, W // 120))
-        d.ellipse([cx - r * 0.18, cy - r * 0.18, cx + r * 0.18, cy + r * 0.18], fill=(255, 215, 0))
+        hb = W * 0.12   # hoist band: red over white
+        d.rectangle([0, 0, hb, H / 2], fill=(206, 17, 38))
+        d.rectangle([0, H / 2, hb, H], fill=(255, 255, 255))
+        cx, cy = hb + (W - hb) / 2, H / 2
+        r = H * 0.25
+        lw = max(1, W // 110)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(30, 110, 205), outline=(255, 255, 255), width=lw * 2)
+        for k in (0.33, 0.66):   # meridians
+            d.ellipse([cx - r * k, cy - r, cx + r * k, cy + r], outline=(255, 255, 255), width=lw)
+        d.line([cx, cy - r, cx, cy + r], fill=(255, 255, 255), width=lw)
+        for dy in (-0.5, 0.0, 0.5):   # parallels
+            y = cy + r * dy
+            half = r * math.sqrt(max(0.0, 1 - dy * dy))
+            d.line([cx - half, y, cx + half, y], fill=(255, 255, 255), width=lw)
+        rr, sr = H * 0.39, H * 0.055   # ring of nine five-pointed stars
+        for i in range(9):
+            a = -math.pi / 2 + 2 * math.pi * i / 9
+            sx, sy = cx + rr * math.cos(a), cy + rr * math.sin(a)
+            pts = []
+            for j in range(10):
+                b = -math.pi / 2 + math.pi * j / 5
+                rad = sr if j % 2 == 0 else sr * 0.42
+                pts.append((sx + rad * math.cos(b), sy + rad * math.sin(b)))
+            d.polygon(pts, fill=(255, 200, 40))
         out = im.resize((w, h), Image.LANCZOS)
         dd = os.path.join(MOD, "gfx", "flags", sub)
         os.makedirs(dd, exist_ok=True)

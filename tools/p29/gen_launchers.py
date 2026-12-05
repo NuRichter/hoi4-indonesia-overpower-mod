@@ -1,5 +1,6 @@
-"""Writes the double-click launchers in the workspace root (keeps the two original BAT names, adds Total War and
-timelapse recording). All launchers call tools/p29/spectate.py with the isolated venv."""
+"""Writes the developer launchers in tools/launchers (Total War, timelapse recording and the plain spectator runs).
+All of them call tools/p29/spectate.py with the isolated venv. The two player launchers in the project root are
+written by hand."""
 import os
 import sys
 
@@ -8,8 +9,8 @@ from p29.paths import ROOT  # noqa: E402
 
 TEMPLATE = r"""@echo off
 rem Perang2029 - mode penonton AI ({title}). AI mengendalikan semua negara, termasuk Indonesia.
-rem Dokumentasi: README.md dan docs\development\BUILD_GUIDE.md
-cd /d "%~dp0tools"
+rem Dokumentasi: README.md dan docs\development\build-guide.md
+cd /d "%~dp0.."
 if not exist ".venv\Scripts\python.exe" (
   echo Lingkungan Python proyek belum ada. Jalankan sekali:
   echo   python -m venv tools\.venv
@@ -29,7 +30,7 @@ LAUNCHERS = {
 
 def main():
     for fn, (title, args) in LAUNCHERS.items():
-        with open(os.path.join(ROOT, fn), "w", encoding="ascii", newline="\r\n") as f:
+        with open(os.path.join(ROOT, "tools", "launchers", fn), "w", encoding="ascii", newline="\r\n") as f:
             f.write(TEMPLATE.format(title=title, args=args))
     print("launchers:", list(LAUNCHERS))
 

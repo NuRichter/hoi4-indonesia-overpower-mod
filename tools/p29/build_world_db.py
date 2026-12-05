@@ -147,7 +147,7 @@ def main():
                    quantities={f: pick(by.get(iso, {}), f) for f in FIELD_SOURCES})
         records.append(rec)
     os.makedirs(NORMALIZED, exist_ok=True)
-    json.dump(dict(layer="observed", description="Real-world baseline; see docs/data-dictionary/WORLD_DATA_SCHEMA.md",
+    json.dump(dict(layer="observed", description="Real-world baseline; see docs/data-dictionary/world-data-schema.md",
                    countries=records), open(os.path.join(NORMALIZED, "world_observed.json"), "w", encoding="utf-8"),
               indent=1, ensure_ascii=False)
     fields = list(FIELD_SOURCES)

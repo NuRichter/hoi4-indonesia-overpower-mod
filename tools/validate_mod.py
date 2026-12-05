@@ -3,7 +3,7 @@ import os, re, sys, json, collections
 sys.path.insert(0, os.path.dirname(__file__))
 import pdx
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
+from p29.paths import GAME as G
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MOD = os.path.join(ROOT, "Perang2029")
 DOCS = json.load(open(os.path.join(ROOT, "data", "engine", "script_docs.json")))
@@ -19,7 +19,7 @@ def files(base, exts):
 
 
 # ---------------- braces ----------------
-VANILLA_COPIES = set(os.listdir(r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV\events"))
+VANILLA_COPIES = set(os.listdir(os.path.join(G, "events")))
 for p in files(MOD, (".txt", ".gfx", ".mod")):
     if os.path.basename(p) in VANILLA_COPIES and os.sep + "events" + os.sep in p:
         continue

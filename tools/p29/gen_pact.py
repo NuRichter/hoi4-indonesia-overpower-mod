@@ -61,6 +61,7 @@ def main():
           f"\t\t\trandom = {{ chance = {R['monthly_chance']} set_country_flag = {{ flag = p29_pact_republic_asked days = 365 }} country_event = {{ id = p29_pact.3 days = 2 }} }}",
           "\t\t}", "\t}", "}", "",
           "p29_pact_join_republic = {   # Indonesia scope, FROM = joining country",
+          "\tFROM = { p29_news_republik = yes }",
           "\tFROM = { every_owned_state = { add_core_of = ROOT } }"]
     for tag, p in sorted(pop.items()):
         if tag == "INS":
@@ -94,7 +95,8 @@ def main():
                 "Jakarta menawarkan keanggotaan Pakta Pertahanan Nusantara: perlindungan penuh dari kekuatan militer Indonesia. Indonesia menganggap negara yang menolak bekerja sama sebagai calon lawan.",
                 "Bergabung dengan Pakta Pertahanan Nusantara.", "Menolak: kami tetap berdiri sendiri.",
                 acc, f"base = {A['refuse_base']}",
-                ["INS = { add_to_faction = ROOT }", "set_country_flag = p29_pact_member", "set_variable = { p29_tension = 0 }",
+                # R8 2026-11-27: the invited country can be annexed (Neo Nusantara) before it answers -> guard
+                ["if = { limit = { exists = yes NOT = { is_in_faction_with = INS } NOT = { has_war_with = INS } } INS = { add_to_faction = ROOT } }", "p29_news_pakta = yes", "set_country_flag = p29_pact_member", "set_variable = { p29_tension = 0 }",
                  "clr_country_flag = p29_tension_high", "clr_country_flag = p29_tension_crisis", "set_variable = { p29_pact_months = 0 }",
                  "log = \"P29_PACT [GetDateText] [ROOT.GetName] BERGABUNG dengan Pakta Pertahanan Nusantara\""],
                 [f"add_to_variable = {{ p29_tension = {D['refusal_tension']} }}", "clamp_variable = { var = p29_tension min = 0 max = 100 }",
@@ -105,7 +107,7 @@ def main():
                 "Menerima kemitraan strategis.", "Tetap sebagai anggota pakta biasa.",
                 f"base = {P['accept_base']} modifier = {{ factor = {P['opinion_above_50']} has_opinion = {{ target = INS value > 50 }} }} modifier = {{ factor = {P['major']} is_major = yes }}",
                 f"base = {P['refuse_base']}",
-                ["INS = { puppet = ROOT }", "set_variable = { p29_subject_months = 0 }",
+                ["INS = { puppet = ROOT }", "p29_news_protektorat = yes", "set_variable = { p29_subject_months = 0 }",
                  "log = \"P29_PACT [GetDateText] [ROOT.GetName] menjadi MITRA STRATEGIS (protektorat) Indonesia\""],
                 ["log = \"P29_PACT [GetDateText] [ROOT.GetName] menolak kemitraan strategis\""])
     ev += event("p29_pact.3", "Bergabung dengan Republik Indonesia",

@@ -2,10 +2,10 @@
 (assets/source/leaders/wikidata/manifest.json). Replaces tools/build_leaders.py (13 hand-searched leaders).
 
 * only portraits with verification_status == verified are used; others keep the generic portrait
-* Indonesia is excluded (scenario character Arya Wiratama, built by build_indonesia.py)
+* Indonesia is excluded (the scenario president: build_indonesia.py, name and face from tools/p29/president.py)
 * leaders whose term ends before 1 Jan 2029 are retired in the 2029 block (USA: Jan 2029 inauguration; FRA: 2027)
 Outputs: common/characters/p29_world_leaders.txt, interface/p29_leaders.gfx, gfx/leaders/P29/*.dds,
-         localisation/english/p29_leaders_l_english.yml, docs/credits/CREDITS_LEADERS.md; patches country histories.
+         localisation/english/p29_leaders_l_english.yml, docs/credits/leaders.md; patches country histories.
 """
 import json
 import os
@@ -79,7 +79,7 @@ def main():
     open(os.path.join(MOD, "interface", "p29_leaders.gfx"), "w", encoding="utf-8").write(HDR + "\n".join(gfx) + "\n")
     open(os.path.join(MOD, "common", "characters", "p29_world_leaders.txt"), "w", encoding="utf-8").write(HDR + "\n".join(chars) + "\n")
     open(os.path.join(MOD, "localisation", "english", "p29_leaders_l_english.yml"), "w", encoding="utf-8").write("\n".join(loc) + "\n")
-    open(os.path.join(ROOT, "docs", "credits", "CREDITS_LEADERS.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
+    open(os.path.join(ROOT, "docs", "credits", "leaders.md"), "w", encoding="utf-8").write("\n".join(credits) + "\n")
     print("leaders with verified portraits:", patched)
 
 

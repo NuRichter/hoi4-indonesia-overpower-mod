@@ -13,9 +13,9 @@ CENT = geo.centroids()
 USE_SEA_LOCATIONS = True
 
 # ---------------------------------------------------------------- designs
-N26 = {"FFG": "Kelas Martadinata", "FS": "Kelas Diponegoro", "SS": "Kelas Nagapasa", "OTONOM": "Kapal Perang Otonom Arya",
+N26 = {"FFG": "Kelas Martadinata", "FS": "Kelas Diponegoro", "SS": "Kelas Nagapasa", "OTONOM": "Kapal Perang Otonom Garuda",
        "FIGHTER_A": "F-16 Viper", "FIGHTER_B": "Rafale F4", "FIGHTER_C": "Su-30 Flanker", "LHA": "Kelas Garibaldi (eks-Italia)", "CAS": "Super Tucano", "PATROL": "CN-235 Patroli",
-       "MBT": "Harimau MT", "MBT_PRESIDEN": "Harimau Hitam (Pasukan Arya)"}
+       "MBT": "Harimau MT", "MBT_PRESIDEN": "Harimau Hitam (Pasukan Presiden)"}
 N29 = {"DDG": "Kelas Merah Putih", "FFG": "Kelas Martadinata-II", "FS": "Kelas Bung Tomo-II", "SS": "Kelas Nagapasa-II",
        "CV": "Kelas Garuda Jaya", "LHA": "Kelas Bhumi Pertiwi", "DRONE_CV": "Kelas Rajawali (Kapal Induk Drone)",
        "MOTHER": "Kelas Nusantara (Mothership)", "G3": "Garuda G-3", "G4": "Garuda G-4", "G5": "Garuda G-5 Siluman",
@@ -130,7 +130,7 @@ def land_2026():
         template("Divisi Teritorial (Kodam)", [("infantry", 6), ("artillery_brigade", 1)], ["engineer", "recon", "artillery", "logistics_company"]),
         template("Divisi Infanteri Kostrad", [("motorized", 6), ("mot_artillery_brigade", 1)], ["engineer", "mot_recon", "logistics_company", "anti_air", "signal_company"]),
         template("Pasukan Marinir", [("marine", 6), ("artillery_brigade", 1)], ["engineer", "recon", "logistics_company"]),
-        template("Divisi Garuda Nusantara (Pasukan Arya)", [("mechanized", 6), ("modern_armor", 2), ("mot_rocket_artillery_brigade", 2)],
+        template("Divisi Garuda Nusantara (Pasukan Presiden)", [("mechanized", 6), ("modern_armor", 2), ("mot_rocket_artillery_brigade", 2)],
                  ["p29_drone_company", "helicopter_recon", "engineer", "signal_company", "logistics_company", "anti_air"]),
     ]
     U = ["units = {"]
@@ -141,9 +141,9 @@ def land_2026():
         U.append(division(f"Divisi {i+1} Kostrad", loc, "Divisi Infanteri Kostrad", 0.5, 0.9))
     for i, loc in enumerate([LP[1051][0], LP[1058][0]]):
         U.append(division(f"Pasmar {i+1}", loc, "Pasukan Marinir", 0.5, 0.9))
-    # Pasukan Arya: 40.000 prajurit, markas bawah tanah Kalimantan Tengah (1022) + pesisir Kaltim (1055)
+    # Pasukan Presiden: 40.000 prajurit, markas bawah tanah Kalimantan Tengah (1022) + pesisir Kaltim (1055)
     for i, loc in enumerate([LP[1022][0], LP[1022][1 % len(LP[1022])], LP[1055][0]]):
-        U.append(division(f"Divisi Garuda Nusantara {i+1}", loc, "Divisi Garuda Nusantara (Pasukan Arya)", 0.8, 1.0, N26["MBT_PRESIDEN"]))
+        U.append(division(f"Divisi Garuda Nusantara {i+1}", loc, "Divisi Garuda Nusantara (Pasukan Presiden)", 0.8, 1.0, N26["MBT_PRESIDEN"]))
     U.append("}")
     return "\n".join(T) + "\n" + "\n".join(U) + "\n"
 
@@ -159,6 +159,17 @@ def land_2029():
                  ["p29_drone_company", "engineer", "logistics_company", "signal_company"]),
         template("Divisi Lintas Udara", [("paratrooper", 6)], ["p29_drone_company", "engineer", "recon", "helicopter_transport"]),
         template("Divisi Kostrad Pegunungan", [("mountaineers", 6), ("artillery_brigade", 1)],
+                 ["p29_drone_company", "engineer", "recon", "logistics_company", "helicopter_transport"]),
+        # KORPS (2026-11-27, user: "ngelag ketika mobilisasi dunia sudah kompleks"): double-size formations for the
+        # wartime builders (mobilisation, mothership landings, forward bases). Same soldiers, half the units the engine
+        # simulates every hour (E_total_war: ~3 s per in-game day at ~2,000 Indonesian divisions).
+        template("Korps Infanteri Mekanis", [("mechanized", 12), ("mot_artillery_brigade", 4)],
+                 ["p29_drone_company", "helicopter_recon", "engineer", "logistics_company", "signal_company", "anti_air"]),
+        template("Korps Marinir", [("amphibious_mechanized", 12), ("mot_artillery_brigade", 2)],
+                 ["p29_drone_company", "engineer", "logistics_company", "signal_company"]),
+        template("Korps Lapis Baja Nusantara", [("modern_armor", 8), ("mechanized", 8), ("mot_rocket_artillery_brigade", 2)],
+                 ["p29_drone_company", "engineer", "maintenance_company", "logistics_company", "signal_company", "anti_air"]),
+        template("Korps Kostrad Pegunungan", [("mountaineers", 12), ("artillery_brigade", 2)],
                  ["p29_drone_company", "engineer", "recon", "logistics_company", "helicopter_transport"]),
     ]
     plan = [("Divisi Lapis Baja Nusantara", "Divisi Lapis Baja", 40), ("Divisi Infanteri Mekanis", "Divisi Mekanis", 80),
@@ -212,8 +223,8 @@ def naval_2026():
     lha = [ship_line("KRI Garibaldi", "LHA", N26)]
     fleet("Komando Armada I", jkt, [("Gugus Tempur Laut Koarmada I", jkt, lha + ffg[:5] + fs[:13]), ("Satuan Kapal Selam Koarmada I", jkt, ss[:2])])
     fleet("Komando Armada II", sby, [("Gugus Tempur Laut Koarmada II", sby, ffg[5:] + fs[13:]), ("Satuan Kapal Selam Koarmada II", sby, ss[2:])])
-    oto = [ship_line(f"KPO Arya-{i+1:03d}", "OTONOM", N26) for i in range(100)]
-    fleet("Armada Otonom Arya", ek, [("Gugus Otonom Alpha", ek, oto[:50]), ("Gugus Otonom Bravo", ek, oto[50:])])
+    oto = [ship_line(f"KPO Garuda-{i+1:03d}", "OTONOM", N26) for i in range(100)]
+    fleet("Armada Otonom Garuda", ek, [("Gugus Otonom Alpha", ek, oto[:50]), ("Gugus Otonom Bravo", ek, oto[50:])])
     L.append("}")
     return "\n".join(L) + "\n"
 
@@ -494,7 +505,7 @@ def stockpile_effect():
     L += add("anti_tank_equipment_3", 60_000)
     L += add("helicopter_equipment_1", 18_890)
     L += add("p29_drone_equipment_1", 790_000)
-    L += add("ballistic_missile_equipment_3", 131_000)
+    # ballistic_missile_equipment_3 131,000: removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM')
     L += add("guided_missile_equipment_3", 400_000)
     L += add("sam_missile_equipment_1", 669_000)
     L.append("\tif = { limit = { has_dlc = \"No Step Back\" }")

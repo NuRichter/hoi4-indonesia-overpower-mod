@@ -66,7 +66,31 @@ TEMPLATES = {
                               ["engineer", "mot_recon", "logistics_company", "anti_air", "signal_company"]),
     "Divisi Lapis Baja Modern": ([("modern_armor", 4), ("mechanized", 4), ("mot_artillery_brigade", 1)],
                                  ["engineer", "mot_recon", "logistics_company", "anti_air", "maintenance_company"]),
+    # 2026-11-27 (user: China / Russia "agresif meningkat jumlah tentaranya, seperti spam, 11:12 dengan Indonesia"): corps
+    # template (2x Divisi Mekanis Modern) for the wartime mobilisation of us_mobilization.yaml - same soldiers per unit as
+    # the Indonesian corps (24k), half the units. Written into the OOB of every country whose mobilisation uses it.
+    "Korps Mekanis Modern": ([("mechanized", 12), ("mot_artillery_brigade", 2), ("mot_rocket_artillery_brigade", 2)],
+                             ["engineer", "mot_recon", "logistics_company", "anti_air", "signal_company"]),
+    # 2026-11-28 TOTAL WAR (homeland invaded by Indonesia): the largest legal template (5 x 5 regiments)
+    "Korps Total Mekanis": ([("mechanized", 20), ("mot_artillery_brigade", 5)],
+                            ["engineer", "mot_recon", "logistics_company", "anti_air", "signal_company"]),
+    # 2026-11-28 user scenario: China / Russia / USA "spam manusia ... tameng manusia" - mass infantry corps (human waves),
+    # largest legal template, infantry equipment only (vs Indonesia's fully equipped, logistically complete forces)
+    "Korps Gelombang Manusia": ([("infantry", 20), ("artillery_brigade", 5)],
+                                ["engineer", "recon", "artillery", "logistics_company"]),
 }
+
+
+def mobilisation_templates():
+    """tag -> extra templates named by data/scenarios/us_mobilization.yaml (must be defined in the OOB for create_unit)"""
+    import yaml
+    from p29.paths import SCENARIOS
+    c = yaml.safe_load(open(os.path.join(SCENARIOS, "us_mobilization.yaml"), encoding="utf-8"))
+    return {t: sorted({n for blk in (x.get("divisions"), (x.get("homeland_surge") or {}).get("divisions")) if blk
+                       for _, n in blk["templates"] if n in TEMPLATES}) for t, x in c["countries"].items()}
+
+
+MOB_TEMPLATES = mobilisation_templates()
 EQMAP = {"infantry_equipment": "small_arms", "motorized_equipment": "trucks", "mechanized_equipment": "armored_vehicles",
          "artillery_equipment": "artillery", "rocket_artillery_equipment": "mlrs", "modern_tank_chassis": "tanks",
          "anti_air_equipment": "aa", "support_equipment": "support"}
@@ -141,6 +165,10 @@ def land_oob(tag, t, plan):
     L = [HDR]
     for k, n in plan.items():
         if n:
+            L.append(template_block(k))
+    # 2026-11-29 "Harapan Terakhir Umat Manusia" (earth_federation.yaml): every country can raise human-wave corps
+    for k in sorted(set(MOB_TEMPLATES.get(tag, [])) | {"Korps Gelombang Manusia"}):   # wartime templates (create_unit needs them)
+        if not plan.get(k):
             L.append(template_block(k))
     st_order = sorted(d["state_provs"].keys(), key=lambda s: -d["state_pop"][s])
     cap = str(d["capital"])
@@ -280,7 +308,7 @@ def country_file(tag, t26, t29, files26, files29, stock26, stock29):
         L.append("p29_special_projects_advanced = yes")
     if tag in BC.SUPERPOWER:
         L.append("p29_special_projects_superpower = yes")
-    nk = v(t26, "nuclear_warheads")
+    nk = 0   # nuclear arsenals removed by user decision 2026-11-29 ('Hilangkan Kekuatan Nuklir dan ICBM'); was v(t26, "nuclear_warheads")
     if nk:
         L += ["p29_special_projects_nuclear = yes", "set_technology = { thermonuclear_bombs = 1 isotope_separation_centrifugal = 1 popup = no }",
               # completing sp_nuclear_bomb already grants 1 bomb (measured in game 2026-11-22) -> add n-1
@@ -325,7 +353,7 @@ def country_file(tag, t26, t29, files26, files29, stock26, stock29):
         L.append(f"\tif = {{ limit = {{ has_dlc = \"Man the Guns\" }} set_naval_oob = \"P29_{tag}_2029_naval\" }}")
     if "air" in files29:
         L.append(f"\tif = {{ limit = {{ has_dlc = \"By Blood Alone\" }} set_air_oob = \"P29_{tag}_2029_air\" }}")
-    nk29 = v(t29, "nuclear_warheads")
+    nk29 = 0   # nuclear arsenals removed by user decision 2026-11-29; was v(t29, "nuclear_warheads")
     if nk29 > nk:
         add_now = max(0, min(nk29, 999) - min(nk, 999))
         if add_now:

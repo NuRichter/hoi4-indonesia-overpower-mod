@@ -5,7 +5,7 @@ For every state: owner in the built mod vs (a) majority modern country of its RE
 off, which is how Hokkaido was once given to Russia) and (b) the vanilla 1936 owner.
 Flags: RISKY (owner differs from vanilla and has no reliable geo support) and STALE (owner equals vanilla but
 reliable geo evidence names another country). Reviewed decisions live in data/scenarios/map_modern_fixes.yaml and
-tools/world_data.py; docs/architecture/BORDER_AUDIT.md records the review.
+tools/world_data.py; docs/architecture/border-audit.md records the review.
 Output: reports/validation/border_audit.csv
 """
 import collections

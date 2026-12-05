@@ -3,7 +3,8 @@ NOT = { has_global_flag = p29_modern_world }  (flag is set in INS history at gam
 Core mechanic event files are left untouched."""
 import os, re
 
-G = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV\events"
+from p29.paths import GAME
+G = os.path.join(GAME, "events")
 MOD = os.path.join(os.path.dirname(__file__), "..", "Perang2029", "events")
 KEEP = {"Generic.txt", "CapitulationEvents.txt", "ElectionEvents.txt", "NukeEvents.txt", "stability_events.txt",
         "WarJustification.txt", "Special_Project_Events.txt", "LaR_agent_events.txt", "LaR_espionage_operations.txt",

@@ -1,6 +1,6 @@
 """In-game test harness (Milestone I).
 
-Design (replaces the old in-place patching in tools/test_scenarios.py):
+Design (replaces the old in-place patching of the retired tools/test_scenarios.py):
   * The runtime mod (Perang2029/) is NEVER modified by tests.
   * Scenario selection and test hooks live in a separate overlay mod generated under build/test_overlay/
     that depends on the main mod, so its common/bookmarks/p29_bookmarks.txt overrides the main one.
@@ -44,6 +44,10 @@ class Case:
     out_dir: str = os.path.join(REPORTS, "simulation")
     extra_files: dict = dataclasses.field(default_factory=dict)   # overlay-only file overrides {relative path: content}
     backend: bool = False                # computing back-end tuning: HIGH priority, high-performance GPU, vsync off (ADR-015)
+    gfx_low: bool = False                # A/B only: MSAA, shadows and post-FX off for this run
+    vsync_on: bool = False               # A/B only: keep vsync (frame cap = monitor refresh) despite the backend profile
+    gfx_smooth: bool = False             # 2026-11-29 FPS A/B: CPU-side render cost off (3D unit models, water reflections,
+                                         # shadows, weather) - GPU-only effects stay on
 
 
 # ----------------------------------------------------------------------------------------------
@@ -71,6 +75,8 @@ PROBE = "".join(
 
 
 def write_overlay(case: Case):
+    from p29.install import register_mod
+    register_mod()  # a fresh clone works without a manual install step
     if os.path.exists(OVERLAY):
         shutil.rmtree(OVERLAY)
     os.makedirs(os.path.join(OVERLAY, "common", "bookmarks"))
@@ -99,12 +105,18 @@ def write_overlay(case: Case):
 
 
 def kill():
-    for p in psutil.process_iter(["name"]):
-        if (p.info["name"] or "").lower() in ("hoi4.exe", "crashreporter.exe"):
-            try:
-                p.kill()
-            except psutil.Error:
-                pass
+    """Kill HOI4 and WAIT until no instance remains: E2E 2026-11-22 lost a test because the next launch happened
+    while the previous instance was still shutting down (HOI4 allows one instance; the new one exited with code 0)."""
+    procs = [p for p in psutil.process_iter(["name"]) if (p.info["name"] or "").lower() in ("hoi4.exe", "crashreporter.exe")]
+    for p in procs:
+        try:
+            p.kill()
+        except psutil.Error:
+            pass
+    psutil.wait_procs(procs, timeout=60)
+    t0 = time.time()
+    while time.time() - t0 < 60 and any((p.info["name"] or "").lower() == "hoi4.exe" for p in psutil.process_iter(["name"])):
+        time.sleep(1)
     time.sleep(3)
 
 
@@ -142,15 +154,28 @@ def _classify_errors():
 
 
 SETTINGS = os.path.join(USER, "settings.txt")
+HANG_SECONDS = 300   # no new in-game hour in the log for 5 minutes = hang (normal runs log every few seconds)
 
 
-def backend_begin(vsync_off=True):
+def backend_begin(vsync_off=True, windowed=False, gfx_low=False, gfx_smooth=False):
     """OS-level back-end tuning for an automated session; returns the settings.txt backup (restored by backend_end).
     * vsync=no: the renderer no longer waits for the monitor refresh
     * Windows per-app GPU preference 'high performance' for hoi4.exe (HKCU; reversible in Settings > Display > Graphics)"""
     backup = open(SETTINGS, encoding="utf-8", errors="replace").read() if os.path.exists(SETTINGS) else None
-    if vsync_off and backup and "vsync=yes" in backup:
-        open(SETTINGS, "w", encoding="utf-8").write(backup.replace("vsync=yes", "vsync=no"))
+    if backup:
+        s = backup.replace("vsync=yes", "vsync=no") if vsync_off else backup
+        if windowed:   # automated runs must never take over the user's screen (pc_tune sets exclusive fullscreen)
+            s = re.sub(r"fullScreen=\w+", "fullScreen=no", s, count=1)
+            s = re.sub(r"borderless=\w+", "borderless=yes", s, count=1)
+        if gfx_smooth:   # 2026-11-29 FPS: CPU-side draw cost off; the GPU (idle at 2-9 %) keeps post-FX, bloom, MSAA
+            for k, v in (("draw_units", "no"), ("draw_water_reflections", "no"), ("shadows", "no"), ("draw_shadows", "no"),
+                         ("draw_weather_effects", "no"), ("draw_citysprawl", "no")):
+                s = re.sub(r"\b" + k + r"=\S+", f"{k}={v}", s, count=1)
+        if gfx_low:    # A/B: rendering cost off (MSAA, shadows, post-FX)
+            for k, v in (("multi_sampling", "0"), ("shadows", "no"), ("draw_shadows", "no"), ("draw_postfx", "no")):
+                s = re.sub(rf"\b{k}=\S+", f"{k}={v}", s, count=1)
+        if s != backup:
+            open(SETTINGS, "w", encoding="utf-8").write(s)
     try:
         import winreg
         k = winreg.CreateKey(winreg.HKEY_CURRENT_USER, r"Software\Microsoft\DirectX\UserGpuPreferences")
@@ -162,11 +187,35 @@ def backend_begin(vsync_off=True):
 
 
 def backend_boost(pid):
-    """HIGH priority class for the game process (the simulation thread wins over background tasks)."""
+    """CPU profile for the game process (2026-11-22, user: "paksa CPU, GPU, RAM berjalan untuk game ini"):
+    * HIGH priority class: the serial simulation thread wins over background tasks
+    * Windows power throttling (EcoQoS) OFF for the process - documented Win32 API SetProcessInformation /
+      ProcessPowerThrottling with ControlMask = EXECUTION_SPEED | IGNORE_TIMER_RESOLUTION and StateMask = 0, so Windows
+      never runs hoi4.exe on efficiency scheduling or ignores its timer-resolution requests (no memory patching).
+    Returns a short status string for the report."""
+    out = []
     try:
         psutil.Process(pid).nice(psutil.HIGH_PRIORITY_CLASS)
+        out.append("HIGH priority")
     except (psutil.Error, AttributeError):
         pass
+    try:
+        import ctypes
+        from ctypes import wintypes
+
+        class PPTS(ctypes.Structure):
+            _fields_ = [("Version", wintypes.ULONG), ("ControlMask", wintypes.ULONG), ("StateMask", wintypes.ULONG)]
+        k32 = ctypes.windll.kernel32
+        k32.OpenProcess.restype = wintypes.HANDLE
+        h = k32.OpenProcess(0x0200, False, pid)   # PROCESS_SET_INFORMATION
+        if h:
+            st = PPTS(1, 0x1 | 0x4, 0)            # PROCESS_POWER_THROTTLING_CURRENT_VERSION, EXECUTION_SPEED | IGNORE_TIMER_RESOLUTION
+            if k32.SetProcessInformation(h, 4, ctypes.byref(st), ctypes.sizeof(st)):   # 4 = ProcessPowerThrottling
+                out.append("power throttling off")
+            k32.CloseHandle(h)
+    except Exception:
+        pass
+    return ", ".join(out)
 
 
 def backend_end(backup):
@@ -248,7 +297,7 @@ def run_case(case: Case):
         except OSError:
             pass
     dlc_backup = open(DLC_LOAD, encoding="utf-8").read()
-    settings_backup = backend_begin() if case.backend else None
+    settings_backup = backend_begin(vsync_off=case.backend and not case.vsync_on, windowed=True, gfx_low=case.gfx_low, gfx_smooth=case.gfx_smooth)   # every test: windowed; backend profile adds vsync off
     _save_pending(dlc_backup, settings_backup)
     crashes_before = set(os.listdir(CRASHES)) if os.path.exists(CRASHES) else set()
     mods = list(case.mods)
@@ -271,6 +320,7 @@ def run_case(case: Case):
         if case.backend:
             backend_boost(proc.pid)
         first_date_wall = None
+        last_date, last_progress = None, time.time()
         while time.time() - t0 < case.timeout:
             time.sleep(5)
             if os.path.exists(CRASHES) and set(os.listdir(CRASHES)) - crashes_before:
@@ -292,12 +342,18 @@ def run_case(case: Case):
                 if (ds[-1][1] - ds[0][1]).days >= case.days:
                     result = "reached_target_date"
                     break
+                # hang watchdog (2026-11-22: T02 froze at 2029-03-27 04:00 with one core busy for 27 minutes)
+                if ds[-1][1] != last_date:
+                    last_date, last_progress = ds[-1][1], time.time()
+                elif time.time() - last_progress > HANG_SECONDS:
+                    result = f"HANG at {last_date} (no date progress for {HANG_SECONDS} s)"
+                    rep["hang_date"] = str(last_date)
+                    break
         rep["startup_to_first_date_s"] = round(first_date_wall or -1)
     finally:
         kill()
         open(DLC_LOAD, "w", encoding="utf-8").write(dlc_backup)
-        if case.backend:
-            backend_end(settings_backup)
+        backend_end(settings_backup)   # every case patched settings.txt (windowed), always restore
         if os.path.exists(RESTORE):
             os.remove(RESTORE)
     ds = _game_dates()
@@ -318,6 +374,7 @@ def run_case(case: Case):
     gl = os.path.join(LOGS, "game.log")
     lines = open(gl, encoding="utf-8", errors="replace").read().splitlines() if os.path.exists(gl) else []
     rep["p29_log"] = [l[:400] for l in lines if "P29_" in l][-400:]
+    rep["p29_combat"] = [l[:300] for l in lines if "P29_COMBAT" in l]   # full series (p29_log keeps only the last 400 lines)
     for f in ("error.log", "game.log", "setup.log"):
         src = os.path.join(LOGS, f)
         if os.path.exists(src):

@@ -217,7 +217,7 @@ ENDINGS = [
     (11, "Kemenangan Poros Timur", "Bersama Tiongkok dan Rusia, Indonesia meruntuhkan dominasi Barat. Dunia kini multipolar dengan Jakarta sebagai salah satu porosnya.", "missile"),
     (12, "Perang Atrisi Abadi", "Lima tahun perang tanpa henti. Lumbung 200 tahun dan arsenal 100 tahun membuat Indonesia tetap berdiri, sementara lawan-lawannya kelelahan.", "ruins"),
     (13, "Republik Mars", "Koloni Mars Nusantara berkembang pesat. Di tengah perdamaian, umat manusia menatap bintang dengan bendera Merah Putih di garis depan.", "rocket"),
-    (14, "Monarki Teknokrat Abadi", "Tahun 2040. Arya Wiratama masih memimpin negara yang stabil, makmur, dan ditakuti. Monarki teknokrat menjadi model yang ditiru separuh dunia.", "parliament"),
+    (14, "Monarki Teknokrat Abadi", "Tahun 2040. $P29_PRESIDENT$ masih memimpin negara yang stabil, makmur, dan ditakuti. Monarki teknokrat menjadi model yang ditiru separuh dunia.", "parliament"),
     (15, "Kehancuran Bersama", "Senjata nuklir dijatuhkan di tanah Nusantara. Indonesia tidak pernah membangun bom atom, namun kini harus hidup di dunia yang telah melewati garis merah.", "ruins"),
 ]
 CAPTURES = [(16, 361, "Bendera di Washington", "Pasukan Indonesia memasuki Washington D.C. Gedung Capitol berada di bawah kendali Nusantara."),
@@ -302,11 +302,11 @@ for k, eid in (("1h", "p29_world.1"), ("2h", "p29_world.2"), ("4h", "p29_world.4
 
 #############################################################################
 # 4. KILAS BALIK 2027-2028 (montase berita cepat di awal bookmark 2029)
-#    + LAPORAN PERTAHANAN (pertumbuhan militer era Arya) + PERBANDINGAN DUNIA (GFP 2026 riil)
+#    + LAPORAN PERTAHANAN (pertumbuhan militer era presiden) + PERBANDINGAN DUNIA (GFP 2026 riil)
 #############################################################################
 R = "p29_recap"
 RECAP = [
-    ("Kilas Balik: Revolusi Nusantara (Desember 2026)", "Gibran mundur 19 November. Pasukan Arya merebut DPR dan Istana dalam satu malam. Prabowo lengser 30 November. Senat memilih Arya Wiratama sebagai Presiden Transisional pada 12 Desember 2026.", "n_parliament"),
+    ("Kilas Balik: Revolusi Nusantara (Desember 2026)", "Gibran mundur 19 November. Pasukan $P29_PRESIDENT_SHORT$ merebut DPR dan Istana dalam satu malam. Prabowo lengser 30 November. Senat memilih $P29_PRESIDENT$ sebagai Presiden Transisional pada 12 Desember 2026.", "n_parliament"),
     ("Kilas Balik 2027: Reformasi dan Pembangunan", "7 Januari: reformasi militer total. 10 Januari: 80 juta warga dimobilisasi secara manusiawi untuk empat tahap pembangunan: jalan, tol, rel, internet, pusat data, kilang, pangkalan, pabrik perang, pabrik rudal, bandar antariksa, semikonduktor, dan silo ICBM. Semuanya rampung 24 Desember 2027.", "n_jets"),
     ("Kilas Balik 2027: Kedaulatan Penuh", "3 Maret: reformasi geopolitik, Barat mulai membenci, Beijing dan Moskow mendekat. 9 April: ekonomi mandiri. 17 Mei: kedaulatan internet dan revolusi pendidikan. 19 Juni: kampanye Bijak Internet. 23 Juli: reformasi total BIN dan doktrin pertahanan.", "n_satellite"),
     ("Kilas Balik 2027: Dunia", "Perang Rusia-Ukraina memasuki tahun kelima lalu membeku dalam gencatan senjata. Latihan blokade terbesar Tiongkok di sekitar Taiwan mengguncang pasar Asia. NATO menegaskan jalan menuju belanja pertahanan 5% PDB.", "n_un"),
@@ -317,7 +317,7 @@ for i, (t, d, pic) in enumerate(RECAP, 1):
     event(f"{R}.{i}", t, d, pic, [("Lanjut.", "", None)], kind="news_event")
 
 event(f"{R}.20", "Laporan Pertahanan Nasional 2027",
-      "Akhir 2026 (data riil Global Firepower 2026): 404.500 personel aktif, 331 tank, 28.064 kendaraan lapis baja, 460 pesawat (41 jet tempur), 212 helikopter, 10 fregat, 26 korvet, 4 kapal selam, ditambah Pasukan Arya: 40.000 prajurit, 200.000 drone, 100 kapal otonom.\\n\\nAkhir 2027: 1.200.000 personel aktif, 3.000.000 cadangan, 6.800 tank, 210.000 kendaraan lapis baja, 62.000 artileri & mortir, 5.100 peluncur bergerak, 11.500 pesawat (3.100 jet tempur), 2.400 helikopter serang, 420.000 drone, 3 kapal induk, 9 kapal induk helikopter, 14 kapal induk drone, 230 kapal perusak, 90 fregat, 120 korvet, 480 kapal selam, dan 38.000 ICBM konvensional.",
+      "Akhir 2026 (data riil Global Firepower 2026): 404.500 personel aktif, 331 tank, 28.064 kendaraan lapis baja, 460 pesawat (41 jet tempur), 212 helikopter, 10 fregat, 26 korvet, 4 kapal selam, ditambah Pasukan $P29_PRESIDENT_SHORT$: 40.000 prajurit, 200.000 drone, 100 kapal otonom.\\n\\nAkhir 2027: 1.200.000 personel aktif, 3.000.000 cadangan, 6.800 tank, 210.000 kendaraan lapis baja, 62.000 artileri & mortir, 5.100 peluncur bergerak, 11.500 pesawat (3.100 jet tempur), 2.400 helikopter serang, 420.000 drone, 3 kapal induk, 9 kapal induk helikopter, 14 kapal induk drone, 230 kapal perusak, 90 fregat, 120 korvet, 480 kapal selam, dan 38.000 ICBM konvensional.",
       "parliament", [("Lanjutkan pembangunan.", "", None)])
 event(f"{R}.21", "Laporan Pertahanan Nasional 2029",
       "1 Januari 2029: 2.500.000 personel aktif dan 7.200.000 cadangan (potensi mobilisasi 80 juta/tahun). 17.300 tank, 550.000 kendaraan lapis baja, 157.200 artileri & mortir, 13.300 peluncur bergerak, 10.000 peluncur ICBM bergerak, 79.030 tabung silo di 3.400 situs, 131.000 ICBM konvensional. 31.797 pesawat (8.190 jet tempur: 5% Gen-3, 10% Gen-4, 45% Gen-5, 30% Gen-6, 10% Gen-7), 1.940 penyerang, 677 tanker, 1.510 angkut, 590 pesawat radar, 6.890 helikopter serang, 12.000 helikopter, 790.000 drone. 7 kapal induk (+8 dibangun), 21 kapal induk helikopter (+11), 32 kapal induk drone (+52), 5 Mothership, 541 kapal perusak, 201 fregat, 239 korvet, 1.120 kapal selam.",
