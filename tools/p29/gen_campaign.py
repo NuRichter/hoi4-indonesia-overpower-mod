@@ -66,7 +66,7 @@ def states():
         x = sum(p[0] for p in pts) / len(pts); y = sum(p[1] for p in pts) / len(pts)
         conts = [cont.get(p) for p in pv.group(1).split() if cont.get(p)]
         out[int(sid.group(1))] = dict(owner=ow.group(1), lon=to_lon(x), lat=to_lat(y),
-                                      continent=max(set(conts), key=conts.count) if conts else None)
+                                      continent=max(sorted(set(conts)), key=conts.count) if conts else None)
     return out
 
 
