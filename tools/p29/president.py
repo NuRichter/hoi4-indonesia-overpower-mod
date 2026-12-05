@@ -129,7 +129,7 @@ def write_name(name):
             f' P29_PRESIDENT: "{name}"\n'
             f' P29_PRESIDENT_SHORT: "{short}"\n'
             f' INS_president: "{name}"\n')
-    with open(LOC, "w", encoding="utf-8-sig", newline="\n") as f:
+    with open(LOC, "w", encoding="utf-8-sig") as f:   # platform newlines, like every other generator
         f.write(text)
     return short
 
