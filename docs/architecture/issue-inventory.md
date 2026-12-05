@@ -321,3 +321,22 @@ User: "Statistik harus realtime, dan super super presisi". Supersedes ISSUE-056 
 - QA E21 (scripted localisation call defined) and E22 (defined_text keys localised) added.
 - Engine assertions seen in the 2029-2030 bat session (to analyse after the session): air wing MISSION_TRAINING (:338),
   AI incoming lend-lease (:2037), vOurSpeed > 0 (:2732), _HasCachedTradeInfluence (:11966).
+
+## ISSUE-058 Official country names never reach the game (found 2026-12-05, open decision)
+
+`gen_country_names.py` writes 1,411 keys (`TAG_ideology` and `TAG_ideology_DEF`, factbook long names) into
+`localisation/english/replace/p29_modern_names_l_english.yml`. Later in the same build `gen_map_modern.py` writes
+state and victory point names to that exact file and replaces it, so the country names are lost every time.
+The game shows the names from `p29_countries_l_english.yml` and vanilla instead.
+
+Fixing it is one line (give `gen_country_names.py` its own output file), but it renames every country on the map to
+its long official form ("Federal Republic of Germany", "Kingdom of Saudi Arabia"). That is a visible change, so it
+waits for a decision. Until then the README does not claim official names.
+
+## ISSUE-059 Campaign fronts depended on Python's hash seed (fixed 2026-12-05)
+
+`gen_campaign.py` picked a state's continent with `max(set(conts), key=conts.count)`. When a state's provinces split
+evenly between two continents, the winner depended on set order, which changes with every Python process. Two local
+builds agreed by luck; a fresh clone did not. Ties now go to the alphabetically first continent. Visible effect:
+Cairo (state 446, two provinces "africa", two "middle_east") now always belongs to the Africa front.
+Found by building a fresh clone of the public repository.

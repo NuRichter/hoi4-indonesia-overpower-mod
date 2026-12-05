@@ -18,9 +18,8 @@ build/
 reports/*
 !reports/validation/
 
-# Large or reproducible downloads (tools/p29/fetch_*.py brings them back)
+# Raw HTML caches (tools/p29/fetch_gfp.py brings them back; the extracted tables are committed)
 downloads/gfp_2026/
-data/raw/naturalearth/ne_10m_admin_1_states_provinces.geojson
 
 # Third party binaries (PresentMon, see tools/p29/fps_bench.py for the download link)
 tools/third_party/

@@ -62,7 +62,7 @@ Oil is counted in thousands of barrels a day, steel in tens of thousands of tonn
 ships and aircraft in service, with the rest sitting in the stockpile. Nuclear arsenals follow SIPRI.
 
 **A modern map.** Modern borders on top of the vanilla province mesh, 1,014 renamed states, 472 modern city names,
-South Sudan, Suriname and the Kurils where they belong today, and official long names for 182 countries.
+and South Sudan, Suriname and the Kurils where they belong today.
 
 **Faces you recognise.** 140 current heads of state and government and 484 modern commanders in 138 countries, all
 with freely licensed photos.
