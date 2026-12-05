@@ -23,7 +23,7 @@
 | BOT | Republic of Botswana |
 | BRA | Federative Republic of Brazil |
 | BRD | Republic of Burundi |
-| BRM | Union of Burma |
+| BRM | Republic of the Union of Myanmar |
 | BRN | Brunei Darussalam |
 | BUL | Republic of Bulgaria |
 | CAM | Kingdom of Cambodia |
@@ -77,7 +77,7 @@
 | IRQ | Republic of Iraq |
 | ISR | State of Israel |
 | ITA | Italian Republic |
-| IVO | Republic of C&ocirc |
+| IVO | Republic of Côte d'Ivoire |
 | JAM | Jamaica |
 | JAP | Japan |
 | JOR | Hashemite Kingdom of Jordan |

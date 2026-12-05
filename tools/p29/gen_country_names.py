@@ -9,9 +9,16 @@ extract_all.py) joined with the ISO3 -> tag table in p29/registry.py. For every 
 (TAG_<ideology> and TAG_<ideology>_DEF) are set to the modern long name, so a mid-game change of government keeps a
 modern name. Keys already present in the hand-written override file keep their hand-written value.
 Countries without a factbook long name (e.g. Taiwan's "none") keep their short name; tags not in the registry keep
-vanilla/mod names. Output: localisation/english/replace/p29_modern_names_l_english.yml + an audit list in the report.
+vanilla/mod names. Output: localisation/english/replace/p29_country_names_l_english.yml + an audit list in the report.
+
+The file is this script's alone. Until 2026-12-05 it shared a name with gen_map_modern.py's state names, which ran
+later and replaced it, so none of these names ever reached the game (ISSUE-058).
+
+The _DEF form is what the game prints after "with" or "against": "the Republic of Korea", but "Japan" and "Ukraine"
+without an article. Only names built around a state noun (Republic, Kingdom, Islands...) get "the".
 """
 import csv
+import html
 import os
 import re
 import sys
@@ -22,7 +29,7 @@ from p29.registry import ISO_TAG  # noqa: E402
 
 FACTBOOK = os.path.join(ROOT, "data", "extracted", "factbook_government.csv")
 HAND = os.path.join(MOD, "localisation", "english", "replace", "p29_countries_l_english.yml")
-OUT = os.path.join(MOD, "localisation", "english", "replace", "p29_modern_names_l_english.yml")
+OUT = os.path.join(MOD, "localisation", "english", "replace", "p29_country_names_l_english.yml")
 IDEOLOGIES = ("neutrality", "democratic", "communism", "fascism")
 
 
@@ -30,7 +37,17 @@ IDEOLOGIES = ("neutrality", "democratic", "communism", "fascism")
 NAME_OVERRIDE = {
     "PAL": "State of Palestine",    # factbook PSX = "West Bank" (territory row); PAL models the State of Palestine
     "TUR": "Republic of Türkiye",   # official English name since 2022 (UN registration); factbook extract predates it
+    "BRM": "Republic of the Union of Myanmar",   # factbook uses the US form "Union of Burma"; UN name since 2011
 }
+STATE_NOUN = re.compile(r"\b(Republic|Kingdom|Federation|Federated|Union|Commonwealth|Emirates?|Emirate|Principality|"
+                        r"Duchy|Sultanate|Confederation|State|States|Islands|See)\b")
+
+
+def definite(name):
+    """'Republic of Korea' -> 'the Republic of Korea'; 'Japan' stays 'Japan'."""
+    if name.lower().startswith("the "):
+        return "the " + name[4:]
+    return "the " + name if STATE_NOUN.search(name) else name
 
 
 def tag_of(iso):
@@ -47,7 +64,7 @@ def main():
     aggregates = {t for t, isos in per_tag.items() if t and len(isos) > 1}   # e.g. BAS = 7 Caribbean states: keep mod name
     for r in csv.DictReader(open(FACTBOOK, encoding="utf-8")):
         tag = tag_of(r["iso3"])
-        name = (r["long_name"] or "").strip()
+        name = html.unescape(r["long_name"] or "").strip()   # the extract keeps "C&ocirc;te", "&nbsp;"
         if not tag or tag in seen or tag in aggregates:
             continue
         # factbook long names carry notes ("...; note - ...", "(prior to 15 August 2021); current country name disputed")
@@ -55,7 +72,7 @@ def main():
             name = ""
         name = re.sub(r"\s*\([^)]*\)", "", name.split(";")[0]).strip()
         if not name or name.lower() == "none":
-            name = re.sub(r"\s*\([^)]*\)", "", (r["short_name"] or "").split(";")[0]).strip()
+            name = re.sub(r"\s*\([^)]*\)", "", html.unescape(r["short_name"] or "").split(";")[0]).strip()
         if not name or name.lower() == "none":
             skipped.append(r["iso3"])
             continue
@@ -67,7 +84,7 @@ def main():
             continue   # Indonesia's names are part of the scenario (cosmetic tags, Neo Nusantara)
         name = seen[tag].replace('"', "'")
         for ide in IDEOLOGIES:
-            for key, val in ((f"{tag}_{ide}", name), (f"{tag}_{ide}_DEF", name if name.lower().startswith("the ") else "the " + name)):
+            for key, val in ((f"{tag}_{ide}", name), (f"{tag}_{ide}_DEF", definite(name))):
                 if key not in hand:
                     lines.append(f' {key}: "{val}"')
                     n += 1

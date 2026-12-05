@@ -123,11 +123,13 @@ def write_tags_and_loc():
     for t, d in NEW_TAGS.items():
         open(os.path.join(MOD, "common", "countries", f"{d['file']}.txt"), "w", encoding="utf-8").write(
             HDR + f"graphical_culture = {d['culture']}\ngraphical_culture_2d = {d['culture2d']}\n\ncolor = {{ {d['color'][0]} {d['color'][1]} {d['color'][2]} }}\n")
+    # Short name and adjectives only. The per-ideology names (SSU_democratic...) are the official long names from
+    # gen_country_names.py; writing them here too would make two files fight over the same keys.
     L = ["﻿l_english:"]
     for t, d in NEW_TAGS.items():
+        L.append(f' {t}: "{d["name"]}"')
+        L.append(f' {t}_DEF: "{d["name"]}"')
         for ide in ("", "_neutrality", "_democratic", "_communism", "_fascism"):
-            L.append(f' {t}{ide}: "{d["name"]}"')
-            L.append(f' {t}{ide}_DEF: "{d["name"]}"')
             L.append(f' {t}{ide}_ADJ: "{d["adj"]}"')
     os.makedirs(os.path.join(MOD, "localisation", "english"), exist_ok=True)
     open(os.path.join(MOD, "localisation", "english", "p29_new_tags_l_english.yml"), "w", encoding="utf-8").write("\n".join(L) + "\n")

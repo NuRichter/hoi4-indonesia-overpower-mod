@@ -322,16 +322,27 @@ User: "Statistik harus realtime, dan super super presisi". Supersedes ISSUE-056 
 - Engine assertions seen in the 2029-2030 bat session (to analyse after the session): air wing MISSION_TRAINING (:338),
   AI incoming lend-lease (:2037), vOurSpeed > 0 (:2732), _HasCachedTradeInfluence (:11966).
 
-## ISSUE-058 Official country names never reach the game (found 2026-12-05, open decision)
+## ISSUE-058 Official country names never reached the game (found and fixed 2026-12-05)
 
-`gen_country_names.py` writes 1,411 keys (`TAG_ideology` and `TAG_ideology_DEF`, factbook long names) into
-`localisation/english/replace/p29_modern_names_l_english.yml`. Later in the same build `gen_map_modern.py` writes
-state and victory point names to that exact file and replaces it, so the country names are lost every time.
-The game shows the names from `p29_countries_l_english.yml` and vanilla instead.
+`gen_country_names.py` wrote 1,411 keys (`TAG_ideology` and `TAG_ideology_DEF`, factbook long names) into
+`localisation/english/replace/p29_modern_names_l_english.yml`. Later in the same build `gen_map_modern.py` wrote
+state and victory point names to that exact file and replaced it, so the country names were lost every time.
 
-Fixing it is one line (give `gen_country_names.py` its own output file), but it renames every country on the map to
-its long official form ("Federal Republic of Germany", "Kingdom of Saudi Arabia"). That is a visible change, so it
-waits for a decision. Until then the README does not claim official names.
+Decision: show the official long names. The fix:
+
+* `gen_country_names.py` writes its own file, `replace/p29_country_names_l_english.yml`.
+* The `_DEF` form no longer puts "the" in front of every name. Names built around a state noun get it ("the Republic
+  of Korea"), plain names do not ("Japan", "Ukraine").
+* Factbook text is HTML-unescaped first. "Republic of C&ocirc;te d'Ivoire" had been cut at the semicolon.
+* Myanmar uses its UN name instead of the factbook's "Union of Burma".
+* New tags (South Sudan and the others from `gen_map_modern.py`) keep only their short name and adjectives in
+  `p29_new_tags_l_english.yml`, so no key is defined twice.
+* Short forms in the hand-written `p29_countries_l_english.yml` ("DR Congo", "Myanmar", "Benin"...) were removed so
+  those countries get their official names too. Deliberate alternatives (a democratic Korea, Taiwan) stay.
+
+Checked in game with `run_tests.py N02_country_names_5d`: "Federal Republic of Germany | the United States of America |
+Japan | Ukraine | United Kingdom of Great Britain and Northern Ireland | Republic of South Sudan | Republic of Côte
+d'Ivoire | Republic of the Union of Myanmar | the Democratic Republic of the Congo | the Solomon Islands".
 
 ## ISSUE-059 Campaign fronts depended on Python's hash seed (fixed 2026-12-05)
 

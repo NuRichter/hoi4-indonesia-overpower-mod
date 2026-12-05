@@ -199,6 +199,12 @@ CASES["N01_president_name_20d"] = Case("N01_president_name_20d", bookmark="REVOL
                                        hook=PRESIDENT_CHECK, extra_files=PRESIDENT_FILES)
 
 
+# Official long country names (tools/p29/gen_country_names.py, ISSUE-058). Expect "Federal Republic of Germany",
+# "the United States of America", but "Japan" and "Ukraine" without an article.
+NAMES_CHECK = ('INS = { log = "P29_TEST names [GER.GetName] | [USA.GetNameDef] | [JAP.GetNameDef] | [UKR.GetNameDef] | '
+               '[ENG.GetName] | [SSU.GetName] | [IVO.GetName] | [BRM.GetName] | [COG.GetNameDef] | [SOL.GetNameDef]" }')
+CASES["N02_country_names_5d"] = Case("N02_country_names_5d", bookmark="PERANG", days=5, timeout=1200, hook=NAMES_CHECK)
+
 if __name__ == "__main__":
     if "--list" in sys.argv:
         print("\n".join(CASES))
