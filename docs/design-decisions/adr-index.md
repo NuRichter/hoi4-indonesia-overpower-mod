@@ -18,12 +18,16 @@
 | [014](#adr-014-penyatuan-neo-nusantara-2026-11-22-user-request) | Penyatuan Neo Nusantara | Accepted |
 | [015](#adr-015-computing-back-end-tuning-2026-11-22-user-request) | Computing back-end tuning (defines, OS priority, GPU) | Accepted |
 | [016](#adr-016-concurrent-fronts-operasi-pemberangkatan-sealift-and-enemy-targeting-2026-11-22-user-request) | Concurrent fronts, sealift, enemy targeting | Accepted |
-| [017](#adr-017-hands-off-host-back-to-haiti-supersedes-the-host-part-of-adr-011-2026-11-22-measured) | Hands-off host back to Haiti (hosting INS disabled its AI) | Accepted |
+| [017](#adr-017-hands-off-host-back-to-haiti-supersedes-the-host-part-of-adr-011-2026-11-22-measured) | Hands-off host back to Haiti (hosting INS disabled its AI) | Tests only; spectator superseded by 025 |
 | [018](#adr-018-automation-must-never-touch-the-users-other-applications-2026-11-22-incident) | Automation never touches the user's other applications | Accepted |
 | [019](#adr-019-user-decision-full-mothership-deployment-exception-to-addendum-03-32-2026-11-22) | User decision: full mothership deployment (exception to Add. 03 §3.2) | Accepted |
 | [020](#adr-020-operasi-ketegasan-nusantara-tension-ladder-indiaafrica-fronts-eastern-bloc-reaction-2026-11-22-user-request) | Operasi Ketegasan: tension ladder, India/Africa fronts, Eastern-bloc reaction | Accepted |
 | [021](#adr-021-pakta-pertahanan-nusantara-and-indonesia-vs-everyone-2026-11-22-user-request) | Pakta Pertahanan Nusantara, Indonesia vs Everyone, integration ladder | Accepted |
 | [022](#adr-022-us-alliance-network-nato-and-us-treaty-allies-2026-11-22-user-request) | US alliance network: NATO + treaty allies join automatically | Accepted |
+| [023](#adr-023-dramatic-news-for-the-viewer-2026-11-22-user-request) | Dramatic news events for the viewer | Accepted |
+| [024](#adr-024-deep-qa-end-to-end-suite-pc-acceleration-profile-master-launcher-2026-11-22-user-request) | Deep QA, E2E suite, PC acceleration, master launcher | Accepted |
+| [025](#adr-025-user-decision-the-spectator-hosts-indonesia-full-acceleration-profile-2026-11-22) | User decision: spectator hosts Indonesia; full acceleration profile | Accepted |
+| [026](#adr-026-wartime-grand-strategy-additions-user-requests-2026-11-22) | Wartime grand strategy additions (islands, US mobilisation, Africa/Levant bases, ASEAN ultimatum, naval supremacy) | Accepted |
 
 ## ADR-001 Tests use an overlay mod
 **Context** The old harness rewrote `Perang2029/common/bookmarks/p29_bookmarks.txt` and wrote a hook into
@@ -47,11 +51,11 @@ written back into A or B). Missing values are `null` with a confidence label, ne
    not chosen for balance. Indonesia's scenario factory buildings are mapped 1:1 to buildings.
 3. **Resources in real units.** oil: 1 unit = 1,000 bbl/day; steel: 1 unit = 50,000 t/yr; aluminium: 10,000 t/yr;
    chromium (ore): 50,000 t/yr; tungsten: 500 t/yr; rubber: 10,000 t/yr; coal: 1,000,000 t/yr.
-   Resource `cic` trade costs are re-derived from 2024–2026 commodity prices.
+   Resource `cic` trade costs are re-derived from 2024-2026 commodity prices.
 4. **Abstract stocks as scaled variables.** Ammunition, food, water, fuel reserves, workforce, satellites etc. are
    variables with a stated unit (e.g. `p29_ammo_small_m` = millions of rounds); variables stay below the engine's
    fixed-point limit (≈2.1 million).
-5. Every conversion is listed in `docs/data-dictionary/WORLD_DATA_SCHEMA.md` §Engine mapping.
+5. Every conversion is listed in `docs/data-dictionary/world-data-schema.md` §Engine mapping.
 
 ## ADR-004 Map strategy
 Calibration (841 anchors, LOO median 40 km) shows the vanilla province mesh agrees with modern de-facto borders
@@ -66,10 +70,10 @@ but creates 404,855 lines of override. Kept until a narrower mechanism (on_actio
 
 ## ADR-006 Tooling layout
 `tools/p29/` (package, imports paths from `p29/paths.py`) + `tools/.venv`. Legacy `tools/*.py` stay runnable and are
-migrated one by one; BUILD_GUIDE lists the authoritative order.
+migrated one by one; build-guide.md lists the authoritative order.
 
 ## ADR-007 Indonesia nuclear arsenal
-The user scenario specifies 131,000 **conventional** ICBMs (3–25 kt TNT-equivalent, non-nuclear) and does not quantify
+The user scenario specifies 131,000 **conventional** ICBMs (3-25 kt TNT-equivalent, non-nuclear) and does not quantify
 nuclear warheads. The dataset stores `nuclear_warheads = null (unspecified)`; the runtime parameter
 `P29_INS_NUCLEAR_WARHEADS` defaults to **0** and can be set in `data/scenarios/indonesia_2029.yaml`.
 Conventional ICBMs are modelled as ballistic-missile equipment, never as HOI4 nukes.
@@ -95,7 +99,7 @@ the M02 re-run; caps are configurable in `data/scenarios/mobilization.yaml`.
 per country from Wikidata, ranked by general/admiral rank and sitelinks (Indonesia 40, larger powers 10, others 4).
 Heads of state/government, air-force officers and astronauts are excluded. Only photos whose Wikimedia Commons licence is
 public domain / CC0 / CC BY / CC BY-SA are used; author, licence and source page are listed in
-`docs/credits/CREDITS_COMMANDERS.md`. Uniform modest skills (3; best-ranked army officer field marshal 4), no traits at start.
+`docs/credits/commanders.md`. Uniform modest skills (3; best-ranked army officer field marshal 4), no traits at start.
 The historical (deceased) roster stays behind `data/commanders/approved.yaml`.
 **Consequence** Real names and faces lead AI armies; their in-game actions are AI simulation, not claims about the people.
 
@@ -214,7 +218,7 @@ by the motherships (canon 5, more when launched in war). Recorded as a deliberat
 
 ## ADR-020 Operasi Ketegasan Nusantara: tension ladder, India/Africa fronts, Eastern-bloc reaction (2026-11-22, user request)
 **Context** User: hostile-opinion countries (even neutral ones) may provoke an Indonesian declaration of war and a
-full invasion (India front, African campaign, all Pacific and Indian Ocean islands); Arya's course may also sour the
+full invasion (India front, African campaign, all Pacific and Indian Ocean islands); the president's course may also sour the
 Eastern bloc (China, North Korea, Russia).
 **Decision** `tension.yaml` + `gen_tension.py`. Monthly tension per country from its opinion of Indonesia
 (< -50: +8, < -25: +4, > 0: -3, else -1). >= 40: Krisis Diplomatik event (AI: protest / show of force / de-escalate
@@ -247,3 +251,131 @@ later), but US treaty allies outside the faction (e.g. the Philippines) did not 
 faction_auto_join). In `on_declare_war`, when Indonesia attacks the US, a member of the US faction or a treaty ally,
 the US declares war (topple_government) and every member of the US faction not yet at war follows. Indonesia's
 strategic response event fires once per 30-day wave instead of once per declaring country.
+
+## ADR-023 Dramatic news for the viewer (2026-11-22, user request)
+**Context** User: "Notifikasi News tampilkan saja, biar dramatis" (alerts stay hidden, ADR-011/017).
+**Decision** `gen_drama_news.py`: 18 major news events (Operasi Ketegasan, US/NATO entering, pact member,
+protectorate, joining the Republic, capitulation via `on_capitulation`, Neo Nusantara, one per front opening),
+sent to human-hosted countries only (the viewer), `timeout_days = 5` so the screen does not fill up.
+
+## ADR-024 Deep QA, end-to-end suite, PC acceleration profile, master launcher (2026-11-22, user request)
+**Decision** `qa_deep.py` in `build_all.py` (braces, scripted effects/triggers, event ids, GFX, ideas, opinion
+modifiers, localisation completeness/duplicates/BOM, tool syntax) - it found an event description key overwritten
+by option "d", two missing modifier icons, the NATO template loss and a commented-out state assignment.
+`e2e_report.py` summarises the in-game suite (Revolusi 2026, peace 2029, fixed coalition war, pact 2 years, total
+war 3 years). `pc_tune.py` sets HOI4 to the monitor's native 2560x1440 @ 179 Hz (was 2048x1152 @ 60), anisotropy
+16x, the RTX (not the 9600X iGPU) as hoi4.exe GPU, Game Mode on; reversible (`--revert`). `PERANG2029.bat` is the
+single menu launcher (watch modes, recording, PC tuning, rebuild, QA, reports).
+
+## ADR-025 User decision: the spectator hosts Indonesia; full-acceleration profile (2026-11-22)
+**Context** User: "Host nya tetap Indonesia" and full acceleration with GPU, CPU and RAM. ADR-017 measured (native
+invasions, no motherships) that hosting INS cost 2.2x speed and Indonesian invasion planning.
+**Decision** The two final launchers (spectate.py) host INS through the spectator overlay
+(`NGame.HANDS_OFF_START_TAG = "INS"`); the overlay also blocks the host's raids (they wait for a human click) and
+hides alerts. Automated comparison tests keep HAI. New tests S01/S02 run the exact spectator configuration (2029 and
+2026, no forced war) to measure the current cost with mothership deployment active. `pc_tune.py`: GPU rendering
+quality raised (MSAA 8x, shadows 4096, hi-res terrain, post-FX, AF 16x) at native 2560x1440 @ 179 Hz on the RTX;
+CPU: HIGH priority at launch; RAM: 32 GB, HOI4 peaks at ~5 GB (not a bottleneck). The simulation thread itself
+cannot be moved to the GPU (ADR-015, Addendum 03 §1.5).
+**Amendment (same day)** The user saw automated test windows hosting Haiti and asked again for Indonesia: the host is
+now INS everywhere (`gen_engine_rules`: `NGame.HANDS_OFF_START_TAG = "INS"`); raids are blocked for INS and HAI in the
+main mod. Display: HOI4 resets "borderless" to an 80 % window (2048x1152) at 60 Hz on start-up, so `pc_tune.py` uses
+exclusive fullscreen at the monitor's native 2560x1440 @ 179 Hz for the viewer, and every automated test forces a
+window and restores settings.txt afterwards (tests must never take over the user's screen).
+
+## ADR-026 Wartime grand strategy additions (user requests 2026-11-22)
+**Context** During the QA3 monitoring the user asked for: priority conquest of all Pacific and Indian Ocean islands in
+wartime; the USA mobilising during war (troops, land/air/sea equipment) but milder than Indonesia; an Africa
+campaign with a large Indonesian troop base; a blitzkrieg on Israel and Lebanon with a large army massed there for a
+European land invasion when the AI decides; the Neo Nusantara federation forcing ASEAN to join or face war; Indonesia
+winning ~98 % of naval battles.
+**Decision** (all data-driven, native effects only, generated):
+* `campaign.yaml`: island fronts carry the largest landing weights (60/45/45), Galapagos and Easter Island added;
+  new fronts Levant (ISR, LEB, weight 50) and Daratan Eropa (continent europe); `forward_bases` (Africa, Levant):
+  full air base + infrastructure on controlled foreign states, 35 % of new divisions raised there.
+* `tension.yaml`: Operasi Kepulauan (war-time targeted decision against island nations wholly inside the island
+  fronts, pact/faction/subjects excluded) and Operasi Blitzkrieg Levant (ISR, LEB); zone factors levant/eropa.
+* `us_mobilization.yaml` / `gen_us_mobilisation.py`: at war the USA adopts extensive conscription + war economy,
+  raises up to 15 divisions/month (cap 300; Indonesia 80/2000) and converts plants (+3 arms factories, +1 dockyard
+  per month, caps 90/30). Scenario assumptions, not real-world data; equipment reinforces from the US stockpile.
+* `neo_nusantara.yaml` asean_ultimatum: after the proclamation one ASEAN member per month receives an ultimatum;
+  accept = joins the Federation (annexed, cores), refuse = war (annex_everything); pact members are not attacked.
+* `naval_supremacy.yaml`: national spirit with native naval modifiers; target 98 % measured with a ship-loss proxy
+  because HOI4 does not log naval battle outcomes.
+**Consequences** Each feature needs measured verification (S01/S02/T02/W04 after the rebuild); values are tuning
+knobs in the YAML files.
+
+## ADR-027 Performance profile from research + measurement (2026-11-22)
+**Context** User: "paksa CPU dan GPU dan RAM berjalan untuk game ini ... cari mendalam di internet". Measured on this
+PC: RTX 5060 Ti is used by hoi4.exe (nvidia-smi C+G), GPU load ~7 %; RAM 32 GB DDR5 at 6400 MT/s (EXPO active),
+HOI4 peak ~5.4 GB; Ryzen 5 9600X is a single-CCD part (no core-parking issue); power plan High performance.
+Research (community sources, not Paradox documentation): frames and the hourly simulation alternate on the main
+thread (github.com/1lya-sample/Sample-HOI4-FPS-Boost; Paradox forum "75 FPS cap"), so drawing more frames can slow
+the simulation; single-thread speed and RAM speed dominate late-game performance (Steam discussions).
+**Decision** CPU: HIGH priority + Windows power throttling (EcoQoS) disabled for hoi4.exe through the documented
+Win32 API SetProcessInformation/ProcessPowerThrottling (harness.backend_boost, also used by the final launchers).
+Frame pacing and rendering are decided by measurement: A/B cases AB1 (host HAI), AB2 (graphics low), AB3 (vsync on)
+against W04_k on the same build. Rejected: the memory-patching FPS mod (Addendum 03 forbids process-memory
+manipulation), "-render_thread" (reported to crash), "-threads=1" (anecdotal, untested), BIOS changes.
+**ADR-026 amendment (same day)** Naval supremacy generalised to Doktrin Supremasi Garuda (`combat_supremacy.yaml`,
+`gen_combat_supremacy.py`): land >= 85 %, naval >= 98 %, air >= 95 % targets. Land is measured with the official
+trigger `casualties_inflicted_by` (monthly P29_COMBAT, bucketed lower bound vs Indonesian casualties); naval and air
+have no loss counters in HOI4, so only force trends are reported. Allied defence (Front Pembelaan Sekutu, weight
+300, native `protect` strategy) added after the Syria case in QA3.
+
+## ADR-028 Canon revision "Neraca 2029" + wartime production + session monitor + game-file modification policy (2026-11-27)
+**Context** User: "Revisi Modnya" with the Neraca 2029 (unchanged stocks; changed infrastructure, mobilisation to
+120 M with +10-20 M active per war year, monthly wartime growth [min, max] for every category, DIA EMP device, supply
+doctrine, naval invasion support, NATO / Indonesian naval posture, covert submarines). Then: "QA mendalam ... ketika
+aku menjalankan bat, monitoring full secara auto" and "Modifikasi file game nya, saya izinkan ... memakai environment
+penuh pc ku (gpu, ram, cpu)".
+**Decision**
+* Canon (`indonesia_2029.yaml`): new values with `as_stated`, superseded values kept with notes; patrol vessels 640
+  added. Mobilisation: ceiling 120 M, progression +15 M per war year (training cap 20 M/yr).
+* `gen_war_production.py` + `war_production.yaml`: wartime monthly growth, tier 2 = min .. tier 5 = max; equipment
+  to the stockpile, ships via `create_ship` up to an engine ceiling of 8,000 Indonesian ships (beyond: shipyard queue
+  counter), ammunition / space / launchers as variables shown in the stats panel.
+* `gen_naval_posture.py`: native naval_dominance plans (NATO: Pacific + Indian Ocean; Indonesia: Indian Ocean,
+  Pacific, Atlantic, NA west coast, northernmost seas - the map has no Arctic Ocean regions).
+* DIA EMP: the existing decision opens from the start in the 2029 canon. Nuclear plant cap 20/state (400 plants).
+* `session_monitor.py`: started by spectate.py (both final .bat), read-only notes in reports/sessions/.
+* Game-file modification: HOI4's daily simulation runs on one engine thread inside the closed hoi4.exe; no file or
+  binary patch can move it to other cores or the GPU, and binary patching risks crashes. "Modifying the game" is done
+  through overriding game files from the mod (reversible): render-load defines on the shared main thread (A/B P1),
+  simulation-load limits (division / ship ceilings), CPU profile (HIGH priority, power throttling off). Adopted only
+  when measured faster.
+* Fixes found in this QA: invasion_preparation sign (ISSUE-022), Neo Nusantara members excluded from island
+  operations, forward-base repeat flag, intel hook scope, combat measure scope.
+
+## ADR-029 Resupply, Armada Siaga, dockyard growth, varied commander portraits (2026-11-27)
+**Context** User screenshots: "Very low supplies" overseas, convoy escort efficiency 16-27 %, escort presence 2-55 %,
+patrols 0/2-0/3 active; requests: aggressive resupply, "fleet yang selalu sedia", "Pabrik Galangan ... selalu bertambah
+14-160 tiap bulan", more varied general / division-commander faces. Research (HOI4 wiki, community guides): 1
+local_supplies = 0.2 supply; escort needs several task forces per fleet; readiness drops when fleets repair.
+**Decision**
+* `resupply.yaml` / `gen_resupply.py`: state modifier local_supplies_for_controller 100 on every controlled foreign
+  state (monthly, war); convoy floor 30,000 (top-up 3,000/month); floating harbors via the AI (unit_ratio 200; the
+  stockpile effect rejects naval equipment); national spirit Armada Siaga Nusantara (repair +100 %, navy org +50 %,
+  convoy escort +100 %, supply node range +100 %); fleet-AI defines (NAVY_PREFERED_MAX_SIZE 60, escort/patrol mission
+  scores near controlled coasts, reserve ratio 0.1, convoy buffer 2.0, repair threshold 0.35); Indonesian mission
+  thresholds escort/patrol -90 (lower = more willing; ISSUE-029).
+* Forward bases also gain naval bases (repair / refuel near the front).
+* Dockyards grow 14 (peace) .. 160 (tier 5) per month on coastal core states; dockyard state cap 300.
+* Script-built ships: escort classes first, cap 5,000.
+* Portraits: generic pools use all vanilla SE-Asian/Asian faces; the licensed modern roster grows (INS 150, majors 25,
+  others 8). Real photos are used only for the named real person, never for random or fictional characters.
+
+## ADR-030 Daily front supply, Logistik Garuda, Armada Kawal Garuda, corps, paced speed 4 (2026-11-27)
+**Context** User: "Supply setiap front, setiap battle harus terpenuhi setiap hari, agresif di logistik"; "Armada kapal
+harus tersedia, produksi digenjot, perbaikan dipercepat, mobilisasi armada sangat agresif"; lag at maximum speed late
+in complex wars. Screenshots: one-task-force fleets at 17-58 %, very low supplies on far fronts.
+**Decision**
+* Front supply every 3 days (on_daily_INS counter): local_supplies 100 scoped to INS on every state Indonesia controls
+  outside its cores and on enemy-held coastal states of active fronts (beachheads). Daily every_state loops were
+  rejected for performance.
+* National spirit Logistik Garuda: supply x3.5 total, consumption -80 %, out-of-supply penalty -90 %, attrition -80 %,
+  grace 720 h (all totals kept above -100 %).
+* Armada Kawal Garuda: create_ship only fills the reserve fleet (ships idled); load_oob (vanilla effect) now spawns a
+  complete escort fleet monthly in war (4 task forces x 10 escorts) at the main base, inside the script ship cap.
+* Naval posture concentrated (ISSUE-032); mission thresholds -90 (ISSUE-029); repair threshold 0.35.
+* Late-game lag (ISSUE-033): corps templates for all wartime builders, unit cap 1,200; speed 4 paced at 0.05 s/hour.

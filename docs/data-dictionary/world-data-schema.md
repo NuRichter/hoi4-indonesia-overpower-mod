@@ -49,7 +49,7 @@ Full table: `reports/validation/world_db_coverage.json`.
 | aluminium_primary_t, bauxite_t, nickel_mine_t, iron_ore_usable_t | t/yr | USGS via Wikipedia "Lists of countries by mineral production" |
 | chromite_t, tungsten_mine_t | t/yr | USGS Mineral Commodity Summaries 2025 (PDF, parsed) |
 | natural_rubber_t | t/yr | **analyst estimate, confidence low** (`data/curated/natural_rubber_2023.csv`; FAOSTAT API unavailable) |
-| electricity_*_twh | TWh/yr | Ember/EI via Wikipedia (2024–2025) |
+| electricity_*_twh | TWh/yr | Ember/EI via Wikipedia (2024-2025) |
 | nuclear_reactors_operating / _building, nuclear_capacity_mw | count / MW | IAEA PRIS via Wikipedia |
 | roadways_km, railways_km, waterways_km, ports, airports | km / count | GFP 2026 → Factbook |
 
@@ -62,7 +62,7 @@ in `source` (`wiki_worldsteel@1382704044`).
 |---|---|---|---|
 | population | state `manpower` | observed / B_projection_pop | distributed over states by vanilla population weights |
 | active ground forces | divisions (≈12,000 manpower each) | P1 | active − navy − air force personnel |
-| navy / air force personnel | ship and aircraft crews (native `manpower` of hulls/airframes) | — | not double-counted in divisions |
+| navy / air force personnel | ship and aircraft crews (native `manpower` of hulls/airframes) | - | not double-counted in divisions |
 | mobilised share | conscription law | P2 | (active+reserve+paramilitary)/population |
 | tanks, IFV/APC, guns, MLRS | equipment 1:1 (deployed + stockpile) | Q1 | stockpile = total − deployed |
 | small arms | `infantry_equipment` 1:1 | Q3 | battalion need patched 100 → 1,000; total = 1.5 × (active+reserve) estimate |

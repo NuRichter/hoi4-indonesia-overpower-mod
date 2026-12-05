@@ -1,12 +1,31 @@
-# user reference videos (large, not part of build)
-Referensi Video/
+# Python
 __pycache__/
 *.pyc
 .venv/
-# raw downloaded HTML caches are reproducible from tools/fetch_*.py
-downloads/gfp_2026/
-build/
 tools/.venv/
+
+# Your own game folder (see tools/p29/paths.py)
+tools/game-folder.txt
+
+# Your president photo stays on your PC. Only the guide, the launcher and the placeholder are shared.
+president/*
+!president/README.md
+!president/placeholder.png
+!president/*.bat
+
+# Build output and test runs. Everything here is recreated by the tools.
+build/
+reports/*
+!reports/validation/
+
+# Large or reproducible downloads (tools/p29/fetch_*.py brings them back)
+downloads/gfp_2026/
 data/raw/naturalearth/ne_10m_admin_1_states_provinces.geojson
-reports/**/*_setup.log
-reports/.harness_restore.json
+
+# Third party binaries (PresentMon, see tools/p29/fps_bench.py for the download link)
+tools/third_party/
+
+# Personal reference material and loose files in the project root
+Referensi Video/
+/*.pdf
+/*.jpg

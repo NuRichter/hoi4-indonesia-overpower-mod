@@ -9,14 +9,14 @@ Discovered locally on 2026-11-21 (not assumed).
 | RAM | 31.1 GB (≈16 GB free at audit time) | `Win32_OperatingSystem` |
 | GPU | NVIDIA GeForce RTX 5060 Ti + AMD Radeon iGPU | `Win32_VideoController` |
 | Disk C: | 279 GB free | `Get-PSDrive` |
-| HOI4 install | `C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV` (default Steam layout) | `hoi4.exe` probe in `tools/p29/paths.py` |
+| HOI4 install | found by `tools/p29/paths.py`: `P29_GAME_DIR`, then `tools/game-folder.txt`, then the Steam libraries | `hoi4.exe` probe |
 | HOI4 version | **Operation Postern v1.20.0.0.8873 (0c4f)**, rawVersion 1.20.0.0 | `launcher-settings.json` |
 | DLC folders | 49 (dlc001 … dlc054, incl. Götterdämmerung, No Compromise No Surrender, Thunder at our Gates, To the Bitter End) | `dlc/` |
 | User data | `Documents\Paradox Interactive\Hearts of Iron IV` | default path, overridable with `P29_USER_DIR` |
 | Mod registration | `mod/perang2029.mod` → absolute `path=` to `Perang2029/`; enabled via `dlc_load.json` | file inspection |
-| Python | 3.14.10 (system) — project tooling runs in **`tools/.venv`** (numpy 2.5, scipy 1.18, shapely 2.2, Pillow 13, PyYAML, jsonschema, psutil) | `python --version`, venv |
+| Python | 3.14.10 (system) - project tooling runs in **`tools/.venv`** (numpy 2.5, scipy 1.18, shapely 2.2, Pillow 13, PyYAML, jsonschema, psutil) | `python --version`, venv |
 | Git | 2.56.0; repo initialised 2026-11-21, `core.autocrlf=false` (repo-local) | `git --version` |
-| ffmpeg | 9.0.2 (winget) — used for timelapse capture/inspection | `which ffmpeg` |
+| ffmpeg | 9.0.2 (winget) - used for timelapse capture/inspection | `which ffmpeg` |
 | VS Code | 1.145.2 (CWTools extension candidate) | `code --version` |
 | .NET SDK | not installed (CWTools CLI would need it) | `dotnet` missing |
 
@@ -36,15 +36,14 @@ Discovered locally on 2026-11-21 (not assumed).
 
 ## Steam Workshop
 
-Workshop items (e.g. *The Fire Rises*, id 3350890356)
-cannot be subscribed from here. The Fire Rises is used only as a design reference from public pages; none of its
-files or assets are copied.
+No Workshop item is a dependency. *The Fire Rises* (id 3350890356) is used only as a design reference from public
+pages; none of its files or assets are copied.
 
 ## The Fire Rises (design reference only)
 
 Public sources (Steam Workshop changelog/description, TV Tropes) describe it as an alternate-2020 modern-day mod
 (divergent events, civil-war factions, Russo-Ukrainian war scenario) targeting **HOI4 1.17** (release 1.0.8 "Red Dawn").
-It is therefore not compatible with this installation (1.20) and is not used as a dependency. Used only
+It is therefore not compatible with 1.20 and is not used as a dependency. Used only
 as inspiration for the "small divergence → different world" narrative framing; no files or assets were copied.
 Sources: https://steamcommunity.com/sharedfiles/filedetails/changelog/3350890356 ,
 https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheFireRisesMod

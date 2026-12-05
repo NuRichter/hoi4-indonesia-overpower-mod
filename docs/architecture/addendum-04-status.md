@@ -1,6 +1,6 @@
-# Addendum 04 — Garuda Technological Supremacy: status
+# Addendum 04: Garuda Technological Supremacy: status
 
-## Milestone B — naming and equipment taxonomy: DONE (catalogue Layer A)
+## Milestone B: naming and equipment taxonomy: DONE (catalogue Layer A)
 * Generator `tools/p29/catalogue/generate.py` (deterministic), name pools `tools/p29/catalogue/names.py`,
   validator `tools/p29/catalogue/validate.py`; both run in `build_all.py`.
 * Output: `data/catalogue/garuda_catalogue.json` (6,208 records), readable exports `docs/catalogue/<domain>.csv`,
@@ -42,9 +42,9 @@ chains resolve; families never span domains; every record declares its Layer-B r
 Nothing from the catalogue is in the game yet. Graphics: 6,024 records have no artwork yet (Milestone H).
 
 ## Next milestones
-* A — public 2029 baseline document (sources, uncertainties) for the horizon claims.
-* C/D/E/F/G — per-domain runtime mapping: select flagship families per category as real equipment variants with
+* A - public 2029 baseline document (sources, uncertainties) for the horizon claims.
+* C/D/E/F/G - per-domain runtime mapping: select flagship families per category as real equipment variants with
   production cost, resources and technologies; keep the rest as documented catalogue variants.
-* G — space: orbital transport as a capacity-limited deployment decision (§8.4), abstract space superiority.
-* H/I — icons and models for the runtime families, encyclopedia view, modern presentation for every country.
-* J — performance test of the expanded equipment set.
+* G - space: orbital transport as a capacity-limited deployment decision (§8.4), abstract space superiority.
+* H/I - icons and models for the runtime families, encyclopedia view, modern presentation for every country.
+* J - performance test of the expanded equipment set.

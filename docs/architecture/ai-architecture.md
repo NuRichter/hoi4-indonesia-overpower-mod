@@ -16,7 +16,7 @@ machine-learning model and no per-tick LLM call (engine constraint and performan
 | Mobilisation | National Mobilisation Engine (pressure → tier → conscription controller) | `tools/p29/gen_mobilisation.py` | `scripted_effects/p29_mobilisation_generated.txt` |
 | World balance | every 3 months, if Indonesia gained > 8 states, each major not allied with it may receive the anti-hegemony coalition event (8 % per evaluation, opinion-weighted) | `gen_strategic_ai.py` | `on_actions/p29_strategic_ai_on_actions.txt` |
 | Outcome | Alternate Ending Engine (36 archetypes, single final) | `tools/p29/gen_endings.py` | `events/p29_endings_engine.txt` |
-| Memory | country flags `p29_mem_attacked_ins`, `p29_mem_betrayed_ins`, `p29_mem_targeted_by_ins`; variables `p29_mem_wars_started` | `gen_strategic_ai.py` | — |
+| Memory | country flags `p29_mem_attacked_ins`, `p29_mem_betrayed_ins`, `p29_mem_targeted_by_ins`; variables `p29_mem_wars_started` | `gen_strategic_ai.py` | - |
 
 ## Imperfect information
 
@@ -32,4 +32,4 @@ twice a year). No daily global loops.
 ## Validation
 
 Tests G01 (single attacker), M02 (coalition war), G05 (peace) check the P29_SAI / P29_SAI_RESPONSE / P29_MOB log
-lines produced by the running game (see `docs/testing/TEST_STRATEGY.md`).
+lines produced by the running game (see `docs/testing/test-strategy.md`).

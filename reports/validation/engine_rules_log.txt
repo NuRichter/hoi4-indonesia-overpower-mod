@@ -1,5 +1,5 @@
 B2 state categories p29_hub_N with N in (16, 24, 32, 48, 64, 96, 128, 192, 256, 320) building slots
-Q5 nuclear reserve refill on_nuke_drop (engine cap 999)
+Q5 nuclear weapons removed: startup + monthly purge of every country's warheads (user 2026-11-29)
 E1 dynamic modifier p29_energy_mix (factory_energy_consumption = p29_energy_mod)
 Q3 infantry_equipment need x10 in 11 unit files
 M1 infantry_equipment: vanilla latest 0.69 IC -> target 0.003 (factor 0.0043) [assault rifle + share of crew weapons/optics per soldier (1 unit = 1 weapon after need patch)]
@@ -30,9 +30,9 @@ R3 rubber: 1 unit = 10000 t/yr natural rubber; value US$17.0 M/yr -> cic 0.0093;
 R3 coal: 1 unit = 1000000 t/yr coal; value US$110.0 M/yr -> cic 0.0603; convoys 8.333
 B1 arms_factory: state_max -> 150 (real factory counts per state)
 B1 industrial_complex: state_max -> 150 (real factory counts per state)
-B1 dockyard: state_max -> 60 (real factory counts per state)
+B1 dockyard: state_max -> 300 (real factory counts per state)
 B1 synthetic_refinery: state_max -> 40 (real factory counts per state)
-B1 commercial_nuclear_reactor: state_max -> 12 (real factory counts per state)
+B1 commercial_nuclear_reactor: state_max -> 20 (real factory counts per state)
 D NAI.WANTED_UNITS_MAX_WANTED_CAP: 500 -> 2000
 D NAI.WANTED_UNITS_MIN_DEFENCE_FACTOR: 0.4 -> 0.25
 D NNavy.NAVAL_INVASION_PLAN_CAP: 1 -> 20
@@ -72,6 +72,7 @@ D NProduction.DEFAULT_MAX_NAV_FACTORIES_PER_LINE: 10 -> 40
 D NProduction.CONVOY_MAX_NAV_FACTORIES_PER_LINE: 15 -> 60
 D NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE: 5 -> 20
 D NGame.TRADE_ROUTE_RECALCULATE_FREQUENCY_DAYS: 45 -> 120
+D NGame.GAME_SPEED_SECONDS: { 2.0, 0.5, 0.2, 0.1, 0.0 } -> { 1.0, 0.3, 0.1, 0.05, 0.0 }
 D NAI.EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS: 11 -> 30
 D NAI.RAIDS_CREATE_FREQUENCY_DAYS: 7 -> 30
 R raids: ai_will_do factor 0 for host HAI in 35 raid types

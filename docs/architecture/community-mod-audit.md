@@ -5,8 +5,8 @@ Data: Steam Web API `ISteamRemoteStorage/GetPublishedFileDetails` (2026-11-22, r
 Millennium Dawn licence from its GitLab project metadata (checked earlier the same day).
 
 Facts that apply to every item:
-* The mod targets HOI4 1.20.0.0 (rev 8873). Workshop items
-  cannot be subscribed or downloaded here, so none of them can be loaded as a dependency in this environment.
+* The mod targets HOI4 1.20.0.0 (rev 8873) and takes no Workshop item as a dependency, so it works the same with
+  or without a Steam Workshop subscription.
 * Without an explicit grant, mod files are the author's copyrighted work: no asset may be copied into Perang2029.
 
 | # | Mod (Workshop id) | Updated | Size | Game version named | Permission statement | Decision |

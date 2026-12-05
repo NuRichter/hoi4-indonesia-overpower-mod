@@ -1,4 +1,4 @@
-# Baseline Report — Milestone A (2026-11-21)
+# Baseline Report: Milestone A (2026-11-21)
 
 State of the project **before** the Operation Garuda overhaul. All numbers below come from runs
 executed on this machine on 2026-11-21; raw evidence is in `reports/baseline/`.
@@ -38,7 +38,7 @@ The mod is **~32 % slower** than vanilla at comparable horizons.
 | ~120 | `Invalid decision in has_active_timed_decision trigger: has_active_mission = <1936 mission>` | vanilla scripts referencing decisions the mod emptied | Medium (noise; caused by emptied vanilla decision files) |
 | 12 | `NOR_johan_ludwig_mowinckel: Invalid Scope` (MIO file) | vanilla MIO referencing a character the mod no longer recruits | Low |
 | 2 | `p29_drone_equipment ... not in script enum script_enum_equipment_bonus_type` | mod | Low (documentation enum only) |
-| 3 (previous session) | `Missing music_station faceplate GUI component ... Undefined GUI_TYPE p29_nusantara_stations_entry - This will most likely crash` | mod music station | **High** (engine warns of crash risk) — not reproduced in today's 64-day runs but present in all 4 previous reports |
+| 3 (previous session) | `Missing music_station faceplate GUI component ... Undefined GUI_TYPE p29_nusantara_stations_entry - This will most likely crash` | mod music station | **High** (engine warns of crash risk) - not reproduced in today's 64-day runs but present in all 4 previous reports |
 
 ## 4. What the previous test reports really showed
 
@@ -53,7 +53,7 @@ The mod is **~32 % slower** than vanilla at comparable horizons.
    Fixed in the new harness.
 3. **The runtime mod was patched in place** (bookmark file rewritten, hook file written into
    `Perang2029/common/on_actions`). A harness crash would leave the shipped mod modified.
-4. Horizons were 60–120 days; no 1-, 3-, 5- or 10-year runs exist.
+4. Horizons were 60-120 days; no 1-, 3-, 5- or 10-year runs exist.
 5. Every scenario carried 1,640+ error lines; the reports classified them but none were treated as failures.
 
 ## 5. Observed starting state (monthly probe, 2029 bookmark, 1 Feb 2029)
@@ -64,7 +64,7 @@ The mod is **~32 % slower** than vanilla at comparable horizons.
 | USA | 54 | 68 | 144 | 281 | 58 | 207 | 4,109 | 11,180 | 683 | 41 |
 | PRC | 78 | 103 | 170 | 349 | 126 | 251 | 3,069 | 62,396 | 315 | 31 |
 
-Gaps against the user's scenario and real-world references (to be fixed in Milestones C–F):
+Gaps against the user's scenario and real-world references (to be fixed in Milestones C-F):
 
 * INS dockyards 8 vs scenario "War Factory Buildings (Ships Dock): 87"; INS deployed aircraft 13,351 vs 31,797.
 * USA deployed aircraft 4,109 vs Global Firepower 2026 stock 13,032 (real-scale not applied).
@@ -103,4 +103,4 @@ Remaining mismatches are single border provinces within the model's error margin
 
 ## 8. Environment
 
-See `docs/development/COMPATIBILITY.md`.
+See `docs/development/compatibility.md`.

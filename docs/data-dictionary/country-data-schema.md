@@ -32,7 +32,7 @@ Every native value is `{"v": <value>, "rule": <rule id>, "src": <provenance or f
 "conscription_law": {"v": "volunteer_only", "rule": "P2_law_by_share", "src": "share=0.0062"}
 ```
 
-Rule ids are defined in `data/scenarios/engine_conversion.yaml` and listed in `WORLD_DATA_SCHEMA.md §4`.
+Rule ids are defined in `data/scenarios/engine_conversion.yaml` and listed in `world-data-schema.md §4`.
 Indonesia 2029 values carry `rule = scenario_assumption` (user canon) or `engine_parameter` (needed by the engine
 but not specified by the user, e.g. civilian factories 450, nuclear warheads 0).
 

@@ -1,4 +1,4 @@
-# Border audit — modern borders (de facto control, November 2026)
+# Border audit: modern borders (de facto control, November 2026)
 
 Tool: `tools/p29/border_audit.py` (runs in `build_all.py`, fails the build if a flagged state has no review).
 Data: `reports/validation/border_audit.csv`.

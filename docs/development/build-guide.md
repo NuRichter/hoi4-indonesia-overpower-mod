@@ -27,7 +27,7 @@ Raw files under `data/raw/` are never edited (git attribute `-text`).
 tools\.venv\Scripts\python.exe tools\p29\geo_engine.py          # map calibration + province -> modern country
 ```
 
-(Further data-engine steps are added here as Milestones C–F land.)
+(Further data-engine steps are added here as Milestones C-F land.)
 
 ## 4. Runtime generation (legacy generators, still authoritative for these files)
 
@@ -67,6 +67,6 @@ Tests never modify `Perang2029/` (ADR-001). Close HOI4 before running in-game te
 | `data/engine/` | facts read from the installed game | `analyze_equipment.py`, `extract_docs.py`, `dump_states.py` |
 | `data/legacy/` | intermediates of the legacy generators | legacy generators |
 | `assets/source/` | licensed source media + manifests | fetch scripts |
-| `reports/` | test evidence | harness / audit |
-| `archive/` | retired experiments | nobody |
+| `reports/` | validation reports (committed); test runs and session notes (local only) | harness / audit |
+| `president/` | the president's photo and name | you, then `tools/p29/president.py` |
 | `build/` | disposable (test overlay mod) | harness |

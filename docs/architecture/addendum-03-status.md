@@ -1,8 +1,8 @@
-# Addendum 03 — Computing Breakthrough & Expeditionary Warfare: status
+# Addendum 03: Computing Breakthrough & Expeditionary Warfare: status
 
 Living document. Every number below comes from a command or test run named next to it; nothing is estimated.
 
-## Milestone 1 — engine and hardware benchmark (in progress)
+## Milestone 1: engine and hardware benchmark (in progress)
 
 ### Local game build
 | Item | Value | Source |
@@ -83,8 +83,8 @@ divisions are not raised).
 | Requirement | Previous implementation | Decision |
 |---|---|---|
 | §3.2 no teleporting divisions to distant enemy territory | mothership landings (`create_unit` on enemy coast), sealift (destroy at home, re-raise abroad), Korps Ekspedisi (raise in occupied states) | all three disabled in config (`landings.enabled`, `sealift.enabled`, `forward_share`), code kept for reference |
-| §5.4 no idle domestic stacking, native mechanics | — | corps divisions are raised at the home naval base facing each active front; `put_unit_buffers` keeps 60 % of armies at those staging ports split by front weight; doctrine idea "Doktrin Garuda: Operasi Ekspedisi Cepat" uses native naval-invasion modifiers (division cap +40, plan cap +10, prep -7 days, invasion preparation +50 %, amphibious +50 %) — convoys and naval supremacy still required |
-| §1.5 no fake CUDA claims | — | documented above; GPU is used only by external tools |
+| §5.4 no idle domestic stacking, native mechanics | - | corps divisions are raised at the home naval base facing each active front; `put_unit_buffers` keeps 60 % of armies at those staging ports split by front weight; doctrine idea "Doktrin Garuda: Operasi Ekspedisi Cepat" uses native naval-invasion modifiers (division cap +40, plan cap +10, prep -7 days, invasion preparation +50 %, amphibious +50 %) - convoys and naval supremacy still required |
+| §1.5 no fake CUDA claims | - | documented above; GPU is used only by external tools |
 | §1.6 profile B | tests and downloads ran together | heavy external work is not started while a game test runs (network fetch only) |
 
 ## Next milestones
